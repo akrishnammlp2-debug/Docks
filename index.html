@@ -2291,6 +2291,10 @@ body.wide .fdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .plan-all summary{cursor:pointer;color:var(--fg-2);font-size:14px;margin:10px 2px}
 .plan-r.now{background:color-mix(in srgb,var(--sec) 22%,transparent)}.plan-r.past .cat-tx b{color:var(--fg-2)}
 .stn{display:flex!important;flex-direction:column;gap:6px}
+/* v6.15 OSCE cards */
+.osce-q{font-size:15px;line-height:1.4}
+.osce-a{white-space:pre-line;background:var(--card2,rgba(127,127,127,.08));border-radius:10px;padding:9px 11px;font-size:14px;line-height:1.45;color:var(--fg)}
+.osce-a .c-lab{display:block;margin-bottom:2px}
 .stn-pts{margin:4px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--fg)}
 .stn-pearl{font-size:14px;color:var(--fg)}
 .sixers{display:flex!important;flex-direction:column;gap:8px;margin-bottom:12px;border-left:4px solid #006BB6}
@@ -2363,9 +2367,9 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.14 · Fudge';
+const APP_VERSION = '6.15 · OSCE cards';
 const KEY = 'studydesk.v1';
-const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes'];
+const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce'];
 
 /* ---------- icons ---------- */
 const IC = {
@@ -2429,7 +2433,7 @@ function normalise(s) {
   const n = { version: 2, subjects: s.subjects || [], topics: s.topics || [], log: s.log || [], todos: s.todos || [],
     events: s.events || [], otDone: s.otDone || {}, private: s.private || null,
     reminders: s.reminders || [], remDone: s.remDone || {}, remSeeded: s.remSeeded || {}, profile: s.profile || {}, loc: s.loc || null, weather: s.weather || null, advSeen: s.advSeen || '', advSaved: s.advSaved || {}, bookDone: s.bookDone || {}, myCases: s.myCases || {}, habits: Array.isArray(s.habits) ? s.habits : null, habitDone: s.habitDone || {}, sync: s.sync || null, active: s.active || null,
-    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, thesisSteps: s.thesisSteps || {},
+    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, thesisSteps: s.thesisSteps || {},
     settings: { ...b.settings, ...(s.settings || {}) }, meta: { ...b.meta, ...(s.meta || {}) } };
   /* v5.50: she has been off Instagram since 6 Nov, not 13 Nov. Corrected once; a date she picks herself afterwards is left alone. */
   /* v5.97: Fudge's care dates as she told Claude on 26 Nov 2026 (vaccine a year ago, deworming 6 months ago; grooming counted from that day). Seeded once. */
@@ -3036,6 +3040,7 @@ function pageToday() {
   add(habitCard(), by({ morning: 92, evening: 86, night: 84, day: 40 }));
   add(biteRevCard(), by({ evening: 89, night: 70, day: 66, morning: 46 }));
   add(flashCard(), by({ evening: 82, night: 64, day: 63, morning: 48 }), 1);
+  { const os = osceSoon(); add(osceTodayCard(), os && daysTo(os.exam) <= 1 ? by({ evening: 93, night: 90, morning: 91, all: 84 }) : 66); }
   add(siren, 64);
   add(presCard(), by({ morning: 92, evening: 88, all: 80 }));
   add(pfTodayCard(), 64);
@@ -3176,7 +3181,7 @@ function pageStudy() {
     }).join('')}${moreBtn('revise', due.length, 3, 'topic')}</div></div>`;
   }
   if (T === 'today') {
-    const body = timerCard() + r + flashCard() + stationCard();
+    const body = osceTodayCard() + timerCard() + r + flashCard() + stationCard();
     h += body || `<div class="card"><div class="nap">${AWAKE_CAT}<span class="c-s">Nothing waiting right now. Pick something from the Library when you feel like it.</span></div></div>`;
     h += `<div class="sec"><button class="btn ghost wide" type="button" data-act="log-any">+ Log a session</button></div>`;
     return h;
@@ -3190,6 +3195,7 @@ function pageStudy() {
     h += afold('pdfs', '📄 Topics & PDFs', pdfSection(), pdfList && pdfList.length ? plural(pdfList.length, 'PDF') : '');
     h += afold('arts', '📰 Articles', articlesSection());
     h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
+    h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((a, x) => a + osceN(x), 0), 'card') : '');
     return h;
   }
   h += w;
@@ -4192,6 +4198,7 @@ function pageBackup() {
     <label class="row toggle"><span>Academic portfolio and expiry reminders</span><input type="checkbox" data-setting="pfOn" ${S.pfOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Pen &amp; ink prompt on weekends</span><input type="checkbox" data-setting="penPromptOn" ${S.penPromptOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Road to MD (Academics)</span><input type="checkbox" data-setting="planOn" ${S.planOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>OSCE cards (Academics, and on Today in the 3 days before a quiz)</span><input type="checkbox" data-setting="osceOn" ${S.osceOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Table viva of the day (Academics)</span><input type="checkbox" data-setting="stationOn" ${S.stationOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Sixers on Today and in NBA</span><input type="checkbox" data-setting="sixersOn" ${S.sixersOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Marvel &amp; DC countdown</span><input type="checkbox" data-setting="heroOn" ${S.heroOn !== false ? 'checked' : ''}></label>
@@ -5536,6 +5543,29 @@ let stnShow = false;
 function stationCard() { if (state.settings.stationOn === false) return ''; const L = STN(); if (!L.length) return ''; const n = Math.floor(new Date(today() + 'T12:00').getTime() / 864e5); const x = L[n % L.length];
   return `<div class="sec"><div class="card stn" id="stn-card"><span class="c-lab">🔧 Table viva of the day</span><b>${esc(x.t)}</b><span class="c-s">${esc(x.q)}</span>
     ${stnShow ? `<ul class="stn-pts">${x.pts.map(p => `<li>${esc(p)}</li>`).join('')}</ul><span class="stn-pearl">💡 ${esc(x.pearl)}</span><a class="c-m" href="${esc(x.src)}" target="_blank" rel="noopener">${esc(x.srcT)}</a>` : `<div class="btns"><button type="button" class="btn small" data-act="stn-show">Show answer</button></div>`}</div></div>`; }
+/* ---------- v6.15 OSCE cards (data/osce.json): the end-of-month quiz, 5–7 checked questions per topic taught that month. Tap Show answer (opens in place, no jump); cards seen fill a ring and sync between devices ---------- */
+const OSCE = () => ((D.osce || {}).sets || []);
+const osceKey = (id, ti, qi) => id + '|' + ti + '|' + qi;
+const osceN = x => x.topics.reduce((a, t) => a + t.qa.length, 0);
+const osceSeenN = x => Object.keys(state.osceSeen || {}).filter(k => k.startsWith(x.id + '|')).length;
+function osceSoon() { const t = today(); return OSCE().filter(x => x.exam >= t && daysTo(x.exam) <= 3).sort((a, b) => a.exam.localeCompare(b.exam))[0]; }
+function osceTodayCard() { if (state.settings.osceOn === false) return ''; const x = osceSoon(); if (!x) return ''; const n = osceN(x), d = osceSeenN(x), dd = daysTo(x.exam);
+  return `<div class="sec"><button type="button" class="card calc-link" data-act="osce-set" data-id="${esc(x.id)}">${ring(d, n, 40, 'osce-t-' + x.id)}<span class="cat-tx"><b>OSCE ${dd === 0 ? 'today' : dd === 1 ? 'tomorrow' : 'in ' + plural(dd, 'day')}</b><span>${esc(x.title)} cards · ${d === n ? 'all seen 💛' : d + ' of ' + n + ' seen'}</span></span>${CHEV}</button></div>`; }
+function osceSection() { if (state.settings.osceOn === false) return ''; const L = OSCE().slice().sort((a, b) => b.exam.localeCompare(a.exam)); if (!L.length) return '';
+  return `<div class="sec"><div class="group">${moreCut('osce', L, 3).map(x => `<button type="button" class="row" data-act="osce-set" data-id="${esc(x.id)}">${ring(osceSeenN(x), osceN(x), 36, 'osce-l-' + x.id)}<span class="cat-tx"><b>${esc(x.title)}</b><span>${plural(x.topics.length, 'topic')} · ${plural(osceN(x), 'card')} · quiz ${esc(dShort(x.exam))}</span></span>${CHEV}</button>`).join('')}${moreBtn('osce', L.length, 3, 'month')}</div></div>`; }
+function osceSetSheet(id, keep) { const x = OSCE().find(o => o.id === id); if (!x) return; const S = state.osceSeen || {};
+  openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>${esc(x.title)} OSCE</h2><button type="button" class="link strong" data-act="close">Done</button></div>
+    <div class="card pack-top">${ring(osceSeenN(x), osceN(x), 46, 'osce-s-' + id)}<span class="c-s">${osceSeenN(x)} of ${osceN(x)} cards seen · quiz on ${esc(dDow(x.exam))} ${esc(dShort(x.exam))}</span></div>
+    <div class="group">${x.topics.map((t, i) => { const seen = t.qa.filter((_, q) => S[osceKey(id, i, q)]).length;
+      return `<button type="button" class="row" data-act="osce-topic" data-id="${esc(id)}" data-s="${i}"><span class="cat-tx"><b>${esc(t.t)}</b><span>${esc(dShort(t.d))} · ${esc(t.s)} · ${seen === t.qa.length ? 'all seen ✓' : seen + ' of ' + t.qa.length + ' seen'}</span></span>${CHEV}</button>`; }).join('')}</div></div>`, keep); }
+const osceOpen = new Set();
+function osceTopicSheet(id, i, keep) { const x = OSCE().find(o => o.id === id); const t = x && x.topics[i]; if (!t) return;
+  const cards = t.qa.map((c, q) => { const on = osceOpen.has(osceKey(id, i, q));
+    return `<div class="card osce-c" id="osce-${i}-${q}"><span class="c-lab">Q${q + 1} of ${t.qa.length}</span><b class="osce-q">${esc(c.q)}</b>${on ? `<div class="osce-a"><span class="c-lab">Answer</span>${esc(c.a)}</div>` : `<div class="btns"><button type="button" class="btn small" data-act="osce-show" data-id="${esc(id)}" data-s="${i}" data-q="${q}">Show answer</button></div>`}</div>`; }).join('');
+  openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>${esc(dShort(t.d))} · ${esc(t.s)}</h2><button type="button" class="link strong" data-act="close">Done</button></div>
+    <div class="card"><b>${esc(t.t)}</b><span class="c-s">Say your answer first, then tap Show answer.</span></div>${cards}
+    <p class="foot">Checked against: ${esc(t.src)}</p>
+    <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="osce-topic" data-id="${esc(id)}" data-s="${i - 1}">‹ Previous</button>` : ''}<button type="button" class="btn ghost" data-act="osce-set" data-id="${esc(id)}">All topics</button>${i < x.topics.length - 1 ? `<button type="button" class="btn" data-act="osce-topic" data-id="${esc(id)}" data-s="${i + 1}">Next topic ›</button>` : ''}</div></div>`, keep); }
 /* ---------- v6.04 Marvel & DC countdown (Off duty), from data/heroes.json (sourced dates; past ones drop off) ---------- */
 const HEROES = () => ((D.heroes || {}).items || []).filter(x => x.d >= today()).sort((a, b) => a.d.localeCompare(b.d));
 function heroShelf() { if (state.settings.heroOn === false) return ''; const L = HEROES(); if (!L.length) return '';
@@ -6107,6 +6137,9 @@ document.addEventListener('click', e => {
     case 'pack-del': { const x = (state.packs || {})[id]; if (!x) break; x.items = x.items.filter(i => i.id !== b.dataset.s); state.packs = { ...state.packs, [id]: { ...x } }; commit(); packSheet(id, true); break; }
     case 'pack-reset': { const x = (state.packs || {})[id]; if (!x) break; x.items = x.items.map(i => ({ ...i, on: 0 })); state.packs = { ...state.packs, [id]: { ...x } }; commit('Ready for the next trip'); packSheet(id, true); break; }
     case 'pack-rm': { const P = { ...(state.packs || {}) }; delete P[id]; state.packs = P; commit('List deleted'); closeSheet(); break; }
+    case 'osce-set': osceSetSheet(b.dataset.id); break;
+    case 'osce-topic': osceTopicSheet(b.dataset.id, +b.dataset.s); break;
+    case 'osce-show': { const id = b.dataset.id, i = +b.dataset.s, q = +b.dataset.q, k = osceKey(id, i, q); osceOpen.add(k); if (!(state.osceSeen || {})[k]) { state.osceSeen = { ...(state.osceSeen || {}), [k]: today() }; if (save()) syncSoon(); } osceTopicSheet(id, i, true); const el = $('osce-' + i + '-' + q); if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); break; }
     case 'stn-show': { stnShow = true; const el = $('stn-card'); if (el) { const y = window.scrollY; el.parentElement.outerHTML = stationCard(); window.scrollTo(0, y); const n = $('stn-card'); if (n) n.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } break; }
     case 'vs-open': vsSheet(id); break;
     case 'vs-del': { const V = { ...(state.vstory || {}) }; delete V[id]; state.vstory = V; commit('Star removed'); closeSheet(); break; }
@@ -6354,7 +6387,7 @@ document.addEventListener('change', e => {
    The access key is typed into this device only (never in code or chat) and is limited to the sync repository. */
 const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrepo';
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
-const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt'], SYNC_OBJ = ['settings', 'profile'];
+const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 function syncRecords() {
   const r = {};

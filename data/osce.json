@@ -1,0 +1,364 @@
+{
+ "rule": "OSCE / end-of-month quiz cards (v6.15). One set per month: 5–7 questions with answers for every topic taught that month (skip sessions with no topic). Check every fact, number and guideline statement against a named source before adding; list the sources in each topic's src. Never remove sets.",
+ "sets": [
+  {
+   "id": "2026-11",
+   "title": "November 2026",
+   "exam": "2026-11-30",
+   "topics": [
+    {
+     "d": "2026-11-03",
+     "s": "Case Presentation",
+     "t": "Alcoholic liver cirrhosis for laparoscopic umbilical hernia repair",
+     "src": "Child-Pugh mortality and MELD rules: UCSF Hospital Handbook, Friedman (PMC2917124). PH definitions: 2022 ESC/ERS. Albumin: BSG guideline (Gut 2021), AASLD 2021.",
+     "qa": [
+      {
+       "q": "What are the five components of the Child–Turcotte–Pugh score and its class cut-offs?",
+       "a": "Bilirubin, albumin, INR/PT, ascites, encephalopathy. Class A 5–6, B 7–9, C 10–15 points. Quoted elective-surgery mortality is roughly 10% (A), 30% (B) and 76–82% (C) for major abdominal surgery."
+      },
+      {
+       "q": "Which variables make up MELD, and how is MELD used for elective surgery?",
+       "a": "Bilirubin, INR and creatinine (MELD-Na adds sodium). A common rule: MELD <10 proceed, 10–15 proceed with caution and optimisation, >15 avoid elective surgery."
+      },
+      {
+       "q": "How do you tell hepatopulmonary syndrome from portopulmonary hypertension?",
+       "a": "HPS: intrapulmonary vascular dilatation → hypoxaemia, widened A–a gradient (≥15 mmHg, >20 if >64 y), platypnoea–orthodeoxia; contrast (bubble) echo positive.\nPoPH: pre-capillary PH with portal hypertension: mPAP >20 mmHg, PAWP ≤15 mmHg, PVR >2 WU (2022 ESC/ERS). Risk is RV failure under anaesthesia."
+      },
+      {
+       "q": "The patient has tense ascites. How much albumin after draining 6 L, and why?",
+       "a": "Large-volume paracentesis (>5 L): 8 g albumin per litre removed (BSG/EASL; AASLD says 6–8 g/L), so about 48 g for 6 L. It prevents post-paracentesis circulatory dysfunction (hypotension, AKI/hepatorenal syndrome, hyponatraemia)."
+      },
+      {
+       "q": "INR is 1.8. Do you give FFP before surgery?",
+       "a": "Not routinely. Cirrhosis causes rebalanced haemostasis (procoagulant and anticoagulant factors both fall), so INR overstates bleeding risk. Use viscoelastic testing (TEG/ROTEM), fibrinogen and platelets to guide treatment if there is bleeding. Prophylactic FFP adds volume and raises portal pressure."
+      },
+      {
+       "q": "Choose your drugs: induction, relaxant, maintenance, analgesia.",
+       "a": "Careful propofol/etomidate titration, RSI if tense ascites. Atracurium/cisatracurium (Hofmann elimination, organ-independent). Sevoflurane or isoflurane, which keep hepatic blood flow better than older agents. Fentanyl/remifentanil; reduce paracetamol dose and avoid NSAIDs (renal risk). Keep MAP up to protect hepatic and renal perfusion, avoid hypoxia and hypercarbia, and watch for pneumoperitoneum effects."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-04",
+     "s": "Case Presentation",
+     "t": "Supratentorial space-occupying lesion for craniotomy",
+     "src": "BTF 4th edition (guidelinecentral / braintrauma.org): CPP 60–70, mannitol 0.25–1 g/kg, no prolonged PaCO₂ ≤25. VAE: Mirski et al. Anesthesiology 2007; TOE most sensitive, Doppler almost as sensitive.",
+     "qa": [
+      {
+       "q": "State the Monro–Kellie doctrine and how CPP is calculated.",
+       "a": "The skull is a fixed box holding brain, blood and CSF. A rise in one must be balanced by a fall in another or ICP rises. CPP = MAP − ICP (or CVP if CVP is higher). Normal ICP is 5–15 mmHg."
+      },
+      {
+       "q": "What CPP target does the Brain Trauma Foundation recommend?",
+       "a": "60–70 mmHg (BTF 4th edition, Level IIB). Avoid aggressive fluids or vasopressors to push CPP above 70 because of ARDS risk."
+      },
+      {
+       "q": "What is Cushing's triad and what does it mean?",
+       "a": "Hypertension (widened pulse pressure), bradycardia and irregular breathing. It is a late sign of raised ICP and impending brainstem herniation."
+      },
+      {
+       "q": "List the measures to 'relax the brain' intra-operatively.",
+       "a": "Head-up 15–30° with neutral neck and no jugular compression; avoid coughing and straining; short-term hyperventilation (PaCO₂ ~30–35 mmHg; prolonged PaCO₂ ≤25 is not recommended); mannitol 0.25–1 g/kg or hypertonic saline; switch volatile to propofol TIVA; avoid hypoxia, hypercarbia and hyperthermia; CSF drainage; dexamethasone for tumour oedema; avoid hypotonic or glucose fluids."
+      },
+      {
+       "q": "Volatile agents vs propofol in raised ICP?",
+       "a": "Volatiles cause dose-dependent cerebral vasodilatation and uncouple flow from metabolism, so CBF and ICP rise, mainly above ~1 MAC. Propofol lowers CMRO₂ and CBF with flow–metabolism coupling and autoregulation preserved. TIVA is preferred when the brain is tight."
+      },
+      {
+       "q": "Sudden fall in EtCO₂ and BP during the craniotomy. What do you suspect and do?",
+       "a": "Venous air embolism (also rising EtN₂, desaturation, arrhythmia, mill-wheel murmur). TOE is the most sensitive monitor, precordial Doppler nearly as sensitive. Management: tell the surgeon to flood the field with saline/wax bone edges; 100% O₂, stop N₂O; lower the head; jugular compression; aspirate via multi-orifice CVC; support the circulation; left lateral head-down (Durant) position if practical; CPR if arrest."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-06",
+     "s": "PG Seminar",
+     "t": "Neuromuscular physiology and monitoring",
+     "src": "Paton & Waud J Physiol 1967 (occupancy 0.76 for threshold, 0.92 near-complete). ASA 2023 guideline, Anesthesiology 138:13–41. Sugammadex SmPC (emc). TOFR 0.4 tactile limit: OpenAnesthesia.",
+     "qa": [
+      {
+       "q": "Describe the adult and fetal nicotinic ACh receptor. Why does suxamethonium cause hyperkalaemia in burns?",
+       "a": "Pentamer: adult α₂βδε, fetal/immature α₂βγδ. After burns, denervation or immobilisation, immature and α7 receptors spread across the whole muscle membrane (extrajunctional upregulation). Suxamethonium depolarises them all at once and K⁺ leaks out in large amounts."
+      },
+      {
+       "q": "What is the 'margin of safety' of neuromuscular transmission?",
+       "a": "Paton & Waud: twitch only starts to fade once about 75% of postjunctional receptors are occupied, and block is nearly complete at about 92%. So a normal twitch can hide up to 75% receptor occupancy."
+      },
+      {
+       "q": "Describe train-of-four stimulation. Why can't you judge a TOF ratio of 0.9 by feel?",
+       "a": "Four supramaximal stimuli at 2 Hz (0.5 s apart), repeated no more often than every 10–12 s. TOF ratio = T4/T1. Fade is not detected by touch or sight once TOFR is above about 0.4, so a TOFR of 0.4–0.9 feels 'normal'. Only quantitative monitoring can confirm TOFR ≥0.9."
+      },
+      {
+       "q": "Contrast phase I depolarising, phase II and non-depolarising block on monitoring.",
+       "a": "Phase I (sux): reduced but equal twitches, no fade, no post-tetanic facilitation, worsened by anticholinesterases.\nNon-depolarising and phase II: fade on TOF and tetanus, post-tetanic facilitation, antagonised by anticholinesterases."
+      },
+      {
+       "q": "What is the post-tetanic count and when do you use it?",
+       "a": "Tetanus at 50 Hz for 5 s, then 3 s later single twitches at 1 Hz; count the responses. Used when TOF count is 0 (deep block). A low PTC means a long time until TOF returns. Sugammadex 4 mg/kg is the dose at PTC 1–2."
+      },
+      {
+       "q": "What do the 2023 ASA guidelines recommend for monitoring and reversal?",
+       "a": "Quantitative monitoring at the adductor pollicis (not clinical tests or a plain nerve stimulator); confirm TOFR ≥0.9 before extubation. Sugammadex over neostigmine for deep, moderate and shallow block from rocuronium/vecuronium. Neostigmine is a reasonable alternative only at minimal depth (TOFR 0.4 to <0.9). Sugammadex doses: 2 mg/kg at reappearance of T2, 4 mg/kg at PTC 1–2, 16 mg/kg for immediate reversal 3 min after rocuronium 1.2 mg/kg."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-10",
+     "s": "Group Discussion",
+     "t": "High-pressure system: supply of medical gases",
+     "src": "Pin index: StatPearls, NSW Health SN-010. Colours: IS 3933:2021. N₂O 36.5 °C and 745 psi: BIS draft code, NOAA. Filling ratio 0.75/0.67: LITFL Part One. 137 bar: standard texts.",
+     "qa": [
+      {
+       "q": "Which parts of the anaesthesia machine form the high-pressure system?",
+       "a": "Cylinders, hanger yoke with pin index, Bodok seal, yoke check valve (prevents transfilling and leak from an empty yoke), cylinder pressure gauge, and the first-stage pressure regulator that reduces cylinder pressure to ~45 psi (about 4 bar)."
+      },
+      {
+       "q": "Give the pin index positions for O₂, N₂O, air, Entonox and CO₂.",
+       "a": "O₂ 2,5 · N₂O 3,5 · Air 1,5 · Entonox single central pin (7) · CO₂ 1,6 (CO₂/O₂ mixtures <7% CO₂: 2,6)."
+      },
+      {
+       "q": "Indian colour codes (IS 3933) for O₂, N₂O and air cylinders?",
+       "a": "O₂: black body, white shoulder. N₂O: French blue body and shoulder. Air: French grey body, white-and-black shoulder. (UK/ISO is moving to white bodies, with the gas shown on the shoulder.)"
+      },
+      {
+       "q": "Why can't the pressure gauge tell you how much N₂O is left? How do you find out?",
+       "a": "N₂O's critical temperature is 36.5 °C, so at room temperature it is a liquid in equilibrium with vapour at about 745 psi (~51 bar). The gauge reads that saturated vapour pressure until the liquid is used up (about the last quarter). Weigh the cylinder and subtract the tare weight."
+      },
+      {
+       "q": "What is the filling ratio and why is it lower in India?",
+       "a": "Mass of gas in the cylinder ÷ mass of water the cylinder could hold. 0.75 in temperate climates and 0.67 in hot climates, so a rise in temperature can't fill the cylinder with liquid and burst it."
+      },
+      {
+       "q": "Full O₂ cylinder pressure? How long will a cylinder at half pressure last at 4 L/min if it holds 680 L when full?",
+       "a": "Full O₂ cylinder ~2000 psi (137 bar). O₂ is a compressed gas, so content is proportional to pressure (Boyle's law). Half pressure ≈ 340 L → 340 ÷ 4 ≈ 85 min."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-13",
+     "s": "Case Presentation",
+     "t": "Large thyroid with retrosternal extension for total thyroidectomy",
+     "src": "DAS/BAETS/ENT-UK 2021 haematoma guideline (Anaesthesia, doi 10.1111/anae.15585). BJA Education 2024 thyroid review. BAETS hypocalcaemia definition (PMC6432957); onset data PMC4843313.",
+     "qa": [
+      {
+       "q": "What specific airway assessment do you do pre-op?",
+       "a": "History of positional dyspnoea, stridor, dysphagia, voice change, SVC obstruction; Pemberton's sign. CT neck and thorax for tracheal deviation, narrowing (minimum diameter and length), how far it goes below the thoracic inlet, and tracheomalacia risk. Nasendoscopy to document vocal cord function. Check thyroid function, and confirm the patient is euthyroid."
+      },
+      {
+       "q": "What is Pemberton's sign?",
+       "a": "Raising both arms above the head for about a minute causes facial plethora, venous engorgement or distress, from thoracic inlet obstruction by the goitre."
+      },
+      {
+       "q": "Plan the induction and airway.",
+       "a": "If no significant compression: IV induction after confirming you can mask ventilate, then reinforced or NIM (nerve-monitoring) tube; avoid long-acting relaxant if using NIM. If compression is severe or the airway is doubtful: awake fibreoptic or awake videolaryngoscopy, or inhalational induction keeping spontaneous breathing. Small tubes ready. If the compression is intrathoracic, have rigid bronchoscopy and a cardiothoracic team (possible sternotomy) available, because an ETT may not pass the narrowing and FONA won't bypass it."
+      },
+      {
+       "q": "Stridor straight after extubation with no neck swelling. Likely cause?",
+       "a": "Bilateral recurrent laryngeal nerve palsy: cords lie near the midline. Needs urgent reintubation, then laryngoscopy, ± tracheostomy. Unilateral RLN palsy gives hoarseness. External branch of superior laryngeal nerve injury (cricothyroid) gives voice fatigue and loss of high pitch. Also consider tracheomalacia and laryngeal oedema."
+      },
+      {
+       "q": "Neck swelling and stridor on the ward 2 hours post-op. Management?",
+       "a": "Haematoma (DAS/BAETS/ENT-UK 2021). Call for help, sit up, high-flow O₂. If the airway is compromised, open the wound at the bedside: SCOOP — Skin exposure, Cut sutures, Open skin, Open muscles (superficial and deep layers), Pack wound. Then intubate (expect a difficult airway) or FONA. Front-of-neck kit must be on the ward."
+      },
+      {
+       "q": "When does post-thyroidectomy hypocalcaemia appear and how does it present?",
+       "a": "Usually within the first 24–72 h (one study's mean onset ~41 h). Perioral and fingertip tingling, cramps, carpopedal spasm, Chvostek and Trousseau signs, long QT, laryngospasm, seizures. BAETS defines it as adjusted Ca <2.1 mmol/L within 24 h. Treat with IV calcium gluconate if symptomatic, then oral calcium ± alfacalcidol."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-17",
+     "s": "Regional Anaesthesia",
+     "t": "Intrathecal and epidural space anatomy; spinal and epidural techniques",
+     "src": "BJA Education 2022 'Update on applied epidural anatomy' (epidural depth by level; cited in OpenAnesthesia). BJA Education 2021 ultrasound neuraxial review (PMC8446248). Standard anatomy texts for cord and sac ends.",
+     "qa": [
+      {
+       "q": "Name the layers a midline needle crosses to reach CSF. What changes with a paramedian approach?",
+       "a": "Skin → subcutaneous tissue → supraspinous ligament → interspinous ligament → ligamentum flavum → epidural space → dura → (subdural potential space) → arachnoid → subarachnoid space. Paramedian goes beside the spinous processes and misses the supraspinous and interspinous ligaments, meeting ligamentum flavum first."
+      },
+      {
+       "q": "Where does the spinal cord end and the dural sac end? What is Tuffier's line?",
+       "a": "Cord (conus) ends at about L1–L2 in adults (around L3 at birth). The dural sac ends at about S2 in adults. Tuffier's (intercristal) line joins the top of the iliac crests and usually crosses L4 or the L4–5 interspace; clinicians often misjudge the level by one space or more."
+      },
+      {
+       "q": "What is in the epidural space and how deep is the posterior space at different levels?",
+       "a": "Fat, internal vertebral venous plexus (valveless; Batson's plexus), lymphatics, segmental arteries, nerve roots in dural cuffs. Posterior depth: about 1–1.5 mm at C5, 2.5–3 mm at T6, 5–6 mm at L2. Skin to epidural space in the lumbar region is on average about 6 cm (4–5 cm thoracic)."
+      },
+      {
+       "q": "What factors decide the spread of an intrathecal hyperbaric injection?",
+       "a": "Most important: baricity of the solution, patient position during and just after injection, dose (mass) of drug, and CSF volume (lumbosacral CSF volume is the main patient factor; it is reduced in pregnancy and obesity). Also the level of injection and spinal curvature. Speed of injection, barbotage and needle direction matter less."
+      },
+      {
+       "q": "Describe Taylor's approach.",
+       "a": "A paramedian approach to the L5–S1 interspace, the largest interlaminar space. Insert about 1 cm medial and 1 cm caudal to the posterior superior iliac spine, angled cephalad and medially. Useful when the lumbar spine is fused or calcified."
+      },
+      {
+       "q": "What does an ultrasound paramedian sagittal oblique view show before a neuraxial block?",
+       "a": "The 'saw sign' of the laminae, and in each interspace the posterior complex (ligamentum flavum + posterior dura) and the anterior complex (anterior dura, posterior longitudinal ligament, back of the vertebral body). It helps identify the level, the midline and the depth to the posterior complex."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-19",
+     "s": "Group Discussion",
+     "t": "Intermediate-pressure system of the anaesthesia machine",
+     "src": "University of Detroit Mercy AGM notes; APSF 'O₂ flush valve' (35–75 L/min); UF Virtual Anesthesia Machine (fail-safe senses pressure only); OpenAnesthesia machine overview (regulator 45–60 psi).",
+     "qa": [
+      {
+       "q": "Define the intermediate-pressure system and its components.",
+       "a": "From the pipeline inlet / first-stage regulator output to the flow-control (needle) valves, at about 45–55 psi. Components: pipeline inlets with NIST/DISS connectors and check valves, pipeline pressure gauges, second-stage regulators (some machines), O₂ supply failure alarm, O₂ failure protection (fail-safe) device, O₂ flush, auxiliary O₂ outlet/flowmeter, ventilator driving gas supply, flow-control valves."
+      },
+      {
+       "q": "Why does the machine take gas from the pipeline and not the cylinder when both are open?",
+       "a": "Pipeline pressure (~50–55 psi) is higher than the cylinder regulator output (~45 psi). If the cylinder is left open and the pipeline pressure falls, the cylinder will empty silently. So keep cylinders closed and check them, only opening them if the pipeline fails."
+      },
+      {
+       "q": "What are the O₂ flush specifications and hazards?",
+       "a": "35–75 L/min of 100% O₂ straight from the intermediate-pressure system to the common gas outlet, bypassing flowmeters and vaporisers. It works even when the machine is switched off. Hazards: barotrauma or volutrauma (especially in inspiration with some ventilators), awareness from diluting the anaesthetic, and wasting gas."
+      },
+      {
+       "q": "What does the oxygen failure safety device do, and what is its key limitation?",
+       "a": "When O₂ supply pressure falls, it shuts off or proportionally reduces N₂O (and other gases) and an alarm sounds. It senses pressure, not oxygen concentration, so a pipeline crossover or wrong gas in the O₂ line will not trigger it. Your FiO₂ monitor is the real safeguard."
+      },
+      {
+       "q": "What are NIST and DISS?",
+       "a": "Non-interchangeable connectors for gas pipelines at the machine end: NIST (UK/ISO: non-interchangeable screw thread) and DISS (US: diameter index safety system). Each has a gas-specific diameter or thread with a check valve. Wall outlets use Schrader-type quick connectors with gas-specific probes."
+      },
+      {
+       "q": "A cylinder of O₂ is open, the pipeline fails, and the cylinder gauge reads zero 20 minutes later. What went wrong and how should you have prevented it?",
+       "a": "The open cylinder supplied the machine silently while the pipeline pressure was falling, so it was already depleted when needed. Prevention: keep the reserve cylinder closed after the check, check its contents at machine checkout, and keep a separate full cylinder and self-inflating bag ready."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-20",
+     "s": "Faculty Lecture",
+     "t": "Anaesthesia for hepatic resection",
+     "src": "Hughes et al. HPB 2015 meta-analysis; Eid et al. (CVP <5 mmHg). Belghiti 1999 RCT 15/5 min (PMC2727081). FLR: Karger Dig Surg; PMC6422720. 50-50: PMC5863005. Hypophosphataemia: Squires et al. HPB 2014.",
+     "qa": [
+      {
+       "q": "What is low-CVP anaesthesia and why use it?",
+       "a": "Keeping CVP below about 5 mmHg during parenchymal transection reduces back-bleeding from hepatic veins. Achieved with fluid restriction until the resection is finished, head-up tilt, GTN, opioids or volatiles, ± diuretics. Then restore volume. Risks: hypotension and organ hypoperfusion, and venous air embolism."
+      },
+      {
+       "q": "What is the Pringle manoeuvre and its haemodynamic effects?",
+       "a": "Clamping the hepatoduodenal ligament (portal vein + hepatic artery) to stop inflow. Usually intermittent: 15 min clamp, 5 min release. On clamping: venous return falls slightly, afterload rises, MAP often rises. On release: ischaemia–reperfusion injury; diseased livers tolerate it poorly."
+      },
+      {
+       "q": "What future liver remnant (FLR) is needed for safe resection?",
+       "a": "About 20–25% of total liver volume in a normal liver, ~30% after extensive chemotherapy or with steatosis, ~40% in cirrhosis. Portal vein embolisation (or ALPPS) can grow the FLR beforehand."
+      },
+      {
+       "q": "Define post-hepatectomy liver failure ('50-50 criteria').",
+       "a": "Balzan: on postoperative day 5, prothrombin time <50% of normal (INR >1.7) and serum bilirubin >50 µmol/L (>2.9 mg/dL). The ISGLS definition grades PHLF A–C based on day-5 bilirubin and INR plus clinical management needed."
+      },
+      {
+       "q": "Why does phosphate fall after major hepatectomy, and why does it matter?",
+       "a": "The regenerating liver uses phosphate and the kidneys lose more (hyperphosphaturia). The low point is around day 2–3. It can cause weakness, diaphragm failure and arrhythmia, so check and replace. Failure to become hypophosphataemic within 72 h may mean poor regeneration."
+      },
+      {
+       "q": "Analgesia options and a key epidural concern?",
+       "a": "Thoracic epidural, intrathecal morphine, wound catheters, TAP/ESP blocks, multimodal with reduced paracetamol dose. Concern: INR often rises after major resection (peaks around days 1–3), so plan the timing of epidural catheter removal against coagulation results."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-24",
+     "s": "Case Presentation",
+     "t": "Primigravida with severe mitral stenosis for caesarean delivery",
+     "src": "2020 ACC/AHA VHD guideline (MVA ≤1.5 cm²; very severe ≤1.0). Case and review literature: JCDR 2023 graded epidural with phenylephrine; IJA 2010 MS in pregnancy review; PMC4989773 (β-blockers, PBMV).",
+     "qa": [
+      {
+       "q": "Define severe mitral stenosis.",
+       "a": "Normal MVA is 4–6 cm². 2020 ACC/AHA: severe MS is MVA ≤1.5 cm² (very severe ≤1.0 cm²)."
+      },
+      {
+       "q": "Why does pregnancy make MS worse, and when is the riskiest time?",
+       "a": "Blood volume rises ~40–50% and heart rate rises (less diastolic filling time), with higher cardiac output. All of this raises the left atrial pressure gradient. Labour pain causes tachycardia. Immediately after delivery is highest risk: autotransfusion from the contracting uterus and relief of IVC compression can cause sudden pulmonary oedema."
+      },
+      {
+       "q": "State the haemodynamic goals.",
+       "a": "Slow heart rate (avoid tachycardia), keep sinus rhythm (treat AF fast), adequate but not excessive preload, keep SVR up, avoid rises in PVR (hypoxia, hypercarbia, acidosis, pain, cold), maintain contractility."
+      },
+      {
+       "q": "Neuraxial or general? How?",
+       "a": "Slowly titrated (graded) epidural or low-dose CSE with epidural top-ups are generally preferred to a single-shot spinal, which can drop SVR suddenly. Arterial line. Phenylephrine infusion (reflex slowing of HR) rather than ephedrine. Careful fluids. If GA: opioid-based induction to blunt laryngoscopy, avoid ketamine and atropine-like tachycardia, esmolol ready."
+      },
+      {
+       "q": "Which uterotonics would you use or avoid?",
+       "a": "Oxytocin by slow infusion, no rapid bolus (it causes hypotension and tachycardia). Avoid ergometrine (vasoconstriction and pulmonary hypertension). Carboprost (PGF₂α) can raise PVR and cause bronchospasm, so use with caution or avoid. Misoprostol has few cardiovascular effects."
+      },
+      {
+       "q": "What medical and interventional treatment can be used during pregnancy?",
+       "a": "β-blocker (metoprolol/atenolol) for rate control, cautious diuretics, anticoagulation if AF or left atrial thrombus. Percutaneous balloon mitral valvotomy for symptomatic severe MS that doesn't respond to medical treatment, with suitable valve anatomy (ideally after the first trimester, with abdominal shielding)."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-26",
+     "s": "Group Discussion",
+     "t": "Low-pressure system of the anaesthesia machine",
+     "src": "University of Detroit Mercy AGM notes (O₂ downstream; Tec 6 at 39 °C). OpenAnesthesia vapour pressure (669 mmHg, 22.8 °C, 2 atm). Link-25 ≥25% FiO₂ and limitations: anaesthesia machine study guide.",
+     "qa": [
+      {
+       "q": "Define the low-pressure system and its components.",
+       "a": "From the flow-control valves to the common gas outlet, just above atmospheric pressure. Flowmeters (Thorpe tubes), hypoxic guard / proportioning system, back bar with vaporisers (Selectatec mount and interlock), check valve or pressure-relief valve (some machines), common gas outlet."
+      },
+      {
+       "q": "How does a Thorpe tube flowmeter work?",
+       "a": "A variable-orifice, constant-pressure-difference device: a tapered tube that is wider at the top, with a bobbin. At low flows the gap is tube-like and flow is laminar, depending on viscosity. At high flows the gap is orifice-like and flow is turbulent, depending on density. Read at the top of a bobbin and the centre of a ball. Each is calibrated for one gas."
+      },
+      {
+       "q": "Why does oxygen enter the manifold last (downstream)?",
+       "a": "If an upstream flowmeter tube (e.g., air or N₂O) cracks or leaks, gas escapes from upstream of O₂, so the O₂ that enters last is still delivered. With O₂ upstream, a leak downstream could selectively lose O₂ and deliver a hypoxic mixture."
+      },
+      {
+       "q": "How do hypoxic guards work and what can they not prevent?",
+       "a": "Datex-Ohmeda Link-25: a chain linking the N₂O and O₂ controls keeps the N₂O:O₂ ratio at no more than 3:1 (FiO₂ ≥25%). Dräger ORMC/S-ORC: pneumatic control of N₂O flow by O₂ flow. They don't protect against the wrong gas in the O₂ pipeline, a third gas (helium, air), leaks downstream of the flowmeters, or a faulty device. An O₂ analyser is still essential."
+      },
+      {
+       "q": "Why is desflurane delivered with a special (Tec 6) vaporiser?",
+       "a": "Its SVP is 669 mmHg at 20 °C and it boils at 22.8 °C, so a normal variable-bypass vaporiser would give an unpredictable, possibly huge output. The Tec 6 heats it to 39 °C (about 2 atm) and injects vapour into the fresh gas flow (a gas–vapour blender). At altitude the dial setting must be increased."
+      },
+      {
+       "q": "Which leak test checks the low-pressure system?",
+       "a": "The low-pressure system is the part most prone to leaks (vaporiser seals, cracked flow tubes). Negative-pressure (suction bulb) test at the common gas outlet with flowmeters off: the bulb should stay collapsed ≥10 s, repeated with each vaporiser on. This is needed for machines with an outlet check valve. Others use a positive-pressure test or the machine's own self-test. Follow the manufacturer's checkout."
+      }
+     ]
+    },
+    {
+     "d": "2026-11-27",
+     "s": "Regional Anaesthesia",
+     "t": "Segmental spinal anaesthesia; complications of spinal anaesthesia",
+     "src": "Imbelloni et al. Anesth Analg 2010;110:1494 (MRI T2/T5/T10). ICHD-3 7.2.1. Multisociety PDPH guideline (AAFP 2024 summary). ASRA 4th ed. (OpenAnesthesia); ASRA 5th ed. 2025 (ESRA Updates).",
+     "qa": [
+      {
+       "q": "What is segmental (thoracic) spinal anaesthesia and what is the anatomical rationale?",
+       "a": "A low-dose spinal given at a thoracic interspace (e.g., T10 for lap cholecystectomy, higher for breast or thoracic procedures) to block only the needed dermatomes. Imbelloni's MRI study: the posterior dura-to-cord distance is greatest at mid-thoracic level (T5 ≈ 5.8 mm vs T2 ≈ 3.9 mm, T10 ≈ 4.1 mm), and the steep needle angle (~45° at T5) lengthens the path further. Benefits: less hypotension, legs stay mobile, early discharge."
+      },
+      {
+       "q": "ICHD-3 criteria for post-dural puncture headache?",
+       "a": "Headache attributed to low CSF pressure that develops within 5 days of dural puncture, not better explained by another diagnosis. Often with neck stiffness or hearing symptoms; typically orthostatic. Remits within 2 weeks or after epidural blood patch. Risk factors: female, age 31–50, previous PDPH, large or cutting needle, bevel perpendicular to the dural fibres."
+      },
+      {
+       "q": "Treatment of PDPH?",
+       "a": "Regular simple analgesics and caffeine first; hydration doesn't treat it. Epidural blood patch is the definitive treatment (commonly ~20 mL autologous blood, stop if the patient has back pain or pressure). Sphenopalatine ganglion block or greater occipital nerve block are other options. Image if the headache isn't orthostatic, starts after 5 days, or comes with focal neurological signs."
+      },
+      {
+       "q": "Hypotension and bradycardia after spinal: mechanisms and management.",
+       "a": "Sympathectomy (venous then arterial dilatation, less venous return). Block above T1–T4 cuts the cardioaccelerator fibres. The Bezold–Jarisch reflex (sensed in an empty ventricle) causes sudden bradycardia or even arrest. Treat with left uterine displacement in pregnancy, fluid co-load, phenylephrine or norepinephrine (or ephedrine if HR is low), atropine or glycopyrrolate. If arrest, give adrenaline early."
+      },
+      {
+       "q": "High or total spinal: how does it progress and what do you do?",
+       "a": "Rising block: hypotension and bradycardia, numb and weak hands (C6–8), breathing difficulty and weak voice, then apnoea (C3–5), loss of consciousness. Call for help; airway, 100% O₂, ventilate, intubate if needed; vasopressors and atropine; left uterine displacement; sedation once intubated. Usually wears off as the drug is redistributed."
+      },
+      {
+       "q": "Name neurological complications and anticoagulant timing rules.",
+       "a": "Transient neurological symptoms (especially lidocaine, lithotomy, outpatients), cauda equina syndrome, spinal/epidural haematoma, infection (meningitis, abscess), direct needle trauma. ASRA 4th ed.: needle ≥12 h after prophylactic LMWH, ≥24 h after treatment-dose LMWH. ASRA 5th ed. (2025) uses 'low-dose' and 'high-dose' terms instead; check local protocol."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
