@@ -1961,6 +1961,12 @@ a.dota-n .r-main{gap:3px}
 .calc-o .r-l{display:flex;flex-direction:column}
 .calc-o small{font-size:12px;color:var(--fg-2)}
 .calc-o .r-v{color:var(--fg);font-size:16px}
+.calc-o .r-l{flex:1;min-width:0}
+.calc-o .r-v{flex:none;white-space:nowrap;text-align:right}
+.calc-o small{white-space:normal}
+.calc-fs{flex-direction:column;align-items:stretch;gap:4px}
+.calc-fs select{direction:ltr;text-align:left;width:100%}
+.row.calc-note{display:block;font-size:13px;line-height:1.45;color:var(--fg-2);min-height:0}
 .ditem[data-tab="calc"] svg,.ditem[data-tab="calc"] .demo{background:var(--t-sky)!important;color:var(--t-sky-i)!important}
 .calc-src .note-refs{color:var(--fg)}
 .calc-src .note-refs a{color:var(--fg);text-decoration:underline}
@@ -2367,7 +2373,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.15 · OSCE cards';
+const APP_VERSION = '6.16 · More calculators';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce'];
 
@@ -4132,7 +4138,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
     it('quiet', '🌙 Quiet morning', ['If the roster shows you on duty yesterday, Today stays quiet until 2 PM: only reminders that are due, cat food if due, and a running study timer. Everything else waits under More today. Turn it off for the day from the moon line, or switch it off in Settings.']),
-    it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Weight scalars, maximum allowable blood loss, local anaesthetic maximum doses and paediatric numbers. Each shows its formula and source. Always check against your department’s chart.']),
+    it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. Patient details are shared by both tabs. Each shows its formula and source. Always check against your department’s chart.']),
     it('home', '🏠 Today', ['Today shows only the few cards that matter right now (5 by default, change it in Settings). Mornings put the OT, Up next, attendance and your routine first; evenings put bite revision first.', 'Everything else waits under “More today” at the bottom. Cards with nothing to say don’t appear at all: cat food only near reorder time, batteries only when one is low, the backup card only when one is due.']),
     it('dump', '🧠 Brain dump (quick capture)', ['Dump any idea, nothing is sorted.', 'Start with “todo …” and it goes to To-do. Start with “remind me …” and a new reminder opens with the words filled in. “buy …” or a grocery goes to the cart.', 'Type “watched …”, “reading …”, “watching …” or “playing …” and it goes to My year in stories with its cover.']),
     it('cart', '🛒 Shopping cart', ['The cart at the top, next to your photo, holds everything to buy. The red number is how many things are on the list.', 'Typing “buy shampoo” or a grocery (“milk”, “eggs and bread”) in Brain dump still works: it goes straight into the cart.', 'Search in the cart for any everyday thing (food, cleaning, personal care, cat things) and tap + to add it. Grocery staples you buy regularly come back onto the list by themselves when due; tick one when bought and its timer restarts. Under Grocery staples you can add, remove and change how often items come back.', 'A reminder comes on Saturday at 9 AM if anything is due, and on any evening when 3 or more staples are due.']),
@@ -5422,33 +5428,198 @@ function calcResults() { const V = calcV, W = calcBody(), wt = cNum('wt'); const
   if (wt) { const mg = mgkg * doseW; R.la = cOut('Maximum dose', r0(mg) + ' mg', mgkg + ' mg/kg × ' + r1(doseW) + ' kg' + (doseW !== wt ? ' (lean body weight, BMI ≥ 30)' : '')) + (conc ? cOut('As volume', r1(mg / (conc * 10)) + ' mL', conc + '% = ' + (conc * 10) + ' mg/mL') : ''); }
   else R.la = '<div class="row empty">Enter weight above.</div>';
   const age = cNum('age');
-  if (wt) { const mf = wt <= 10 ? 4 * wt : wt <= 20 ? 40 + 2 * (wt - 10) : 60 + (wt - 20); R.paed = cOut('Maintenance fluid', r0(mf) + ' mL/h', '4-2-1 rule') + cOut('Lipid emulsion 20% bolus', r1(1.5 * wt) + ' mL', '1.5 mL/kg, then 0.25 mL/kg/min = ' + r1(0.25 * wt) + ' mL/min');
+  if (wt) { const mf = wt <= 10 ? 4 * wt : wt <= 20 ? 40 + 2 * (wt - 10) : 60 + (wt - 20); R.paed = cOut('Laryngeal mask size', lmaSize(wt), 'by weight (Teleflex); max cuff pressure 60 cmH₂O') + cOut('Maintenance fluid', r0(mf) + ' mL/h', '4-2-1 rule') + cOut('Lipid emulsion 20% bolus', r1(1.5 * wt) + ' mL', '1.5 mL/kg, then 0.25 mL/kg/min = ' + r1(0.25 * wt) + ' mL/min');
     if (age !== null && age >= 2) R.paed += cOut('Tube size, cuffed', (Math.round((age / 4 + 3.5) * 2) / 2).toFixed(1) + ' mm ID', 'age/4 + 3.5') + cOut('Tube size, uncuffed', (Math.round((age / 4 + 4) * 2) / 2).toFixed(1) + ' mm ID', 'age/4 + 4') + cOut('Oral tube length', r1(age / 2 + 12) + ' cm at lips', 'age/2 + 12'); }
   else R.paed = '<div class="row empty">Enter weight above (and age in years for tube sizes).</div>';
-  R.dose = doseRows();
+  R.dose = doseRows(); R.inf = infRes(); R.vent = ventRes(); R.mtp = mtpRes();
+  if (calcV.tab === 'pre') Object.assign(R, preopRes());
   return R; }
+/* ---------- v6.16 more calculators (Apoorva, 29 Nov 2026): OT tab additions (infusions, PBW ventilation, LMA size, major haemorrhage, TEG/ROTEM, TCI)
+   and a Pre-op risk tab. Every number below was checked against the source named next to it on 29 Nov 2026; never change one without re-checking. ---------- */
+const fN = x => { const a = Math.abs(x); return a >= 100 ? String(r0(x)) : a >= 10 ? String(r1(x)) : a >= 0.1 || !a ? String(Math.round(x * 100) / 100) : String(Number(x.toPrecision(2))); };
+const cSel = (k, label, opts, def) => { const cur = calcV[k] ?? def; const st = opts.some(o => String(o[1]).length > 14 || /[<>≤≥]/.test(o[1])); return `<label class="row field calc-f${st ? ' calc-fs' : ''}"><span class="f-l">${label}</span><select data-calc="${k}">${opts.map(([v, t]) => `<option value="${esc(String(v))}"${String(cur) === String(v) ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`; };
+const cTog = (k, label) => `<label class="row toggle"><span>${label}</span><input type="checkbox" data-calc="${k}" ${calcV[k] ? 'checked' : ''}></label>`;
+const cRes = (id, html) => `<div class="group" id="${id}" style="margin-top:8px">${html}</div>`;
+const cEmpty = t => `<div class="row empty">${t}</div>`;
+const cSrc = list => `<p class="foot calc-src">${list.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join(' · ')}</p>`;
+const cv = k => +(calcV[k] || 0);
+
+/* Infusions: the drug list only picks the usual prescribing unit. No doses are suggested; the maths is rate (mL/h) = dose per hour ÷ concentration. */
+const INF_DRUGS = [['nor', 'Noradrenaline', 'mcg/kg/min'], ['adr', 'Adrenaline', 'mcg/kg/min'], ['dopa', 'Dopamine', 'mcg/kg/min'], ['dobu', 'Dobutamine', 'mcg/kg/min'],
+  ['phe', 'Phenylephrine', 'mcg/min'], ['vaso', 'Vasopressin', 'units/min'], ['gtn', 'Nitroglycerin (GTN)', 'mcg/min'], ['dex', 'Dexmedetomidine', 'mcg/kg/h'], ['other', 'Other drug', 'mcg/kg/min']];
+const INF_UNITS = ['mcg/kg/min', 'mcg/kg/h', 'mcg/min', 'mg/h', 'units/min', 'units/h'];
+const infDrug = () => INF_DRUGS.find(d => d[0] === calcV.infd) || INF_DRUGS[0];
+const infUnit = () => INF_UNITS.includes(calcV.infu) ? calcV.infu : infDrug()[2];
+function infRes() { const wt = cNum('wt'), u = infUnit(), isU = u.startsWith('units'), amt = cNum('infamt'), vol = cNum('infvol'), dose = cNum('infdose'), rate = cNum('infrate');
+  if (!amt || !vol) return cEmpty(`Enter how much drug is in the syringe (${isU ? 'units' : 'mg'}) and the total volume.`);
+  const C = isU ? amt / vol : amt * 1000 / vol; /* per mL: units or mcg */
+  if (u.includes('/kg') && !wt) return cEmpty('Enter weight above for a per-kg dose.');
+  const toH = d => ({ 'mcg/kg/min': d * wt * 60, 'mcg/kg/h': d * wt, 'mcg/min': d * 60, 'mg/h': d * 1000, 'units/min': d * 60, 'units/h': d })[u];
+  const eq = h => isU ? `${fN(h / 60)} units/min · ${fN(h)} units/h` : `${wt ? `${fN(h / wt / 60)} mcg/kg/min · ${fN(h / wt)} mcg/kg/h · ` : ''}${fN(h / 60)} mcg/min · ${fN(h / 1000)} mg/h`;
+  let h = cOut('Concentration', isU ? fN(C) + ' units/mL' : fN(C) + ' mcg/mL', isU ? '' : fN(C / 1000) + ' mg/mL');
+  if (dose) { const perH = toH(dose); h += cOut('Pump rate', fN(perH / C) + ' mL/h', `${fN(dose)} ${u} = ${eq(perH)}`); }
+  if (rate) { const perH = rate * C; h += cOut(`Dose at ${fN(rate)} mL/h`, isU ? fN(perH / 60) + ' units/min' : (wt ? fN(perH / wt / 60) + ' mcg/kg/min' : fN(perH / 60) + ' mcg/min'), eq(perH)); }
+  if (!dose && !rate) h += cEmpty('Enter a dose to get the pump rate, or a pump rate to get the dose.');
+  return h; }
+
+/* PBW (ARDS Network, NEJM 2000): men 50 + 0.91 × (height cm − 152.4), women 45.5 + 0.91 × (height cm − 152.4). Trial target 6 mL/kg PBW (4–8), plateau ≤ 30 cmH2O. */
+function ventRes() { const ht = cNum('ht'); if (!ht) return cEmpty('Enter height (and sex) above.');
+  const pbw = (calcV.sex === 'f' ? 45.5 : 50) + 0.91 * (ht - 152.4); if (pbw <= 0) return cEmpty('Height is below the range this formula covers.');
+  return cOut('Predicted body weight', r1(pbw) + ' kg', (calcV.sex === 'f' ? '45.5' : '50') + ' + 0.91 × (height − 152.4)') + cOut('Tidal volume 6 mL/kg', r0(6 * pbw) + ' mL', 'ARDSNet target') + cOut('Range 4–8 mL/kg', r0(4 * pbw) + '–' + r0(8 * pbw) + ' mL', 'keep plateau pressure ≤ 30 cmH₂O'); }
+/* LMA size by weight: Teleflex LMA sizing (Classic / Unique / Supreme), max cuff pressure 60 cmH2O. */
+const LMA_BANDS = [[5, '1'], [10, '1.5'], [20, '2'], [30, '2.5'], [50, '3'], [70, '4'], [100, '5'], [Infinity, '6']];
+const lmaSize = wt => LMA_BANDS.find(b => wt <= b[0])[1];
+
+/* Major haemorrhage: BSH 2022 (Stanworth et al.) and Association of Anaesthetists 2025 (Shah et al.); TXA dose from CRASH-2. */
+function mtpRes() { const wt = cNum('wt');
+  return `<div class="row kv calc-o"><span class="r-l">Tranexamic acid<small>1 g IV over 10 min, then 1 g over 8 h. In trauma give within 3 h of injury (CRASH-2). Recommended in trauma, PPH and surgical bleeding; not in GI bleeding.</small></span></div>
+    <div class="row kv calc-o"><span class="r-l">Plasma (FFP)<small>Major trauma: give early, 1:1 with red cells until tests are back. Other bleeding with no tests yet: at least 1 FFP to 2 red cells.</small></span>${wt ? `<b class="r-v">${r0(15 * wt)}–${r0(20 * wt)} mL</b>` : ''}</div>
+    <div class="row kv calc-o"><span class="r-l">Targets<small>Hb 70–90 g/L · fibrinogen > 1.5 g/L (> 2 g/L in PPH) · platelets > 50 × 10⁹/L while bleeding · keep warm, check and correct calcium.</small></span></div>
+    <div class="row kv calc-o"><span class="r-l">Cryoprecipitate<small>2 pools raise fibrinogen by about 1 g/L in an adult; fibrinogen concentrate is the alternative.</small></span></div>`; }
+const MTP_SRC = [['Stanworth SJ et al. Haematological management of major haemorrhage. BSH guideline. Br J Haematol 2022', 'https://doi.org/10.1111/bjh.18275'],
+  ['Shah A et al. Association of Anaesthetists guidelines: the use of blood components and their alternatives. Anaesthesia 2025', 'https://doi.org/10.1111/anae.16542'],
+  ['CRASH-2 trial. Lancet 2010', 'https://doi.org/10.1016/S0140-6736(10)60835-5']];
+const VET_ROWS = [['R time (TEG) / CT (ROTEM)', 'Long: low clotting factors, anticoagulant', 'FFP or PCC; reverse heparin'],
+  ['K time / CFT, alpha angle', 'Long K or small angle: low fibrinogen, low or poorly working platelets', 'Cryoprecipitate or fibrinogen concentrate'],
+  ['MA (TEG) / MCF (ROTEM)', 'Low: low fibrinogen, low platelets or platelet dysfunction. FIBTEM vs EXTEM A10 tells fibrinogen from platelets', 'Fibrinogen, platelets, DDAVP'],
+  ['LY30 (TEG) / ML (ROTEM)', 'Hyperfibrinolysis: LY30 > 7.5% (LY60 > 15%) on TEG, ML > 15% on ROTEM', 'Tranexamic acid'],
+  ['Obstetric FIBTEM A5', '< 12 mm with ongoing bleeding, or < 7 mm: give fibrinogen. > 12 mm: fibrinogen unlikely to help', 'Fibrinogen']];
+const VET_SRC = [['Wells M, Raja M, Rahman S. Point-of-care viscoelastic testing. BJA Educ 2022', 'https://doi.org/10.1016/j.bjae.2022.07.003']];
+const TCI_ROWS = [['Marsh (propofol)', 'Weight only. Plasma targeting. Over 16 years; pumps stop at 150 kg. Smaller first bolus but more drug overall; the brain lags behind the plasma.'],
+  ['Schnider (propofol)', 'Age, height, weight and sex (works out lean body mass). Fixed small central volume (4.27 L), so use it in effect-site mode.'],
+  ['Minto (remifentanil)', 'The usual remifentanil model.'],
+  ['Plasma vs effect site', 'Effect-site targeting pushes plasma above the target for a while so the brain reaches it sooner.']];
+const TCI_SRC = [['Al-Rifai Z, Mulvey D. Principles of TIVA: basic. BJA Educ 2016', 'https://doi.org/10.1093/bjaceaccp/mkv021'], ['Al-Rifai Z, Mulvey D. Principles of TIVA: practical aspects. BJA Educ 2016', 'https://doi.org/10.1093/bjaed/mkv074'], ['NHS Lothian TIVA guide', 'https://rightdecisions.scot.nhs.uk/sjh-theatres-and-anaesthetics/clinical-resources/tiva-guide']];
+
+/* ---------- Pre-op risk tab ---------- */
+const RCRI_ITEMS = [['p_rs', 'High-risk surgery (intraperitoneal, intrathoracic, suprainguinal vascular)'], ['p_ihd', 'Ischaemic heart disease'], ['p_chf', 'Heart failure'], ['p_cvd', 'Stroke or TIA'], ['p_ins', 'Diabetes on insulin'], ['p_cr', 'Creatinine > 2 mg/dL (177 µmol/L)']];
+const RCRI_LEE = ['0.4%', '0.9%', '6.6%', '11%'], RCRI_CCS = ['3.9%', '6.0%', '10.1%', '15%'];
+function rcriRes() { const n = RCRI_ITEMS.filter(([k]) => calcV[k]).length, i = Math.min(n, 3);
+  return cOut('RCRI', n + ' of 6', 'class ' + ['I', 'II', 'III', 'IV'][i]) + cOut('Lee 1999', RCRI_LEE[i], 'major cardiac complications') + cOut('CCS 2017 (Duceppe)', RCRI_CCS[i], '30-day death, MI or cardiac arrest, from newer data')
+    + `<div class="row calc-note">The two figures differ because Lee's 1999 cohort had lower event rates than modern studies; the CCS 2017 guideline re-estimated them. ESC 2022 and ACC/AHA 2024 no longer name one risk tool. Viva line: "RCRI ${n}, so Lee ${RCRI_LEE[i]}, about ${RCRI_CCS[i]} on current CCS figures."</div>`; }
+const RCRI_SRC = [['Lee TH et al. Circulation 1999', 'https://doi.org/10.1161/01.cir.100.10.1043'], ['Duceppe E et al. CCS perioperative guideline. Can J Cardiol 2017', 'https://doi.org/10.1016/j.cjca.2016.09.008']];
+
+const STOP_ITEMS = [['p_s', 'Snoring loudly'], ['p_t', 'Tired or sleepy in the day'], ['p_o', 'Observed to stop breathing in sleep'], ['p_p', 'High blood pressure (or treated)']];
+function stopRes() { const W = calcBody(), age = cNum('age'); const stop = STOP_ITEMS.filter(([k]) => calcV[k]).length;
+  const b = W.bmi ? W.bmi > 35 : !!calcV.p_b, a = age !== null ? age > 50 : !!calcV.p_a, n = !!calcV.p_n, g = calcV.sex !== 'f';
+  const sc = stop + b + a + n + g; const hi = sc >= 5 || (sc >= 3 && stop >= 2 && (g || b || n));
+  return cOut('STOP-Bang', sc + ' of 8', `STOP ${stop} · BMI > 35 ${b ? '✓' : '✗'} · age > 50 ${a ? '✓' : '✗'} · neck > 40 cm ${n ? '✓' : '✗'} · male ${g ? '✓' : '✗'}`)
+    + cOut('OSA risk', hi ? 'High' : sc >= 3 ? 'Intermediate' : 'Low', sc >= 3 && sc <= 4 && hi ? 'score 3–4 with STOP ≥ 2 plus male, BMI > 35 or neck > 40 cm' : '0–2 low · 3–4 intermediate · 5–8 high'); }
+const STOP_SRC = [['Chung F et al. STOP-Bang: a practical approach. Chest 2016', 'https://doi.org/10.1378/chest.15-0903']];
+
+const DASI_ITEMS = [['Look after yourself (eat, dress, bathe, toilet)', 2.75], ['Walk indoors, around the house', 1.75], ['Walk a block or two on level ground', 2.75], ['Climb a flight of stairs or walk up a hill', 5.5], ['Run a short distance', 8],
+  ['Light housework (dusting, washing dishes)', 2.7], ['Moderate housework (sweeping, carrying groceries)', 3.5], ['Heavy housework (scrubbing floors, moving furniture)', 8], ['Yard work (raking, weeding, pushing a mower)', 4.5],
+  ['Sexual relations', 5.25], ['Moderate recreation (golf, bowling, dancing, doubles tennis)', 6], ['Strenuous sport (swimming, singles tennis, football, skiing)', 7.5]];
+function dasiRes() { const s = DASI_ITEMS.reduce((t, [, w], i) => t + (calcV['p_d' + i] ? w : 0), 0); const vo2 = 0.43 * s + 9.6;
+  return cOut('DASI', r1(s) + ' of 58.2') + cOut('Estimated VO₂ peak', r1(vo2) + ' mL/kg/min', '0.43 × DASI + 9.6') + cOut('METs', r1(vo2 / 3.5), 'VO₂ peak ÷ 3.5')
+    + `<div class="row calc-note">${s > 34 ? 'Above 34: in the METS study each point above 34 lowered the odds of 30-day death or myocardial injury.' : 'At or below 34: in the METS study each point below 34 raised the odds of 30-day death or MI and of moderate–severe complications.'}</div>`; }
+const DASI_SRC = [['Hlatky MA et al. Am J Cardiol 1989 (DASI)', 'https://doi.org/10.1016/0002-9149(89)90496-7'], ['Wijeysundera DN et al. DASI in preoperative risk (METS). Br J Anaesth 2020', 'https://doi.org/10.1016/j.bja.2019.11.025']];
+
+const WIL_ITEMS = [['p_w1', 'Weight', ['< 90 kg', '90–110 kg', '> 110 kg']], ['p_w2', 'Head and neck movement', ['> 90°', 'About 90° (± 10°)', '< 90°']],
+  ['p_w3', 'Jaw movement', ['Gap ≥ 5 cm or lower teeth go forward', 'Gap < 5 cm, teeth only level', 'Gap < 5 cm, teeth stay behind']],
+  ['p_w4', 'Receding mandible', ['Normal', 'Moderate', 'Severe']], ['p_w5', 'Buck teeth', ['Normal', 'Moderate', 'Severe']]];
+const wilW = () => { const wt = cNum('wt'); return wt === null ? null : wt < 90 ? 0 : wt <= 110 ? 1 : 2; };
+function wilRes() { const w = wilW(); const s = WIL_ITEMS.reduce((t, [k], i) => t + (i === 0 && w !== null ? w : cv(k)), 0);
+  return cOut('Wilson score', s + ' of 10', s > 4 ? 'above 4: high risk' : s > 2 ? 'above 2: raised risk' : 'low') + `<div class="row calc-note">Cut-offs used in studies are > 2 or > 4. It is very specific (about 95%) but misses many difficult airways. In Wilson's own test, one threshold caught 75% of difficult laryngoscopies with 12% false alarms.</div>`; }
+const WIL_SRC = [['Wilson ME et al. Predicting difficult intubation. Br J Anaesth 1988', 'https://doi.org/10.1093/bja/61.2.211'], ['Roth D et al. Airway physical examination tests. Cochrane 2018', 'https://doi.org/10.1002/14651858.CD008874.pub2']];
+
+const COP_ITEMS = [['p_c1', 'C · Chin (side view)', ['Normal', 'Small, moderately hypoplastic', 'Markedly recessive', 'Extremely hypoplastic']],
+  ['p_c2', 'O · Mouth opening', ['> 40 mm', '20–40 mm', '10–20 mm', '< 10 mm']],
+  ['p_c3', 'P · Previous intubation / OSA', ['Easy before', 'Never intubated, no OSA', 'Difficult before, or OSA', 'Failed or very difficult, emergency tracheostomy, or cannot lie flat']],
+  ['p_c4', 'U · Uvula (mouth open, tongue out)', ['Tip visible', 'Partly visible', 'Hidden, soft palate seen', 'Soft palate not seen']],
+  ['p_c5', 'R · Neck range (ear–orbit line)', ['> 120°', '60–120°', '30–60°', '< 30°']]];
+const COP_MOD = [['p_cm1', 'Prominent upper front teeth', 1], ['p_cm2', 'Very large tongue (macroglossia)', 1], ['p_cm3', 'Extreme obesity', 1], ['p_cm4', 'Mucopolysaccharidosis', 2]];
+const COP_BANDS = [[7, 'Easy, normal intubation', 'view 1'], [10, 'More difficult; laryngeal pressure may help', 'view 2'], [12, 'Difficult; fibreoptic is less traumatic (≈12)', 'view 3'],
+  [14, 'Difficult; needs fibreoptic or other advanced methods (≈14)', 'view 3'], [16, 'Dangerous airway: awake technique, advanced methods, tracheostomy ready (≈16)', 'view 4'], [Infinity, 'Usually needs an artificial airway to survive', '']];
+function copRes() { const s = COP_ITEMS.reduce((t, [k]) => t + (+(calcV[k] || 1)), 0) + COP_MOD.reduce((t, [k, , p]) => t + (calcV[k] ? p : 0), 0); const b = COP_BANDS.find(x => s <= x[0]);
+  return cOut('COPUR', String(s), b[1] + (b[2] ? ' · ' + b[2] : '')) + `<div class="row calc-note">A 2025 study in children aged 1–8 found a cut-off of 7 more sensitive (83%) than the original 8 (50% sensitive, 87% specific).</div>`; }
+const COP_SRC = [['Raj D, Luginbuehl I. Managing the difficult airway in the syndromic child. CEACCP 2015', 'https://doi.org/10.1093/bjaceaccp/mku004'], ['COPUR in children aged 1–8 years. J Anestesiol Indones 2025', 'https://ejournal.undip.ac.id/index.php/janesti/article/view/70707']];
+
+const CP_ITEMS = [['p_cp1', 'Bilirubin', ['< 2 mg/dL (< 34 µmol/L)', '2–3 mg/dL (34–51)', '> 3 mg/dL (> 51)']], ['p_cp2', 'Albumin', ['> 3.5 g/dL (> 35 g/L)', '2.8–3.5 g/dL', '< 2.8 g/dL']],
+  ['p_cp3', 'INR', ['< 1.7', '1.7–2.3', '> 2.3']], ['p_cp4', 'Ascites', ['None', 'Mild, controlled', 'Moderate–severe, refractory']], ['p_cp5', 'Encephalopathy', ['None', 'Grade 1–2', 'Grade 3–4']]];
+function cpRes() { const s = CP_ITEMS.reduce((t, [k]) => t + (+(calcV[k] || 1)), 0); const c = s <= 6 ? 'A' : s <= 9 ? 'B' : 'C';
+  return cOut('Child-Pugh', s + ' points', 'class ' + c) + cOut('Abdominal surgery mortality', { A: '10%', B: '30–31%', C: '76–82%' }[c], 'Garrison 1984 / Mansour 1997'); }
+const CP_SRC = [['Mansour A et al. Abdominal operations in cirrhosis. Surgery 1997', 'https://pubmed.ncbi.nlm.nih.gov/9347849/'], ['Surgery in liver disease (CTP and MELD mortality). J Gastrointest Surg 2019', 'https://doi.org/10.1007/s11605-018-3991-7']];
+
+function meldRes() { const bi = cNum('p_bili'), cr = cNum('p_cre'), inr = cNum('p_inr'), na = cNum('p_na'), al = cNum('p_alb'), dial = !!calcV.p_dial;
+  if (!bi || !cr || !inr) return cEmpty('Enter bilirubin, creatinine (mg/dL) and INR; add sodium and albumin for MELD-Na and MELD 3.0.');
+  const L = Math.log, b = Math.max(1, bi), i = Math.max(1, inr), c4 = dial || cr > 4 ? 4 : Math.max(1, cr), c3 = dial || cr > 3 ? 3 : Math.max(1, cr);
+  const mi = Math.round((0.957 * L(c4) + 0.378 * L(b) + 1.120 * L(i) + 0.643) * 10) / 10 * 10; let h = '';
+  let mna = mi; if (na) { const n = Math.min(137, Math.max(125, na)); if (mi > 11) mna = mi + 1.32 * (137 - n) - 0.033 * mi * (137 - n); }
+  mna = Math.min(40, Math.round(mna)); h += cOut(na ? 'MELD-Na (2016)' : 'MELD', String(mna), mna >= 40 ? '3-month mortality 71%' : mna >= 30 ? '3-month mortality 53%' : mna >= 20 ? '3-month mortality 20%' : mna >= 10 ? '3-month mortality 6%' : '3-month mortality 2%');
+  if (na && al) { const n = Math.min(137, Math.max(125, na)), a = Math.min(3.5, Math.max(1.5, al));
+    const m3 = (calcV.sex === 'f' ? 1.33 : 0) + 4.56 * L(b) + 0.82 * (137 - n) - 0.24 * (137 - n) * L(b) + 9.09 * L(i) + 11.14 * L(c3) + 1.85 * (3.5 - a) - 1.83 * (3.5 - a) * L(c3) + 6;
+    h += cOut('MELD 3.0 (2023)', String(Math.round(m3)), 'current OPTN score; adds sex and albumin'); }
+  return h + `<div class="row calc-note">MELD 3.0 replaced MELD-Na for US transplant listing in July 2023 (adds female sex and albumin, caps creatinine at 3.0). For surgery: MELD below 8 about 6% mortality, above 20 over 50%. Bilirubin µmol/L ÷ 17.1 and creatinine µmol/L ÷ 88.4 give mg/dL.</div>`; }
+const MELD_SRC = [['Kim WR et al. MELD 3.0. Gastroenterology 2021', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8608337/'], ['OPTN MELD calculator guide', 'https://optn.transplant.hrsa.gov/media/qmsdjqst/meld-peld-calculator-user-guide.pdf']];
+
+const CHA_ITEMS = [['p_hf', 'Heart failure'], ['p_htn', 'Hypertension'], ['p_dm', 'Diabetes'], ['p_str', 'Stroke, TIA or thromboembolism'], ['p_vasc', 'Vascular disease (MI, PAD, aortic plaque)']];
+function chaRes() { const age = cNum('age'); const ab = age !== null ? (age >= 75 ? 2 : age >= 65 ? 1 : 0) : cv('p_ageb'); const f = calcV.sex === 'f';
+  const x = k => calcV[k] ? 1 : 0; const va = x('p_hf') + x('p_htn') + x('p_dm') + 2 * x('p_str') + x('p_vasc') + ab; const vasc = va + (f ? 1 : 0);
+  const ch2 = x('p_hf') + x('p_htn') + (ab === 2 ? 1 : 0) + x('p_dm') + 2 * x('p_str');
+  return cOut('CHA₂DS₂-VA (ESC 2024)', String(va), va >= 2 ? 'anticoagulation recommended' : va === 1 ? 'anticoagulation to be considered' : 'no anticoagulation for stroke risk')
+    + cOut('CHA₂DS₂-VASc (2010)', String(vasc), f ? 'includes 1 for female sex' : '') + cOut('CHADS₂ (2001)', String(ch2))
+    + `<div class="row calc-note">ESC 2024 dropped the sex point: female sex modifies risk rather than adding to it. Viva line: "CHA₂DS₂-VA ${va}; on the older VASc it is ${vasc}."</div>`; }
+const CHA_SRC = [['Lip GY et al. CHA₂DS₂-VASc. Chest 2010', 'https://doi.org/10.1378/chest.09-1584'], ['CHA₂DS₂-VA instead of CHA₂DS₂-VASc. Europace 2024', 'https://doi.org/10.1093/europace/euae281']];
+
+const FRAIL_ITEMS = [['p_f1', 'Fatigue: tired all or most of the time (past 4 weeks)'], ['p_f2', 'Resistance: difficulty climbing 10 steps without rest'], ['p_f3', 'Ambulation: difficulty walking a couple of hundred metres'], ['p_f4', 'Illnesses: 5 or more of the 11 listed'], ['p_f5', 'Loss of weight: ≥ 5% in a year']];
+function frailRes() { const s = FRAIL_ITEMS.filter(([k]) => calcV[k]).length; return cOut('FRAIL', s + ' of 5', s >= 3 ? 'frail' : s ? 'pre-frail' : 'robust'); }
+const CFS_LV = ['Very fit', 'Fit', 'Managing well', 'Living with very mild frailty', 'Living with mild frailty', 'Living with moderate frailty', 'Living with severe frailty', 'Living with very severe frailty', 'Terminally ill'];
+const FRAIL_SRC = [['Morley JE et al. FRAIL. J Nutr Health Aging 2012', 'https://doi.org/10.1007/s12603-012-0084-2'], ['Rockwood K, Theou O. Clinical Frailty Scale v2.0. Can Geriatr J 2020', 'https://doi.org/10.5770/cgj.23.463']];
+
+function bmiLine() { const W = calcBody(); if (!W.bmi) return cEmpty('Enter height and weight above for BMI; age and sex fill in the scores below.');
+  const b = W.bmi; const who = b < 18.5 ? 'underweight' : b < 25 ? 'normal' : b < 30 ? 'overweight' : b < 35 ? 'obese class I' : b < 40 ? 'obese class II' : 'obese class III';
+  const ind = b < 18 ? 'underweight' : b < 23 ? 'normal' : b < 25 ? 'overweight' : 'obese';
+  return cOut('BMI', r1(b) + ' kg/m²', `WHO: ${who} · Asian Indian (2009 consensus): ${ind}`); }
+const BMI_SRC = [['Misra A et al. Consensus for Asian Indians. J Assoc Physicians India 2009', 'https://pubmed.ncbi.nlm.nih.gov/19582986/']];
+
+function preopRes() { return { bmi: bmiLine(), rcri: rcriRes(), stop: stopRes(), dasi: dasiRes(), wil: wilRes(), cop: copRes(), cp: cpRes(), meld: meldRes(), cha: chaRes(), frail: frailRes() }; }
+function pagePreop(R) { const W = calcBody(), age = cNum('age'); const opt3 = a => a.map((t, i) => [i, t]), opt4 = a => a.map((t, i) => [i + 1, t]);
+  let h = `<div class="sec"><div class="group" id="calc-bmi">${R.bmi}</div></div><div class="sec">`;
+  h += afold('calc:rcri', 'Revised Cardiac Risk Index', `<div class="group">${RCRI_ITEMS.map(([k, t]) => cTog(k, t)).join('')}</div>${cRes('calc-rcri', R.rcri)}${cSrc(RCRI_SRC)}`, '');
+  h += afold('calc:stop', 'STOP-Bang (OSA)', `<div class="group">${STOP_ITEMS.map(([k, t]) => cTog(k, t)).join('')}${W.bmi ? '' : cTog('p_b', 'BMI > 35')}${age !== null ? '' : cTog('p_a', 'Age > 50')}${cTog('p_n', 'Neck > 40 cm')}</div>${cRes('calc-stop', R.stop)}<p class="foot">BMI, age and sex come from the patient details when you've entered them.</p>${cSrc(STOP_SRC)}`, '');
+  h += afold('calc:dasi', 'Functional capacity (DASI, METs)', `<div class="group">${DASI_ITEMS.map(([t], i) => cTog('p_d' + i, t)).join('')}</div>${cRes('calc-dasi', R.dasi)}${cSrc(DASI_SRC)}`, '');
+  h += afold('calc:wil', 'Wilson risk score (airway)', `<div class="group">${WIL_ITEMS.map(([k, t, o], i) => i === 0 && wilW() !== null ? cOut('Weight', o[wilW()], 'from patient details') : cSel(k, t, opt3(o), 0)).join('')}</div>${cRes('calc-wil', R.wil)}${cSrc(WIL_SRC)}`, '');
+  h += afold('calc:cop', 'COPUR (paediatric airway)', `<div class="group">${COP_ITEMS.map(([k, t, o]) => cSel(k, t, opt4(o), 1)).join('')}${COP_MOD.map(([k, t, p]) => cTog(k, `${t} (+${p})`)).join('')}</div>${cRes('calc-cop', R.cop)}${cSrc(COP_SRC)}`, '');
+  h += afold('calc:cp', 'Child-Pugh', `<div class="group">${CP_ITEMS.map(([k, t, o]) => cSel(k, t, opt4(o), 1)).join('')}</div>${cRes('calc-cp', R.cp)}${cSrc(CP_SRC)}`, '');
+  h += afold('calc:meld', 'MELD-Na and MELD 3.0', `<div class="group">${cIn('p_bili', 'Bilirubin', 'mg/dL')}${cIn('p_cre', 'Creatinine', 'mg/dL')}${cIn('p_inr', 'INR', '')}${cIn('p_na', 'Sodium', 'mmol/L')}${cIn('p_alb', 'Albumin', 'g/dL')}${cTog('p_dial', 'Dialysis twice or more in the past week')}</div>${cRes('calc-meld', R.meld)}${cSrc(MELD_SRC)}`, '');
+  h += afold('calc:cha', 'CHA₂DS₂-VA / VASc', `<div class="group">${CHA_ITEMS.map(([k, t]) => cTog(k, t)).join('')}${age !== null ? '' : cSel('p_ageb', 'Age', [[0, 'Under 65'], [1, '65–74'], [2, '75 or over']], 0)}</div>${cRes('calc-cha', R.cha)}${cSrc(CHA_SRC)}`, '');
+  h += afold('calc:frail', 'Frailty (FRAIL, Clinical Frailty Scale)', `<div class="group">${FRAIL_ITEMS.map(([k, t]) => cTog(k, t)).join('')}</div>${cRes('calc-frail', R.frail)}<div class="group" style="margin-top:8px">${cSel('p_cfs', 'Clinical Frailty Scale', CFS_LV.map((t, i) => [i + 1, (i + 1) + ' · ' + t]), 1)}</div><p class="foot">CFS describes the person's usual state about 2 weeks before this illness; not validated under 65 or in stable single disabilities.</p>${cSrc(FRAIL_SRC)}`, '');
+  h += `</div>${cSrc(BMI_SRC)}`;
+  return h; }
 function pageCalc() { const V = calcV, R = calcResults();
   let h = head('OT calculators', 'Quick numbers with their formulas. Check against your department’s chart.', 'Hospital');
+  const pre = V.tab === 'pre';
+  h += `<div class="sec"><div class="seg"><button type="button" data-act="calc-set" data-k="tab" data-v="ot" aria-pressed="${!pre}">In OT</button><button type="button" data-act="calc-set" data-k="tab" data-v="pre" aria-pressed="${pre}">Pre-op risk</button></div></div>`;
   h += `<div class="sec"><h2 class="sh">Patient</h2><div class="seg"><button type="button" data-act="calc-set" data-k="sex" data-v="m" aria-pressed="${V.sex !== 'f'}">Male</button><button type="button" data-act="calc-set" data-k="sex" data-v="f" aria-pressed="${V.sex === 'f'}">Female</button></div><div class="group" style="margin-top:8px">${cIn('wt', 'Weight', 'kg')}${cIn('ht', 'Height', 'cm')}${cIn('age', 'Age', 'years')}</div></div>`;
+  if (pre) return h + pagePreop(R) + `<p class="foot">Scores guide a discussion; they don't replace clinical judgement. Nothing you enter here leaves this device.</p>`;
   h += `<div class="sec"><h2 class="sh">Body weight scalars</h2><div class="group" id="calc-body">${R.body}</div></div>`;
   h += `<div class="sec"><h2 class="sh">Maximum allowable blood loss</h2><div class="group"><label class="row field calc-f"><span class="f-l">Patient</span><select data-calc="ebvg">${EBV_K.map(e => `<option value="${e[0]}"${(V.ebvg || ebvDefault()) === e[0] ? ' selected' : ''}>${e[1]} (${e[2]} mL/kg)</option>`).join('')}</select></label>${cIn('ebvk', 'Own mL/kg', 'optional')}${cIn('hi', 'Starting Hct', '%')}${cIn('hf', 'Lowest Hct', '%')}</div><div class="group" id="calc-mabl" style="margin-top:8px">${R.mabl}</div></div>`;
   h += `<div class="sec"><h2 class="sh">Local anaesthetic maximum dose</h2><div class="group"><label class="row field calc-f"><span class="f-l">Drug</span><select data-calc="la">${LA_DRUGS.map(d => `<option value="${d[0]}"${(V.la || 'lido') === d[0] ? ' selected' : ''}>${d[1]} (${d[2]}${d[3] !== d[2] ? ' / ' + d[3] + ' with adrenaline' : ''} mg/kg)</option>`).join('')}</select></label><label class="row toggle"><span>With adrenaline</span><input type="checkbox" data-calc="adr" ${V.adr ? 'checked' : ''}></label>${cIn('conc', 'Strength', '%')}</div><div class="group" id="calc-la" style="margin-top:8px">${R.la}</div>
     <p class="foot">Upper limits, not targets. Reduce in the elderly, frail, pregnant and in heart, liver or kidney disease, and for vascular sites. North American sources allow more plain lidocaine (4.5–5 mg/kg). Doses add up when you mix drugs.</p></div>`;
-  h += `<div class="sec"><h2 class="sh">Paediatric numbers</h2><div class="group" id="calc-paed">${R.paed}</div></div>`;
+  h += `<div class="sec"><h2 class="sh">Airway and paediatric numbers</h2><div class="group" id="calc-paed">${R.paed}</div></div>`;
   if (state.settings.doseOn !== false) h += `<div class="sec"><h2 class="sh">Drug doses by weight</h2><div class="group" id="calc-dose">${R.dose}</div><p class="foot">Ranges and upper limits from the labels and guidelines below, not targets. Titrate to effect, reduce in the elderly and unstable, and check your department's chart and the ampoule in your hand. Tap a drug for notes and its source.</p></div>`;
+  h += `<div class="sec"><h2 class="sh">More in OT</h2>`;
+  h += afold('calc:inf', 'Infusion rates', `<div class="group">${cSel('infd', 'Drug', INF_DRUGS.map(d => [d[0], d[1]]), 'nor')}${cSel('infu', 'Dose unit', INF_UNITS.map(u => [u, u]), infUnit())}${cIn('infamt', 'In syringe', infUnit().startsWith('units') ? 'units' : 'mg')}${cIn('infvol', 'Made up to', 'mL')}${cIn('infdose', 'Dose', infUnit())}${cIn('infrate', 'or pump rate', 'mL/h')}</div>${cRes('calc-inf', R.inf)}<p class="foot">Maths only: no doses are suggested. Always shown per minute and per hour. Check the label and your unit's dilution.</p>`, '');
+  h += afold('calc:vent', 'Ventilation by predicted body weight', cRes('calc-vent', R.vent) + cSrc([['ARDS Network. Lower tidal volumes in ALI/ARDS. NEJM 2000', 'https://doi.org/10.1056/NEJM200005043421801']]), '');
+  h += afold('calc:mtp', 'Major haemorrhage', cRes('calc-mtp', R.mtp) + `<p class="foot">Follow your hospital's major haemorrhage protocol.</p>` + cSrc(MTP_SRC), '');
+  h += afold('calc:vet', 'TEG / ROTEM guide', `<div class="group">${VET_ROWS.map(([a, b, c]) => `<div class="row kv calc-o"><span class="r-l">${esc(a)}<small>${esc(b)}</small><small><b>Give:</b> ${esc(c)}</small></span></div>`).join('')}</div><p class="foot">No agreed normal ranges: use your machine's local reference ranges.</p>${cSrc(VET_SRC)}`, '');
+  h += afold('calc:tci', 'TCI models', `<div class="group">${TCI_ROWS.map(([a, b]) => `<div class="row kv calc-o"><span class="r-l">${esc(a)}<small>${esc(b)}</small></span></div>`).join('')}</div>${cSrc(TCI_SRC)}`, '');
+  h += `</div>`;
   h += `<div class="sec"><h2 class="sh">Sources</h2><div class="card calc-src"><ol class="note-refs">
     <li><a href="https://doi.org/10.1093/bja/aeq312" target="_blank" rel="noopener">Ingrande J, Lemmens HJM. Dose adjustment of anaesthetics in the morbidly obese. Br J Anaesth 2010</a> (IBW, LBW, ABW)</li>
     <li><a href="https://doi.org/10.1016/j.bjae.2019.10.002" target="_blank" rel="noopener">Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020</a> (bupivacaine, levobupivacaine, ropivacaine)</li>
     <li><a href="https://doi.org/10.1503/cmaj.220835" target="_blank" rel="noopener">Local anesthetic systemic toxicity. CMAJ 2022</a> (prilocaine, lidocaine with adrenaline, lipid emulsion)</li>
     <li><a href="https://gme.medicine.uiowa.edu/iowaprotocols/maximum-allowable-blood-loss" target="_blank" rel="noopener">Iowa Head and Neck Protocols: Maximum allowable blood loss</a> (blood volume by age)</li>
     <li>Paediatric tube size, tube length and 4-2-1 fluids: standard APLS formulae.</li>
+    <li><a href="https://teleflex.com/usa/en/product-areas/anesthesia/airway-management/lma-airways/" target="_blank" rel="noopener">Teleflex LMA airways: size by patient weight</a> (laryngeal mask size)</li>
     ${DOSE_SRC.map(x => `<li><a href="${x[1]}" target="_blank" rel="noopener">${esc(x[0])}</a> (drug doses)</li>`).join('')}</ol></div></div>`;
   return h; }
 function calcRefresh() { try { localStorage.setItem('studydesk.calc', JSON.stringify(calcV)); } catch (_) {} const R = calcResults();
-  [['calc-body', 'body'], ['calc-mabl', 'mabl'], ['calc-la', 'la'], ['calc-paed', 'paed'], ['calc-dose', 'dose']].forEach(([id, k]) => { const el = $(id); if (el) el.innerHTML = R[k]; }); }
+  [['calc-body', 'body'], ['calc-mabl', 'mabl'], ['calc-la', 'la'], ['calc-paed', 'paed'], ['calc-dose', 'dose'], ['calc-inf', 'inf'], ['calc-vent', 'vent'], ['calc-mtp', 'mtp'], ['calc-bmi', 'bmi'], ['calc-rcri', 'rcri'], ['calc-stop', 'stop'], ['calc-dasi', 'dasi'], ['calc-wil', 'wil'], ['calc-cop', 'cop'], ['calc-cp', 'cp'], ['calc-meld', 'meld'], ['calc-cha', 'cha'], ['calc-frail', 'frail']].forEach(([id, k]) => { const el = $(id); if (el) el.innerHTML = R[k]; }); }
 function calcRun() {}
 document.addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; calcRefresh(); });
-document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; calcRefresh(); if (k === 'la' || k === 'ebvg' || (k === 'age' && !calcV.ebvg)) render(); });
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; if (k === 'infd') calcV.infu = infDrug()[2]; calcRefresh(); if (k === 'la' || k === 'ebvg' || k === 'infd' || k === 'infu' || (k === 'age' && !calcV.ebvg) || (calcV.tab === 'pre' && (k === 'wt' || k === 'ht' || k === 'age'))) render(); });
 
 /* ---------- v5.68 appearance helpers ---------- */
 /* 10: Fudge, Apoorva's cat: cream-peach long-haired Persian, fluffy ruff, tufted ears, round amber eyes (drawn from her photo, 22 Nov 2026) */
