@@ -48,6 +48,16 @@
    "icon": "💉"
   },
   {
+   "id": "inhaled",
+   "name": "Inhalational agents",
+   "icon": "🌬️"
+  },
+  {
+   "id": "antiemetic",
+   "name": "Antiemetics",
+   "icon": "🤢"
+  },
+  {
    "id": "emergency",
    "name": "Emergency",
    "icon": "🚨"
@@ -446,6 +456,72 @@
    "src": {
     "t": "Taylor & McLeod BJA Educ 2020 (Table 1 and corrigendum) and UK SmPCs",
     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+   }
+  },
+  {
+   "cat": "inhaled",
+   "title": "Inhalational agents side by side",
+   "cols": [
+    "",
+    "Sevoflurane",
+    "Desflurane",
+    "Isoflurane",
+    "Nitrous oxide"
+   ],
+   "rows": [
+    [
+     "MAC (adult, %)",
+     "2.0",
+     "6.0",
+     "1.15",
+     "104"
+    ],
+    [
+     "Blood:gas",
+     "0.68",
+     "0.42",
+     "1.4",
+     "0.47"
+    ],
+    [
+     "Oil:gas",
+     "47",
+     "26",
+     "91",
+     "1.4"
+    ],
+    [
+     "Boiling point (°C)",
+     "59",
+     "23",
+     "48",
+     "−88"
+    ],
+    [
+     "Metabolised",
+     "5%",
+     "0.02%",
+     "0.2%",
+     "0%"
+    ],
+    [
+     "Airway",
+     "Smooth",
+     "Pungent",
+     "Pungent",
+     "Not irritant"
+    ],
+    [
+     "Watch for",
+     "Compound A, fluoride",
+     "Sympathetic surge, CO",
+     "More arrhythmias",
+     "Gas spaces, B12"
+    ]
+   ],
+   "src": {
+    "t": "Khan, Hayes, Buggy. CEACCP 2014;14:106–11 (Table 2) and the SmPCs",
+    "u": "https://doi.org/10.1093/bjaceaccp/mkt038"
    }
   }
  ],
@@ -4425,6 +4501,590 @@
     {
      "t": "Uterotonic drugs in major obstetric haemorrhage (Table 1). BJA Educ 2022",
      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1"
+    }
+   ]
+  },
+  {
+   "id": "sevoflurane",
+   "cat": "inhaled",
+   "name": "Sevoflurane",
+   "cls": "Volatile anaesthetic · fluorinated methyl isopropyl ether",
+   "tag": "Non-pungent, fast: the gas for inhalational induction",
+   "glance": {
+    "dose": "MAC about 2% at 40 y (2.1% Baxter, 2.05% another UK label); 1.1% in 65% N₂O",
+    "onset": "Induction under 2 min with up to 5% (adults)",
+    "dur": "Fast wake-up",
+    "half": "Blood:gas 0.68"
+   },
+   "moa": [
+    "Potentiates GABA-A receptors and opens two-pore-domain K⁺ channels (hyperpolarises neurons); depresses spinal and supraspinal transmission."
+   ],
+   "dose": [
+    "Induction: up to 8% in O₂ (adults and children); in adults up to 5% gives surgical anaesthesia in under 2 min, in children up to 7%.",
+    "Maintenance: 0.5–3%, with or without N₂O.",
+    "MAC by age (Baxter label, in O₂): neonate 3.3%, 1–6 months 3.0%, 6 months–3 y 2.8%, 3–12 y 2.5%, 25 y 2.6%, 40 y 2.1%, 60 y 1.7%, 80 y 1.4%. An 80-year-old needs about half the MAC of a 20-year-old.",
+    "Low flow (UK prescribing information): keep exposure under 2 MAC-hours at 1 to under 2 L/min; fresh gas flow under 1 L/min is not recommended."
+   ],
+   "pk": [
+    "Blood:gas 0.68; oil:gas 47; boils at 59 °C (Khan 2014).",
+    "About 5% metabolised → inorganic fluoride; over half of patients with long exposure passed 50 µmol/L, without proven kidney harm (Khan 2014)."
+   ],
+   "organ": [
+    "CVS: dose-related fall in BP (mainly lower SVR); less arrhythmogenic than isoflurane; may prolong QT.",
+    "Resp: smaller tidal volumes, faster rate; bronchodilator; non-irritant to the airway.",
+    "CNS: lowers CMRO₂; slows EEG."
+   ],
+   "ind": [
+    "Inhalational induction (children, difficult airway, needle phobia)",
+    "Maintenance of GA"
+   ],
+   "adv": [
+    "Hypotension, respiratory depression",
+    "Emergence agitation (commoner in children)",
+    "Malignant hyperthermia trigger",
+    "Compound A and other breakdown products with CO₂ absorbent, worse if it dries out (heat)"
+   ],
+   "ci": [
+    "Known or suspected MH susceptibility",
+    "Previous unexplained liver dysfunction, fever or eosinophilia after a halogenated agent"
+   ],
+   "organx": [
+    "Renal impairment: limited data (creatinine over 1.5 mg/dL), use with care.",
+    "Elderly: MAC falls with age."
+   ],
+   "ix": [
+    "N₂O, opioids, benzodiazepines lower MAC.",
+    "Potentiates non-depolarising relaxants."
+   ],
+   "rev": "No reversal: turn it off and ventilate. MH: stop it, dantrolene.",
+   "pearls": [
+    "Compound A is made by its reaction with CO₂ absorbent; rodent kidney injury occurs at 25–50 ppm, and no clinically important human kidney damage has been shown (Khan 2014). The flow limits above come from that worry.",
+    "Low blood solubility + no pungency = best gas for gas induction."
+   ],
+   "refs": [
+    {
+     "t": "Sevoflurane Baxter SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1866/smpc"
+    },
+    {
+     "t": "Sevoflurane prescribing information (low-flow limits), Baxter UK 2020",
+     "u": "https://rcoa.ac.uk/media/27576"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents II: inhalation anaesthetic agents. CEACCP 2014;14:106–11",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt038"
+    }
+   ]
+  },
+  {
+   "id": "desflurane",
+   "cat": "inhaled",
+   "name": "Desflurane",
+   "cls": "Volatile anaesthetic · fluorinated methyl ethyl ether",
+   "tag": "Least soluble volatile: quickest wake-up, but pungent and heavy on the climate",
+   "glance": {
+    "dose": "MAC 7.3% (25 y), 6.0% (45 y), 5.2% (70 y) in O₂",
+    "onset": "Fast",
+    "dur": "Fastest wake-up of the volatiles",
+    "half": "Blood:gas 0.42"
+   },
+   "moa": [
+    "Same as other volatiles: GABA-A potentiation and two-pore K⁺ channel activation."
+   ],
+   "dose": [
+    "Adults, induction (if used): start 3%, rise by 0.5–1% every 2–3 breaths; 4–11% gives surgical anaesthesia in 2–4 min. High concentrations can cause airway events.",
+    "Maintenance: 2.5–8.5% in O₂ or air; 2–6% with N₂O.",
+    "With 60% N₂O, MAC is 4.0% (25 y), 2.8% (45 y), 1.7% (70 y).",
+    "Raised ICP: 0.8 MAC or less, with an IV induction and hyperventilation until the skull is open."
+   ],
+   "pk": [
+    "Blood:gas 0.42; oil:gas 26; boils at 23 °C, near room temperature, which is why it needs its own heated, pressurised vaporiser (Khan 2014).",
+    "Only 0.02% metabolised; almost no fluoride."
+   ],
+   "organ": [
+    "CVS: falls in BP; a quick rise in concentration can cause a brief rise in HR and BP (settles in about 4 min, label).",
+    "Resp: pungent, can cause cough, breath-holding, laryngospasm.",
+    "CNS: can raise CSF pressure with space-occupying lesions."
+   ],
+   "ind": [
+    "Maintenance of GA in adults (and intubated children)"
+   ],
+   "adv": [
+    "Airway irritation",
+    "Sympathetic surge with fast concentration changes",
+    "Carbon monoxide with dried-out CO₂ absorbent",
+    "MH trigger"
+   ],
+   "ci": [
+    "Inhalational induction in children",
+    "MH susceptibility",
+    "Hepatitis or unexplained liver dysfunction after a halogenated agent",
+    "Patients for whom GA is contraindicated"
+   ],
+   "organx": [
+    "Not for non-intubated children under 6 (maintenance); caution with LMA or mask at 6 or under.",
+    "Coronary disease: do not use as the only induction agent."
+   ],
+   "ix": [
+    "N₂O and opioids lower MAC; reduces relaxant needs."
+   ],
+   "rev": "Turn it off; ventilate.",
+   "pearls": [
+    "Climate: global warming potential about 2,500 times CO₂; NHS England stopped routine use from early 2024 (exceptional cases only).",
+    "A rise in HR/BP straight after turning it up may not mean the patient is light (label)."
+   ],
+   "refs": [
+    {
+     "t": "Desflurane 100% SmPC (emc)",
+     "u": "https://medicines.org.uk/emc/medicine/30224/spc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents II: inhalation anaesthetic agents. CEACCP 2014;14:106–11",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt038"
+    },
+    {
+     "t": "NHS England: desflurane decommissioning and clinical use",
+     "u": "https://www.england.nhs.uk/long-read/guidance-desflurane-decommissioning-and-clinical-use/"
+    }
+   ]
+  },
+  {
+   "id": "isoflurane",
+   "cat": "inhaled",
+   "name": "Isoflurane",
+   "cls": "Volatile anaesthetic · halogenated methyl ethyl ether",
+   "tag": "Cheap, potent, more soluble: slower on and off than sevo and des",
+   "glance": {
+    "dose": "MAC 1.28% (26 y), 1.15% (44 y), 1.05% (64 y) in O₂",
+    "onset": "Slower (pungent; IV induction first)",
+    "dur": "Slower wake-up than sevo/des",
+    "half": "Blood:gas 1.4"
+   },
+   "moa": [
+    "GABA-A potentiation and two-pore K⁺ channel activation."
+   ],
+   "dose": [
+    "Maintenance: 1.0–2.5% with N₂O/O₂; 1.5–3.5% in O₂ alone (one UK label).",
+    "In 70% N₂O, MAC 0.56% (26 y), 0.50% (44 y), 0.37% (64 y).",
+    "Children (in O₂): 0–1 month 1.60%, 1–6 months 1.87%, 6–12 months 1.80%, 1–5 y 1.60%; preterm under 32 weeks 1.28%.",
+    "Caesarean section: 0.5–0.75% in O₂/N₂O (label)."
+   ],
+   "pk": [
+    "Blood:gas 1.4; oil:gas 91; boils at 48 °C (Khan 2014).",
+    "About 0.2% metabolised (0.17% recovered in urine, label); resists defluorination."
+   ],
+   "organ": [
+    "CVS: dose-related fall in BP (low SVR); more arrhythmogenic than sevo or des.",
+    "Resp: pungent; bronchodilator.",
+    "CNS: can raise ICP by vasodilation (caution; hyperventilate)."
+   ],
+   "ind": [
+    "Maintenance of GA",
+    "Sometimes ICU sedation (special devices)"
+   ],
+   "adv": [
+    "Hypotension",
+    "Cough and breath-holding if used for induction",
+    "Rare liver injury",
+    "MH trigger",
+    "CO with dried-out absorbent"
+   ],
+   "ci": [
+    "MH susceptibility",
+    "Previous hepatitis after a halogenated agent"
+   ],
+   "organx": [
+    "Raised ICP: use with care.",
+    "Uterine relaxation: more blood loss reported in induced abortion (label)."
+   ],
+   "ix": [
+    "Potentiates non-depolarising relaxants."
+   ],
+   "rev": "Turn it off.",
+   "pearls": [
+    "Isoflurane and enflurane are isomers.",
+    "Most potent of the modern three (lowest MAC, highest oil:gas) but slowest (highest blood:gas)."
+   ],
+   "refs": [
+    {
+     "t": "Isoflurane 100% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/9800/smpc"
+    },
+    {
+     "t": "AErrane (isoflurane) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1792/smpc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents II: inhalation anaesthetic agents. CEACCP 2014;14:106–11",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt038"
+    }
+   ]
+  },
+  {
+   "id": "nitrous",
+   "cat": "inhaled",
+   "name": "Nitrous oxide (N₂O) and Entonox",
+   "cls": "Inorganic anaesthetic gas · NMDA antagonist",
+   "tag": "Weak anaesthetic, good analgesic; expands air spaces",
+   "glance": {
+    "dose": "MAC 104% (cannot be given alone at 1 atm); usually 50–70%",
+    "onset": "Fast",
+    "dur": "Fast offset",
+    "half": "Blood:gas 0.47"
+   },
+   "form": "Entonox = 50% N₂O / 50% O₂ premixed.",
+   "moa": [
+    "NMDA receptor antagonist (like xenon), unlike the volatiles."
+   ],
+   "dose": [
+    "Maintenance: 50–70% with O₂ (never under 21–30% O₂ depending on the label).",
+    "Entonox for short painful procedures and labour: self-administered by the patient.",
+    "Swedish label: not more than 12 h at a time."
+   ],
+   "pk": [
+    "Blood:gas 0.47; oil:gas 1.4; not metabolised; breathed out unchanged.",
+    "About 30 times more soluble than nitrogen."
+   ],
+   "organ": [
+    "Analgesia; mild sympathetic stimulation.",
+    "Raises PONV risk."
+   ],
+   "ind": [
+    "Adjunct to GA (lowers volatile and opioid needs)",
+    "Entonox: labour, dressings, trauma, short procedures"
+   ],
+   "adv": [
+    "Expands closed gas spaces (pneumothorax, bowel, middle ear, eye gas bubbles, air emboli, ETT cuffs)",
+    "Inactivates vitamin B12 → methionine synthase blocked → raised homocysteine, megaloblastic anaemia, subacute combined degeneration with long or repeated use",
+    "Diffusion hypoxia on stopping",
+    "PONV"
+   ],
+   "ci": [
+    "Pneumothorax, air embolism, decompression sickness or recent dive",
+    "Bowel obstruction or gross distension",
+    "Middle ear, inner ear or sinus surgery",
+    "After intraocular SF₆ or C₃F₈ gas, until absorbed",
+    "Head injury with impaired consciousness",
+    "Untreated B12 or folate deficiency"
+   ],
+   "organx": [
+    "B12-deficient or methotrexate patients: risk of neurological and blood toxicity."
+   ],
+   "ix": [
+    "Second gas effect speeds uptake of a volatile given with it.",
+    "Methotrexate: N₂O adds to folate antagonism."
+   ],
+   "rev": "Turn it off; give 100% O₂ for a few minutes (diffusion hypoxia).",
+   "pearls": [
+    "Second gas effect: fast N₂O uptake concentrates the volatile in the alveoli.",
+    "Diffusion hypoxia: N₂O pours out into the alveoli on stopping and dilutes O₂.",
+    "ENIGMA-II (7112 at-risk patients): N₂O did not raise death or cardiovascular complications, but severe PONV rose (15% vs 11%) (Myles 2014)."
+   ],
+   "refs": [
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents II: inhalation anaesthetic agents. CEACCP 2014;14:106–11",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt038"
+    },
+    {
+     "t": "Myles PS et al. ENIGMA-II. Lancet 2014;384:1446–54",
+     "u": "https://doi.org/10.1016/S0140-6736(14)60893-X"
+    },
+    {
+     "t": "Entonox SmPC (HPRA)",
+     "u": "https://assets.hpra.ie/products/Human/15978/Licence_PA0208-005-001_24052022154030.pdf"
+    },
+    {
+     "t": "Medical nitrous oxide SmPC (Air Liquide, Sweden)",
+     "u": "https://docetp.mpa.se/LMF/Medicinsk%20Lustgas%20Air%20Liquide%20medicinal%20gas,%20liquefied%20ENG%20SmPC_09001be680314a29.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ondansetron",
+   "cat": "antiemetic",
+   "name": "Ondansetron",
+   "cls": "Antiemetic · 5-HT₃ antagonist",
+   "tag": "First-line PONV drug; watch the QT",
+   "glance": {
+    "dose": "PONV 4 mg IV slowly (end of surgery); child 0.1 mg/kg, max 4 mg",
+    "onset": "Minutes",
+    "dur": "Hours",
+    "half": "About 3 h"
+   },
+   "moa": [
+    "Blocks 5-HT₃ receptors on vagal afferents in the gut and in the chemoreceptor trigger zone."
+   ],
+   "dose": [
+    "PONV prevention: 4 mg IV slowly, given at the end of surgery (Gan 2020).",
+    "Children (from 1 month): 0.1 mg/kg IV over at least 30 s, max 4 mg (label; same in Gan 5th consensus).",
+    "Rescue: 4–8 mg if not given in the last 6 h; otherwise use another class.",
+    "Any single IV dose: no more than 16 mg (QT; MHRA/FDA 2012).",
+    "Moderate or severe liver disease: no more than 8 mg a day."
+   ],
+   "pk": [
+    "Liver metabolism by several CYPs (3A4, 2D6, 1A2), so one blocked enzyme matters little.",
+    "Half-life about 3 h, longer in liver disease."
+   ],
+   "organ": [
+    "Dose-related QT prolongation (32 mg IV raised QTc by about 20 ms)."
+   ],
+   "ind": [
+    "PONV prevention and treatment",
+    "Chemotherapy and radiotherapy nausea"
+   ],
+   "adv": [
+    "Headache, constipation, flushing",
+    "QT prolongation, rare torsade",
+    "Serotonin syndrome with other serotonergic drugs"
+   ],
+   "ci": [
+    "Apomorphine (severe hypotension and loss of consciousness)",
+    "Congenital long QT (avoid)"
+   ],
+   "organx": [
+    "Correct low K⁺ and Mg²⁺ first.",
+    "Liver disease: max 8 mg/day."
+   ],
+   "ix": [
+    "Other QT drugs (droperidol, haloperidol, amiodarone).",
+    "SSRIs and SNRIs: serotonin syndrome reports (label).",
+    "Apomorphine: contraindicated."
+   ],
+   "rev": "None; treat QT problems with Mg²⁺ and correct electrolytes.",
+   "pearls": [
+    "PONV guideline, sources differ: the 4th consensus (Gan 2020) gave 2 agents for 1–2 Apfel risk factors and 3–4 for more. The 5th consensus (Gan, published Nov 2025, Anesth Analg Sept 2026) keeps 2 agents for 1–2 factors and 3–4 for 3 or more, says evidence for 3+ drugs is limited, and adds post-discharge (PDNV) prophylaxis for high-risk day cases. Viva: \"Apfel score, cut baseline risk (TIVA, regional, fewer opioids), then at least two antiemetics from different classes; rescue with a different class.\""
+   ],
+   "refs": [
+    {
+     "t": "Ondansetron SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/10160/smpc"
+    },
+    {
+     "t": "MHRA Drug Safety Update: ondansetron IV dose restriction",
+     "u": "https://www.gov.uk/drug-safety-update/ondansetron-zofran-important-new-intravenous-dose-restriction"
+    },
+    {
+     "t": "Gan TJ et al. Fourth consensus guidelines for the management of PONV. Anesth Analg 2020;131:411–48",
+     "u": "https://doi.org/10.1213/ANE.0000000000004833"
+    },
+    {
+     "t": "Gan TJ et al. Fifth consensus guidelines for the management of PONV: executive summary. Anesth Analg 2026;143:497–513",
+     "u": "https://doi.org/10.1213/ANE.0000000000007816"
+    }
+   ]
+  },
+  {
+   "id": "dexamethasone",
+   "cat": "antiemetic",
+   "name": "Dexamethasone",
+   "cls": "Glucocorticoid · long-acting",
+   "tag": "PONV prophylaxis at induction; one 8 mg dose is safe for wounds (PADDI)",
+   "glance": {
+    "dose": "PONV 4–8 mg IV at induction; child 0.15 mg/kg, max 4 mg",
+    "onset": "Slow for PONV (give early)",
+    "dur": "Long-acting steroid",
+    "half": "—"
+   },
+   "form": "UK 3.3 mg/mL ampoules are labelled as dexamethasone base (= 4 mg dexamethasone phosphate = 4.37 mg sodium phosphate). A 3.8 mg/mL strength also exists (= 5 mg sodium phosphate).",
+   "moa": [
+    "Glucocorticoid receptor agonist; how it stops PONV is not fully known (central and anti-inflammatory effects suggested)."
+   ],
+   "dose": [
+    "PONV: 4–8 mg IV at induction (Gan 2020); not useful as rescue because it is slow.",
+    "Children: 0.15 mg/kg, max 4 mg; higher doses add nothing (Gan 5th consensus).",
+    "Sources differ: one UK label gives 3.3–6.6 mg base IV before surgery, and 0.12 mg/kg (max 4.13 mg) in children over 2. Gan 2020 says 4–8 mg (it does not say base or phosphate). Viva: \"4–8 mg at induction; in the UK that is one to two 3.3 mg ampoules.\"",
+    "Give the IV bolus slowly: a fast push can cause perineal burning or itching."
+   ],
+   "pk": [
+    "Almost no mineralocorticoid effect."
+   ],
+   "organ": [
+    "Raises blood glucose for about a day.",
+    "Anti-inflammatory; reduces airway and cerebral (tumour) oedema."
+   ],
+   "ind": [
+    "PONV prevention",
+    "Airway oedema, cerebral oedema around tumours",
+    "Adds to analgesia and can prolong nerve blocks (off-label)"
+   ],
+   "adv": [
+    "Hyperglycaemia",
+    "Perineal burning with fast injection"
+   ],
+   "ci": [
+    "Systemic infection without anti-infective treatment (label)"
+   ],
+   "organx": [
+    "Diabetes: check glucose; PADDI still found it safe for wound infection."
+   ],
+   "ix": [
+    "Enzyme inducers (phenytoin, rifampicin, carbamazepine) speed its clearance."
+   ],
+   "rev": "None.",
+   "pearls": [
+    "PADDI (8880 patients, NEJM 2021): 8 mg dexamethasone did not raise surgical-site infection (8.1% vs 9.1%); hyperglycaemia in non-diabetics 0.6% vs 0.2%.",
+    "Dose naming trap: 3.3 mg base = 4 mg phosphate (state which one you mean in the viva)."
+   ],
+   "refs": [
+    {
+     "t": "Corcoran TB et al. PADDI: Dexamethasone and surgical-site infection. NEJM 2021;384:1731–41",
+     "u": "https://doi.org/10.1056/NEJMoa2028982"
+    },
+    {
+     "t": "Gan TJ et al. Fourth consensus guidelines for the management of PONV. Anesth Analg 2020;131:411–48",
+     "u": "https://doi.org/10.1213/ANE.0000000000004833"
+    },
+    {
+     "t": "Gan TJ et al. Fifth consensus guidelines for the management of PONV: executive summary. Anesth Analg 2026;143:497–513",
+     "u": "https://doi.org/10.1213/ANE.0000000000007816"
+    }
+   ]
+  },
+  {
+   "id": "metoclopramide",
+   "cat": "antiemetic",
+   "name": "Metoclopramide",
+   "cls": "Antiemetic and prokinetic · D₂ antagonist",
+   "tag": "Weak for PONV at 10 mg; max 5 days",
+   "glance": {
+    "dose": "10 mg IV/IM/PO up to 3 times a day; max 30 mg or 0.5 mg/kg per day",
+    "onset": "Minutes (IV)",
+    "dur": "Doses at least 6 h apart (label)",
+    "half": "—"
+   },
+   "moa": [
+    "Blocks D₂ receptors in the chemoreceptor trigger zone; speeds gastric emptying and tightens the lower oesophageal sphincter (peripheral cholinergic, 5-HT₄ effects); weak 5-HT₃ block at high doses."
+   ],
+   "dose": [
+    "Adults: 10 mg up to 3 times a day by any route; max 30 mg (0.5 mg/kg) in 24 h; no longer than 5 days (EMA/MHRA 2013); treatment of established PONV up to 48 h (EU wording).",
+    "IV as a slow bolus over at least 3 minutes.",
+    "Children over 1 year: second line only, 0.1–0.15 mg/kg up to 3 times a day."
+   ],
+   "pk": [
+    "Severe renal or liver impairment: lower dose (label section 4.2)."
+   ],
+   "organ": [
+    "Extrapyramidal effects (acute dystonia, oculogyric crisis), more in the young; tardive dyskinesia, more in the elderly and with long use."
+   ],
+   "ind": [
+    "PONV (prevention and treatment, adults)",
+    "Delayed chemotherapy nausea, migraine nausea"
+   ],
+   "adv": [
+    "Acute dystonia (treat with an anticholinergic such as procyclidine)",
+    "Tardive dyskinesia",
+    "Neuroleptic malignant syndrome (rare)",
+    "Bradycardia, hypotension, rare cardiac arrest after fast IV injection"
+   ],
+   "ci": [
+    "Children under 1 year",
+    "GI obstruction, perforation or bleeding",
+    "Phaeochromocytoma",
+    "Parkinson’s disease, levodopa or dopamine agonists",
+    "Epilepsy",
+    "Past tardive dyskinesia, or methaemoglobinaemia with metoclopramide (or NADH cytochrome-b5 reductase deficiency)"
+   ],
+   "organx": [
+    "Severe renal impairment: lower dose.",
+    "Elderly: more tardive dyskinesia."
+   ],
+   "ix": [
+    "Antipsychotics: more extrapyramidal effects.",
+    "Levodopa: mutual antagonism."
+   ],
+   "rev": "Dystonia: procyclidine or benzatropine IV.",
+   "pearls": [
+    "Wallenborn 2006 (3140 patients, BMJ): with dexamethasone 8 mg, metoclopramide 10 mg barely helped; 25 mg and 50 mg cut PONV but caused more hypotension and tachycardia.",
+    "The 5-day limit and 30 mg/day maximum came from the 2013 EU review of neurological harm."
+   ],
+   "refs": [
+    {
+     "t": "MHRA Drug Safety Update: metoclopramide, risk of neurological adverse effects (2013)",
+     "u": "https://www.gov.uk/drug-safety-update/metoclopramide-risk-of-neurological-adverse-effects"
+    },
+    {
+     "t": "EMA: changes to the use of metoclopramide (2013)",
+     "u": "https://www.ema.europa.eu/en/news/european-medicines-agency-recommends-changes-use-metoclopramide"
+    },
+    {
+     "t": "Wallenborn J et al. BMJ 2006;333:324",
+     "u": "https://doi.org/10.1136/bmj.38903.419549.80"
+    },
+    {
+     "t": "Gan TJ et al. Fourth consensus guidelines for the management of PONV. Anesth Analg 2020;131:411–48",
+     "u": "https://doi.org/10.1213/ANE.0000000000004833"
+    }
+   ]
+  },
+  {
+   "id": "tranexamic",
+   "cat": "other",
+   "name": "Tranexamic acid (TXA)",
+   "cls": "Antifibrinolytic · lysine analogue",
+   "tag": "Early TXA saves lives in bleeding trauma and PPH",
+   "glance": {
+    "dose": "Trauma: 1 g over 10 min, then 1 g over 8 h, within 3 h of injury",
+    "onset": "Immediate",
+    "dur": "Hours",
+    "half": "About 3 h"
+   },
+   "moa": [
+    "Binds the lysine sites on plasminogen, so plasmin(ogen) cannot bind fibrin: clots are not broken down."
+   ],
+   "dose": [
+    "Trauma (CRASH-2): 1 g IV over 10 min (= 100 mg/min), then 1 g over 8 h (= 125 mg/h = 2.1 mg/min); start within 3 h of injury.",
+    "PPH (WOMAN, WHO): 1 g IV as soon as possible; a second 1 g if bleeding continues after 30 min or restarts within 24 h.",
+    "Label: slow IV injection, no faster than 1 mL/min (100 mg/min); general use 1 g every 6–8 h (about 15 mg/kg).",
+    "Children’s cardiac surgery (label): 10 mg/kg after induction, then 10 mg/kg/h (= 0.17 mg/kg/min) or into the pump prime, and 10 mg/kg at the end of bypass.",
+    "Renal impairment (label): creatinine 120–249 µmol/L 10 mg/kg every 12 h; 250–500 µmol/L 10 mg/kg every 24 h; over 500 µmol/L 5 mg/kg every 24 h."
+   ],
+   "pk": [
+    "Half-life about 3 h; about 90% excreted unchanged in urine within 24 h (renal clearance 110–116 mL/min)."
+   ],
+   "organ": [
+    "Acts on fibrinolysis only (anti-plasmin)."
+   ],
+   "ind": [
+    "Major trauma (within 3 h)",
+    "Postpartum haemorrhage",
+    "Surgical bleeding (cardiac, orthopaedic, others)",
+    "Menorrhagia, dental bleeding in haemophilia"
+   ],
+   "adv": [
+    "Seizures (mainly high doses in cardiac surgery)",
+    "GI upset; hypotension if pushed fast",
+    "Thrombosis (theoretical; trials did not show more in trauma or PPH)"
+   ],
+   "ci": [
+    "Active venous or arterial thrombosis",
+    "History of seizures",
+    "Severe renal impairment",
+    "Intrathecal, epidural or intraventricular use: fatal route errors; label the syringe \"IV\""
+   ],
+   "organx": [
+    "Renal impairment: reduce dose (table above)."
+   ],
+   "ix": [
+    "Check the label (section 4.5) before combining with other pro-clotting drugs."
+   ],
+   "rev": "None; stop it.",
+   "pearls": [
+    "Timing: benefit falls the later it is given; after 3 h in CRASH-2 it did not help.",
+    "HALT-IT (GI bleeding, high-dose 24 h regimen) showed no benefit and more venous clots, so it is not used for GI bleeding.",
+    "Wrong-route intrathecal TXA causes seizures and arrhythmias; keep its ampoules away from spinal trays."
+   ],
+   "refs": [
+    {
+     "t": "Tranexamic acid injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/38625/spc"
+    },
+    {
+     "t": "CRASH-2, WOMAN and HALT-IT dosing summary (BMC Emerg Med 2022, Table 3)",
+     "u": "https://bmcemergmed.biomedcentral.com/articles/10.1186/s12873-022-00741-2/tables/3"
+    },
+    {
+     "t": "Tranexamic acid in trauma and PPH review (WHO PPH dosing), PMC 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6891248"
     }
    ]
   }
