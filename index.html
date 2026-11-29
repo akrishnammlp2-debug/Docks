@@ -1192,6 +1192,16 @@ body.locked .tabbar{transform:translate(-50%,170%);opacity:0}
 .tb-i:active{transform:scale(.95)}
 .tb-home{justify-self:center;width:58px;height:58px;margin-top:-22px;border-radius:50%;display:grid;place-items:center;background:#F3EEE4;color:#1D3530!important;box-shadow:0 8px 18px -6px rgba(0,0,0,.5),0 0 0 4px #1D3530;-webkit-tap-highlight-color:transparent;transition:transform .15s}
 .tb-home svg{width:27px;height:27px;stroke-width:2.1}
+.how-g{border-top:1px solid var(--line,rgba(0,0,0,.08));padding:4px 0}.how-g>summary{display:flex;justify-content:space-between;align-items:center;font-weight:700;padding:10px 2px;cursor:pointer;list-style:none}.how-g>summary::-webkit-details-marker{display:none}.how-gb{padding:0 0 6px 6px}
+.lib-h{margin:18px 4px 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}.lib-t{display:inline-flex;align-items:center;gap:10px}.lib-t .ring{flex:none}
+.tb-side{min-width:0;overflow:hidden;border-radius:999px;align-self:stretch;display:flex;align-items:center}
+.tb-side:first-child{grid-column:1/3}.tb-side:nth-of-type(2){grid-column:4/6}
+.tb-tr{display:grid;grid-template-columns:repeat(4,1fr);width:200%;flex:none;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.tabbar[data-p="1"] .tb-tr{transform:translateX(-50%)}
+.tb-dots{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);display:flex;gap:5px;pointer-events:none}
+.tb-dots i{width:5px;height:5px;border-radius:50%;background:rgba(228,239,231,.35)}.tb-dots i.on{background:#E4EFE7}
+.tb-sw{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:34px;height:14px;opacity:0}
+body.no-anim .tb-tr{transition:none}@media (prefers-reduced-motion:reduce){.tb-tr{transition:none}}
 .tb-home[aria-current="page"]{background:#CFE3CF;color:#12241F!important}
 .tb-home:active{transform:scale(.93)}
 .page,#page{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important}
@@ -2426,7 +2436,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.29 · Real nerve block pictures';
+const APP_VERSION = '6.30 · Two tab bars, tidier Library';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -3247,16 +3257,7 @@ function pageStudy() {
   }
   if (T === 'library') {
     h += `<div class="sec"><button type="button" class="card af-search" data-act="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search notes, PDFs, chapters, topics…</span></button></div>`;
-    const nT = state.topics.length;
-    h += afold('subjects', '📚 Subjects', studySubjects(), state.subjects.length ? plural(state.subjects.length, 'subject') + ' · ' + plural(nT, 'topic') : '');
-    h += afold('bites', '🍪 Bite-size', bitesSection());
-    h += afold('books', '📖 Textbooks', booksSection(), BOOKS().length ? plural(BOOKS().length, 'book') : '');
-    h += afold('pdfs', '📄 Topics & PDFs', pdfSection(), pdfList && pdfList.length ? plural(pdfList.length, 'PDF') : '');
-    h += afold('arts', '📰 Articles', articlesSection());
-    h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
-    h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((a, x) => a + osceN(x), 0), 'card') : '');
-    h += afold('blocks', '💉 Nerve blocks', blocksSection(), BLK().length ? plural(BLK().length, 'block') : '');
-    h += afold('drugs', '💊 Drugs', drugsSection(), DRG().length ? plural(DRG().length, 'drug') : '');
+    h += libFolds(true);
     return h;
   }
   h += w;
@@ -4183,9 +4184,16 @@ function syncCard() {
     <span class="c-m">This code can only lock things for this phone, not open them, so it's safe to paste in chat.</span>
     <div class="btns" style="margin-top:6px"><button class="btn" type="button" data-act="sync-copy">Copy code</button><button class="btn ghost" type="button" data-act="sync-now">Sync now</button><button class="btn danger" type="button" data-act="sync-off">Turn off on this phone</button></div>`;
 }
+/* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
+const HOW_GROUPS = [['📅 Daily', ['home', 'dump', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'brev', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
+  ['🏥 Hospital', ['ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
+function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
+  const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
+  const left = Object.keys(by).filter(k => !used.has(k)).map(k => by[k]); if (left.length) out += `<details class="how-g"><summary>✨ Other<span class="af-m">${left.length}</span></summary><div class="how-gb">${left.join('')}</div></details>`;
+  return rest.join('') + out; }
 /* every panel's "how it works" lives here, under Settings, so the panels stay clean */
 function howSection() { const P = state.private || {}; const it = (k, t, lines) => `<details class="in-how" data-how="${k}"><summary>${t}</summary><div class="in-how-b">${lines.map(x => `<p class="c-s">${x}</p>`).join('')}</div></details>`;
-  const body = [battHow(),
+  const items = [battHow(),
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
     it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
@@ -4235,7 +4243,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('pens', '🖋️ Fountain pens', ['Off duty has a pen shelf. Send Claude a photo of your pens and each one is drawn there, with its ink once you say which.']),
     it('bkn', '☁️ Backup reminder', ['If your last backup is over 30 days old, Today shows a small reminder with a Back up button. Later hides it for 3 days.']),
     it('money', '💳 Money', ['Card bills come from your CRED emails and the Wi-Fi bill from Airtel, checked every other day. Each card shows how much is due, the minimum and the due date; tap it to flip. The ring counts the days left to pay.', 'A bill turns Paid when a CRED payment email arrives. You also pay outside CRED, so once the due date passes the bill counts as paid unless you tell Claude it wasn\'t (switch this off in Settings).', 'The year view adds up your card bills and Wi-Fi by bill month. Tap a month to see each card. CRED emails start in May 2026.', 'Investments are your Coin SIP allotments. Where the money went groups your order emails by kind; those purchases are mostly inside the card bills, so they are not added on top. Swiggy, Instamart and Amazon are not in that total yet.', 'Everything here is locked so only your paired devices can open it. The app only shows money; it never moves it.']),
-    it('ord', '🛍️ My orders', ['Orders come from your order emails, kept locked so only your paired devices can open them. Refreshed every Sunday evening.'])].join('');
+    it('ord', '🛍️ My orders', ['Orders come from your order emails, kept locked so only your paired devices can open them. Refreshed every Sunday evening.'])]; const body = howGroups(items);
   return `<div class="sec"><details class="set-more sec-fold" data-fold="how"${foldOpen.has('how') ? ' open' : ''}><summary><span class="sm-c">How things work</span><span class="sm-o">Hide how things work</span></summary><div class="card how-c">${body}</div></details></div>`; }
 function pageBackup() {
   const S = state.settings; const le = state.meta.lastExport; const P = state.private;
@@ -4868,14 +4876,27 @@ function iconSheet() {
   else h += `<p class="sub">The icon styles haven't downloaded yet. Open this again once you're online.</p>`;
   return h + '</div>';
 }
+/* v6.30 two tab-bar pages (29 Nov 2026): swipe the bar sideways for a second set; Home stays in the middle. Page remembered (studydesk.tbpage). */
+const TB_PAGES = [[['ot', 'OT list'], ['study', 'Academics'], ['calendar', 'Calendar'], ['others', 'Off duty']], [['thesis', 'Thesis'], ['calc', 'Calculators'], ['todos', 'To-do'], ['reminders', 'Reminders']]];
+let tbPage = (() => { try { return +localStorage.getItem('studydesk.tbpage') === 1 ? 1 : 0; } catch (_) { return 0; } })();
+const tbOn = (k, t) => k === t || (k === 'others' && isOff(t));
+function tbSet(pg) { tbPage = pg ? 1 : 0; try { localStorage.setItem('studydesk.tbpage', String(tbPage)); } catch (_) {} renderTabbar.t = ''; renderTabbar(); }
 function renderTabbar() {
-  const nd = delAsk().length; const tk = tab + '|' + iconPackId() + '|' + !!D.icons + '|' + nd;
+  const nd = delAsk().length; { const own = TB_PAGES.findIndex(P => P.some(([k]) => tbOn(k, tab))); if (own >= 0 && own !== tbPage && renderTabbar.lastTab !== tab) tbPage = own; renderTabbar.lastTab = tab; }
+  const tk = tab + '|' + iconPackId() + '|' + !!D.icons + '|' + nd + '|' + tbPage;
   if (renderTabbar.t === tk) return; renderTabbar.t = tk;
-  const b = (k, label) => `<button type="button" class="tb-i" data-act="tab" data-tab="${k}"${k === tab || (k === 'others' && isOff(tab)) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco(k)}</svg>${k === 'calendar' && nd ? `<i class="tb-dot" role="img" aria-label="${nd === 1 ? 'A parcel to check' : nd + ' parcels to check'}"></i>` : ''}<span>${label}</span></button>`;
-  $('tabbar').innerHTML = b('ot', 'OT list') + b('study', 'Academics') +
-    `<button type="button" class="tb-home" data-act="tab" data-tab="today" aria-label="Home"${tab === 'today' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco('today')}</svg></button>` +
-    b('calendar', 'Calendar') + b('others', 'Off duty');
+  const b = (k, label, pg) => `<button type="button" class="tb-i" data-act="tab" data-tab="${k}"${pg !== tbPage ? ' tabindex="-1" aria-hidden="true"' : ''}${tbOn(k, tab) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco(k) || menuIco(k)}</svg>${k === 'calendar' && nd ? `<i class="tb-dot" role="img" aria-label="${plural(nd, 'parcel')} to check"></i>` : ''}<span>${label}</span></button>`;
+  const side = (from) => `<div class="tb-side"><div class="tb-tr">${TB_PAGES.map((P, pg) => b(P[from][0], P[from][1], pg) + b(P[from + 1][0], P[from + 1][1], pg)).join('')}</div></div>`;
+  const bar = $('tabbar'); bar.dataset.p = String(tbPage);
+  bar.innerHTML = side(0) + `<button type="button" class="tb-home" data-act="tab" data-tab="today" aria-label="Home"${tab === 'today' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco('today')}</svg></button>` + side(2)
+    + `<span class="tb-dots" aria-hidden="true"><i${tbPage === 0 ? ' class="on"' : ''}></i><i${tbPage === 1 ? ' class="on"' : ''}></i></span><button type="button" class="tb-sw" data-act="tb-swap" aria-label="${tbPage ? 'Show first set of tabs' : 'Show more tabs'}"></button>`;
 }
+(() => { let x0 = null, y0 = 0; const bar = () => $('tabbar');
+  document.addEventListener('touchstart', e => { x0 = bar() && bar().contains(e.target) ? e.touches[0].clientX : null; y0 = x0 === null ? 0 : e.touches[0].clientY; }, { passive: true });
+  document.addEventListener('touchend', e => { if (x0 === null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+    if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.4) { tbSwiped = Date.now(); tbSet(dx < 0 ? 1 : 0); } }, { passive: true });
+})();
+let tbSwiped = 0;
 const MENU_LINE = {
   thesis: '<path d="M9.5 3.5h5M10.5 3.5v6L5.2 18.4A1.4 1.4 0 006.4 20.5h11.2a1.4 1.4 0 001.2-2.1L13.5 9.5v-6"/><path d="M7.8 14.5h8.4"/>',
   today: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
@@ -6412,17 +6433,29 @@ function readExit(how) { const a = readSess();
   try { localStorage.removeItem('studydesk.reading'); } catch (_) {}
   closeSheet(); save(); syncSoon(); tab = 'study'; render(); window.scrollTo(0, 0);
   toast(how === 'done' ? 'Session logged ✓ ' + fmtMins((state.log[state.log.length - 1] || {}).mins || 0) : how === 'pause' ? 'Paused. Turn reading mode on to carry on' : 'Reading mode off'); }
+/* v6.30 Library grouped under Read / Clinical / Exams, with a small progress ring on folds that track reading (29 Nov 2026) */
+function libRing(d, n, key) { return n ? ring(d, n, 34, 'lib-' + key) : ''; }
+function libFolds(withSubjects) { const R = state.readDone || {}; let h = '';
+  const chap = BOOKS().reduce((a, b) => a + b.chapters.length, 0), chapD = BOOKS().reduce((a, b) => a + b.chapters.filter(c => state.bookDone[b.id + '|' + c.n]).length, 0);
+  const osT = OSCE().reduce((a, x) => a + osceN(x), 0), osD = OSCE().reduce((a, x) => a + osceSeenN(x), 0);
+  const t = (r, label) => `<span class="lib-t">${r}<span>${label}</span></span>`;
+  h += `<h2 class="sh lib-h">Read</h2>`;
+  h += afold('bites', t(libRing(BITES().filter(b => brecOf(b.id)).length, BITES().length, 'bites'), '🍪 Bite-size'), bitesSection(), BITES().length ? BITES().filter(b => brecOf(b.id)).length + ' of ' + BITES().length + ' revised' : undefined);
+  h += afold('books', t(libRing(chapD, chap, 'books'), '📖 Textbooks'), booksSection(), chap ? chapD + ' of ' + chap + ' chapters' : '');
+  h += afold('pdfs', '📄 Topics & PDFs', pdfSection(), pdfList && pdfList.length ? plural(pdfList.length, 'PDF') : '');
+  h += afold('arts', '📰 Articles', articlesSection());
+  h += `<h2 class="sh lib-h">Clinical</h2>`;
+  { const n = BLK().length, d = BLK().filter(b => R['blk:' + b.id]).length; h += afold('blocks', t(libRing(d, n, 'blk'), '💉 Nerve blocks'), blocksSection(), n ? d + ' of ' + n + ' read' : ''); }
+  { const n = DRG().length, d = DRG().filter(x => R['drg:' + x.id]).length; h += afold('drugs', t(libRing(d, n, 'drg'), '💊 Drugs'), drugsSection(), n ? d + ' of ' + n + ' read' : ''); }
+  h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
+  h += `<h2 class="sh lib-h">Exams</h2>`;
+  h += afold('osce', t(libRing(osD, osT, 'osce'), '📝 OSCE cards'), osceSection(), osT ? osD + ' of ' + osT + ' seen' : '');
+  if (withSubjects) h += afold('subjects', '📚 Subjects', studySubjects(), state.subjects.length ? plural(state.subjects.length, 'subject') + ' · ' + plural(state.topics.length, 'topic') : '');
+  return h; }
 function pageRead() { const a = readSess(), r = (a && a.read) || [];
   let h = head('Reading mode', a ? `<span class="rd-time" id="rd-time">⏱ ${fmtMins(activeMins())} so far${r.length ? ' · ' + plural(r.length, 'thing') + ' read' : ''}</span>` : 'Just your reading. Everything else is hidden until you tap Done.', 'Academics');
   h += `<div class="sec"><button type="button" class="card af-search" data-act="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search notes, blocks, drugs, chapters…</span></button></div>`;
-  h += afold('bites', '🍪 Bite-size', bitesSection());
-  h += afold('blocks', '💉 Nerve blocks', blocksSection(), BLK().length ? plural(BLK().length, 'block') : '');
-  h += afold('drugs', '💊 Drugs', drugsSection(), DRG().length ? plural(DRG().length, 'drug') : '');
-  h += afold('books', '📖 Textbooks', booksSection(), BOOKS().length ? plural(BOOKS().length, 'book') : '');
-  h += afold('pdfs', '📄 Topics & PDFs', pdfSection(), pdfList && pdfList.length ? plural(pdfList.length, 'PDF') : '');
-  h += afold('arts', '📰 Articles', articlesSection());
-  h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
-  h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((x, o) => x + osceN(o), 0), 'card') : '');
+  h += libFolds(false);
   h += `<div class="sec"><button type="button" class="btn ghost wide" data-act="read-toggle">I’m done for now</button></div>`;
   return h; }
 setInterval(() => { const el = $('rd-time'), a = readSess(); if (el && a) { const r = a.read || []; el.textContent = '⏱ ' + fmtMins(activeMins()) + ' so far' + (r.length ? ' · ' + plural(r.length, 'thing') + ' read' : ''); } }, 30000);
@@ -6557,11 +6590,13 @@ document.addEventListener('keydown', e => { if (e.key === '/' && !sheetOpen() &&
 /* ---------- actions ---------- */
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
+  if (Date.now() - tbSwiped < 400 && b.closest('#tabbar')) return;
   { const ae = document.activeElement; if (ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName) && $('page').contains(ae) && !(ae.form && ae.form.contains(b))) ae.blur(); render.pending && render(); }
   const id = b.dataset.id;
   switch (b.dataset.act) {
     case 'tab': case 'goto': closeSheet(); if (b.dataset.at) { const [tb, f] = b.dataset.at.split(':'); if (b.dataset.tab === 'study') { acadTab = tb; if (f) { aFold.add(f); aFoldSave(); } } } goTab(b.dataset.tab); break;
     case 'calc-go': calcGo(b.dataset.i); break;
+    case 'tb-swap': tbSet(tbPage ? 0 : 1); break;
     case 'drawer': openDrawer(); break;
     case 'drawerclose': closeDrawer(); break;
     case 'close': closeSheet(); break;
