@@ -1,0 +1,979 @@
+{
+ "updated": "2026-11-29",
+ "rule": "Every fact checked against the sources listed in each block (NYSORA, BJA Education, ASRA, original papers) before it goes in. Written in our own words; drawings are original schematics. Never remove a block.",
+ "cats": [
+  {
+   "id": "upper",
+   "name": "Upper limb",
+   "icon": "💪"
+  },
+  {
+   "id": "lower",
+   "name": "Lower limb",
+   "icon": "🦵"
+  },
+  {
+   "id": "chest",
+   "name": "Chest wall",
+   "icon": "🫁"
+  },
+  {
+   "id": "abdo",
+   "name": "Abdominal wall",
+   "icon": "🩻"
+  },
+  {
+   "id": "headneck",
+   "name": "Head & neck",
+   "icon": "🧠"
+  },
+  {
+   "id": "neuraxial",
+   "name": "Neuraxial",
+   "icon": "🦴"
+  },
+  {
+   "id": "paeds",
+   "name": "Paediatric",
+   "icon": "🧒"
+  }
+ ],
+ "items": [
+  {
+   "id": "interscalene",
+   "cat": "upper",
+   "short": "Interscalene",
+   "name": "Interscalene brachial plexus block",
+   "tag": "Shoulder and proximal humerus · C5–C7 roots / upper and middle trunks",
+   "summary": "Local anaesthetic around the C5–C7 roots (upper and middle trunks) between the anterior and middle scalene muscles. Reliable for the shoulder; the inferior trunk (C8–T1) is usually spared.",
+   "ind": [
+    "Shoulder surgery: arthroscopy, rotator cuff repair, arthroplasty",
+    "Proximal humerus and lateral clavicle surgery",
+    "Shoulder analgesia, single shot or catheter"
+   ],
+   "pos": "Supine or semi-sitting, head turned slightly away; lateral position (block side up) also works",
+   "probe": "Linear, transverse on the neck about 3–4 cm above the clavicle (cricoid / C6 level), over the external jugular vein",
+   "needle": "In-plane, lateral to medial through the middle scalene",
+   "target": "Between C5 and C6 in the interscalene groove, aiming to surround the roots",
+   "vol": "7–15 mL (NYSORA); larger volumes spread more to C8–T1 and cervical plexus",
+   "cover": "Shoulder, lateral clavicle, upper arm, skin over the acromion (\"cape\" from cervical plexus spread)",
+   "spares": "Inferior trunk (C8–T1): ulnar side of forearm and hand; medial arm (T2 / ICBN)",
+   "sono": "Roots look like 2–3 round dark (hypoechoic) \"traffic lights\" stacked between the anterior scalene (medial) and middle scalene (lateral). The carotid and IJV lie medial. C6 and C7 often split, so you may see more than three circles.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      95,
+      32,
+      85,
+      14,
+      "SCM"
+     ],
+     [
+      "v",
+      48,
+      70,
+      18,
+      10,
+      "IJV"
+     ],
+     [
+      "a",
+      40,
+      112,
+      14,
+      "Carotid"
+     ],
+     [
+      "m",
+      118,
+      108,
+      28,
+      34,
+      "Anterior scalene",
+      112,
+      158
+     ],
+     [
+      "m",
+      238,
+      112,
+      48,
+      40,
+      "Middle scalene",
+      250,
+      140
+     ],
+     [
+      "n",
+      172,
+      84,
+      9,
+      "C5"
+     ],
+     [
+      "n",
+      174,
+      108,
+      9,
+      "C6"
+     ],
+     [
+      "n",
+      178,
+      132,
+      8,
+      "C7"
+     ]
+    ],
+    "nd": [
+     312,
+     58,
+     188,
+     96
+    ],
+    "la": [
+     176,
+     98,
+     22,
+     32
+    ]
+   },
+   "cov": [
+    "shoulder",
+    "arm-lat",
+    "cape"
+   ],
+   "cov2": [
+    "arm-post"
+   ],
+   "side": "phrenic nerve block (near 100%), Horner syndrome, hoarseness",
+   "anat": [
+    "Roots C5–T1 leave the foramina and run between anterior and middle scalene; at C6 they form upper (C5–6), middle (C7) and lower (C8–T1) trunks.",
+    "The phrenic nerve (C3–5) lies on the anterior surface of the anterior scalene, only millimetres from C5 at the cricoid level.",
+    "Dorsal scapular and long thoracic nerves run through the middle scalene, in the path of a lateral-to-medial needle.",
+    "Suprascapular nerve leaves the upper trunk just above the clavicle, so a proximal block covers it."
+   ],
+   "steps": [
+    "Scan from the supraclavicular plexus upwards until the roots sit between the scalenes (\"trace up\").",
+    "Advance in-plane from lateral; stop in the groove beside C5/C6, outside the roots.",
+    "Aspirate, inject 1–2 mL at a time with low pressure and watch spread around the roots.",
+    "Reposition if spread is not seen; never inject against high pressure or inside a root."
+   ],
+   "comp": [
+    "Hemidiaphragmatic paresis from phrenic spread: expected with standard volumes; dangerous with poor respiratory reserve or a contralateral palsy",
+    "Horner syndrome (stellate ganglion) and hoarseness (recurrent laryngeal nerve)",
+    "Vertebral artery or epidural / intrathecal injection; spinal cord injury if done deeply asleep with landmarks",
+    "Pneumothorax (rare), nerve injury, LAST"
+   ],
+   "tips": [
+    "Lower volume and a slightly more caudal or superior-trunk injection reduce but do not abolish phrenic block.",
+    "A C5-root or superior-trunk approach still covers the shoulder well.",
+    "Avoid in severe COPD or contralateral phrenic palsy: think suprascapular + axillary nerve blocks instead."
+   ],
+   "pearls": [
+    "Classic exam triad of side effects: phrenic palsy, Horner syndrome, hoarseness.",
+    "Inferior trunk sparing explains poor ulnar-side cover: not a block for hand surgery.",
+    "Shoulder joint is supplied mainly by the suprascapular (≈70%) and axillary nerves; both come from the upper trunk.",
+    "Bezold–Jarisch-like hypotension and bradycardia can occur in the sitting (beach-chair) position after interscalene block."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided interscalene brachial plexus block",
+     "u": "https://www.nysora.com/techniques/upper-extremity/ultrasound-guided-interscalene-brachial-plexus-block/"
+    },
+    {
+     "t": "OpenAnesthesia: Interscalene block",
+     "u": "https://www.openanesthesia.org/keywords/interscalene-block/"
+    }
+   ]
+  },
+  {
+   "id": "supraclavicular",
+   "cat": "upper",
+   "short": "Supraclavicular",
+   "name": "Supraclavicular brachial plexus block",
+   "tag": "Whole arm below the shoulder · trunks and divisions",
+   "summary": "The trunks and divisions are tightly packed over the first rib beside the subclavian artery, so one injection gives fast, dense anaesthesia of the upper limb (\"spinal of the arm\").",
+   "ind": [
+    "Arm, elbow, forearm and hand surgery",
+    "Shoulder surgery is sometimes possible with larger volume (variable)"
+   ],
+   "pos": "Supine or semi-sitting, head turned away, arm by the side",
+   "probe": "Linear, transverse just above the clavicle at its midpoint, tilted down towards the chest",
+   "needle": "In-plane, lateral to medial",
+   "target": "Plexus sheath posterior and superficial to the subclavian artery, including the \"corner pocket\" (artery–rib angle)",
+   "vol": "20–25 mL (NYSORA)",
+   "cover": "Upper limb below the shoulder; often the shoulder too",
+   "spares": "Medial upper arm and axilla (ICBN, T2); sometimes the ulnar side if the corner pocket is missed",
+   "sono": "Subclavian artery is a round pulsatile black circle on the bright first rib; the plexus is a \"bunch of grapes\" just lateral and superficial to it. The pleura is a bright line next to and below the rib that slides with breathing.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      255,
+      92,
+      45,
+      26,
+      "Middle scalene"
+     ],
+     [
+      "a",
+      128,
+      120,
+      16,
+      "Subclavian a."
+     ],
+     [
+      "g",
+      186,
+      98,
+      22,
+      "Brachial plexus"
+     ],
+     [
+      "b",
+      96,
+      152,
+      230,
+      152,
+      "First rib"
+     ],
+     [
+      "p",
+      20,
+      165,
+      96,
+      158,
+      "Pleura"
+     ]
+    ],
+    "nd": [
+     312,
+     66,
+     160,
+     138
+    ],
+    "la": [
+     176,
+     118,
+     34,
+     26
+    ]
+   },
+   "cov": [
+    "arm-lat",
+    "arm-med",
+    "arm-post",
+    "forearm",
+    "hand"
+   ],
+   "cov2": [
+    "shoulder"
+   ],
+   "side": "phrenic block can occur (less often than interscalene), Horner syndrome",
+   "anat": [
+    "Trunks become divisions as they cross the first rib, lateral and posterior to the subclavian artery.",
+    "The lower trunk lies deepest, in the angle between artery and first rib: the \"corner pocket\".",
+    "The dorsal scapular artery often runs through or near the plexus: scan with colour Doppler.",
+    "The pleura is only 1–2 cm deep to the plexus."
+   ],
+   "steps": [
+    "Find the artery on the first rib; identify rib, pleura and plexus.",
+    "Colour Doppler to find the dorsal scapular / transverse cervical arteries.",
+    "Advance in-plane from lateral, keeping the tip in view and above the rib.",
+    "Inject part of the volume in the corner pocket and the rest around the superficial divisions."
+   ],
+   "comp": [
+    "Pneumothorax: lower with ultrasound but still possible; keep the rib under the needle",
+    "Phrenic nerve block and Horner syndrome",
+    "Vascular puncture (subclavian, dorsal scapular), LAST",
+    "Nerve injury"
+   ],
+   "tips": [
+    "Keep the needle tip over the rib: the rib is your backstop.",
+    "Use the shortest needle that reaches.",
+    "Lower volumes may be enough in older patients."
+   ],
+   "pearls": [
+    "Called the \"spinal of the arm\" for its fast, dense block.",
+    "Corner pocket injection improves ulnar (C8–T1) cover.",
+    "Phrenic block is less frequent than with interscalene but not absent.",
+    "Doesn't cover the ICBN (T2): add it for upper-arm tourniquet or medial-arm incisions if needed."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided supraclavicular brachial plexus block",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-supraclavicular-brachial-plexus-block/"
+    },
+    {
+     "t": "ASRA Update: Supraclavicular block",
+     "u": "https://asra.com/news-publications/asra-updates/blog-landing/legacy-b-blog-posts/2019/08/07/supraclavicular-block"
+    },
+    {
+     "t": "StatPearls: Supraclavicular block",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK519056"
+    }
+   ]
+  },
+  {
+   "id": "infraclavicular",
+   "cat": "upper",
+   "short": "Infraclavicular",
+   "name": "Infraclavicular brachial plexus block",
+   "tag": "Arm below the shoulder · cords around the axillary artery",
+   "summary": "The three cords lie around the axillary artery deep to pectoralis major and minor. A U-shaped spread around the artery is enough; you don't need to see each cord. Deep and stable, so good for catheters.",
+   "ind": [
+    "Arm, elbow, forearm and hand surgery",
+    "Continuous catheter (chest muscles hold it in place)"
+   ],
+   "pos": "Supine, arm abducted to 90° with elbow flexed (lifts the clavicle and brings the plexus up)",
+   "probe": "Linear, parasagittal, just medial to the coracoid process and below the clavicle",
+   "needle": "In-plane, cephalad to caudad, steep",
+   "target": "Posterior to the axillary artery (6–7 o'clock), deep to the pectoralis minor fascia",
+   "vol": "20–30 mL (NYSORA)",
+   "cover": "Upper limb below the shoulder",
+   "spares": "Shoulder; medial upper arm (ICBN)",
+   "sono": "Pectoralis major and minor on top; the axillary artery in cross-section at about 3–5 cm; the vein lies caudal (medial). Cords at roughly 9 (lateral), 7 (posterior) and 5 o'clock (medial) with cephalad on the left of the screen.",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      32,
+      155,
+      18,
+      "Pectoralis major"
+     ],
+     [
+      "m",
+      160,
+      72,
+      130,
+      16,
+      "Pectoralis minor"
+     ],
+     [
+      "a",
+      165,
+      128,
+      13,
+      "Axillary a."
+     ],
+     [
+      "v",
+      212,
+      142,
+      16,
+      10,
+      "Axillary v."
+     ],
+     [
+      "n",
+      142,
+      122,
+      6,
+      "LC",
+      132,
+      108
+     ],
+     [
+      "n",
+      156,
+      148,
+      6,
+      "PC",
+      146,
+      166
+     ],
+     [
+      "n",
+      180,
+      150,
+      6,
+      "MC",
+      186,
+      168
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     162,
+     156
+    ],
+    "la": [
+     165,
+     150,
+     30,
+     14
+    ]
+   },
+   "cov": [
+    "arm-lat",
+    "arm-med",
+    "arm-post",
+    "forearm",
+    "hand"
+   ],
+   "side": "phrenic block is uncommon",
+   "anat": [
+    "Below the clavicle the divisions form lateral, posterior and medial cords, named for their position around the second part of the axillary artery.",
+    "Musculocutaneous and axillary nerves leave early (from the lateral and posterior cords), so a deep infraclavicular injection still catches them.",
+    "Pleura lies medial: keep the probe lateral, near the coracoid."
+   ],
+   "steps": [
+    "Find the artery under pectoralis minor; colour Doppler to separate artery, vein and cephalic vein.",
+    "Advance steeply from cephalad to the 6–7 o'clock position behind the artery.",
+    "Inject and look for a U shape around the artery; add a second injection if spread is one-sided."
+   ],
+   "comp": [
+    "Vascular puncture (deep, harder to compress)",
+    "Pneumothorax if too medial",
+    "LAST, nerve injury"
+   ],
+   "tips": [
+    "Abducting the arm makes the block shallower and easier.",
+    "The costoclavicular approach (cords clustered lateral to the artery just under the clavicle) is a newer variant with faster onset.",
+    "Steep angle: use an echogenic needle and tilt the probe to keep it visible."
+   ],
+   "pearls": [
+    "Single injection posterior to the artery reaches all cords in most patients.",
+    "Good catheter site: deep and stable.",
+    "Lower phrenic risk than supraclavicular."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided infraclavicular brachial plexus block",
+     "u": "https://www.nysora.com/topics/regional-anesthesia-for-specific-surgical-procedures/upper-extremity-regional-anesthesia-for-specific-surgical-procedures/ultrasound-guided-infraclavicular-brachial-plexus-block/"
+    },
+    {
+     "t": "Li JW et al. Ultrasound-guided costoclavicular block. Reg Anesth Pain Med 2017",
+     "u": "https://rapm.bmj.com/content/42/2/233"
+    }
+   ]
+  },
+  {
+   "id": "axillary",
+   "cat": "upper",
+   "short": "Axillary",
+   "name": "Axillary brachial plexus block",
+   "tag": "Elbow, forearm and hand · terminal branches",
+   "summary": "Median, ulnar and radial nerves lie around the axillary artery; the musculocutaneous nerve is usually separate, between biceps and coracobrachialis, and needs its own injection. Superficial and away from the pleura and phrenic nerve.",
+   "ind": [
+    "Elbow, forearm and hand surgery",
+    "Patients where pneumothorax or phrenic block must be avoided"
+   ],
+   "pos": "Supine, arm abducted to about 90°, elbow flexed (don't over-abduct)",
+   "probe": "Linear, short axis to the arm, just distal to the pectoralis major insertion",
+   "needle": "In-plane from the lateral (biceps) side, through one skin puncture with redirections",
+   "target": "Around the axillary artery, plus a separate injection for the musculocutaneous nerve",
+   "vol": "15–20 mL (about 20 mL usually enough, NYSORA)",
+   "cover": "Mid-arm down to and including the hand",
+   "spares": "Deltoid skin (axillary nerve); medial upper arm (ICBN, T2) unless injected subcutaneously",
+   "sono": "Artery in the middle with compressible veins beside it; median (superficial–lateral), ulnar (superficial–medial) and radial (deep, on the conjoint tendon). Musculocutaneous is a flat bright oval between biceps and coracobrachialis.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "m",
+      62,
+      48,
+      58,
+      22,
+      "Biceps"
+     ],
+     [
+      "m",
+      72,
+      104,
+      46,
+      22,
+      "Coracobrachialis"
+     ],
+     [
+      "n",
+      98,
+      82,
+      6,
+      "MCN"
+     ],
+     [
+      "a",
+      170,
+      96,
+      11,
+      "Axillary a."
+     ],
+     [
+      "v",
+      226,
+      82,
+      15,
+      9,
+      "Axillary v."
+     ],
+     [
+      "n",
+      150,
+      76,
+      6,
+      "Median",
+      150,
+      64
+     ],
+     [
+      "n",
+      200,
+      74,
+      6,
+      "Ulnar",
+      202,
+      62
+     ],
+     [
+      "n",
+      168,
+      120,
+      6,
+      "Radial"
+     ],
+     [
+      "f",
+      [
+       118,
+       140,
+       250,
+       136
+      ],
+      "Conjoint tendon",
+      184,
+      152
+     ]
+    ],
+    "nd": [
+     8,
+     38,
+     162,
+     112
+    ],
+    "la": [
+     172,
+     102,
+     28,
+     24
+    ]
+   },
+   "cov": [
+    "forearm",
+    "hand",
+    "arm-post"
+   ],
+   "cov2": [
+    "arm-med"
+   ],
+   "side": "none of the neck side effects",
+   "anat": [
+    "Terminal branches: median (lateral + medial cords), ulnar (medial cord), radial (posterior cord), musculocutaneous (lateral cord).",
+    "Musculocutaneous leaves early and runs in or beside coracobrachialis; in about 16% it travels with the median nerve and needs no separate injection.",
+    "Radial nerve lies deep to the artery on the conjoint tendon of latissimus dorsi and teres major."
+   ],
+   "steps": [
+    "Identify artery, veins (release probe pressure to see them) and the four nerves.",
+    "Inject around the radial nerve first (deep), then median and ulnar.",
+    "Redirect to the musculocutaneous nerve between biceps and coracobrachialis (2–5 mL).",
+    "Add 3–5 mL subcutaneously over the artery for ICBN / medial arm if a tourniquet is used."
+   ],
+   "comp": [
+    "Intravascular injection (many veins): aspirate often, inject slowly",
+    "Haematoma",
+    "LAST, nerve injury"
+   ],
+   "tips": [
+    "No spread on screen? The tip may be in a vein: stop, pull back and ease the probe pressure.",
+    "Inject deep structures first so the deep view isn't pushed away by superficial local anaesthetic."
+   ],
+   "pearls": [
+    "Safest brachial plexus approach: no pneumothorax, no phrenic block.",
+    "Musculocutaneous must be blocked separately (lateral forearm skin, elbow flexion).",
+    "Doesn't cover the shoulder or deltoid skin."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided axillary brachial plexus block",
+     "u": "https://www.nysora.com/techniques/upper-extremity/axillary/ultrasound-guided-axillary-brachial-plexus-block/"
+    },
+    {
+     "t": "Is the musculocutaneous nerve really in the coracobrachialis? Anesth Analg 2010",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/20435937/"
+    }
+   ]
+  },
+  {
+   "id": "icbn",
+   "cat": "upper",
+   "short": "ICBN",
+   "name": "Intercostobrachial nerve block",
+   "tag": "Medial upper arm and axilla · T2 · tourniquet adjunct",
+   "summary": "The intercostobrachial nerve (mainly T2) is not part of the brachial plexus, so plexus blocks miss the skin of the axilla and medial upper arm. A small subcutaneous injection at the axilla covers it.",
+   "ind": [
+    "Incisions on the medial upper arm or axilla (with a brachial plexus block)",
+    "Traditionally for upper-arm tourniquet pain (evidence now weak)",
+    "Axillary surgery or post-mastectomy pain (being studied)"
+   ],
+   "pos": "Supine, arm abducted",
+   "probe": "Linear, in the axilla over the axillary artery (same view as the axillary block)",
+   "needle": "In-plane or a subcutaneous wheal",
+   "target": "Subcutaneous plane above the brachial fascia, over and medial to the artery; the nerve may be seen as a small bright dot",
+   "vol": "About 1–2 mL around a visible branch, or 3–6 mL subcutaneous infiltration",
+   "cover": "Skin of the axilla and medial upper arm",
+   "spares": "Everything else: purely sensory skin block",
+   "sono": "A thin bright brachial fascia; the nerve (if seen) is a tiny bright oval just above it, superficial to the axillary vessels.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "f",
+      [
+       6,
+       62,
+       314,
+       66
+      ],
+      "Brachial fascia",
+      60,
+      56
+     ],
+     [
+      "n",
+      160,
+      54,
+      4,
+      "ICBN"
+     ],
+     [
+      "a",
+      150,
+      120,
+      11,
+      "Axillary a."
+     ],
+     [
+      "v",
+      200,
+      112,
+      13,
+      8,
+      "Axillary v."
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     146,
+     52
+    ],
+    "la": [
+     160,
+     54,
+     42,
+     6
+    ]
+   },
+   "cov": [
+    "axilla",
+    "arm-med"
+   ],
+   "anat": [
+    "Lateral cutaneous branch of the second intercostal nerve (± T3), crossing the axilla to the medial arm.",
+    "Joins the medial brachial cutaneous nerve; both supply medial-arm skin.",
+    "Runs over the conjoint tendon in the axilla, superficial to the brachial fascia."
+   ],
+   "steps": [
+    "Use the axillary block view; find the brachial fascia above the vessels.",
+    "Inject 1–2 mL around a visible branch, or 3–6 mL subcutaneously above the fascia towards the back of the axilla."
+   ],
+   "comp": [
+    "Very few: bruising, intravascular injection into superficial veins"
+   ],
+   "tips": [
+    "ASRA 2025 review: evidence that it prevents tourniquet pain is weak; tourniquet pain is partly ischaemic and may still occur.",
+    "Still worth doing when the incision is on the medial upper arm or axilla."
+   ],
+   "pearls": [
+    "T2 nerve, not brachial plexus: no plexus block covers it.",
+    "Tourniquet pain has a cutaneous and an ischaemic component; skin block helps only the first."
+   ],
+   "refs": [
+    {
+     "t": "ASRA Answers: Does an ICBN block alleviate tourniquet pain? 2025",
+     "u": "https://asra.com/news-publications/asra-newsletter/may-2025/newsletter-article/asra-news/2025/05/06/asra-answers-does-an-intercostobrachial-nerve-block-alleviate-tourniquet-pain-during-upper-extremity-surgery"
+    },
+    {
+     "t": "USG selective vs conventional block of MBCN and ICBN. Reg Anesth Pain Med 2018",
+     "u": "https://rapm.bmj.com/content/43/8/832"
+    },
+    {
+     "t": "Ultrasound imaging identifies the ICBN. Saudi Med J 2015",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4621734"
+    }
+   ]
+  },
+  {
+   "id": "axillary-nerve",
+   "cat": "upper",
+   "short": "Axillary nerve",
+   "name": "Axillary nerve block (quadrilateral space)",
+   "tag": "Posterior and lateral shoulder · diaphragm-sparing",
+   "summary": "The axillary nerve runs with the posterior circumflex humeral artery through the quadrilateral space behind the surgical neck of the humerus. With a suprascapular block it gives diaphragm-sparing shoulder analgesia.",
+   "ind": [
+    "Shoulder surgery, combined with a suprascapular block, when interscalene is unsuitable (poor lung function, contralateral phrenic palsy)"
+   ],
+   "pos": "Sitting or lateral, arm by the side",
+   "probe": "Linear, parasagittal on the back of the upper arm, over the surgical neck of the humerus below the posterior deltoid",
+   "needle": "In-plane",
+   "target": "Beside the posterior circumflex humeral artery, deep to the deltoid, on the humeral neck",
+   "vol": "About 5–10 mL (6 mL in published series)",
+   "cover": "Posterior and inferior shoulder joint, deltoid, skin over the lower deltoid",
+   "spares": "Front and top of the shoulder (suprascapular, lateral pectoral)",
+   "sono": "Deltoid on top; teres minor above and long head of triceps below; the PCHA (find it with colour Doppler) lies on the bright humeral neck, with the nerve beside it.",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      42,
+      150,
+      22,
+      "Deltoid"
+     ],
+     [
+      "m",
+      88,
+      98,
+      58,
+      20,
+      "Teres minor"
+     ],
+     [
+      "m",
+      238,
+      104,
+      58,
+      24,
+      "Triceps long head"
+     ],
+     [
+      "b",
+      96,
+      162,
+      286,
+      158,
+      "Humerus (surgical neck)"
+     ],
+     [
+      "a",
+      192,
+      142,
+      6,
+      "PCHA"
+     ],
+     [
+      "n",
+      176,
+      144,
+      5,
+      "Axillary n.",
+      168,
+      130
+     ]
+    ],
+    "nd": [
+     8,
+     62,
+     176,
+     138
+    ],
+    "la": [
+     186,
+     140,
+     26,
+     10
+    ]
+   },
+   "cov": [
+    "shoulder"
+   ],
+   "cov2": [
+    "arm-lat"
+   ],
+   "side": "no phrenic block",
+   "anat": [
+    "Posterior cord branch (C5–6); passes through the quadrilateral space (teres minor above, teres major below, long head of triceps medial, humerus lateral).",
+    "Supplies deltoid and teres minor, the inferior shoulder capsule, and skin over the lower deltoid (superior lateral cutaneous nerve of arm)."
+   ],
+   "steps": [
+    "Find the humeral neck and the PCHA with colour Doppler.",
+    "Advance in-plane deep to the deltoid and inject beside the artery."
+   ],
+   "comp": [
+    "Intravascular injection (PCHA)",
+    "Deltoid weakness (expected)"
+   ],
+   "tips": [
+    "Pair it with a suprascapular block (SSAX block) for shoulder analgesia without diaphragm palsy.",
+    "Analgesia is good but usually a little less than interscalene."
+   ],
+   "pearls": [
+    "Suprascapular + axillary nerves supply most of the glenohumeral joint.",
+    "Quadrilateral space boundaries are a favourite anatomy viva question."
+   ],
+   "refs": [
+    {
+     "t": "Saravanan R et al. SSAX block: diaphragm-sparing shoulder analgesia. Saudi J Anaesth 2022",
+     "u": "https://doi.org/10.4103/sja.sja_782_21"
+    },
+    {
+     "t": "Rothe C et al. Ultrasound-guided block of the axillary nerve. Acta Anaesthesiol Scand 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21827442/"
+    }
+   ]
+  },
+  {
+   "id": "suprascapular",
+   "cat": "upper",
+   "short": "Suprascapular",
+   "name": "Suprascapular nerve block",
+   "tag": "Shoulder analgesia · diaphragm-sparing",
+   "summary": "The suprascapular nerve supplies most of the shoulder joint. Block it in the supraspinous fossa from behind (posterior approach) or above the clavicle under the omohyoid (anterior approach).",
+   "ind": [
+    "Shoulder surgery analgesia (with axillary nerve or infraclavicular block)",
+    "Acute and chronic shoulder pain (frozen shoulder, arthritis)"
+   ],
+   "pos": "Sitting or lateral (posterior approach); supine, head turned (anterior approach)",
+   "probe": "Posterior: linear, coronal over the supraspinous fossa with a slight anterior tilt. Anterior: above the clavicle, lateral to the plexus",
+   "needle": "In-plane from medial (posterior approach)",
+   "target": "Floor of the supraspinous fossa beside the suprascapular artery, deep to supraspinatus",
+   "vol": "5–10 mL",
+   "cover": "Posterior and superior shoulder joint, acromioclavicular joint, supraspinatus and infraspinatus",
+   "spares": "Little or no skin (the nerve is mostly motor and articular)",
+   "sono": "Trapezius then supraspinatus over the bright bony floor of the fossa; the suprascapular artery (colour Doppler) marks the nerve, just under the supraspinatus fascia.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      160,
+      34,
+      150,
+      16,
+      "Trapezius"
+     ],
+     [
+      "m",
+      160,
+      86,
+      140,
+      26,
+      "Supraspinatus"
+     ],
+     [
+      "b",
+      30,
+      152,
+      296,
+      140,
+      "Supraspinous fossa"
+     ],
+     [
+      "a",
+      172,
+      136,
+      5,
+      "SS artery"
+     ],
+     [
+      "n",
+      156,
+      138,
+      5,
+      "SS nerve",
+      152,
+      124
+     ]
+    ],
+    "nd": [
+     8,
+     70,
+     150,
+     132
+    ],
+    "la": [
+     164,
+     134,
+     32,
+     8
+    ]
+   },
+   "cov2": [
+    "shoulder"
+   ],
+   "side": "anterior approach can spread to the phrenic nerve; posterior approach rarely",
+   "anat": [
+    "From the upper trunk (C5–6); passes through the suprascapular notch under the transverse scapular ligament (artery passes over it).",
+    "Runs across the supraspinous fossa and round the spinoglenoid notch to the infraspinous fossa.",
+    "Supplies supraspinatus, infraspinatus, about 70% of the shoulder joint and the AC joint."
+   ],
+   "steps": [
+    "Coronal probe over the fossa, tilt to find the artery on the bony floor.",
+    "Advance in-plane from medial to the floor of the fossa beside the artery; inject 5–10 mL."
+   ],
+   "comp": [
+    "Pneumothorax if the needle passes anterior over the scapula",
+    "Intravascular injection"
+   ],
+   "tips": [
+    "Inject on the fossa floor between the notches rather than at the notch: the fossa contains the spread.",
+    "A slight anterior deviation points the needle at the thorax: keep it on bone.",
+    "Anterior (supraclavicular) approach images the nerve better but can affect the phrenic nerve."
+   ],
+   "pearls": [
+    "Shoulder joint innervation: suprascapular ≈70%, axillary, lateral pectoral, subscapular.",
+    "Artery over the ligament, nerve under it: \"Army over the bridge, Navy under\".",
+    "Combined with axillary nerve block = SSAX, a diaphragm-sparing alternative to interscalene."
+   ],
+   "refs": [
+    {
+     "t": "ASRA Update: Suprascapular nerve block",
+     "u": "https://asra.com/news-publications/asra-updates/blog-landing/legacy-b-blog-posts/2019/08/06/suprascapular-nerve-block"
+    },
+    {
+     "t": "NYSORA: Suprascapular nerve block tips",
+     "u": "https://www.nysora.com/ultrasound-pain-block-tip-of-the-week-suprascapular-nerve-block"
+    },
+    {
+     "t": "Siegenthaler A et al. Supraclavicular approach to the suprascapular nerve. Reg Anesth Pain Med 2012",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22222688/"
+    }
+   ]
+  }
+ ]
+}

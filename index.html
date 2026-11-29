@@ -2297,6 +2297,36 @@ body.wide .fdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .plan-all summary{cursor:pointer;color:var(--fg-2);font-size:14px;margin:10px 2px}
 .plan-r.now{background:color-mix(in srgb,var(--sec) 22%,transparent)}.plan-r.past .cat-tx b{color:var(--fg-2)}
 .stn{display:flex!important;flex-direction:column;gap:6px}
+.us-wrap{border-radius:12px;overflow:hidden;background:#0b0b0b;margin:4px 0 6px}
+.us-svg{display:block;width:100%;height:auto}
+.us-m{fill:#7a7a7a;fill-opacity:.32;stroke:#8f8f8f;stroke-width:1}
+.us-n{fill:#2b2b2b;stroke:#ececec;stroke-width:1.6}
+.us-nd{fill:#d0d0d0}
+.us-a{fill:#000;stroke:#f3f3f3;stroke-width:2}
+.us-v{fill:#000;stroke:#a9a9a9;stroke-width:1}
+.us-b{fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round}
+.us-sh{fill:#000;fill-opacity:.82}
+.us-p{stroke:#eee;stroke-width:2;fill:none}
+.us-lung{fill:#666;fill-opacity:.22}
+.us-f{fill:none;stroke:#dadada;stroke-width:1.6}
+.us-la{fill:#5cc8ff;fill-opacity:.32;stroke:#5cc8ff;stroke-width:1}
+.us-nd-l{stroke:#ffd54a;stroke-width:2.2;stroke-linecap:round}
+.us-tip{fill:#ffd54a}
+.us-t{font-size:10px;fill:#fff;font-weight:600;paint-order:stroke;stroke:#000;stroke-width:3px}
+.us-o{font-size:9px;fill:#c8c8c8}
+.body-wrap{max-width:320px;margin:4px auto}
+.body-svg{display:block;width:100%;height:auto}
+.bd-r{fill:var(--surface-2);stroke:var(--line);stroke-width:.6}
+.bd-c{fill:var(--accent);fill-opacity:.62}
+.bd-c2{fill:var(--accent);fill-opacity:.22;stroke:var(--accent);stroke-dasharray:2 2;stroke-width:.8}
+.bd-t{font-size:9px;fill:var(--fg-2)}
+.bd-key{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 3px 0 6px}
+.bd-key1{background:var(--accent);opacity:.62}
+.bd-key2{border:1px dashed var(--accent)}
+.blk-f summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none}
+.blk-f summary::-webkit-details-marker{display:none}
+.blk-f[open] summary .lv-chev{transform:rotate(90deg)}
+.blk-fb{margin-top:6px}
 /* v6.15 OSCE cards */
 .osce-q{font-size:15px;line-height:1.4}
 .osce-a{white-space:pre-line;background:var(--card2,rgba(127,127,127,.08));border-radius:10px;padding:9px 11px;font-size:14px;line-height:1.45;color:var(--fg)}
@@ -2373,9 +2403,9 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.17 · ICU & lab calculators';
+const APP_VERSION = '6.18 · Nerve blocks';
 const KEY = 'studydesk.v1';
-const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce'];
+const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks'];
 
 /* ---------- icons ---------- */
 const IC = {
@@ -3202,6 +3232,7 @@ function pageStudy() {
     h += afold('arts', '📰 Articles', articlesSection());
     h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
     h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((a, x) => a + osceN(x), 0), 'card') : '');
+    h += afold('blocks', '💉 Nerve blocks', blocksSection(), BLK().length ? plural(BLK().length, 'block') : '');
     return h;
   }
   h += w;
@@ -4134,6 +4165,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
     it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
+    it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
     it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Got it brings the card back after 4, 10, 25 and then 60 days; Again brings it back in 2 days. ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
@@ -5867,6 +5899,78 @@ function osceTopicSheet(id, i, keep) { const x = OSCE().find(o => o.id === id); 
     <div class="card"><b>${esc(t.t)}</b><span class="c-s">Say your answer first, then tap Show answer.</span></div>${cards}
     <p class="foot">Checked against: ${esc(t.src)}</p>
     <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="osce-topic" data-id="${esc(id)}" data-s="${i - 1}">‹ Previous</button>` : ''}<button type="button" class="btn ghost" data-act="osce-set" data-id="${esc(id)}">All topics</button>${i < x.topics.length - 1 ? `<button type="button" class="btn" data-act="osce-topic" data-id="${esc(id)}" data-s="${i + 1}">Next topic ›</button>` : ''}</div></div>`, keep); }
+/* ---------- v6.18 Nerve blocks (Apoorva, 29 Nov 2026): Academics › Library › Nerve blocks, from data/blocks.json.
+   Every fact in that file is written fresh and checked against NYSORA / BJA Education / ASRA / the original papers named in each block's refs.
+   Drawings are original schematics (not copies of any scan or textbook figure). ---------- */
+const BLK = () => ((D.blocks || {}).items || []);
+const BLK_CATS = () => ((D.blocks || {}).cats || []);
+let blkCat = (() => { try { return localStorage.getItem('studydesk.blkcat') || 'all'; } catch (_) { return 'all'; } })();
+const blkUS = { lab: true, nd: true, la: true };
+const blkOpen = new Set();
+function blocksSection() { const all = BLK(); if (!all.length) return '';
+  const cats = BLK_CATS().filter(c => all.some(b => b.cat === c.id)); const L = blkCat === 'all' ? all : all.filter(b => b.cat === blkCat);
+  const chips = `<div class="pc-chips"><button type="button" aria-pressed="${blkCat === 'all'}" data-act="blk-cat" data-id="all">All ${all.length}</button>${cats.map(c => `<button type="button" aria-pressed="${blkCat === c.id}" data-act="blk-cat" data-id="${esc(c.id)}">${esc(c.icon || '')} ${esc(c.name)} ${all.filter(b => b.cat === c.id).length}</button>`).join('')}</div>`;
+  return `<div class="sec">${chips}<div class="group">${moreCut('blk|' + blkCat, L, 5).map(b => `<button type="button" class="row" data-act="blk" data-id="${esc(b.id)}"><span class="cat-tx"><b>${esc(b.name)}</b><span>${esc(b.tag)}</span></span>${CHEV}</button>`).join('')}${moreBtn('blk|' + blkCat, L.length, 5, 'block')}</div>
+    <p class="foot">Written from NYSORA, BJA Education and the original papers; every block lists its sources. Drawings are simplified schematics. <button type="button" class="link" data-act="blk-last">LAST: what to do</button></p></div>`; }
+
+/* Ultrasound schematic from a block's `us` spec. Shapes: m muscle, n nerve, g plexus cluster, a artery, v vein, b bone, p pleura, f fascia (points list), t text. */
+function blkUsSVG(us) { if (!us) return ''; const W = 320, H = 200, L = blkUS; const T = (x, y, s, a) => L.lab ? `<text x="${x}" y="${y}" text-anchor="${a || 'middle'}" class="us-t">${esc(s)}</text>` : '';
+  let bg = '', fg = '', lab = '';
+  (us.s || []).forEach(s => { const [k] = s;
+    if (k === 'm') { const [, x, y, rx, ry, t, lx, ly] = s; bg += `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" class="us-m"/>`; lab += T(lx ?? x, ly ?? y + 3, t); }
+    if (k === 'n') { const [, x, y, r, t, lx, ly] = s; fg += `<circle cx="${x}" cy="${y}" r="${r}" class="us-n"/><circle cx="${x - r * .35}" cy="${y - r * .2}" r="${r * .22}" class="us-nd"/><circle cx="${x + r * .35}" cy="${y + r * .15}" r="${r * .22}" class="us-nd"/><circle cx="${x - r * .05}" cy="${y + r * .45}" r="${r * .18}" class="us-nd"/>`; lab += T(lx ?? x + r + 3, ly ?? y - r - 2, t, lx === undefined ? 'start' : 'middle'); }
+    if (k === 'g') { const [, x, y, r, t] = s; [[0, 0], [-.55, -.35], [.5, -.4], [-.5, .45], [.55, .4], [0, -.75], [0, .75]].forEach(([a, b]) => { fg += `<circle cx="${x + a * r}" cy="${y + b * r}" r="${r * .27}" class="us-n"/>`; }); lab += T(x, y - r - 6, t); }
+    if (k === 'a') { const [, x, y, r, t, lx, ly] = s; fg += `<circle cx="${x}" cy="${y}" r="${r}" class="us-a"/>`; lab += T(lx ?? x, ly ?? y + 3, t); }
+    if (k === 'v') { const [, x, y, rx, ry, t] = s; fg += `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" class="us-v"/>`; lab += T(x, y + 3, t); }
+    if (k === 'b') { const [, x1, y1, x2, y2, t] = s; const cy = Math.min(y1, y2) - 8; bg += `<path d="M${x1} ${y1}Q${(x1 + x2) / 2} ${cy} ${x2} ${y2}L${x2} ${H}L${x1} ${H}Z" class="us-sh"/>`; fg += `<path d="M${x1} ${y1}Q${(x1 + x2) / 2} ${cy} ${x2} ${y2}" class="us-b"/>`; lab += T((x1 + x2) / 2, Math.max(y1, y2) + 14, t); }
+    if (k === 'p') { const [, x1, y1, x2, y2, t] = s; bg += `<path d="M${x1} ${y1}L${x2} ${y2}L${x2} ${H}L${x1} ${H}Z" class="us-lung"/>`; fg += `<path d="M${x1} ${y1}L${x2} ${y2}" class="us-p"/>`; lab += T((x1 + x2) / 2, Math.max(y1, y2) + 13, t); }
+    if (k === 'f') { const [, pts, t, lx, ly] = s; fg += `<polyline points="${pts.join(' ')}" class="us-f"/>`; lab += T(lx ?? pts[0] + 4, ly ?? pts[1] - 4, t, lx === undefined ? 'start' : 'middle'); }
+    if (k === 't') { const [, x, y, t] = s; lab += T(x, y, t); } });
+  const nd = us.nd && L.nd ? `<line x1="${us.nd[0]}" y1="${us.nd[1]}" x2="${us.nd[2]}" y2="${us.nd[3]}" class="us-nd-l"/><circle cx="${us.nd[2]}" cy="${us.nd[3]}" r="2.5" class="us-tip"/>` : '';
+  const la = us.la && L.la ? `<ellipse cx="${us.la[0]}" cy="${us.la[1]}" rx="${us.la[2]}" ry="${us.la[3]}" class="us-la"/>` : '';
+  const fan = us.probe === 'curv' ? `<path d="M110 0L210 0L310 ${H}L10 ${H}Z"/>` : `<rect x="0" y="0" width="${W}" height="${H}"/>`;
+  return `<svg class="us-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Schematic ultrasound view"><defs><clipPath id="usclip">${fan}</clipPath><linearGradient id="usg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a4a"/><stop offset="1" stop-color="#1e1e1e"/></linearGradient></defs><rect width="${W}" height="${H}" fill="#0b0b0b"/><g clip-path="url(#usclip)"><rect width="${W}" height="${H}" fill="url(#usg)"/>${bg}${la}${fg}${nd}</g>${lab}<text x="6" y="12" class="us-o">${esc(us.l || '')}</text><text x="${W - 6}" y="12" text-anchor="end" class="us-o">${esc(us.r || '')}</text></svg>`; }
+
+/* Body map: front and back, patient's right side blocked. Region shapes in front-view coordinates for the patient's right; back view mirrors. Suffix + = both sides. */
+const BODY_R = { scalp: [['c', 60, 16, 12, 'fb']], ear: [['c', 46, 18, 3.5, 'f']], neck: [['r', 54, 28, 6, 9, 'fb']], cape: [['r', 38, 34, 22, 6, 'fb']],
+  shoulder: [['c', 34, 43, 7, 'fb']], 'arm-lat': [['r', 24, 47, 6, 36, 'f']], 'arm-med': [['r', 30, 47, 5, 36, 'f']], 'arm-post': [['r', 24, 47, 11, 36, 'b']], forearm: [['r', 22, 85, 11, 32, 'fb']], hand: [['r', 21, 118, 12, 14, 'fb']],
+  'chest-up': [['r', 41, 38, 19, 22, 'f']], breast: [['c', 49, 53, 6.5, 'f']], axilla: [['r', 36, 44, 5, 12, 'f']], 'chest-lat': [['r', 36, 56, 5, 26, 'fb']],
+  'abd-up': [['r', 41, 60, 19, 26, 'f']], 'abd-low': [['r', 41, 86, 19, 24, 'f']], umb: [['c', 60, 86, 5, 'f']], flank: [['r', 36, 82, 5, 26, 'fb']], groin: [['r', 44, 110, 16, 10, 'f']], perineum: [['r', 56, 118, 4, 6, 'f']],
+  'back-up': [['r', 41, 38, 19, 30, 'b']], 'back-low': [['r', 41, 68, 19, 32, 'b']], buttock: [['r', 38, 100, 22, 20, 'b']], hip: [['r', 36, 106, 8, 14, 'f']],
+  'thigh-lat': [['r', 38, 122, 6, 52, 'fb']], 'thigh-ant': [['r', 44, 122, 8, 52, 'f']], 'thigh-med': [['r', 52, 122, 6, 52, 'f']], 'thigh-post': [['r', 40, 122, 18, 52, 'b']],
+  knee: [['r', 38, 176, 20, 10, 'f']], 'knee-post': [['r', 38, 176, 20, 10, 'b']], 'leg-al': [['r', 38, 188, 12, 36, 'f']], 'leg-med': [['r', 50, 188, 8, 36, 'f']], 'leg-post': [['r', 38, 188, 20, 36, 'b']],
+  'ankle-med': [['r', 51, 222, 7, 5, 'f']], foot: [['r', 36, 228, 22, 8, 'f']], sole: [['r', 36, 228, 22, 8, 'b']] };
+const BODY_BASE = Object.keys(BODY_R).filter(k => !['ear', 'cape', 'breast', 'umb', 'perineum', 'axilla', 'hip'].includes(k));
+function blkBodySVG(cov, cov2) { const C = new Set(cov || []), C2 = new Set(cov2 || []);
+  const shape = (s, view, mir, cls) => { const off = view === 'b' ? 140 : 0; if (s[0] === 'c') { let [, x, y, r] = s; if (view === 'b' !== mir) x = 120 - x; return `<circle cx="${x + off}" cy="${y}" r="${r}" class="${cls}"/>`; }
+    let [, x, y, w, h] = s; if (view === 'b' !== mir) x = 120 - x - w; return `<rect x="${x + off}" y="${y}" width="${w}" height="${h}" rx="2" class="${cls}"/>`; };
+  const draw = (ids, cls, onlyR) => { let o = ''; ids.forEach(raw => { const both = raw.endsWith('+'), id = raw.replace('+', ''); (BODY_R[id] || []).forEach(s => { const views = s[s.length - 1]; ['f', 'b'].forEach(v => { if (!views.includes(v)) return; o += shape(s, v, false, cls); if (both || !onlyR) o += shape(s, v, true, cls); }); }); }); return o; };
+  return `<svg class="body-svg" viewBox="0 0 260 244" role="img" aria-label="Expected coverage on a body outline"><g class="bd-base">${draw(BODY_BASE, 'bd-r', false)}</g>${draw([...C2], 'bd-c2', true)}${draw([...C], 'bd-c', true)}<text x="60" y="242" text-anchor="middle" class="bd-t">Front</text><text x="200" y="242" text-anchor="middle" class="bd-t">Back</text><text x="22" y="14" class="bd-t">R</text><text x="232" y="14" class="bd-t">R</text></svg>`; }
+
+function blkFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${blkOpen.has(k) ? ' open' : ''} data-blkf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
+const blkUl = a => a && a.length ? `<ul class="note-ul">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === id), b = L[i]; if (!b) return; const cat = BLK_CATS().find(c => c.id === b.cat) || {};
+  const ki = [['🧍', 'Position', b.pos], ['🔎', 'Probe', b.probe], ['💉', 'Needle', b.needle], ['🎯', 'Target', b.target], ['🧪', 'Volume', b.vol], ['🗺️', 'Covers', b.cover], ['➖', 'Spares', b.spares]].filter(x => x[2]);
+  const tg = (k, t) => `<button type="button" data-act="blk-us" data-k="${k}" data-id="${esc(id)}" aria-pressed="${blkUS[k]}">${t}</button>`;
+  openSheet(`<div class="sheet-in note">${sheetHead(b.name)}
+    <div class="card"><span class="c-lab">${esc(cat.icon || '')} ${esc(cat.name || '')}</span><b>${esc(b.tag)}</b><span class="c-s">${esc(b.summary || '')}</span></div>
+    ${b.ind && b.ind.length ? `<h3 class="sh">Indications</h3>${blkUl(b.ind)}` : ''}
+    <h3 class="sh">At a glance</h3><div class="group">${ki.map(([e, l, v]) => `<div class="row kv calc-o"><span class="r-l">${e} ${l}<small>${esc(v)}</small></span></div>`).join('')}</div>
+    ${b.us ? `<h3 class="sh">Ultrasound (schematic)</h3><div class="pc-chips">${tg('lab', '🏷 Labels')}${tg('nd', '💉 Needle')}${tg('la', '💧 Spread')}</div><div class="us-wrap">${blkUsSVG(b.us)}</div>${b.sono ? `<p class="dose-n">${esc(b.sono)}</p>` : ''}` : ''}
+    ${b.cov || b.cov2 ? `<h3 class="sh">Where it works</h3><div class="body-wrap">${blkBodySVG(b.cov, b.cov2)}</div><p class="foot"><span class="bd-key bd-key1"></span> expected <span class="bd-key bd-key2"></span> variable / joint only${b.side ? ' · Side effects: ' + esc(b.side) : ''}</p>` : ''}
+    ${blkFold(id, 'anat', 'Anatomy', blkUl(b.anat))}${blkFold(id, 'steps', 'How to do it', blkUl(b.steps))}${blkFold(id, 'comp', 'Complications', blkUl(b.comp))}${blkFold(id, 'tips', 'Tips and pitfalls', blkUl(b.tips))}${blkFold(id, 'viva', '⭐ Viva pearls', blkUl(b.pearls))}
+    <div class="btns"><button type="button" class="btn ghost" data-act="blk-dose">LA max dose</button><button type="button" class="btn ghost" data-act="blk-last">LAST</button></div>
+    ${(b.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${b.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
+    <p class="foot">A revision summary, not a protocol. Follow your department's practice; calculate the maximum dose and have lipid emulsion ready.</p>
+    <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="blk" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].short || L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="blk" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].short || L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); }
+document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.blkf) d.open ? blkOpen.add(d.dataset.blkf) : blkOpen.delete(d.dataset.blkf); }, true);
+/* LAST: Association of Anaesthetists 2010 safety guideline (same numbers as the Drug doses table). */
+function blkLastSheet() { openSheet(`<div class="sheet-in note">${sheetHead('Local anaesthetic systemic toxicity')}
+  <div class="card cat-due"><b>Signs</b><span class="c-s">Perioral tingling, metallic taste, tinnitus, agitation → seizures, loss of consciousness; arrhythmias, bradycardia, conduction block, cardiovascular collapse. Can come late, and can start with the heart.</span></div>
+  <h3 class="sh">Immediately</h3><ul class="note-ul"><li>Stop injecting. Call for help.</li><li>Airway, 100% oxygen, ventilate if needed (hyperventilation helps by raising pH).</li><li>Control seizures: benzodiazepine, thiopental or small doses of propofol.</li><li>Cardiac arrest: CPR by ALS, expect it to be long (over 1 hour); lidocaine is not an antiarrhythmic here.</li></ul>
+  <h3 class="sh">Lipid emulsion 20%</h3><ul class="note-ul"><li>Bolus 1.5 mL/kg over 1 minute, then infusion 15 mL/kg/h.</li><li>After 5 minutes, if still unstable: up to 2 more boluses (5 minutes apart) and double the infusion to 30 mL/kg/h.</li><li>Maximum 12 mL/kg in total.</li></ul>
+  <div class="btns"><button type="button" class="btn ghost" data-act="blk-dose">Weight-based numbers</button></div>
+  <ol class="note-refs"><li><a href="https://rcoa.ac.uk/media/7791" target="_blank" rel="noopener">AAGBI Safety Guideline: Management of severe local anaesthetic toxicity (2010)</a></li></ol></div>`); }
 /* ---------- v6.04 Marvel & DC countdown (Off duty), from data/heroes.json (sourced dates; past ones drop off) ---------- */
 const HEROES = () => ((D.heroes || {}).items || []).filter(x => x.d >= today()).sort((a, b) => a.d.localeCompare(b.d));
 function heroShelf() { if (state.settings.heroOn === false) return ''; const L = HEROES(); if (!L.length) return '';
@@ -6201,6 +6305,7 @@ function renderSearch(q) {
     .map(t => { const s = byId(state.subjects, t.subjectId); const notes = state.log.filter(l => l.topicId === t.id && l.note && hit(l.note)).map(l => l.note);
       return row(`data-act="sres-topic" data-id="${t.id}"`, t.name, [s && s.name, t.pointer, notes[0] && '“' + notes[0] + '”'].filter(Boolean).join(' · ')); }));
   add('Bite-size', BITES().filter(x => hit(x.title, x.cat, x.pearl, x.summary, ...(x.aliases || []), ...(x.points || []), ...(x.sections || []).flatMap(sc => [sc.h, ...(sc.items || []), ...(sc.rows || []).flat()]))).map(x => row(`data-act="bite" data-id="${esc(x.id)}"`, x.title, 'Bite · ' + x.cat)));
+  add('Nerve blocks', BLK().filter(x => hit(x.name, x.short, x.tag, x.summary, x.cover, ...(x.ind || []), ...(x.pearls || []))).map(x => row(`data-act="blk" data-id="${esc(x.id)}"`, x.name, 'Block · ' + x.tag)));
   { const A = ART(); add('Paintings', [A.today, ...(A.history || [])].filter(Boolean).filter((x, i, arr) => arr.findIndex(y => y.date === x.date) === i).map((x, i) => [x, i]).filter(([x]) => hit(x.title, x.artist, x.movement, x.where)).map(([x, i]) => row(`data-act="art-past" data-i="${i}"`, x.title, 'Painting · ' + x.artist))); }
   { const S = SHOP().stores || {}; const hits = []; Object.entries(S).forEach(([k, st]) => (st.orders || []).forEach(o => o.items.forEach(i => { if (hit(i.n)) hits.push(row(`data-act="shop-open" data-id="${esc(k)}"`, i.n, 'My orders · ' + st.name + ' · ' + catDate(o.date))); }))); add('My orders', hits.slice(0, 12)); }
   add('Brain dump', DUMPS().filter(d => hit(d.text)).slice(0, 10).map(d => row(d.cat === 'buy' ? 'data-act="cart"' : 'data-act="dump-all"', d.text, d.cat === 'buy' ? 'Shopping · ' + buyAge(d.created) : 'Notes')));
@@ -6439,6 +6544,11 @@ document.addEventListener('click', e => {
     case 'pack-reset': { const x = (state.packs || {})[id]; if (!x) break; x.items = x.items.map(i => ({ ...i, on: 0 })); state.packs = { ...state.packs, [id]: { ...x } }; commit('Ready for the next trip'); packSheet(id, true); break; }
     case 'pack-rm': { const P = { ...(state.packs || {}) }; delete P[id]; state.packs = P; commit('List deleted'); closeSheet(); break; }
     case 'osce-set': osceSetSheet(b.dataset.id); break;
+    case 'blk': blockSheet(b.dataset.id); break;
+    case 'blk-cat': blkCat = b.dataset.id; try { localStorage.setItem('studydesk.blkcat', blkCat); } catch (_) {} render(); break;
+    case 'blk-us': blkUS[b.dataset.k] = !blkUS[b.dataset.k]; blockSheet(b.dataset.id, true); break;
+    case 'blk-last': blkLastSheet(); break;
+    case 'blk-dose': closeSheet(); calcV.tab = 'ot'; goTab('calc'); break;
     case 'osce-topic': osceTopicSheet(b.dataset.id, +b.dataset.s); break;
     case 'osce-show': { const id = b.dataset.id, i = +b.dataset.s, q = +b.dataset.q, k = osceKey(id, i, q); osceOpen.add(k); if (!(state.osceSeen || {})[k]) { state.osceSeen = { ...(state.osceSeen || {}), [k]: today() }; if (save()) syncSoon(); } osceTopicSheet(id, i, true); const el = $('osce-' + i + '-' + q); if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); break; }
     case 'stn-show': { stnShow = true; const el = $('stn-card'); if (el) { const y = window.scrollY; el.parentElement.outerHTML = stationCard(); window.scrollTo(0, y); const n = $('stn-card'); if (n) n.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } break; }
