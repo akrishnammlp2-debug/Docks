@@ -2323,7 +2323,7 @@ body.wide .fdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bd-key{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 3px 0 6px}
 .bd-key1{background:var(--accent);opacity:.62}
 .bd-key2{border:1px dashed var(--accent)}
-.drg-t{border-collapse:collapse;font-size:13px;min-width:600px}.drg-t thead th{white-space:nowrap}.drg-t th,.drg-t td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.drg-t thead th{font-weight:700}.drg-t tbody th{font-weight:600;white-space:nowrap}#sheet .tblwrap{background:#fff}#sheet .drg-t th,#sheet .drg-t td{border-color:#e2dde0;color:#22201f}
+.drg-t{border-collapse:collapse;font-size:13px;min-width:600px}.drg-t thead th{white-space:nowrap}.drg-t td{min-width:84px}.drg-t th,.drg-t td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.drg-t thead th{font-weight:700}.drg-t tbody th{font-weight:600;white-space:nowrap}#sheet .tblwrap{background:#fff}#sheet .drg-t th,#sheet .drg-t td{border-color:#e2dde0;color:#22201f}
 .blk-f summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none}
 .blk-f summary::-webkit-details-marker{display:none}
 .blk-f[open] summary .lv-chev{transform:rotate(90deg)}
@@ -2413,7 +2413,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.24 · Drugs: cardiac, emergency & reversal';
+const APP_VERSION = '6.25 · Drugs: local anaesthetics & obstetric';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -6000,11 +6000,11 @@ function drugsSection() { const all = DRG(); if (!all.length) return '';
 function drgFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${drgOpen.has(k) ? ' open' : ''} data-drgf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
 function drugSheet(id, keep) { const L = DRG(), i = L.findIndex(x => x.id === id), x = L[i]; if (!x) return; const cat = DRG_CATS().find(c => c.id === x.cat) || {}; const g = x.glance || {};
   const ki = [['💉', 'Dose', g.dose], ['⏱', 'Onset', g.onset], ['⏳', 'Duration', g.dur], ['📉', 'Half-life', g.half]].filter(r => r[2]);
-  const inCalc = x.calc && typeof DOSE_TBL !== 'undefined' && DOSE_TBL.some(d => d.n === x.calc);
+  const inCalc = (x.calc && typeof DOSE_TBL !== 'undefined' && DOSE_TBL.some(d => d.n === x.calc)) || x.cat === 'la';
   openSheet(`<div class="sheet-in note">${sheetHead(x.name)}
     <div class="card"><span class="c-lab">${esc(cat.icon || '')} ${esc(cat.name || '')}</span><b>${esc(x.cls)}</b><span class="c-s">${esc(x.tag)}</span></div>
     <h3 class="sh">At a glance</h3><div class="group">${ki.map(([e, l, v]) => `<div class="row kv calc-o"><span class="r-l">${e} ${l}<small>${esc(v)}</small></span></div>`).join('')}</div>
-    ${inCalc ? `<div class="group"><button type="button" class="row" data-act="blk-dose"><span class="cat-tx"><b>🧮 Dose for a weight</b><span>Opens OT calculators › Drug doses</span></span>${CHEV}</button></div>` : ''}
+    ${inCalc ? `<div class="group"><button type="button" class="row" data-act="blk-dose"><span class="cat-tx"><b>🧮 ${x.cat === 'la' ? 'LA max dose for a weight' : 'Dose for a weight'}</b><span>Opens OT calculators</span></span>${CHEV}</button></div>` : ''}
     ${x.form ? `<p class="dose-n">${esc(x.form)}</p>` : ''}
     ${(x.bites || []).map(i => BITES().find(t => t.id === i)).filter(Boolean).length ? `<h3 class="sh">Your bite-size notes</h3><div class="group">${(x.bites || []).map(i => BITES().find(t => t.id === i)).filter(Boolean).map(t => `<button type="button" class="row" data-act="bite" data-id="${esc(t.id)}"><span class="cat-tx"><b>${esc(t.title)}</b><span>Bite-size note</span></span>${CHEV}</button>`).join('')}</div>` : ''}
     ${drgFold(id, 'moa', 'How it works', blkUl(x.moa))}${drgFold(id, 'dose', 'Doses', blkUl(x.dose))}${drgFold(id, 'pk', 'Kinetics', blkUl(x.pk))}${drgFold(id, 'organ', 'Effects on the body', blkUl(x.organ))}

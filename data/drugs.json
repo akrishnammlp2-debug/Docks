@@ -365,6 +365,88 @@
     "t": "UK SmPCs on emc and Surviving Sepsis Campaign 2021",
     "u": "https://sccm.org/sepsisguidelines"
    }
+  },
+  {
+   "cat": "la",
+   "title": "Local anaesthetics side by side",
+   "cols": [
+    "",
+    "Lidocaine",
+    "Prilocaine",
+    "Bupivacaine",
+    "Levobupivacaine",
+    "Ropivacaine",
+    "Chloroprocaine"
+   ],
+   "rows": [
+    [
+     "Class",
+     "Amide",
+     "Amide",
+     "Amide",
+     "Amide",
+     "Amide",
+     "Ester"
+    ],
+    [
+     "pKa",
+     "7.8",
+     "—",
+     "8.1",
+     "8.1",
+     "8.1",
+     "9.1"
+    ],
+    [
+     "Protein binding",
+     "70%",
+     "—",
+     "95%",
+     "97%+",
+     "94%",
+     "—"
+    ],
+    [
+     "Onset",
+     "Fast",
+     "Fast",
+     "Moderate",
+     "Moderate",
+     "Moderate",
+     "Fast"
+    ],
+    [
+     "Max mg/kg plain",
+     "3",
+     "6",
+     "2",
+     "2",
+     "3",
+     "11"
+    ],
+    [
+     "Max mg/kg + adrenaline",
+     "7",
+     "8",
+     "2",
+     "2",
+     "3",
+     "14"
+    ],
+    [
+     "Watch for",
+     "TNS if spinal",
+     "Methaemoglobin",
+     "Cardiotoxic",
+     "Less cardiotoxic",
+     "Sensory > motor",
+     "Ester allergy"
+    ]
+   ],
+   "src": {
+    "t": "Taylor & McLeod BJA Educ 2020 (Table 1 and corrigendum) and UK SmPCs",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+   }
   }
  ],
  "items": [
@@ -3672,6 +3754,677 @@
     {
      "t": "Flumazenil 100 mcg/mL SmPC (hameln, emc)",
      "u": "https://www.medicines.org.uk/emc/product/6300/smpc"
+    }
+   ]
+  },
+  {
+   "id": "lidocaine",
+   "cat": "la",
+   "name": "Lidocaine (lignocaine)",
+   "cls": "Amide local anaesthetic · class Ib antiarrhythmic",
+   "tag": "Fast onset, medium duration; also IV antiarrhythmic and analgesic",
+   "glance": {
+    "dose": "Max 3 mg/kg plain, 7 mg/kg with adrenaline (500 mg)",
+    "onset": "Fast",
+    "dur": "Medium",
+    "half": "About 100 min"
+   },
+   "moa": [
+    "Blocks voltage-gated Na⁺ channels from inside (the uncharged base crosses the membrane, the charged form binds); block grows with firing frequency (use-dependent)."
+   ],
+   "dose": [
+    "Max: 3 mg/kg plain; 7 mg/kg (500 mg) with adrenaline (Taylor 2020 and UK label); 9 mg/kg for airway topicalisation (Taylor). One UK label gives 4.5 mg/kg (300 mg) plain for well-absorbed sites.",
+    "Ventricular arrhythmia: 50–100 mg IV at 25–50 mg/min; children 0.5–1 mg/kg (total 3–5 mg/kg); infusion 10–50 mcg/kg/min (= 0.6–3 mg/kg/h).",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "pKa 7.8 → more unionised, fast onset; protein binding about 70%.",
+    "High hepatic extraction: clearance depends on liver blood flow (falls with β-blockers, heart failure)."
+   ],
+   "organ": [
+    "Toxicity: perioral tingling, tinnitus → seizures → coma, arrhythmias.",
+    "Methaemoglobinaemia possible."
+   ],
+   "ind": [
+    "Infiltration, nerve blocks, epidural top-ups, topical airway",
+    "Ventricular arrhythmias",
+    "IV analgesic infusions (off-label)"
+   ],
+   "adv": [
+    "LAST",
+    "Transient neurological symptoms after spinal use (hence not used intrathecally)"
+   ],
+   "ci": [
+    "Amide allergy (rare)"
+   ],
+   "organx": [
+    "Liver disease, heart failure: lower doses."
+   ],
+   "ix": [
+    "Anything that cuts liver blood flow (β-blockers, heart failure) slows its clearance (high extraction).",
+    "Other LAs: toxicity is additive."
+   ],
+   "rev": "LAST: stop, airway, seizures control, lipid 20% (see Emergency › Lipid).",
+   "pearls": [
+    "Not used for spinals: high rate of transient neurological symptoms (BJA Educ 2019).",
+    "Adrenaline lets you give more because it slows absorption."
+   ],
+   "refs": [
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    },
+    {
+     "t": "Lidocaine 1% injection SmPC (max doses, emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/43979/spc"
+    },
+    {
+     "t": "Lidocaine 1% injection SmPC (arrhythmia doses, emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/20898/spc"
+    },
+    {
+     "t": "Spinal anaesthesia for ambulatory surgery: licensed intrathecal agents. BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807930"
+    }
+   ]
+  },
+  {
+   "id": "bupivacaine",
+   "cat": "la",
+   "name": "Bupivacaine (plain and heavy)",
+   "cls": "Amide LA · racemic",
+   "tag": "Long-acting; most cardiotoxic; 0.5% heavy is the classic spinal",
+   "glance": {
+    "dose": "Max 2 mg/kg (150 mg single, 400 mg/24 h); spinal heavy 10–20 mg",
+    "onset": "Moderate (spinal 5–8 min)",
+    "dur": "Long (spinal 1.5–3 h)",
+    "half": "About 210 min"
+   },
+   "form": "Heavy = 0.5% bupivacaine with 8% glucose (hyperbaric).",
+   "moa": [
+    "Na⁺ channel block; binds cardiac Na⁺ channels tightly and leaves slowly (\"fast in, slow out\") → re-entry arrhythmias; the R-enantiomer is the cardiotoxic one."
+   ],
+   "dose": [
+    "Max 2 mg/kg (adrenaline does not raise it); 150 mg single dose; 400 mg over 24 h well tolerated (UK label).",
+    "Spinal heavy 0.5%: 2–4 mL (10–20 mg); onset 5–8 min; 1.5–3 h; abdominal surgery 45–60 min, urology and lower limb 2–3 h.",
+    "Epidural for caesarean 0.5% 15–30 mL (75–150 mg).",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "pKa 8.1; protein binding about 95%; long duration."
+   ],
+   "organ": [
+    "Cardiotoxicity can be the first sign of LAST and is hard to resuscitate.",
+    "Chondrotoxic (intra-articular)."
+   ],
+   "ind": [
+    "Spinal anaesthesia (heavy)",
+    "Epidural, nerve blocks, infiltration"
+   ],
+   "adv": [
+    "LAST with early cardiac arrest",
+    "Hypotension (neuraxial)"
+   ],
+   "ci": [
+    "IV regional anaesthesia (Bier block)",
+    "Amide allergy"
+   ],
+   "organx": [
+    "Elderly: smaller spinal doses."
+   ],
+   "ix": [
+    "Other LAs: additive toxicity."
+   ],
+   "rev": "LAST: lipid 20%; prolonged CPR.",
+   "pearls": [
+    "Fast-in, slow-out at cardiac Na⁺ channels = why bupivacaine arrests are so hard to treat.",
+    "Plain bupivacaine is not licensed intrathecally in the UK (BJA Educ 2019)."
+   ],
+   "refs": [
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    },
+    {
+     "t": "Bupivacaine Heavy 0.5% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/11160/smpc"
+    },
+    {
+     "t": "Bupivacaine 0.25% SmPC (400 mg/24 h, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/13990/smpc"
+    },
+    {
+     "t": "Spinal anaesthesia for ambulatory surgery: licensed intrathecal agents. BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807930"
+    }
+   ]
+  },
+  {
+   "id": "levobupivacaine",
+   "cat": "la",
+   "name": "Levobupivacaine",
+   "cls": "Amide LA · S-enantiomer of bupivacaine",
+   "tag": "Bupivacaine without the R-isomer: similar block, less cardiotoxic (your thesis LA)",
+   "glance": {
+    "dose": "Max single 150 mg; 400 mg/24 h; intrathecal 15 mg",
+    "onset": "Epidural 10–15 min",
+    "dur": "Epidural 6–9 h to regression",
+    "half": "1.3 h (IV)"
+   },
+   "moa": [
+    "Na⁺ channel block; S-enantiomer → less cardiac Na⁺-channel affinity than racemic bupivacaine."
+   ],
+   "dose": [
+    "Max single dose 150 mg; max 400 mg in 24 h.",
+    "Intrathecal (label): 3 mL of 5 mg/mL (15 mg). (Hyperbaric levobupivacaine is not licensed in the UK; your thesis uses \"0.5% heavy\".)",
+    "Post-op epidural max 18.75 mg/h; labour max 12.5 mg/h.",
+    "Children: ilioinguinal/iliohypogastric 1.25 mg/kg/side.",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "Protein binding over 97%; Vd 67 L; clearance 39 L/h; half-life 1.3 h.",
+    "CYP3A4 and CYP1A2; none excreted unchanged.",
+    "Dose is expressed as base: about 13% more active drug than the same \"mg\" of bupivacaine hydrochloride."
+   ],
+   "organ": [
+    "Similar block to bupivacaine at equal concentrations; less cardiac toxicity.",
+    "Vasodilates at clinical doses, constricts at subclinical doses (bimodal)."
+   ],
+   "ind": [
+    "Spinal, epidural, nerve blocks, infiltration"
+   ],
+   "adv": [
+    "LAST (lower risk than bupivacaine, not zero)",
+    "Hypotension (neuraxial)"
+   ],
+   "ci": [
+    "IV regional anaesthesia",
+    "Obstetric paracervical block",
+    "Severe hypotension (shock)",
+    "Amide allergy"
+   ],
+   "organx": [
+    "Elderly, debilitated: lower doses.",
+    "Liver impairment: no data; caution."
+   ],
+   "ix": [
+    "CYP3A4 and 1A2 inhibitors may raise levels."
+   ],
+   "rev": "LAST: lipid 20%.",
+   "pearls": [
+    "Base vs hydrochloride: 13% more active molecule per mg (label) – relevant when comparing with bupivacaine in trials.",
+    "Elderly spinal studies (e.g. Erdil 2009) are in your Thesis › Review of literature."
+   ],
+   "refs": [
+    {
+     "t": "Chirocaine (levobupivacaine) SmPC (emc)",
+     "u": "https://medicines.org.uk/emc/product/6637/smpc"
+    },
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    },
+    {
+     "t": "Spinal anaesthesia for ambulatory surgery: licensed intrathecal agents. BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807930"
+    }
+   ]
+  },
+  {
+   "id": "ropivacaine",
+   "cat": "la",
+   "name": "Ropivacaine",
+   "cls": "Amide LA · S-enantiomer (propyl analogue)",
+   "tag": "More sensory than motor block at low doses; less toxic",
+   "glance": {
+    "dose": "Max 3 mg/kg (Taylor); 675 mg/24 h tolerated (label)",
+    "onset": "Epidural 10–20 min",
+    "dur": "Epidural 3–5 h (7.5 mg/mL)",
+    "half": "1.8 h (IV)"
+   },
+   "moa": [
+    "Na⁺ channel block; less lipid-soluble than bupivacaine → less penetration of large motor fibres → sensory–motor separation at low doses."
+   ],
+   "dose": [
+    "Epidural surgery 7.5 mg/mL 15–25 mL (113–188 mg); caesarean 15–20 mL (113–150 mg).",
+    "Infusion 2 mg/mL: labour 6–10 mL/h (12–20 mg/h); post-op 6–14 mL/h (12–28 mg/h); nerve catheter 5–10 mL/h.",
+    "Up to 675 mg/24 h well tolerated; epidural block max 3 days (label).",
+    "Children (2 mg/mL): caudal 1 mL/kg (2 mg/kg); peripheral blocks 0.5–0.75 mL/kg.",
+    "Not licensed intrathecally in the UK.",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "Mainly bound to α1-acid glycoprotein (about 6% free); Vd 47 L; clearance 440 mL/min; half-life 1.8 h IV (longer after epidural).",
+    "CYP1A2 → 3-hydroxy-ropivacaine; 86% in urine (1% unchanged)."
+   ],
+   "organ": [
+    "Less cardiotoxic and less chondrotoxic than bupivacaine (Taylor 2020)."
+   ],
+   "ind": [
+    "Epidural (surgery, labour, post-op), nerve blocks and catheters, infiltration"
+   ],
+   "adv": [
+    "LAST",
+    "Hypotension"
+   ],
+   "ci": [
+    "IV regional anaesthesia",
+    "Obstetric paracervical block",
+    "Hypovolaemia",
+    "Amide allergy"
+   ],
+   "organx": [
+    "Renal impairment: little effect.",
+    "Liver disease: caution (hepatic metabolism)."
+   ],
+   "ix": [
+    "Fluvoxamine cut clearance by up to 77%: avoid prolonged use with strong CYP1A2 inhibitors."
+   ],
+   "rev": "LAST: lipid 20%.",
+   "pearls": [
+    "Postoperative rise in α1-acid glycoprotein raises total but not free levels.",
+    "Pure S-enantiomer, like levobupivacaine."
+   ],
+   "refs": [
+    {
+     "t": "Ropivacaine SmPC (Aspen, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1499/smpc"
+    },
+    {
+     "t": "Ropivacaine 2 mg/mL infusion SmPC (paediatric doses, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/100394/smpc"
+    },
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    }
+   ]
+  },
+  {
+   "id": "prilocaine",
+   "cat": "la",
+   "name": "Prilocaine",
+   "cls": "Amide LA",
+   "tag": "Short spinal (hyperbaric 2%), Bier block; methaemoglobinaemia",
+   "glance": {
+    "dose": "Spinal hyperbaric 2%: max 80 mg; Max 6 mg/kg plain, 8 mg/kg with adrenaline",
+    "onset": "Fast",
+    "dur": "Short–medium (spinal suits procedures up to about 90 min)",
+    "half": "About 100 min"
+   },
+   "moa": [
+    "Na⁺ channel block."
+   ],
+   "dose": [
+    "Spinal (Prilotekal 20 mg/mL hyperbaric): max 80 mg (4 mL) as a general guide.",
+    "Max 6 mg/kg plain, 8 mg/kg with adrenaline (Taylor 2020).",
+    "Classic agent for IV regional anaesthesia (Bier block).",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "Partly metabolised in the lungs; metabolite o-toluidine oxidises haemoglobin."
+   ],
+   "organ": [
+    "Methaemoglobinaemia (dose-related; sharply more likely above the maximum dose)."
+   ],
+   "ind": [
+    "Day-case spinal anaesthesia",
+    "IV regional anaesthesia",
+    "Dental and topical use"
+   ],
+   "adv": [
+    "Methaemoglobinaemia (also neonatal, as it crosses the placenta)",
+    "LAST"
+   ],
+   "ci": [
+    "Severe anaemia",
+    "Serious conduction problems, decompensated heart failure",
+    "Children under 6 months (spinal product)",
+    "Amide allergy"
+   ],
+   "organx": [
+    "Pregnancy: neonatal methaemoglobinaemia reported."
+   ],
+   "ix": [
+    "Other methaemoglobin-forming drugs (sulphonamides, antimalarials, nitroprusside, GTN): additive."
+   ],
+   "rev": "Methaemoglobinaemia: methylene blue (not in G6PD deficiency).",
+   "pearls": [
+    "o-Toluidine → methaemoglobin: SpO₂ falls and the patient looks cyanosed despite oxygen.",
+    "With chloroprocaine, a preferred intrathecal agent for ambulatory surgery (BJA Educ 2019)."
+   ],
+   "refs": [
+    {
+     "t": "Prilotekal (hyperbaric prilocaine 2%) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/43983/spc"
+    },
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    },
+    {
+     "t": "Spinal anaesthesia for ambulatory surgery: licensed intrathecal agents. BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807930"
+    }
+   ]
+  },
+  {
+   "id": "chloroprocaine",
+   "cat": "la",
+   "name": "Chloroprocaine",
+   "cls": "Ester LA (2-chloroprocaine)",
+   "tag": "Very short spinal for quick day cases; plasma esterases",
+   "glance": {
+    "dose": "Spinal 1%: 40–50 mg (max 50 mg)",
+    "onset": "Fast",
+    "dur": "Spinal about 80–100 min (dose-dependent)",
+    "half": "About 6 min (plasma)"
+   },
+   "moa": [
+    "Na⁺ channel block; ester hydrolysed by plasma cholinesterase to PABA-related metabolite."
+   ],
+   "dose": [
+    "Spinal (Ampres 10 mg/mL): 40–50 mg (4–5 mL) for block to T10; maximum 50 mg; procedures up to about 40 min.",
+    "Max for other routes (Taylor 2020): 11 mg/kg plain, 14 mg/kg with adrenaline.",
+    "Max dose: see \"LA max dose\" in OT calculators (same numbers, one source)."
+   ],
+   "pk": [
+    "pKa about 9.1 (high) but fast onset because large doses/concentrations are used; plasma half-life about 6 min."
+   ],
+   "organ": [
+    "Low systemic toxicity (rapid hydrolysis).",
+    "Ester: PABA → allergy more likely than with amides."
+   ],
+   "ind": [
+    "Short day-case spinals (e.g. knee arthroscopy), procedures up to about 40 min"
+   ],
+   "adv": [
+    "Hypotension, high block (spinal)",
+    "Allergy (ester)"
+   ],
+   "ci": [
+    "Ester or PABA allergy",
+    "Children and adolescents (spinal product)"
+   ],
+   "organx": [
+    "Genetic or acquired low cholinesterase, advanced liver disease: longer effect."
+   ],
+   "ix": [
+    "Drugs that lower cholinesterase activity may prolong it."
+   ],
+   "rev": "—",
+   "pearls": [
+    "Fast onset despite a high pKa: it is given in high concentration (mass action).",
+    "UK licensed intrathecal 1% chloroprocaine in 2013, after hyperbaric prilocaine in 2010 (BJA Educ 2019)."
+   ],
+   "refs": [
+    {
+     "t": "Ampres (chloroprocaine 1%) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/15158/smpc"
+    },
+    {
+     "t": "Taylor A, McLeod G. Basic pharmacology of local anaesthetics. BJA Educ 2020;20:34–41 (see corrigendum for Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030"
+    },
+    {
+     "t": "Spinal anaesthesia for ambulatory surgery: licensed intrathecal agents. BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807930"
+    }
+   ]
+  },
+  {
+   "id": "oxytocin",
+   "cat": "obstetric",
+   "name": "Oxytocin",
+   "cls": "Synthetic posterior pituitary hormone",
+   "tag": "First-line uterotonic; give slowly (hypotension); low doses work at elective CS",
+   "glance": {
+    "dose": "Elective CS 1 IU slow + 2.5–7.5 IU/h; intrapartum CS 3 IU + 7.5–15 IU/h (consensus)",
+    "onset": "About 1 min IV",
+    "dur": "Short (needs infusion)",
+    "half": "Minutes"
+   },
+   "moa": [
+    "Oxytocin receptors on myometrium → contraction; also vasodilatation (hypotension, tachycardia) and weak antidiuretic action."
+   ],
+   "dose": [
+    "UK label at caesarean: 5 IU IV infusion over 5 min after delivery.",
+    "Consensus 2019 (Anaesthesia): elective CS 1 IU bolus, then 2.5–7.5 IU/h; intrapartum CS 3 IU over at least 30 s, then 7.5–15 IU/h; further 3 IU after 2 min if needed.",
+    "After vaginal delivery: 5 IU slowly IV, or 5–10 IU IM.",
+    "Labour induction: start 1–4 milliunits/min, max 20 milliunits/min (label)."
+   ],
+   "pk": [
+    "Very short half-life (minutes), so effect needs an infusion."
+   ],
+   "organ": [
+    "Hypotension, tachycardia, ST changes with fast boluses.",
+    "Water intoxication with large doses in large fluid volumes (antidiuretic)."
+   ],
+   "ind": [
+    "Prevention and treatment of PPH",
+    "Induction and augmentation of labour"
+   ],
+   "adv": [
+    "Hypotension, tachycardia, myocardial ischaemia",
+    "Nausea, headache, flushing",
+    "Hyponatraemia, water intoxication"
+   ],
+   "ci": [
+    "Hypertonic uterus, fetal distress (for induction)",
+    "Within 6 h of vaginal prostaglandins (induction)"
+   ],
+   "organx": [
+    "Cardiac disease: give very slowly or as an infusion; individualise."
+   ],
+   "ix": [
+    "Vasoconstrictors: hypertension (with prostaglandins/ephedrine).",
+    "Volatile agents relax the uterus."
+   ],
+   "rev": "Stop the infusion.",
+   "pearls": [
+    "Intrapartum CS needs more oxytocin than elective CS (consensus): 3 IU vs 1 IU to start.",
+    "Fast large boluses have been linked to cardiovascular collapse and deaths: give slowly."
+   ],
+   "refs": [
+    {
+     "t": "Oxytocin 10 IU/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/9334/smpc"
+    },
+    {
+     "t": "Kinsella SM et al. International consensus statement on uterotonic agents during caesarean section. Anaesthesia 2019;74:1305–19",
+     "u": "https://doi.org/10.1111/anae.14757"
+    },
+    {
+     "t": "Uterotonic drugs in major obstetric haemorrhage (Table 1). BJA Educ 2022",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1"
+    }
+   ]
+  },
+  {
+   "id": "carbetocin",
+   "cat": "obstetric",
+   "name": "Carbetocin",
+   "cls": "Long-acting oxytocin analogue",
+   "tag": "One dose instead of an infusion; first-line alternative to oxytocin",
+   "glance": {
+    "dose": "100 mcg IV over at least 30 s",
+    "onset": "1–2 min",
+    "dur": "About 1 h (longer than oxytocin)",
+    "half": "Longer than oxytocin"
+   },
+   "moa": [
+    "Oxytocin receptor agonist with a longer half-life."
+   ],
+   "dose": [
+    "100 mcg IV slowly (over at least 30 s) after delivery (BJA Educ 2022 table).",
+    "Consensus 2019: requirements are higher at intrapartum than elective CS; move early to a second-line agent if tone is poor."
+   ],
+   "pk": [
+    "Longer half-life than oxytocin, so a single dose covers the early period."
+   ],
+   "organ": [
+    "Similar to oxytocin: hypotension, flushing, tachycardia."
+   ],
+   "ind": [
+    "Prevention of uterine atony after caesarean (and vaginal) delivery"
+   ],
+   "adv": [
+    "Hypotension, flushing, nausea, headache"
+   ],
+   "ci": [
+    "As for oxytocin; caution in cardiovascular disease (consult the label)"
+   ],
+   "organx": [
+    "Cardiac disease: individualise (consensus)."
+   ],
+   "ix": [
+    "Vasoconstrictors: hypertension."
+   ],
+   "rev": "—",
+   "pearls": [
+    "Less need for extra uterotonics than oxytocin 5 IU bolus in a Dutch elective CS cohort.",
+    "Not an infusion drug: one slow bolus."
+   ],
+   "refs": [
+    {
+     "t": "Uterotonic drugs in major obstetric haemorrhage (Table 1). BJA Educ 2022",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1"
+    },
+    {
+     "t": "Kinsella SM et al. International consensus statement on uterotonic agents during caesarean section. Anaesthesia 2019;74:1305–19",
+     "u": "https://doi.org/10.1111/anae.14757"
+    },
+    {
+     "t": "Carbetocin vs oxytocin at elective caesarean (Netherlands). Arch Gynecol Obstet 2013",
+     "u": "https://doi.org/10.1007/s00404-012-2693-8"
+    }
+   ]
+  },
+  {
+   "id": "ergometrine",
+   "cat": "obstetric",
+   "name": "Ergometrine",
+   "cls": "Ergot alkaloid",
+   "tag": "Strong sustained uterine contraction; avoid in hypertension",
+   "glance": {
+    "dose": "200–500 mcg IM (IV slowly only in severe PPH)",
+    "onset": "Minutes (IV faster)",
+    "dur": "Hours (sustained)",
+    "half": "—"
+   },
+   "moa": [
+    "Acts at α-adrenergic, dopamine and 5-HT receptors → tonic uterine contraction and vasoconstriction."
+   ],
+   "dose": [
+    "Third stage / PPH: 200–500 mcg IM (often 500 mcg with oxytocin 5 IU as Syntometrine).",
+    "Severe PPH: 250–500 mcg slow IV.",
+    "May repeat after 2 h (BJA Educ 2022)."
+   ],
+   "pk": [
+    "Liver CYP3A4 metabolism."
+   ],
+   "organ": [
+    "Hypertension, coronary spasm, nausea and vomiting (common), pulmonary oedema (rare)."
+   ],
+   "ind": [
+    "PPH (second-line after oxytocin/carbetocin)"
+   ],
+   "adv": [
+    "Hypertension, angina, MI",
+    "Severe nausea and vomiting",
+    "Vasoconstriction, pulmonary oedema"
+   ],
+   "ci": [
+    "Severe hypertension, pre-eclampsia, eclampsia",
+    "Severe cardiac disease, occlusive vascular disease (Raynaud)",
+    "Severe liver or renal impairment, sepsis",
+    "Before delivery of the baby / uterine inertia"
+   ],
+   "organx": [
+    "Breastfeeding: may suppress lactation with repeated use."
+   ],
+   "ix": [
+    "Strong CYP3A4 inhibitors (macrolides, azoles, HIV protease inhibitors): ergotism.",
+    "Vasoconstrictors and sympathomimetics: more hypertension.",
+    "Volatile agents reduce its effect."
+   ],
+   "rev": "Supportive: treat hypertension and vomiting.",
+   "pearls": [
+    "Pre-eclampsia = no ergometrine (hypertensive crisis, stroke)."
+   ],
+   "refs": [
+    {
+     "t": "Ergometrine injection SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6265/smpc"
+    },
+    {
+     "t": "Ergometrine injection SmPC (doses, emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/20884/spc"
+    },
+    {
+     "t": "Uterotonic drugs in major obstetric haemorrhage (Table 1). BJA Educ 2022",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1"
+    }
+   ]
+  },
+  {
+   "id": "carboprost",
+   "cat": "obstetric",
+   "name": "Carboprost",
+   "cls": "Prostaglandin F2α analogue",
+   "tag": "Refractory atonic PPH; IM only; asthma risk",
+   "glance": {
+    "dose": "250 mcg deep IM, every 15 min if needed (max 2 mg = 8 doses)",
+    "onset": "Peak plasma 20–30 min after IM",
+    "dur": "Levels low by 3 h",
+    "half": "—"
+   },
+   "moa": [
+    "PGF2α receptor agonist → strong myometrial contraction; also bronchial and gut smooth muscle contraction."
+   ],
+   "dose": [
+    "250 mcg (1 mL) deep IM or intramyometrial; repeat about every 1.5 h, or no sooner than 15 min in severe cases; max 2 mg (8 doses).",
+    "Never IV."
+   ],
+   "pk": [
+    "Peak 20–30 min after IM; levels fall by 3 h."
+   ],
+   "organ": [
+    "Very common: diarrhoea, vomiting, nausea, temperature rise.",
+    "Bronchoconstriction in asthmatics."
+   ],
+   "ind": [
+    "PPH from uterine atony not controlled by oxytocin and ergometrine"
+   ],
+   "adv": [
+    "Vomiting and diarrhoea (about two-thirds in trials), fever, flushing",
+    "Bronchospasm / asthma"
+   ],
+   "ci": [
+    "Acute pelvic inflammatory disease",
+    "Active cardiac, pulmonary, renal or liver disease",
+    "Pregnancy (before delivery)",
+    "Asthma (special caution; avoid in most protocols)"
+   ],
+   "organx": [
+    "Asthma: bronchospasm risk."
+   ],
+   "ix": [
+    "Other uterotonics: additive."
+   ],
+   "rev": "Bronchospasm: bronchodilators.",
+   "pearls": [
+    "IM or intramyometrial only; IV can cause severe bronchospasm and hypertension.",
+    "Max 8 doses."
+   ],
+   "refs": [
+    {
+     "t": "Hemabate (carboprost) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1084/smpc"
+    },
+    {
+     "t": "Uterotonic drugs in major obstetric haemorrhage (Table 1). BJA Educ 2022",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125414/table/tbl1"
     }
    ]
   }
