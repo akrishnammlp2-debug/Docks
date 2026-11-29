@@ -974,6 +974,1866 @@
      "u": "https://pubmed.ncbi.nlm.nih.gov/22222688/"
     }
    ]
+  },
+  {
+   "id": "femoral",
+   "cat": "lower",
+   "short": "Femoral",
+   "name": "Femoral nerve block",
+   "tag": "Anterior thigh, femur and knee · L2–L4",
+   "summary": "The femoral nerve lies lateral to the femoral artery, under the fascia iliaca, on the iliopsoas. A small volume beside it covers the front of the thigh, femur and knee, and the saphenous territory down to the medial ankle.",
+   "ind": [
+    "Femur, patella, quadriceps tendon and knee surgery",
+    "Analgesia for femoral shaft and hip fracture (with fascia iliaca as an alternative)"
+   ],
+   "pos": "Supine, leg straight and slightly externally rotated",
+   "probe": "Linear, transverse at the femoral crease over the femoral pulse",
+   "needle": "In-plane, lateral to medial (or out-of-plane)",
+   "target": "Under the fascia iliaca, immediately lateral to the femoral nerve",
+   "vol": "10–15 mL (NYSORA)",
+   "cover": "Front of thigh, femur, knee joint, medial leg to the ankle (saphenous)",
+   "spares": "Lateral thigh (LFCN), medial thigh (obturator), back of thigh and leg (sciatic)",
+   "sono": "Lateral to medial: Nerve, Artery, Vein (\"NAVY\"). The nerve is a bright flat triangle or oval on the iliopsoas, under the bright fascia iliaca. If you see two arteries (deep femoral branching), scan higher.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "f",
+      [
+       0,
+       50,
+       320,
+       52
+      ],
+      "Fascia lata",
+      30,
+      44
+     ],
+     [
+      "m",
+      95,
+      145,
+      90,
+      34,
+      "Iliopsoas"
+     ],
+     [
+      "f",
+      [
+       10,
+       100,
+       140,
+       102,
+       200,
+       112
+      ],
+      "Fascia iliaca",
+      50,
+      94
+     ],
+     [
+      "n",
+      168,
+      114,
+      10,
+      "Femoral n.",
+      160,
+      140
+     ],
+     [
+      "a",
+      228,
+      112,
+      13,
+      "FA"
+     ],
+     [
+      "v",
+      276,
+      118,
+      17,
+      11,
+      "FV"
+     ]
+    ],
+    "nd": [
+     8,
+     72,
+     152,
+     116
+    ],
+    "la": [
+     160,
+     118,
+     30,
+     10
+    ]
+   },
+   "cov": [
+    "thigh-ant",
+    "knee",
+    "leg-med",
+    "ankle-med"
+   ],
+   "side": "quadriceps weakness: falls risk when walking",
+   "anat": [
+    "Forms in the psoas from the posterior divisions of L2–L4, then runs between psoas and iliacus under the fascia iliaca.",
+    "Passes under the inguinal ligament lateral to the femoral sheath (artery and vein have their own fascial sheath).",
+    "Divides soon after the ligament into anterior (sartorius, skin) and posterior (quadriceps, saphenous) branches."
+   ],
+   "steps": [
+    "Find the femoral artery at the crease; if two arteries are seen, slide up until there is one.",
+    "Identify fascia lata, fascia iliaca and the nerve beside the artery.",
+    "Pass both fasciae (two \"pops\") and inject beside the nerve; spread should lift the fascia iliaca or surround the nerve."
+   ],
+   "comp": [
+    "Quadriceps weakness and falls",
+    "Femoral artery puncture",
+    "Nerve injury (rare), LAST"
+   ],
+   "tips": [
+    "Spread under the wrong fascia (above fascia iliaca) is the common cause of failure.",
+    "After hip arthroscopy, fluid can push the nerve and artery deeper.",
+    "For knee analgesia that spares the quadriceps, choose an adductor canal block."
+   ],
+   "pearls": [
+    "Lateral to medial in the femoral triangle: nerve, artery, vein, empty space, lymphatics (NAVEL).",
+    "The \"3-in-1\" block (Winnie 1973) hoped to reach the obturator and LFCN too: studies show it mostly blocks the femoral nerve.",
+    "Saphenous nerve is its longest sensory branch: medial leg to the medial malleolus."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided femoral nerve block",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-femoral-nerve-block/"
+    },
+    {
+     "t": "ASRA How I do it: Lumbar plexus block (on 3-in-1 coverage) 2025",
+     "u": "https://asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2025/08/12/how-i-do-it--lumbar-plexus-block"
+    }
+   ]
+  },
+  {
+   "id": "fascia-iliaca",
+   "cat": "lower",
+   "short": "Fascia iliaca",
+   "name": "Fascia iliaca block (infrainguinal)",
+   "tag": "Anterior and lateral thigh · femoral ± LFCN",
+   "summary": "A volume block: local anaesthetic placed under the fascia iliaca lateral to the femoral nerve spreads medially to the femoral nerve and laterally to the LFCN. The needle stays away from the nerve and vessels.",
+   "ind": [
+    "Hip fracture analgesia (also in the emergency department)",
+    "Anterior thigh and knee surgery analgesia"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, transverse near the femoral crease, lateral to the femoral artery",
+   "needle": "In-plane, lateral to medial",
+   "target": "Under the fascia iliaca, over the iliacus, about one-third of the way from the artery to the ASIS",
+   "vol": "20–40 mL of dilute local anaesthetic (e.g. ropivacaine 0.2%) (NYSORA)",
+   "cover": "Anterior and lateral thigh; femoral and LFCN territories",
+   "spares": "Obturator nerve in most patients (medial thigh)",
+   "sono": "Sartorius laterally, iliacus muscle under the bright fascia iliaca, the femoral nerve and artery medially. Success is a medial–lateral spread that lifts the fascia iliaca off the iliacus.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "m",
+      70,
+      58,
+      58,
+      15,
+      "Sartorius"
+     ],
+     [
+      "m",
+      150,
+      132,
+      140,
+      32,
+      "Iliacus"
+     ],
+     [
+      "f",
+      [
+       8,
+       92,
+       306,
+       98
+      ],
+      "Fascia iliaca",
+      80,
+      86
+     ],
+     [
+      "n",
+      258,
+      110,
+      8,
+      "Femoral n.",
+      250,
+      128
+     ],
+     [
+      "a",
+      302,
+      106,
+      12,
+      "FA"
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     122,
+     100
+    ],
+    "la": [
+     150,
+     102,
+     90,
+     8
+    ]
+   },
+   "cov": [
+    "thigh-ant",
+    "thigh-lat",
+    "knee"
+   ],
+   "cov2": [
+    "leg-med"
+   ],
+   "side": "quadriceps weakness",
+   "anat": [
+    "Femoral nerve and LFCN both lie under the fascia iliaca in the pelvis; obturator lies deeper and medial, outside this plane at the groin."
+   ],
+   "steps": [
+    "Start lateral to the artery; find the fascia iliaca over the iliacus.",
+    "Advance to just under the fascia; inject and watch it peel the fascia off the muscle, medially and laterally."
+   ],
+   "comp": [
+    "Few: LAST (large volumes), haematoma, quadriceps weakness"
+   ],
+   "tips": [
+    "Use a dilute solution so a large volume stays within the maximum dose.",
+    "The suprainguinal approach gives more reliable spread to the hip nerves."
+   ],
+   "pearls": [
+    "Dalens 1989 described the landmark fascia iliaca block (two \"pops\" one-third of the way from ASIS to pubic tubercle).",
+    "Obturator nerve block from an infrainguinal injection is unreliable."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided fascia iliaca block",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-fascia-iliaca-block/"
+    },
+    {
+     "t": "ASRA How I do it: Suprainguinal fascia iliaca block 2020",
+     "u": "https://asra.com/guidelines-articles/how-i-do-it/by-publication-date/asra-news/2020/11/01/how-i-do-it-suprainguinal-fascia-iliaca-block"
+    }
+   ]
+  },
+  {
+   "id": "sifi",
+   "cat": "lower",
+   "short": "SIFI",
+   "name": "Suprainguinal fascia iliaca block (SIFI)",
+   "tag": "Hip, anterior and lateral thigh · above the inguinal ligament",
+   "summary": "Hebbard's 2011 approach: the needle goes under the fascia iliaca above the inguinal ligament and the local anaesthetic spreads up into the iliac fossa, reaching the femoral nerve and LFCN (and sometimes the obturator) more reliably than the infrainguinal block.",
+   "ind": [
+    "Hip fracture and hip arthroplasty analgesia",
+    "Thigh and knee surgery analgesia"
+   ],
+   "pos": "Supine, hip extended; retract any abdominal pannus",
+   "probe": "Linear, parasagittal just medial and inferior to the ASIS, then slide medially to the AIIS",
+   "needle": "In-plane, caudal to cephalad",
+   "target": "Under the fascia iliaca, deep to the \"bow tie\" of internal oblique and sartorius, spreading cephalad",
+   "vol": "Commonly 30–40 mL (20 mL reached femoral and LFCN in a cadaver study)",
+   "cover": "Anterior and lateral thigh, hip analgesia",
+   "spares": "Obturator nerve is variable",
+   "sono": "The \"bow tie\" (horizontal hourglass): internal oblique (cephalad) and sartorius (caudad) meeting over the iliacus at the AIIS. The fascia iliaca is the bright line on the iliacus; the deep circumflex iliac artery runs just above it.",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      72,
+      66,
+      72,
+      18,
+      "Internal oblique"
+     ],
+     [
+      "m",
+      252,
+      66,
+      68,
+      16,
+      "Sartorius"
+     ],
+     [
+      "m",
+      160,
+      138,
+      150,
+      30,
+      "Iliacus"
+     ],
+     [
+      "f",
+      [
+       8,
+       104,
+       312,
+       102
+      ],
+      "Fascia iliaca",
+      160,
+      120
+     ],
+     [
+      "b",
+      30,
+      182,
+      290,
+      176,
+      "Ilium (AIIS)"
+     ],
+     [
+      "a",
+      118,
+      97,
+      4,
+      "DCIA",
+      118,
+      88
+     ]
+    ],
+    "nd": [
+     312,
+     40,
+     168,
+     108
+    ],
+    "la": [
+     118,
+     110,
+     62,
+     8
+    ]
+   },
+   "cov": [
+    "thigh-ant",
+    "thigh-lat"
+   ],
+   "cov2": [
+    "hip",
+    "knee",
+    "thigh-med"
+   ],
+   "side": "quadriceps weakness",
+   "anat": [
+    "Femoral, LFCN and obturator nerves share a compartment under the fascia iliaca for a short distance in the pelvis.",
+    "The anterior hip capsule is supplied by the femoral, obturator and accessory obturator nerves."
+   ],
+   "steps": [
+    "Find the AIIS and the bow tie; identify the fascia iliaca and the DCIA.",
+    "Advance from caudal through sartorius until under the fascia iliaca.",
+    "Inject and watch the fascia lift and the spread travel cephalad under the internal oblique."
+   ],
+   "comp": [
+    "Vascular puncture (DCIA)",
+    "LAST (large volume)",
+    "Quadriceps weakness"
+   ],
+   "tips": [
+    "Spread should go cephalad into the iliac fossa; tilt the probe to follow it.",
+    "Combines well with PENG for hip surgery (PENG covers the capsule, SIFI the skin and LFCN)."
+   ],
+   "pearls": [
+    "Bow tie sign = internal oblique + sartorius over the iliacus.",
+    "Better hip analgesia than infrainguinal because spread reaches higher, where the articular branches leave."
+   ],
+   "refs": [
+    {
+     "t": "ASRA How I do it: Suprainguinal fascia iliaca block 2020",
+     "u": "https://asra.com/guidelines-articles/how-i-do-it/by-publication-date/asra-news/2020/11/01/how-i-do-it-suprainguinal-fascia-iliaca-block"
+    },
+    {
+     "t": "Minimum effective volume for suprainguinal FICB. Sci Rep 2020",
+     "u": "https://link.springer.com/article/10.1038/s41598-020-79059-7"
+    }
+   ]
+  },
+  {
+   "id": "peng",
+   "cat": "lower",
+   "short": "PENG",
+   "name": "Pericapsular nerve group (PENG) block",
+   "tag": "Anterior hip capsule · motor-sparing",
+   "summary": "Girón-Arango 2018: local anaesthetic in the plane between the psoas tendon and the pubic ramus, near the iliopubic eminence, where the high articular branches of the femoral and accessory obturator nerves reach the anterior hip capsule.",
+   "ind": [
+    "Hip fracture analgesia",
+    "Hip arthroplasty analgesia (with LFCN or SIFI for the skin)"
+   ],
+   "pos": "Supine",
+   "probe": "Curvilinear, transverse over the AIIS, then rotated about 45° to line up with the pubic ramus",
+   "needle": "In-plane, lateral to medial, to bone",
+   "target": "Plane between the psoas tendon (front) and the iliopubic eminence / pubic ramus (back)",
+   "vol": "About 20 mL; larger volumes spread to the femoral nerve itself",
+   "cover": "Anterior hip capsule (joint analgesia)",
+   "spares": "Skin: add an LFCN block or SIFI for incision pain",
+   "sono": "Bright bony line of the ilium and iliopubic eminence; the psoas tendon is a bright oval on it, with the femoral artery and nerve medial and superficial.",
+   "us": {
+    "probe": "curv",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "m",
+      168,
+      98,
+      62,
+      22,
+      "Iliopsoas"
+     ],
+     [
+      "f",
+      [
+       150,
+       120,
+       188,
+       120
+      ],
+      "Psoas tendon",
+      172,
+      134
+     ],
+     [
+      "b",
+      30,
+      166,
+      300,
+      154,
+      "Iliopubic eminence / pubic ramus"
+     ],
+     [
+      "a",
+      246,
+      82,
+      10,
+      "FA"
+     ],
+     [
+      "n",
+      208,
+      82,
+      7,
+      "FN",
+      206,
+      70
+     ]
+    ],
+    "nd": [
+     22,
+     40,
+     166,
+     142
+    ],
+    "la": [
+     166,
+     142,
+     40,
+     8
+    ]
+   },
+   "cov2": [
+    "hip"
+   ],
+   "side": "quadriceps weakness with larger volumes (spread to the femoral nerve)",
+   "anat": [
+    "Anterior capsule: femoral nerve (anterolateral), obturator nerve (inferomedial), accessory obturator (present in about 10–30%).",
+    "The femoral and accessory obturator articular branches run between the AIIS and the iliopubic eminence."
+   ],
+   "steps": [
+    "Find the AIIS, slide medially to the iliopubic eminence, rotate the probe along the ramus.",
+    "Identify psoas tendon, femoral artery and nerve.",
+    "Advance to bone under the tendon; inject and see the tendon lift."
+   ],
+   "comp": [
+    "Femoral artery puncture",
+    "Quadriceps weakness (volume-related)",
+    "Bladder or bowel are not in the path at the correct level"
+   ],
+   "tips": [
+    "Contact bone before injecting.",
+    "Cadaver work suggests the obturator articular branches are often missed; spread to the femoral nerve rises with volume."
+   ],
+   "pearls": [
+    "PENG = pericapsular nerve group; aimed at joint branches, not the main nerves.",
+    "Motor-sparing at lower volumes, a main reason it is popular for hip fracture.",
+    "No skin anaesthesia: it is not a surgical block on its own."
+   ],
+   "refs": [
+    {
+     "t": "Girón-Arango L et al. PENG block for hip fracture. Reg Anesth Pain Med 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30063657/"
+    },
+    {
+     "t": "PENG block volume and spread: cadaver study (PubMed 36727847)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36727847/"
+    },
+    {
+     "t": "StatPearls: PENG block",
+     "u": "https://www.statpearls.com/point-of-care/128949"
+    }
+   ]
+  },
+  {
+   "id": "adductor-canal",
+   "cat": "lower",
+   "short": "Adductor canal",
+   "name": "Adductor canal (saphenous) block",
+   "tag": "Knee analgesia · quadriceps-sparing",
+   "summary": "The saphenous nerve and nerve to vastus medialis run with the femoral artery under the sartorius. Blocking them here gives knee analgesia with far less quadriceps weakness than a femoral block.",
+   "ind": [
+    "Knee arthroplasty, ACL and other knee surgery analgesia",
+    "Medial leg and ankle (with sciatic) for foot and ankle surgery",
+    "Saphenous vein harvesting or stripping"
+   ],
+   "pos": "Supine, leg slightly externally rotated",
+   "probe": "Linear, transverse on the anteromedial thigh (mid to lower third)",
+   "needle": "In-plane, lateral to medial",
+   "target": "Under the sartorius, just anterior (lateral) to the femoral artery",
+   "vol": "5–10 mL for a saphenous block; up to about 20 mL for knee analgesia (NYSORA)",
+   "cover": "Knee (anteromedial), medial leg to the medial malleolus",
+   "spares": "Posterior knee (iPACK covers it), lateral knee",
+   "sono": "Sartorius forms the roof; vastus medialis laterally, adductor longus/magnus medially. The femoral artery and vein lie under sartorius with the small bright saphenous nerve next to the artery.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "m",
+      182,
+      55,
+      70,
+      22,
+      "Sartorius"
+     ],
+     [
+      "m",
+      78,
+      112,
+      62,
+      40,
+      "Vastus medialis"
+     ],
+     [
+      "m",
+      262,
+      122,
+      54,
+      40,
+      "Adductor"
+     ],
+     [
+      "b",
+      36,
+      176,
+      140,
+      176,
+      "Femur"
+     ],
+     [
+      "a",
+      182,
+      104,
+      10,
+      "FA"
+     ],
+     [
+      "v",
+      192,
+      128,
+      11,
+      8,
+      "FV"
+     ],
+     [
+      "n",
+      164,
+      93,
+      5,
+      "Saphenous n.",
+      140,
+      84
+     ]
+    ],
+    "nd": [
+     8,
+     62,
+     168,
+     96
+    ],
+    "la": [
+     176,
+     97,
+     24,
+     10
+    ]
+   },
+   "cov": [
+    "leg-med",
+    "ankle-med"
+   ],
+   "cov2": [
+    "knee"
+   ],
+   "side": "mild quadriceps weakness possible (vastus medialis), more with large proximal volumes",
+   "anat": [
+    "The true adductor canal runs from the apex of the femoral triangle (where sartorius crosses the medial border of adductor longus) to the adductor hiatus.",
+    "Mid-thigh injections are often actually femoral triangle blocks (more proximal, more motor block).",
+    "Contents: femoral artery and vein, saphenous nerve, nerve to vastus medialis, sometimes branches of the obturator nerve."
+   ],
+   "steps": [
+    "Find the artery under sartorius; colour Doppler if unsure.",
+    "Advance under sartorius to the lateral side of the artery.",
+    "Inject and see spread around the artery under the sartorius roof."
+   ],
+   "comp": [
+    "Vascular puncture",
+    "Some quadriceps weakness (less than femoral)",
+    "LAST"
+   ],
+   "tips": [
+    "A more distal injection (true canal) spares more motor function.",
+    "Pair with iPACK for posterior knee pain after knee replacement."
+   ],
+   "pearls": [
+    "Quadriceps-sparing alternative to femoral block for knee replacement.",
+    "Femoral triangle apex = medial border of sartorius crossing medial border of adductor longus.",
+    "Hunter's (subsartorial) canal is the old name."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided saphenous (adductor canal) block",
+     "u": "https://www.nysora.com/topics/regional-anesthesia-for-specific-surgical-procedures/lower-extremity-regional-anesthesia-for-specific-surgical-procedures/foot-and-anckle/ultrasound-guided-saphenous-subsartorius-adductor-canal-nerve-block/"
+    },
+    {
+     "t": "Defining the adductor canal with ultrasound: femoral triangle vs canal (PMC5318152)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5318152"
+    }
+   ]
+  },
+  {
+   "id": "ipack",
+   "cat": "lower",
+   "short": "iPACK",
+   "name": "iPACK block",
+   "tag": "Posterior knee capsule · motor-sparing",
+   "summary": "Infiltration between the popliteal artery and the capsule of the knee (Sinha). Blocks the articular branches to the back of the knee while sparing the tibial and common peroneal nerve trunks, so no foot drop.",
+   "ind": [
+    "Posterior knee pain after knee arthroplasty (with adductor canal block)",
+    "ACL and other knee surgery"
+   ],
+   "pos": "Supine with knee flexed (original technique prone)",
+   "probe": "Curvilinear or linear, on the lower medial thigh, then slide to just above the popliteal crease where the femoral shaft changes to condyles",
+   "needle": "In-plane, medial to lateral",
+   "target": "Plane between the popliteal artery and the femur",
+   "vol": "About 20 mL (range 15–25 mL), injected in 3 mL aliquots while withdrawing",
+   "cover": "Posterior knee capsule",
+   "spares": "Main tibial and common peroneal nerves (foot and leg sensation and power)",
+   "sono": "The femoral shaft is a continuous bright line (just above the condyles, which look broken). The popliteal artery lies above it; the tibial nerve is superficial to the artery.",
+   "us": {
+    "probe": "curv",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "b",
+      40,
+      152,
+      270,
+      152,
+      "Femur (just above condyles)"
+     ],
+     [
+      "a",
+      182,
+      96,
+      11,
+      "Popliteal a."
+     ],
+     [
+      "v",
+      204,
+      76,
+      12,
+      8,
+      "PV"
+     ],
+     [
+      "n",
+      176,
+      56,
+      7,
+      "Tibial n."
+     ]
+    ],
+    "nd": [
+     8,
+     122,
+     250,
+     128
+    ],
+    "la": [
+     196,
+     128,
+     64,
+     10
+    ]
+   },
+   "cov2": [
+    "knee-post"
+   ],
+   "anat": [
+    "Articular branches of the tibial nerve (and the posterior branch of the obturator nerve) pass between the popliteal artery and the femur to reach the posterior capsule."
+   ],
+   "steps": [
+    "Find the femoral shaft just cranial to the condyles with the artery above it.",
+    "Insert medially, advance between artery and femur to about 2 cm beyond the lateral edge of the artery.",
+    "Inject 3 mL at a time while withdrawing."
+   ],
+   "comp": [
+    "Popliteal vessel puncture",
+    "Common peroneal or tibial nerve block (foot drop) if the tip goes too far lateral or too superficial"
+   ],
+   "tips": [
+    "Do not push more than 2 cm past the lateral edge of the artery: the common peroneal nerve lies laterally.",
+    "Inject as you withdraw for an even spread."
+   ],
+   "pearls": [
+    "iPACK = interspace between the Popliteal Artery and Capsule of the Knee.",
+    "Adductor canal + iPACK = motor-sparing knee replacement analgesia."
+   ],
+   "refs": [
+    {
+     "t": "ASRA How I do it: iPACK (Sinha) 2020",
+     "u": "https://asra.com/guidelines-articles/how-i-do-it/by-publication-date/asra-news/2020/05/03/how-i-do-it-infiltration-between-popliteal-artery-and-capsule-of-knee-(ipack)"
+    }
+   ]
+  },
+  {
+   "id": "popliteal",
+   "cat": "lower",
+   "short": "Popliteal sciatic",
+   "name": "Popliteal sciatic nerve block",
+   "tag": "Below the knee (except medial) · foot and ankle",
+   "summary": "The sciatic nerve divides into tibial and common peroneal nerves near the top of the popliteal fossa. Injecting inside their shared paraneural (Vloka) sheath, at or just above the split, blocks both.",
+   "ind": [
+    "Foot, ankle and Achilles tendon surgery",
+    "Below-knee analgesia (with a saphenous block for the medial side)"
+   ],
+   "pos": "Prone, lateral, or supine with the leg raised (lateral approach)",
+   "probe": "Linear, transverse in the popliteal fossa, then scan up to the bifurcation",
+   "needle": "In-plane from lateral (or posterior)",
+   "target": "Inside the paraneural sheath between tibial and common peroneal nerves, at the point where they start to separate",
+   "vol": "15–20 mL (NYSORA)",
+   "cover": "Leg below the knee and the foot, except the medial strip",
+   "spares": "Medial leg and foot (saphenous)",
+   "sono": "Popliteal artery about 3–4 cm deep with the vein just superficial; the tibial nerve sits superficial and lateral to the vein, the common peroneal more lateral. Biceps femoris lateral, semimembranosus and semitendinosus medial. Ankle movement makes the nerves \"see-saw\".",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      72,
+      92,
+      56,
+      30,
+      "Semimembranosus",
+      76,
+      95
+     ],
+     [
+      "m",
+      262,
+      92,
+      54,
+      30,
+      "Biceps femoris"
+     ],
+     [
+      "n",
+      170,
+      72,
+      9,
+      "Tibial n.",
+      150,
+      56
+     ],
+     [
+      "n",
+      204,
+      62,
+      7,
+      "CPN",
+      210,
+      48
+     ],
+     [
+      "v",
+      166,
+      104,
+      10,
+      7,
+      "PV"
+     ],
+     [
+      "a",
+      160,
+      126,
+      10,
+      "Popliteal a."
+     ]
+    ],
+    "nd": [
+     312,
+     60,
+     188,
+     68
+    ],
+    "la": [
+     186,
+     67,
+     30,
+     18
+    ]
+   },
+   "cov": [
+    "leg-al",
+    "leg-post",
+    "foot",
+    "sole"
+   ],
+   "side": "foot drop and loss of ankle power (expected while it lasts)",
+   "anat": [
+    "Tibial and common peroneal nerves run in a common paraneural sheath from the pelvis; they usually diverge 5–10 cm above the popliteal crease (variable).",
+    "Common peroneal follows biceps femoris laterally round the fibular neck."
+   ],
+   "steps": [
+    "Find the artery at the crease, then the tibial nerve; trace up until the CPN joins it.",
+    "Advance in-plane to the sheath between the two components.",
+    "Inject and see spread inside the sheath around both nerves."
+   ],
+   "comp": [
+    "Nerve injury (intraneural injection)",
+    "Vascular puncture",
+    "Pressure injury to the numb heel; falls"
+   ],
+   "tips": [
+    "Tilting the probe caudally makes the nerve stand out from fat.",
+    "Add a saphenous (adductor canal) block for medial ankle or foot surgery."
+   ],
+   "pearls": [
+    "Sub-paraneural injection at the bifurcation gives faster onset.",
+    "Sciatic covers all below-knee sensation except the saphenous strip.",
+    "Children: 0.75 mL/kg ropivacaine 0.2% has been used for foot and ankle surgery (NYSORA)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided popliteal sciatic block",
+     "u": "https://nysora.com/techniques/lower-extremity/ultrasound-guided-popliteal-sciatic-block/"
+    },
+    {
+     "t": "Shevlin S, Johnston D, Turbitt L. The sciatic nerve block. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.04.004"
+    }
+   ]
+  },
+  {
+   "id": "sciatic-subgluteal",
+   "cat": "lower",
+   "short": "Subgluteal sciatic",
+   "name": "Sciatic nerve block, subgluteal approach",
+   "tag": "Below-knee surgery · undivided sciatic trunk",
+   "summary": "At the gluteal crease the undivided sciatic nerve lies under gluteus maximus and lateral to the biceps femoris long head, usually 2–4 cm deep. Easier to image than the transgluteal level.",
+   "ind": [
+    "Below-knee amputation, foot and ankle surgery",
+    "Knee surgery posterior analgesia (with femoral or adductor canal)"
+   ],
+   "pos": "Lateral (block side up, hips and knees flexed) or prone",
+   "probe": "Linear or curvilinear, transverse at the gluteal crease",
+   "needle": "In-plane, lateral to medial",
+   "target": "Around the sciatic nerve under gluteus maximus, beside biceps femoris long head",
+   "vol": "10–20 mL (NYSORA)",
+   "cover": "Whole leg below the knee except the medial strip; hamstrings and posterior knee",
+   "spares": "Medial leg (saphenous); back of thigh skin is variable (PFCN)",
+   "sono": "A flat bright oval or triangle under the gluteus maximus, lateral to the long head of biceps femoris and superficial to adductor magnus.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      160,
+      40,
+      150,
+      20,
+      "Gluteus maximus"
+     ],
+     [
+      "m",
+      206,
+      110,
+      50,
+      22,
+      "Biceps femoris (long head)"
+     ],
+     [
+      "m",
+      92,
+      140,
+      70,
+      28,
+      "Adductor magnus"
+     ],
+     [
+      "n",
+      150,
+      92,
+      12,
+      "Sciatic n.",
+      140,
+      74
+     ],
+     [
+      "b",
+      250,
+      170,
+      312,
+      168,
+      "Femur"
+     ]
+    ],
+    "nd": [
+     312,
+     70,
+     166,
+     90
+    ],
+    "la": [
+     150,
+     92,
+     28,
+     13
+    ]
+   },
+   "cov": [
+    "leg-al",
+    "leg-post",
+    "foot",
+    "sole"
+   ],
+   "cov2": [
+    "knee-post",
+    "thigh-post"
+   ],
+   "side": "foot drop, hamstring weakness",
+   "anat": [
+    "Sciatic nerve (L4–S3) leaves through the greater sciatic foramen below piriformis, runs between greater trochanter and ischial tuberosity, then into the posterior thigh anterior to biceps femoris long head.",
+    "Posterior femoral cutaneous nerve separates early and may be missed below the gluteal level."
+   ],
+   "steps": [
+    "Find the nerve at the crease; slide up and down to confirm a continuous structure.",
+    "Advance in-plane; inject around it."
+   ],
+   "comp": [
+    "Nerve injury, vascular puncture (inferior gluteal artery higher up), LAST",
+    "Falls / pressure areas on the numb leg"
+   ],
+   "tips": [
+    "Ask the patient to move the foot to see the nerve twist.",
+    "Use nerve stimulation if the image is poor."
+   ],
+   "pearls": [
+    "Sciatic nerve = tibial (medial) + common peroneal (lateral) in one sheath.",
+    "PFCN supplies the back of the thigh: blocked at the gluteal level, often missed lower down."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided sciatic nerve block (anterior, transgluteal, subgluteal)",
+     "u": "https://www.nysora.com/topics/regional-anesthesia-for-specific-surgical-procedures/lower-extremity-regional-anesthesia-for-specific-surgical-procedures/foot-and-anckle/ultrasound-guided-sciatic-nerve-block-2/"
+    },
+    {
+     "t": "Shevlin S, Johnston D, Turbitt L. The sciatic nerve block. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.04.004"
+    }
+   ]
+  },
+  {
+   "id": "sciatic-transgluteal",
+   "cat": "lower",
+   "short": "Transgluteal sciatic",
+   "name": "Sciatic nerve block, transgluteal approach",
+   "tag": "Classic posterior approach · through gluteus maximus",
+   "summary": "The sciatic nerve is blocked deep to gluteus maximus between the ischial tuberosity and greater trochanter. More proximal than subgluteal, so the posterior femoral cutaneous nerve is more often included. Deeper: usually a curvilinear probe.",
+   "ind": [
+    "Below-knee and knee surgery",
+    "Hip and thigh surgery analgesia as part of a combined plexus technique"
+   ],
+   "pos": "Lateral (Sims) with hip and knee flexed, or prone",
+   "probe": "Curvilinear, transverse on the buttock between ischial tuberosity and greater trochanter",
+   "needle": "In-plane, lateral to medial",
+   "target": "Deep to gluteus maximus, on quadratus femoris, between the two bony landmarks",
+   "vol": "10–20 mL (NYSORA)",
+   "cover": "Posterior thigh (often), knee (posterior), all below the knee except medial",
+   "spares": "Medial leg (saphenous)",
+   "sono": "Two bright bony shadows: ischial tuberosity medially and greater trochanter laterally. The nerve is a bright oval under gluteus maximus, on quadratus femoris, between them.",
+   "us": {
+    "probe": "curv",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      160,
+      60,
+      140,
+      24,
+      "Gluteus maximus"
+     ],
+     [
+      "m",
+      160,
+      132,
+      80,
+      18,
+      "Quadratus femoris"
+     ],
+     [
+      "b",
+      26,
+      144,
+      108,
+      136,
+      "Ischial tuberosity"
+     ],
+     [
+      "b",
+      214,
+      136,
+      300,
+      142,
+      "Greater trochanter"
+     ],
+     [
+      "n",
+      160,
+      104,
+      12,
+      "Sciatic n.",
+      160,
+      86
+     ]
+    ],
+    "nd": [
+     312,
+     40,
+     176,
+     100
+    ],
+    "la": [
+     160,
+     104,
+     28,
+     13
+    ]
+   },
+   "cov": [
+    "leg-al",
+    "leg-post",
+    "foot",
+    "sole"
+   ],
+   "cov2": [
+    "thigh-post",
+    "knee-post"
+   ],
+   "side": "foot drop, hamstring weakness",
+   "anat": [
+    "Labat's landmark: a line from the PSIS to the greater trochanter, bisected; 5 cm down a perpendicular is the entry point (historic).",
+    "At this level the PFCN still runs close to the sciatic nerve."
+   ],
+   "steps": [
+    "Find both bony landmarks; the nerve lies between them under gluteus maximus.",
+    "Advance in-plane with an echogenic needle; nerve stimulation helps.",
+    "Inject around the nerve."
+   ],
+   "comp": [
+    "Inferior gluteal artery puncture",
+    "Nerve injury",
+    "Discomfort passing through muscle"
+   ],
+   "tips": [
+    "Deep target: lower the frequency, use a curvilinear probe and a longer needle."
+   ],
+   "pearls": [
+    "Labat 1923 described the classic posterior approach.",
+    "More proximal = better chance of blocking the PFCN (posterior thigh skin)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided sciatic nerve block",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-sciatic-nerve-block-2/"
+    },
+    {
+     "t": "Shevlin S, Johnston D, Turbitt L. The sciatic nerve block. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.04.004"
+    }
+   ]
+  },
+  {
+   "id": "sciatic-anterior",
+   "cat": "lower",
+   "short": "Anterior sciatic",
+   "name": "Sciatic nerve block, anterior approach",
+   "tag": "Supine · for trauma, casts or when the patient cannot turn",
+   "summary": "With the patient supine, the sciatic nerve is found deep in the medial thigh at the level of the lesser trochanter, between adductor magnus (front) and the hamstrings (behind), usually 6–8 cm deep.",
+   "ind": [
+    "Foot, ankle and below-knee surgery when the patient cannot be turned (fracture, external fixator, pain)"
+   ],
+   "pos": "Supine, hip slightly abducted and externally rotated",
+   "probe": "Curvilinear, transverse on the anteromedial proximal thigh",
+   "needle": "In-plane (medial) or out-of-plane; long needle",
+   "target": "Sciatic nerve between adductor magnus and the hamstrings, medial to the femur",
+   "vol": "10–20 mL (NYSORA; 10–15 mL usually adequate)",
+   "cover": "All below the knee except medial; posterior knee",
+   "spares": "Back of thigh skin (PFCN has already left); medial leg (saphenous)",
+   "sono": "Femoral artery superficial; the femur and lesser trochanter laterally with a bright rim; adductor muscles in front; the nerve is a bright oval at 6–8 cm, between adductor magnus and the hamstrings.",
+   "us": {
+    "probe": "curv",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "a",
+      170,
+      36,
+      8,
+      "FA"
+     ],
+     [
+      "m",
+      122,
+      72,
+      80,
+      18,
+      "Adductor longus / brevis"
+     ],
+     [
+      "m",
+      132,
+      124,
+      90,
+      28,
+      "Adductor magnus"
+     ],
+     [
+      "b",
+      222,
+      120,
+      300,
+      118,
+      "Femur (lesser trochanter)"
+     ],
+     [
+      "n",
+      165,
+      162,
+      10,
+      "Sciatic n.",
+      165,
+      182
+     ]
+    ],
+    "nd": [
+     22,
+     22,
+     160,
+     152
+    ],
+    "la": [
+     165,
+     162,
+     26,
+     12
+    ]
+   },
+   "cov": [
+    "leg-al",
+    "leg-post",
+    "foot",
+    "sole"
+   ],
+   "cov2": [
+    "knee-post"
+   ],
+   "side": "foot drop",
+   "anat": [
+    "On its way the needle passes sartorius, rectus femoris or iliopsoas, pectineus and the adductors: a long, uncomfortable path."
+   ],
+   "steps": [
+    "Find the femoral artery and femur; look deep and medial to the femur for the nerve.",
+    "Advance a 100–120 mm needle; confirm with nerve stimulation; inject to see the nerve displaced."
+   ],
+   "comp": [
+    "Femoral or deep femoral artery puncture",
+    "Haematoma (deep, not compressible)",
+    "Nerve injury"
+   ],
+   "tips": [
+    "Not a good catheter site: deep, through muscle, in the medial thigh.",
+    "Combine with nerve stimulation because the nerve is deep and can be hard to see."
+   ],
+   "pearls": [
+    "Beck 1963 first described the anterior approach.",
+    "Back of thigh skin is not blocked because the PFCN has already branched off."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided sciatic nerve block, anterior approach",
+     "u": "https://www.nysora.com/techniques/lower-extremity/ultrasound-guided-sciatic-nerve-block/"
+    },
+    {
+     "t": "ASRA How I do it: Anterior sciatic nerve block",
+     "u": "https://asra.com/guidelines-articles/how-i-do-it/asra-news/2020/05/01/how-i-do-it-the-anterior-sciatic-nerve-block-in-the-original-ultrasound-guided-long-axis-in-plane-approach"
+    },
+    {
+     "t": "Shevlin S, Johnston D, Turbitt L. The sciatic nerve block. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.04.004"
+    }
+   ]
+  },
+  {
+   "id": "obturator",
+   "cat": "lower",
+   "short": "Obturator",
+   "name": "Obturator nerve block",
+   "tag": "Hip adductors · obturator reflex, medial thigh and knee",
+   "summary": "Prevents the obturator jerk during TURBT on the lateral bladder wall (spinal does not block it) and helps knee and hip analgesia. At the groin the anterior branch lies between adductor longus and brevis, the posterior branch between brevis and magnus.",
+   "ind": [
+    "TURBT of lateral bladder wall tumours (prevents adductor jerk)",
+    "Adductor spasm",
+    "Adjunct for knee and hip analgesia"
+   ],
+   "pos": "Supine, leg slightly abducted and externally rotated",
+   "probe": "Linear, transverse at the inguinal crease medial to the femoral vessels (distal approach)",
+   "needle": "In-plane",
+   "target": "Distal: two interfascial injections (longus–brevis plane and brevis–magnus plane). Proximal: one injection between pectineus and obturator externus",
+   "vol": "About 5–10 mL per plane (distal), or one proximal injection",
+   "cover": "Adductor muscles; variable medial thigh and knee skin",
+   "spares": "Most skin: sensory territory is small and variable",
+   "sono": "Three adductor layers stacked from superficial to deep: longus, brevis, magnus, with pectineus laterally. The bright fascia between each layer holds a branch of the nerve.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "m",
+      70,
+      84,
+      60,
+      26,
+      "Pectineus"
+     ],
+     [
+      "m",
+      222,
+      44,
+      82,
+      18,
+      "Adductor longus"
+     ],
+     [
+      "m",
+      222,
+      94,
+      82,
+      22,
+      "Adductor brevis"
+     ],
+     [
+      "m",
+      222,
+      150,
+      82,
+      26,
+      "Adductor magnus"
+     ],
+     [
+      "f",
+      [
+       140,
+       66,
+       312,
+       64
+      ],
+      "Ant. branch",
+      168,
+      60
+     ],
+     [
+      "f",
+      [
+       140,
+       122,
+       312,
+       120
+      ],
+      "Post. branch",
+      168,
+      116
+     ],
+     [
+      "n",
+      206,
+      66,
+      4,
+      ""
+     ],
+     [
+      "n",
+      206,
+      122,
+      4,
+      ""
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     200,
+     66
+    ],
+    "la": [
+     236,
+     66,
+     50,
+     6
+    ]
+   },
+   "cov2": [
+    "thigh-med"
+   ],
+   "side": "adductor weakness",
+   "anat": [
+    "Obturator nerve (L2–L4) runs on the lateral pelvic wall and leaves through the obturator canal, dividing into anterior and posterior branches.",
+    "Anterior branch: adductor longus, brevis, gracilis, hip joint, variable skin of the medial thigh. Posterior branch: adductor magnus, obturator externus, knee joint.",
+    "During TURBT the diathermy current stimulates the nerve through the thin lateral bladder wall."
+   ],
+   "steps": [
+    "Identify pectineus and the three adductor layers medial to the femoral vein.",
+    "Inject into the fascia between longus and brevis, then between brevis and magnus.",
+    "Nerve stimulation (adductor twitch) adds confidence, especially for TURBT."
+   ],
+   "comp": [
+    "Vascular puncture (obturator vessels)",
+    "Incomplete block: the jerk may still occur"
+   ],
+   "tips": [
+    "Ultrasound plus nerve stimulation is more reliable than interfascial injection alone for TURBT.",
+    "The proximal approach (single injection) also reaches the hip articular branch."
+   ],
+   "pearls": [
+    "Spinal anaesthesia does not stop the obturator reflex: the nerve is stimulated directly, below the cord.",
+    "Obturator jerk risks bladder perforation and bleeding.",
+    "Femoral 3-in-1 blocks rarely reach the obturator nerve."
+   ],
+   "refs": [
+    {
+     "t": "Yoshida T et al. Ultrasound-guided obturator nerve block: a focused review. 2017",
+     "u": "https://doi.org/10.1155/2017/7023750"
+    },
+    {
+     "t": "Interfascial vs nerve-stimulating ONB for TURBT: RCT. Cureus 2022",
+     "u": "https://doi.org/10.7759/cureus.24037"
+    }
+   ]
+  },
+  {
+   "id": "lumbar-plexus",
+   "cat": "lower",
+   "short": "Lumbar plexus",
+   "name": "Lumbar plexus block (shamrock method)",
+   "tag": "Hip, anterior thigh and knee · posterior approach at L4",
+   "summary": "The lumbar plexus lies in the back of the psoas, in front of the transverse processes. The shamrock view (curvilinear probe in the flank above the iliac crest) shows the L4 transverse process as the stem with psoas, quadratus lumborum and erector spinae as the three leaves.",
+   "ind": [
+    "Hip surgery and fractured neck of femur",
+    "Thigh and knee surgery (with a sciatic block for the whole leg)"
+   ],
+   "pos": "Lateral, block side up",
+   "probe": "Curvilinear, transverse in the flank just above the iliac crest, then tilted to see the L4 transverse process",
+   "needle": "In-plane from posterior (paramedian, about 4 cm from midline)",
+   "target": "Posterior third of the psoas, just in front of the transverse process, near the plexus",
+   "vol": "20 mL was used in the volunteer RCT (Strid, BJA 2017); dose-finding studies exist",
+   "cover": "Femoral, LFCN and obturator territories: hip, anterior/lateral/medial thigh, knee",
+   "spares": "Sciatic territory",
+   "sono": "Shamrock: L4 transverse process (stem) with psoas in front, quadratus lumborum on top (lateral) and erector spinae behind. Plexus roots are oval structures in the posterior psoas, 6–10 cm deep.",
+   "us": {
+    "probe": "curv",
+    "l": "Posterior",
+    "r": "Anterior",
+    "s": [
+     [
+      "m",
+      60,
+      112,
+      40,
+      30,
+      "Erector spinae"
+     ],
+     [
+      "m",
+      150,
+      72,
+      48,
+      22,
+      "Quadratus lumborum"
+     ],
+     [
+      "m",
+      205,
+      142,
+      58,
+      32,
+      "Psoas",
+      215,
+      168
+     ],
+     [
+      "b",
+      96,
+      124,
+      156,
+      120,
+      "L4 transverse process"
+     ],
+     [
+      "b",
+      214,
+      188,
+      296,
+      182,
+      "Vertebral body"
+     ],
+     [
+      "n",
+      210,
+      136,
+      7,
+      "Lumbar plexus",
+      228,
+      120
+     ]
+    ],
+    "nd": [
+     12,
+     20,
+     204,
+     132
+    ],
+    "la": [
+     208,
+     136,
+     24,
+     14
+    ]
+   },
+   "cov": [
+    "thigh-ant",
+    "thigh-lat",
+    "thigh-med",
+    "knee",
+    "leg-med"
+   ],
+   "cov2": [
+    "hip"
+   ],
+   "side": "epidural or bilateral spread, hypotension",
+   "anat": [
+    "Ventral rami of L1–L4 (± T12) inside psoas: iliohypogastric, ilioinguinal, genitofemoral, LFCN, femoral and obturator nerves.",
+    "Kidney lower pole and lumbar arteries are close: check with Doppler and know where the kidney is."
+   ],
+   "steps": [
+    "Get the shamrock view at L4.",
+    "Advance from posterior in-plane into the posterior psoas; nerve stimulation (quadriceps twitch) and pressure monitoring help.",
+    "Inject slowly with repeated aspiration."
+   ],
+   "comp": [
+    "Epidural or intrathecal spread (bilateral block, hypotension)",
+    "Retroperitoneal haematoma: treat as a deep block for anticoagulation rules",
+    "Kidney injury, LAST (highly vascular area)"
+   ],
+   "tips": [
+    "Follow the ASRA deep-block anticoagulation guidance.",
+    "Inject slowly with low pressure to reduce epidural spread."
+   ],
+   "pearls": [
+    "A deep block: same anticoagulation rules as neuraxial.",
+    "Winnie described the inguinal \"3-in-1\" in 1973 and noted the posterior (psoas compartment) route.",
+    "Shamrock (Sauter 2013) is faster and as effective as the lumbar ultrasound trident."
+   ],
+   "refs": [
+    {
+     "t": "ASRA How I do it: Lumbar plexus block 2025",
+     "u": "https://asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2025/08/12/how-i-do-it--lumbar-plexus-block"
+    },
+    {
+     "t": "Strid JMC et al. Ultrasound-guided lumbar plexus block in volunteers (shamrock vs LUT). Br J Anaesth 2017",
+     "u": "https://doi.org/10.1093/bja/aew464"
+    }
+   ]
+  },
+  {
+   "id": "ankle",
+   "cat": "lower",
+   "short": "Ankle",
+   "name": "Ankle block",
+   "tag": "Whole foot · five nerves",
+   "summary": "Five nerves supply the foot: two deep (tibial, deep peroneal) and three superficial (superficial peroneal, sural, saphenous). All but the saphenous come from the sciatic nerve.",
+   "ind": [
+    "Forefoot and toe surgery",
+    "Distal foot surgery when the patient should keep calf strength"
+   ],
+   "pos": "Supine with the foot on a support",
+   "probe": "Linear, at each nerve in turn around the ankle",
+   "needle": "In-plane or out-of-plane for each nerve",
+   "target": "Tibial: behind the posterior tibial artery. Deep peroneal: lateral to the anterior tibial artery. Superficial ones: subcutaneous ring or beside their veins",
+   "vol": "3–5 mL per nerve (NYSORA)",
+   "cover": "Whole foot",
+   "spares": "Ankle and leg; calf muscles keep working",
+   "sono": "Tibial nerve (the main one) shown: behind the posterior tibial artery at the medial malleolus, between FDL and FHL (\"Tom, Dick ANd Harry\").",
+   "us": {
+    "probe": "lin",
+    "l": "Anterior",
+    "r": "Posterior",
+    "s": [
+     [
+      "b",
+      16,
+      118,
+      100,
+      108,
+      "Medial malleolus"
+     ],
+     [
+      "m",
+      118,
+      70,
+      18,
+      10,
+      "TP"
+     ],
+     [
+      "m",
+      150,
+      80,
+      16,
+      9,
+      "FDL"
+     ],
+     [
+      "a",
+      188,
+      94,
+      6,
+      "PTA"
+     ],
+     [
+      "v",
+      172,
+      98,
+      6,
+      4,
+      ""
+     ],
+     [
+      "n",
+      212,
+      104,
+      7,
+      "Tibial n.",
+      226,
+      90
+     ],
+     [
+      "m",
+      252,
+      142,
+      40,
+      18,
+      "FHL"
+     ]
+    ],
+    "nd": [
+     312,
+     50,
+     218,
+     100
+    ],
+    "la": [
+     212,
+     104,
+     18,
+     10
+    ]
+   },
+   "cov": [
+    "foot",
+    "sole"
+   ],
+   "cov2": [
+    "ankle-med"
+   ],
+   "anat": [
+    "Tibial: heel and sole. Deep peroneal: first web space and ankle extensors. Superficial peroneal: most of the dorsum. Sural: lateral foot border. Saphenous: medial ankle and foot (not usually the toes).",
+    "Medial malleolus, front to back: Tibialis posterior, flexor Digitorum longus, Artery/Nerve/Vein, flexor Hallucis longus."
+   ],
+   "steps": [
+    "Block the deep nerves first: tibial behind the posterior tibial artery, deep peroneal lateral to the anterior tibial artery.",
+    "Then superficial peroneal (find it in the groove above the ankle), sural (beside the small saphenous vein) and saphenous (beside the great saphenous vein)."
+   ],
+   "comp": [
+    "Few: vascular puncture, nerve injury; avoid adrenaline near end arteries of the toes"
+   ],
+   "tips": [
+    "Saphenous block is usually not needed for forefoot and toe surgery.",
+    "Superficial peroneal is easier to find 10–20 cm above the ankle and trace down."
+   ],
+   "pearls": [
+    "Two deep, three superficial; four from sciatic, one (saphenous) from femoral.",
+    "Tom, Dick ANd Harry at the medial malleolus."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided ankle block",
+     "u": "https://www.nysora.com/techniques/ultrasound-guided-ankle-block"
+    },
+    {
+     "t": "OpenAnesthesia: Ankle block",
+     "u": "https://www.openanesthesia.org/keywords/ankle-block/"
+    }
+   ]
+  },
+  {
+   "id": "lfcn",
+   "cat": "lower",
+   "short": "LFCN",
+   "name": "Lateral femoral cutaneous nerve block",
+   "tag": "Anterolateral thigh skin · purely sensory",
+   "summary": "A purely sensory nerve (L2–L3) that runs between sartorius and tensor fasciae latae just below and medial to the ASIS. Useful for hip incisions, skin grafts from the thigh, and meralgia paraesthetica.",
+   "ind": [
+    "Hip surgery incision analgesia (with PENG)",
+    "Skin graft donor site, lateral thigh muscle biopsy",
+    "Meralgia paraesthetica (diagnosis and treatment)"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, transverse just below the ASIS; find the lateral edge of sartorius",
+   "needle": "In-plane",
+   "target": "Fat-filled plane between sartorius and tensor fasciae latae, 0.5–1 cm deep",
+   "vol": "5 mL in adults (NYSORA); 0.15 mL/kg in children",
+   "cover": "Anterolateral thigh skin (variable)",
+   "spares": "All muscle: no motor block",
+   "sono": "A small oval nerve with a bright rim in the fat between tensor fasciae latae (lateral) and sartorius (medial), just under the fascia lata.",
+   "us": {
+    "probe": "lin",
+    "l": "Lateral",
+    "r": "Medial",
+    "s": [
+     [
+      "f",
+      [
+       0,
+       48,
+       320,
+       50
+      ],
+      "Fascia lata",
+      36,
+      42
+     ],
+     [
+      "m",
+      72,
+      98,
+      62,
+      32,
+      "Tensor fasciae latae"
+     ],
+     [
+      "m",
+      242,
+      98,
+      64,
+      30,
+      "Sartorius"
+     ],
+     [
+      "n",
+      158,
+      64,
+      5,
+      "LFCN",
+      158,
+      82
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     150,
+     64
+    ],
+    "la": [
+     158,
+     64,
+     24,
+     8
+    ]
+   },
+   "cov": [
+    "thigh-lat"
+   ],
+   "anat": [
+    "From L2–L3; crosses the iliacus under the fascia iliaca, passes under or through the inguinal ligament 1–2 cm medial to the ASIS.",
+    "Course is very variable: one reason landmark blocks often fail."
+   ],
+   "steps": [
+    "Find sartorius below the ASIS and trace its lateral edge.",
+    "Inject 5 mL into the plane between sartorius and TFL."
+   ],
+   "comp": [
+    "Very few"
+   ],
+   "tips": [
+    "Trace the nerve proximally along the sartorius surface if it is hard to see.",
+    "A nerve stimulator on sensory setting can confirm (tingling on the lateral thigh)."
+   ],
+   "pearls": [
+    "Purely sensory: no motor block.",
+    "Compression at the inguinal ligament causes meralgia paraesthetica."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided LFCN block",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-lateral-femoral-cutaneous-nerve-block/"
+    },
+    {
+     "t": "OpenAnesthesia: LFCN landmarks",
+     "u": "https://www.openanesthesia.org/keywords/lat_fem_cut_n_ext_landmarks/"
+    }
+   ]
+  },
+  {
+   "id": "saphenous-ankle",
+   "cat": "lower",
+   "short": "Saphenous (ankle)",
+   "name": "Saphenous nerve block at the ankle",
+   "tag": "Medial ankle and foot skin · adjunct to a sciatic block",
+   "summary": "Below the knee the saphenous nerve runs with the great saphenous vein. A small injection beside the vein just above the medial malleolus covers the medial ankle and foot skin.",
+   "ind": [
+    "With a popliteal sciatic or ankle block for medial ankle or foot surgery"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, transverse just above the medial malleolus (a tourniquet above makes the vein bigger)",
+   "needle": "In-plane or out-of-plane",
+   "target": "Around the great saphenous vein, just under the skin",
+   "vol": "3–5 mL",
+   "cover": "Medial ankle and medial border of the foot",
+   "spares": "Everything else",
+   "sono": "The great saphenous vein is a compressible black circle under the skin; the nerve is a tiny bright dot beside it, often not seen. Injecting around the vein is enough.",
+   "us": {
+    "probe": "lin",
+    "l": "Anterior",
+    "r": "Posterior",
+    "s": [
+     [
+      "v",
+      160,
+      50,
+      11,
+      7,
+      "Great saphenous v."
+     ],
+     [
+      "n",
+      140,
+      52,
+      4,
+      "Saphenous n.",
+      118,
+      40
+     ],
+     [
+      "b",
+      30,
+      140,
+      290,
+      134,
+      "Tibia"
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     136,
+     50
+    ],
+    "la": [
+     152,
+     52,
+     32,
+     9
+    ]
+   },
+   "cov": [
+    "ankle-med"
+   ],
+   "anat": [
+    "Terminal sensory branch of the femoral nerve; becomes subcutaneous between sartorius and gracilis at the knee and follows the great saphenous vein down the leg."
+   ],
+   "steps": [
+    "Find the vein (light tourniquet above helps); inject around it, avoiding the vein itself."
+   ],
+   "comp": [
+    "Venous puncture, bruising"
+   ],
+   "tips": [
+    "A more proximal adductor canal block covers the same area more reliably and spares the ankle field."
+   ],
+   "pearls": [
+    "Saphenous is the only nerve below the knee not from the sciatic."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided ankle block (saphenous)",
+     "u": "https://nysora.com/regional-anesthesia/techniques/ultrasound-guided-ankle-block/"
+    },
+    {
+     "t": "NYSORA: Saphenous (adductor canal) nerve block",
+     "u": "https://nysora.com/regional-anesthesia/topics/regional-anesthesia-for-specific-surgical-procedures/lower-extremity-regional-anesthesia-for-specific-surgical-procedures/foot-and-anckle/ultrasound-guided-saphenous-subsartorius-adductor-canal-nerve-block/"
+    }
+   ]
   }
  ]
 }
