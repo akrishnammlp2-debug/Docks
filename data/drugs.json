@@ -209,6 +209,80 @@
     "t": "Ziesenitz VC et al. Clin Pharmacokinet 2018, Table 1",
     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756700/"
    }
+  },
+  {
+   "cat": "nmb",
+   "title": "Muscle relaxants side by side",
+   "cols": [
+    "",
+    "Suxamethonium",
+    "Rocuronium",
+    "Vecuronium",
+    "Atracurium",
+    "Cisatracurium"
+   ],
+   "rows": [
+    [
+     "Class",
+     "Depolarising",
+     "Aminosteroid",
+     "Aminosteroid",
+     "Benzylisoquinolinium",
+     "Benzylisoquinolinium"
+    ],
+    [
+     "Intubating dose",
+     "1 mg/kg",
+     "0.6 (RSI 1.0–1.2) mg/kg",
+     "0.08–0.1 mg/kg",
+     "0.5–0.6 mg/kg",
+     "0.15 mg/kg"
+    ],
+    [
+     "Onset",
+     "30–60 s",
+     "Within 60 s",
+     "90–120 s",
+     "90–120 s",
+     "120 s"
+    ],
+    [
+     "Clinical duration",
+     "2–6 min",
+     "30–40 min",
+     "24–60 min",
+     "15–35 min",
+     "About 55 min"
+    ],
+    [
+     "Elimination",
+     "Plasma cholinesterase",
+     "Bile and urine",
+     "Mainly bile",
+     "Hofmann + esters",
+     "Hofmann"
+    ],
+    [
+     "Watch for",
+     "K⁺ rise, MH, myalgia",
+     "Anaphylaxis (rare)",
+     "Long block in liver disease",
+     "Histamine: flushing, ↓BP",
+     "No histamine even at 8× ED95"
+    ],
+    [
+     "Sugammadex works?",
+     "No",
+     "Yes",
+     "Yes",
+     "No",
+     "No"
+    ]
+   ],
+   "src": {
+    "t": "UK SmPCs on emc (suxamethonium, rocuronium, vecuronium, atracurium, cisatracurium)",
+    "u": "https://www.medicines.org.uk/emc/"
+   }
   }
  ],
  "items": [
@@ -1675,6 +1749,487 @@
     {
      "t": "Voltarol Ampoules (diclofenac) SmPC (emc)",
      "u": "https://www.medicines.org.uk/emc/product/1043/smpc"
+    }
+   ]
+  },
+  {
+   "id": "suxamethonium",
+   "cat": "nmb",
+   "name": "Suxamethonium",
+   "cls": "Depolarising relaxant (two joined ACh molecules)",
+   "tag": "Fastest onset, shortest action; hyperkalaemia, MH, prolonged block with cholinesterase deficiency",
+   "calc": "Suxamethonium",
+   "glance": {
+    "dose": "1 mg/kg (children 1–2, infants 2 mg/kg); max 500 mg",
+    "onset": "30–60 s",
+    "dur": "About 2–6 min",
+    "half": "Plasma about 3 min"
+   },
+   "moa": [
+    "Agonist at nicotinic receptors of the motor end-plate → depolarisation, fasciculation, then flaccid (phase I) block because the end-plate stays depolarised.",
+    "Large or repeated doses and infusions → tachyphylaxis and phase II block (looks non-depolarising, may prolong apnoea)."
+   ],
+   "dose": [
+    "Adults and over 12: about 1 mg/kg; supplements 50–100% of the first dose every 5–10 min; max 500 mg total.",
+    "Children 1–12 years 1–2 mg/kg; infants under 1 year 2 mg/kg (more resistant).",
+    "Infusion: 0.1–0.2% at 2.5–4 mg/min (rarely used)."
+   ],
+   "pk": [
+    "Hydrolysed by plasma cholinesterase to succinylmonocholine (20–80× weaker) and choline, then succinic acid.",
+    "Under 10% unchanged in urine.",
+    "Doubling the dose does not double the duration."
+   ],
+   "organ": [
+    "CVS: bradycardia (children, repeat doses) or tachycardia; arrhythmias.",
+    "K⁺ rises about 0.5 mmol/L; much more in burns, denervation, crush, long immobility, severe sepsis.",
+    "Raised intraocular and intragastric pressure; myalgia.",
+    "Trigger for malignant hyperthermia."
+   ],
+   "ind": [
+    "Rapid sequence induction",
+    "Short procedures needing brief paralysis (e.g. ECT)",
+    "Laryngospasm not settling with simple measures"
+   ],
+   "adv": [
+    "Fasciculation and myalgia (very common)",
+    "Hyperkalaemia, arrhythmias, cardiac arrest",
+    "Malignant hyperthermia",
+    "Anaphylaxis (common among relaxant reactions)",
+    "Masseter spasm, rhabdomyolysis, prolonged apnoea"
+   ],
+   "ci": [
+    "Personal or family history of MH",
+    "Inherited abnormal plasma cholinesterase",
+    "Hyperkalaemia",
+    "Muscular dystrophies and myopathies (Duchenne), congenital myotonic disease",
+    "Not fully anaesthetised patient"
+   ],
+   "organx": [
+    "Acquired low cholinesterase prolongs it: pregnancy and puerperium, liver and renal failure, burns, malignancy, malnutrition, plasma exchange, bypass.",
+    "Open eye injury: avoid unless benefit outweighs risk."
+   ],
+   "ix": [
+    "Anticholinesterases (neostigmine, donepezil) prolong it.",
+    "Aminoglycosides, magnesium, lidocaine, volatiles enhance it.",
+    "Propofol + suxamethonium: serious bradycardia possible.",
+    "Do not mix with thiopental in a syringe."
+   ],
+   "rev": "No reversal: wait. Prolonged block (cholinesterase deficiency): keep the patient anaesthetised/sedated and ventilated until a nerve stimulator shows recovery; test the patient and family afterwards and give an alert card. Phase II block may respond to neostigmine.",
+   "pearls": [
+    "Inherited low cholinesterase: about 0.05% of people (label). Dibucaine number: the lower it is, the longer the block.",
+    "Hyperkalaemia: extrajunctional receptors multiply after burns, denervation, immobility. Guidelines treat the first 48 h after a burn as safe; one UK label puts greatest risk at 5–70 days after major trauma or burns. Viva: \"safe in the first 48 h, avoid after that until healed.\"",
+    "MH: stop triggers, dantrolene (see Emergency drugs)."
+   ],
+   "refs": [
+    {
+     "t": "Suxamethonium SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3401/smpc"
+    },
+    {
+     "t": "Suxamethonium SmPC with burns timing (emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/28431/spc"
+    },
+    {
+     "t": "Fawcett WJ. Suxamethonium or rocuronium for rapid sequence induction? BJA Educ 2019",
+     "u": "https://doi.org/10.1016/j.bjae.2019.09.001"
+    },
+    {
+     "t": "Suxamethonium-induced hyperkalaemia: review (48 h post-burn guidance). 2021",
+     "u": "https://doi.org/10.1155/2021/6613118"
+    },
+    {
+     "t": "WFSA tutorial: Paediatric anaesthesia emergencies (dibucaine number)",
+     "u": "https://resources.wfsahq.org/?p=4312"
+    },
+    {
+     "t": "RCoA factsheet: Suxamethonium apnoea",
+     "u": "https://rcoa.ac.uk/media/1266"
+    }
+   ]
+  },
+  {
+   "id": "rocuronium",
+   "cat": "nmb",
+   "name": "Rocuronium",
+   "cls": "Aminosteroid non-depolarising relaxant",
+   "tag": "Fast enough for RSI at high dose; reversible with sugammadex",
+   "calc": "Rocuronium, intubation",
+   "glance": {
+    "dose": "Intubation 0.6 mg/kg; RSI 1.0 mg/kg (SmPC) or 1.2 mg/kg (common practice)",
+    "onset": "Within 60 s at 0.6 and 1.0 mg/kg (intubating conditions)",
+    "dur": "30–40 min at 0.6 mg/kg; about 1 h at 1.0 mg/kg",
+    "half": "About 73 min"
+   },
+   "moa": [
+    "Competitive antagonist at nicotinic ACh receptors of the end-plate."
+   ],
+   "dose": [
+    "Intubation 0.6 mg/kg; RSI 1.0 mg/kg (UK SmPC). Up to 2 mg/kg studied without more cardiovascular effects.",
+    "Maintenance 0.15 mg/kg (0.075–0.1 mg/kg with long volatile anaesthesia).",
+    "Infusion after 0.6 mg/kg load: 0.3–0.6 mg/kg/h (= 5–10 mcg/kg/min) with IV anaesthesia; 0.3–0.4 mg/kg/h (= 5–6.7 mcg/kg/min) with volatiles.",
+    "Caesarean section: 0.6 mg/kg only (1.0 mg/kg not studied).",
+    "Obesity (30% or more above IBW): reduce, using lean/ideal weight."
+   ],
+   "pk": [
+    "Vd 203 mL/kg; clearance 3.7 mL/kg/min; half-life 73 min.",
+    "About 50% unchanged in bile, about 40% in urine; no metabolites found.",
+    "Liver disease: half-life about 30 min longer."
+   ],
+   "organ": [
+    "Very little cardiovascular effect; slight vagolysis at high doses.",
+    "No histamine release of note."
+   ],
+   "ind": [
+    "Intubation and relaxation for surgery",
+    "RSI (alternative to suxamethonium)",
+    "Short-term ICU paralysis"
+   ],
+   "adv": [
+    "Anaphylaxis (rare but serious; cross-reactivity with other relaxants)",
+    "Pain on injection",
+    "Prolonged block (elderly, liver or renal failure)"
+   ],
+   "ci": [
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Elderly, liver or renal failure: 0.6 mg/kg intubation, then smaller maintenance (0.075–0.1 mg/kg) and lower infusion (0.3–0.4 mg/kg/h).",
+    "Neonates and infants: longer action."
+   ],
+   "ix": [
+    "Volatiles, aminoglycosides, magnesium, lidocaine, β-blockers, calcium channel blockers, diuretics: enhance block.",
+    "Chronic phenytoin or carbamazepine: resistance.",
+    "Long-term steroids in ICU: myopathy."
+   ],
+   "rev": "Sugammadex: 2 mg/kg (T2 back), 4 mg/kg (1–2 PTC), 16 mg/kg (immediate, after 1.2 mg/kg). Neostigmine + glycopyrrolate once spontaneous recovery has started.",
+   "pearls": [
+    "RSI dose: the UK label says 1.0 mg/kg; BJA Education and the sugammadex label (16 mg/kg after 1.2 mg/kg) use 1.2 mg/kg, which is what your dose calculator uses. Viva: \"1.0–1.2 mg/kg; I use 1.2 with sugammadex 16 mg/kg ready.\"",
+    "Fast onset because it is low potency (Bowman): a bigger molar dose gives a steeper gradient to the end-plate."
+   ],
+   "refs": [
+    {
+     "t": "Rocuronium SmPC (B. Braun, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/15161/smpc"
+    },
+    {
+     "t": "Fawcett WJ. Suxamethonium or rocuronium for rapid sequence induction? BJA Educ 2019",
+     "u": "https://doi.org/10.1016/j.bjae.2019.09.001"
+    },
+    {
+     "t": "Kopman AF et al. Molar potency is predictive of the speed of onset. Anesthesiology 1999",
+     "u": "https://asa2.silverchair.com/anesthesiology/article/90/2/425/37762/Molar-Potency-Is-Predictive-of-the-Speed-of-Onset"
+    },
+    {
+     "t": "Bridion (sugammadex) prescribing information (FDA)",
+     "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vecuronium",
+   "cat": "nmb",
+   "name": "Vecuronium",
+   "cls": "Aminosteroid non-depolarising relaxant",
+   "tag": "Cardiostable; bile-excreted; supplied as powder",
+   "glance": {
+    "dose": "Intubation 0.08–0.1 mg/kg",
+    "onset": "Intubating conditions 90–120 s",
+    "dur": "24–60 min (to 25% recovery)",
+    "half": "36–117 min"
+   },
+   "moa": [
+    "Competitive nicotinic antagonist; no ganglion-blocking or vagolytic action."
+   ],
+   "dose": [
+    "Intubation 80–100 mcg/kg; after suxamethonium 30–50 mcg/kg.",
+    "Maintenance 20–30 mcg/kg at 25% twitch recovery.",
+    "Infusion 0.8–1.4 mcg/kg/min (= 0.05–0.08 mg/kg/h).",
+    "Obesity: ideal body weight. Neonates: 10–20 mcg/kg test dose."
+   ],
+   "pk": [
+    "Vd 0.18–0.51 L/kg; clearance 3–6.4 mL/kg/min.",
+    "Bile 40–60% (mostly unchanged), urine 20–30%.",
+    "3-hydroxy metabolite has about half the potency; matters only in renal or liver failure."
+   ],
+   "organ": [
+    "No cardiovascular effect at clinical doses; does not prevent opioid-induced bradycardia."
+   ],
+   "ind": [
+    "Intubation and surgical relaxation"
+   ],
+   "adv": [
+    "Prolonged block",
+    "Rare anaphylaxis",
+    "ICU myopathy with steroids"
+   ],
+   "ci": [
+    "Hypersensitivity to vecuronium or bromide"
+   ],
+   "organx": [
+    "Elderly: same dose, longer action.",
+    "Liver or biliary disease, renal failure: longer action; caution."
+   ],
+   "ix": [
+    "Volatiles enhance it; others as for rocuronium."
+   ],
+   "rev": "Neostigmine + glycopyrrolate; sugammadex (lower affinity than for rocuronium).",
+   "pearls": [
+    "No vagolytic effect, so bradycardia with high-dose opioids is unopposed.",
+    "More potent than rocuronium, so slower onset (Bowman)."
+   ],
+   "refs": [
+    {
+     "t": "Vecuronium SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/14772/smpc"
+    }
+   ]
+  },
+  {
+   "id": "atracurium",
+   "cat": "nmb",
+   "name": "Atracurium",
+   "cls": "Benzylisoquinolinium non-depolarising relaxant",
+   "tag": "Hofmann elimination: organ-independent; histamine release",
+   "glance": {
+    "dose": "0.3–0.6 mg/kg",
+    "onset": "About 2 min (intubation 90–120 s at 0.5–0.6)",
+    "dur": "15–35 min",
+    "half": "About 20 min"
+   },
+   "moa": [
+    "Competitive nicotinic antagonist."
+   ],
+   "dose": [
+    "Bolus 0.3–0.6 mg/kg; maintenance 0.1–0.2 mg/kg (no accumulation).",
+    "Infusion (surgery): 0.3–0.6 mg/kg/h (= 5–10 mcg/kg/min) once early recovery is seen.",
+    "ICU: 11–13 mcg/kg/min (= 0.65–0.78 mg/kg/h), very variable (4.5–29.5 mcg/kg/min).",
+    "Elderly: lower end, given slowly."
+   ],
+   "pk": [
+    "Hofmann elimination (spontaneous, faster with higher pH and temperature) and ester hydrolysis by non-specific esterases.",
+    "Half-life about 20 min; Vd 0.16 L/kg; clearance 6.5 mL/kg/min; protein binding 82%.",
+    "Metabolite laudanosine: no relaxant action; CNS excitation in animals."
+   ],
+   "organ": [
+    "Histamine release: rises 92% at 0.6 mg/kg → flushing, hypotension, bronchospasm risk."
+   ],
+   "ind": [
+    "Relaxation when liver or renal function is poor",
+    "ICU paralysis"
+   ],
+   "adv": [
+    "Flushing, hypotension, bronchospasm (histamine)",
+    "Seizures rarely with long ICU infusions (laudanosine, no clear link)"
+   ],
+   "ci": [
+    "Hypersensitivity to atracurium or cisatracurium"
+   ],
+   "organx": [
+    "Standard doses in any degree of renal or liver failure.",
+    "Hypothermia and acidosis slow Hofmann elimination."
+   ],
+   "ix": [
+    "Volatiles, aminoglycosides, magnesium enhance it.",
+    "Chronic anticonvulsants reduce it.",
+    "Do not mix with thiopental (alkaline)."
+   ],
+   "rev": "Neostigmine + glycopyrrolate. Sugammadex does not work.",
+   "pearls": [
+    "Store at 2–8 °C (label).",
+    "Ideal in renal and liver failure; caution in asthma (histamine)."
+   ],
+   "refs": [
+    {
+     "t": "Atracurium SmPC (Hospira, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3785/smpc"
+    }
+   ]
+  },
+  {
+   "id": "cisatracurium",
+   "cat": "nmb",
+   "name": "Cisatracurium",
+   "cls": "Benzylisoquinolinium (atracurium isomer)",
+   "tag": "Organ-independent like atracurium, without histamine release",
+   "glance": {
+    "dose": "0.15 mg/kg",
+    "onset": "Good conditions at 120 s",
+    "dur": "About 55 min at 0.15 mg/kg (to 25% recovery)",
+    "half": "22–29 min"
+   },
+   "moa": [
+    "Competitive nicotinic antagonist; ED95 0.05 mg/kg."
+   ],
+   "dose": [
+    "Intubation 0.15 mg/kg (higher doses speed onset).",
+    "Maintenance 0.03 mg/kg (about 20 min more).",
+    "Infusion: start 3 mcg/kg/min (= 0.18 mg/kg/h), then 1–2 mcg/kg/min (= 0.06–0.12 mg/kg/h); up to 40% less with volatiles.",
+    "ICU: average 3 mcg/kg/min, range 0.5–10.2 (= 0.03–0.6 mg/kg/h)."
+   ],
+   "pk": [
+    "Hofmann elimination to laudanosine and an acrylate (no relaxant action).",
+    "Laudanosine about one third of atracurium levels.",
+    "Clearance 4.7–5.7 mL/kg/min; Vd 121–161 mL/kg."
+   ],
+   "organ": [
+    "No dose-related histamine release, even at 8× ED95.",
+    "Cardiovascularly stable."
+   ],
+   "ind": [
+    "Relaxation in renal or liver failure",
+    "ICU paralysis (e.g. ARDS)"
+   ],
+   "adv": [
+    "Rare anaphylaxis",
+    "Bradycardia (not vagolytic)"
+   ],
+   "ci": [
+    "Hypersensitivity to cisatracurium, atracurium or benzenesulfonic acid"
+   ],
+   "organx": [
+    "Renal failure, end-stage liver disease, elderly: no dose change."
+   ],
+   "ix": [
+    "Volatiles prolong it (up to 15%).",
+    "Do not mix with propofol or thiopental."
+   ],
+   "rev": "Neostigmine + glycopyrrolate. Sugammadex does not work.",
+   "pearls": [
+    "Recovery rate is the same whatever the dose given.",
+    "Why chosen over atracurium: no histamine release, less laudanosine."
+   ],
+   "refs": [
+    {
+     "t": "Cisatracurium SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1380/smpc"
+    }
+   ]
+  },
+  {
+   "id": "neostigmine",
+   "cat": "reversal",
+   "name": "Neostigmine + glycopyrrolate",
+   "cls": "Anticholinesterase + quaternary antimuscarinic",
+   "tag": "Classic reversal; give only once recovery has begun",
+   "calc": "Neostigmine",
+   "glance": {
+    "dose": "Neostigmine 50 mcg/kg (max 5 mg) + glycopyrrolate 10 mcg/kg",
+    "onset": "Minutes",
+    "dur": "Neostigmine half-life 15–30 min",
+    "half": "Glycopyrrolate 1.7 h"
+   },
+   "form": "Combined ampoule (Robinul-Neostigmine): neostigmine 2.5 mg + glycopyrronium 0.5 mg per mL; dose 0.02 mL/kg (1–2 mL adults).",
+   "moa": [
+    "Neostigmine inhibits acetylcholinesterase → more ACh competes with the relaxant at the end-plate (and at muscarinic sites).",
+    "Glycopyrrolate blocks the muscarinic effects (bradycardia, secretions, gut)."
+   ],
+   "dose": [
+    "Combined ampoule: 0.02 mL/kg (= neostigmine 50 mcg/kg + glycopyrronium 10 mcg/kg) IV over 10–30 s; adults 1–2 mL.",
+    "Do not give more than 2 mL (5 mg neostigmine): may cause depolarising block.",
+    "Severe muscarinic effects: glycopyrrolate 0.2–0.6 mg or atropine 0.4–1.2 mg IV."
+   ],
+   "pk": [
+    "Neostigmine: quaternary, does not cross BBB; elimination half-life 15–30 min.",
+    "Glycopyrrolate: quaternary, poorly crosses BBB and placenta; half-life 1.7 h; 85% in urine."
+   ],
+   "organ": [
+    "Bradycardia, arrhythmias (neostigmine) offset by glycopyrrolate.",
+    "Secretions, bronchospasm, nausea, gut activity (neostigmine).",
+    "Dry mouth, urinary retention (glycopyrrolate)."
+   ],
+   "ind": [
+    "Reversal of non-depolarising block (any relaxant) once spontaneous recovery has started (TOF count 2–4)",
+    "Myasthenia (neostigmine alone, other forms)"
+   ],
+   "adv": [
+    "Bradycardia, dysrhythmia",
+    "PONV, salivation",
+    "Incomplete reversal of deep block"
+   ],
+   "ci": [
+    "Mechanical GI or urinary obstruction",
+    "With suxamethonium (prolongs it)",
+    "Long QT (avoid)"
+   ],
+   "organx": [
+    "Renal failure: both drugs last longer."
+   ],
+   "ix": [
+    "Prolongs suxamethonium and mivacurium (also cholinesterase substrates)."
+   ],
+   "rev": "Has a ceiling: cannot reverse deep block. Too much can itself cause weakness.",
+   "pearls": [
+    "Why glycopyrrolate, not atropine: it does not cross the BBB (less confusion in the elderly), fewer cardiac and eye effects, and the premixed pair is more cardiostable (label).",
+    "Ceiling effect: once acetylcholinesterase is fully inhibited, more neostigmine adds nothing."
+   ],
+   "refs": [
+    {
+     "t": "Robinul-Neostigmine SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6599/smpc"
+    }
+   ]
+  },
+  {
+   "id": "sugammadex",
+   "cat": "reversal",
+   "name": "Sugammadex",
+   "cls": "Modified γ-cyclodextrin (encapsulating agent)",
+   "tag": "Reverses rocuronium (and vecuronium) at any depth",
+   "calc": "Sugammadex, T2 back",
+   "glance": {
+    "dose": "2 mg/kg (T2) · 4 mg/kg (1–2 PTC) · 16 mg/kg (immediate)",
+    "onset": "About 2–4 min to TOF 0.9 (2 mg/kg)",
+    "dur": "Permanent (drug–relaxant complex)",
+    "half": "About 2 h (normal kidneys)"
+   },
+   "moa": [
+    "Encapsulates aminosteroid relaxant molecules in plasma 1:1 → free relaxant leaves the end-plate down its concentration gradient.",
+    "No action on benzylisoquinoliniums (atracurium, cisatracurium) or suxamethonium."
+   ],
+   "dose": [
+    "T2 has reappeared (moderate block): 2 mg/kg.",
+    "1–2 post-tetanic counts (deep block): 4 mg/kg.",
+    "Immediate reversal about 3 min after rocuronium 1.2 mg/kg: 16 mg/kg (rocuronium only).",
+    "Dose on actual body weight. Children 2 years and over: 2 or 4 mg/kg."
+   ],
+   "pk": [
+    "Vd 11–14 L; clearance about 88 mL/min; not metabolised.",
+    "96% excreted unchanged in urine; half-life 2 h, rising to 4, 6 and 19 h in mild, moderate and severe renal impairment."
+   ],
+   "organ": [
+    "Marked bradycardia and rarely cardiac arrest within minutes.",
+    "aPTT and PT up to about 25% for up to 1 h."
+   ],
+   "ind": [
+    "Reversal of rocuronium or vecuronium block",
+    "\"Can't intubate, can't oxygenate\" after rocuronium (16 mg/kg)"
+   ],
+   "adv": [
+    "Anaphylaxis (about 0.3% in one volunteer study)",
+    "Bradycardia",
+    "Recurrence of block if underdosed",
+    "Reduced hormonal contraceptive effect"
+   ],
+   "ci": [
+    "Hypersensitivity",
+    "Not recommended if CrCl under 30 mL/min or on dialysis"
+   ],
+   "organx": [
+    "Severe renal impairment: avoid.",
+    "Coagulopathy or full anticoagulation: check clotting after high doses."
+   ],
+   "ix": [
+    "Hormonal contraceptives: may fail; use extra non-hormonal contraception for 7 days."
+   ],
+   "rev": "If relaxation is needed again: wait 5 min before rocuronium 1.2 mg/kg, or 4 h before 0.6 mg/kg rocuronium or 0.1 mg/kg vecuronium (24 h if renal impairment or after 16 mg/kg); otherwise use a benzylisoquinolinium.",
+   "pearls": [
+    "Works only on aminosteroids (rocuronium, vecuronium); useless for atracurium, cisatracurium and suxamethonium.",
+    "Contraception counselling after sugammadex is a classic viva question."
+   ],
+   "refs": [
+    {
+     "t": "Bridion (sugammadex) prescribing information (FDA)",
+     "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf"
     }
    ]
   }
