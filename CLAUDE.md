@@ -132,3 +132,11 @@ It is built only for her and will never be monetised.
 - **Tab bar has two sets** (`TB_PAGES`): OT list · Academics · [Home] · Calendar · Off duty, and Thesis · Calculators · [Home] · To-do · Reminders. Swipe the bar sideways (or tap the dots) to switch; Home stays fixed; the set is remembered (`studydesk.tbpage`) and jumps to the set holding the current tab. Colours untouched (never restyle them).
 - **Library** (`libFolds`, shared with reading mode) is grouped under Read / Clinical / Exams; folds that track reading show a small ring: Bite-size (revised), Textbooks (chapters done), Nerve blocks and Drugs (marked read), OSCE (cards seen). New Library folds go into `libFolds` under the right heading.
 - **Settings › How things work** is grouped into folds by `HOW_GROUPS` (Daily, Academics, Hospital, Life, App); a new `it('<key>', …)` entry must be added to a group there (otherwise it lands in "Other").
+
+## Faster start and sync (v6.31, 30 Nov 2026)
+- Data files, private files and devices.json are fetched with `cache: 'no-cache'` and no `?t=` (GitHub answers "not changed" instead of resending). Don't go back to `no-store` + `?t=`.
+- `loadData`: a file whose fingerprint (`studydesk.datah`) is unchanged is not parsed, re-saved or redrawn; check times in `studydesk.dataat`. Re-trims at a new day.
+- `privateSync`: locked files fetched side by side; if nothing changed since the last good sync (`studydesk.privsig`) nothing is unlocked or saved. Sync now / pull down always does the full run. Re-lock checks are remembered (`studydesk.relockdone`).
+- `deviceSync`: other devices' files fetched side by side; a file whose sha was already merged (`studydesk.syncsha`) is skipped (Sync now always fetches all). The notification schedule fingerprint is kept in `studydesk.pushsig`.
+- Coming back to the app within 60 s doesn't re-check GitHub (`fgLast`).
+- sw.js: page check waits 1.5 s (was 3 s) before using the saved copy; a GitHub error page never replaces the saved app; Google fonts kept in `inemuri-fonts`.

@@ -1,6 +1,7 @@
 // Inemuri (formerly Study Desk / Docks) offline support. Bump CACHE whenever index.html, icons or manifest change.
 // The data folder is NOT cached here: the app keeps its own saved copy of each data file.
-const CACHE = 'study-desk-v214';
+const CACHE = 'study-desk-v215';
+const FONTS = 'inemuri-fonts'; // Google fonts, kept so the app looks right offline and doesn't wait for them (v6.31)
 const PICS = 'study-desk-pics'; // Off duty pictures (Wikimedia), kept a few days so they open instantly
 const PIC_DAYS = 3, PIC_MAX = 80;
 const ECGP = 'inemuri-ecg-pics'; // real ECG tracings (Wikimedia Commons, ?ecg=1): kept with no expiry so flashcards and ECG notes work offline
@@ -13,7 +14,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== PICS && k !== ECGP && k !== 'inemuri-blk-pics').map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== PICS && k !== ECGP && k !== FONTS && k !== 'inemuri-blk-pics').map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -42,19 +43,31 @@ async function ecgPic(req) {
   return res;
 }
 
+async function font(req) {
+  const c = await caches.open(FONTS);
+  const hit = await c.match(req.url);
+  const net = fetch(req).then(res => { if (res.ok || res.type === 'opaque') c.put(req.url, res.clone()); return res; });
+  if (hit) { net.catch(() => {}); return hit; } // saved copy straight away; refreshed quietly in the background
+  return net;
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') { e.respondWith(font(req)); return; }
   if (isPic(url) && url.searchParams.get('ecg') === '1') { e.respondWith(ecgPic(req)); return; }
   if (isPic(url)) { e.respondWith(picture(req)); return; }
   if (url.origin !== location.origin) return;
   if (url.pathname.includes('/data/')) return; // always straight to the network
   if (req.mode === 'navigate') {
-    // newest page from GitHub, but don't keep you waiting on weak Wi-Fi: after 3 s use the saved copy
-    const net = fetch(req, { cache: 'no-store' }).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); return res; });
+    // newest page from GitHub, but don't keep you waiting on weak Wi-Fi: after 1.5 s use the saved copy (v6.31; was 3 s).
+    // 'no-cache' asks GitHub "has it changed?" and gets a tiny answer when it hasn't, instead of the whole 1 MB page every time.
+    // Only a good page replaces the saved copy, so a GitHub error page never becomes the offline app.
+    const net = fetch(req, { cache: 'no-cache' }).then(res => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); } return res; });
     net.catch(() => {});
-    e.respondWith(Promise.race([net, new Promise(r => setTimeout(r, 3000)).then(() => caches.match('./index.html')).then(h => h || net)]).catch(() => caches.match('./index.html')));
+    const saved = () => caches.match('./index.html');
+    e.respondWith(Promise.race([net.then(res => res.ok ? res : saved().then(h => h || res)), new Promise(r => setTimeout(r, 1500)).then(saved).then(h => h || net)]).catch(() => saved()));
     return;
   }
   e.respondWith(caches.match(req).then(hit => hit || fetch(req)));

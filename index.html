@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1E2622" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap"></noscript>
 <style>
@@ -2436,7 +2436,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.30 · Two tab bars, tidier Library';
+const APP_VERSION = '6.31 · Faster start and sync';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -2555,22 +2555,33 @@ function trimData(f, j) {
   } catch (_) {}
   return j;
 }
+/* v6.31 faster (30 Nov 2026): each data file's fingerprint (studydesk.datah) and last check time (studydesk.dataat) are kept,
+   so an unchanged file is not parsed, re-saved or re-drawn. Files are asked for with cache 'no-cache': the browser checks
+   with GitHub and gets a tiny "not changed" answer instead of downloading the whole file again. */
+const DATA_H = (() => { try { return JSON.parse(localStorage.getItem('studydesk.datah') || '{}') || {}; } catch (_) { return {}; } })();
+const DATA_AT = (() => { try { return JSON.parse(localStorage.getItem('studydesk.dataat') || '{}') || {}; } catch (_) { return {}; } })();
 DATA_FILES.forEach(f => {
-  try { const c = JSON.parse(localStorage.getItem('studydesk.data.' + f) || 'null'); if (c) { D[f] = trimData(f, c.data); dataStatus[f] = { from: 'saved', at: c.at }; } } catch (_) {}
+  try { const c = JSON.parse(localStorage.getItem('studydesk.data.' + f) || 'null'); if (c) { D[f] = trimData(f, c.data); dataStatus[f] = { from: 'saved', at: DATA_AT[f] && DATA_AT[f] > c.at ? DATA_AT[f] : c.at }; } else delete DATA_H[f]; } catch (_) { delete DATA_H[f]; }
   if (!dataStatus[f]) dataStatus[f] = { from: 'none' };
 });
+let dataTrimDay = today();
 async function loadData(manual) {
-  let failed = 0;
+  let failed = 0, changed = 0; const newDay = dataTrimDay !== today(); dataTrimDay = today();
   await Promise.all(DATA_FILES.map(async f => {
     try {
-      const r = await fetch('data/' + f + '.json?t=' + Date.now(), { cache: 'no-store' });
+      const r = await fetch('data/' + f + '.json', { cache: 'no-cache' });
       if (!r.ok) throw new Error(r.status);
-      const j = await r.json();
-      D[f] = trimData(f, j); dataStatus[f] = { from: 'network', at: nowISO() };
-      try { localStorage.setItem('studydesk.data.' + f, JSON.stringify({ at: nowISO(), data: j })); } catch (_) {}
+      const txt = await r.text(); const h = txt.length + '.' + fnv(txt); const at = nowISO();
+      if (DATA_H[f] === h && D[f]) { if (newDay) D[f] = trimData(f, JSON.parse(txt)); }
+      else { const j = JSON.parse(txt); D[f] = trimData(f, j); changed++;
+        try { localStorage.setItem('studydesk.data.' + f, JSON.stringify({ at, data: j })); DATA_H[f] = h; } catch (_) { delete DATA_H[f]; } }
+      if (dataStatus[f].from !== 'network') changed++;
+      dataStatus[f] = { from: 'network', at }; DATA_AT[f] = at;
     } catch (e) { failed++; if (dataStatus[f].from === 'network') dataStatus[f].from = 'saved'; }
   }));
-  render(); setTimeout(mediaScanDumps, 1200); setTimeout(mediaRetry, 2500); if (window.requestIdleCallback) requestIdleCallback(warmPictures, { timeout: 3000 }); else setTimeout(warmPictures, 1500); setTimeout(ecgWarm, 6000);
+  try { localStorage.setItem('studydesk.datah', JSON.stringify(DATA_H)); localStorage.setItem('studydesk.dataat', JSON.stringify(DATA_AT)); } catch (_) {}
+  if (changed || newDay || manual || failed) render();
+  setTimeout(mediaScanDumps, 1200); setTimeout(mediaRetry, 2500); if (window.requestIdleCallback) requestIdleCallback(warmPictures, { timeout: 3000 }); else setTimeout(warmPictures, 1500); setTimeout(ecgWarm, 6000);
   if (manual) toast(failed ? "Couldn't reach GitHub. Showing the last saved copy." : 'Up to date ✓');
 }
 const CASES = () => (D.cases && D.cases.items) || [];
@@ -2770,14 +2781,15 @@ async function pushOn() {
   try { const perm = await Notification.requestPermission(); if (perm !== 'granted') { toast('Notifications were not allowed'); render(); return; }
     const reg = await navigator.serviceWorker.ready; let sub = await reg.pushManager.getSubscription();
     if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64uBytes(VAPID_PUB) });
-    localStorage.setItem('studydesk.pushSub', JSON.stringify(sub.toJSON())); devSyncPushSig = ''; 
+    localStorage.setItem('studydesk.pushSub', JSON.stringify(sub.toJSON())); pushSigSet(''); 
     toast('Notifications on ✓'); render(); deviceSync(true);
   } catch (e) { toast("Couldn't turn on notifications: " + (e.message || e)); } }
 async function pushOff() {
   try { const reg = await navigator.serviceWorker.ready; const sub = await reg.pushManager.getSubscription(); if (sub) await sub.unsubscribe(); } catch (_) {}
-  localStorage.removeItem('studydesk.pushSub'); devSyncPushSig = ''; toast('Notifications off'); render(); deviceSync(true); }
+  localStorage.removeItem('studydesk.pushSub'); pushSigSet(''); toast('Notifications off'); render(); deviceSync(true); }
 async function pushTest() { try { const reg = await navigator.serviceWorker.ready; await reg.showNotification('Inemuri 🐾', { body: 'Notifications are working on this phone.', tag: 'docks-test', icon: 'icon-180.png', badge: 'icon-180.png', data: { tab: 'backup' } }); } catch (e) { toast("Couldn't show a test: " + (e.message || e)); } }
-let devSyncPushSig = '';
+let devSyncPushSig = (() => { try { return localStorage.getItem('studydesk.pushsig') || ''; } catch (_) { return ''; } })(); /* v6.31: kept across launches so the notification schedule is re-sent only when it changes */
+const pushSigSet = v => { devSyncPushSig = v; try { localStorage.setItem('studydesk.pushsig', v); } catch (_) {} };
 /* the next 3 days of notifications, worked out from what's on this device right now */
 function notifSchedule() { const out = []; const t = today(); const nowMs = Date.now();
   const at = (day, hh, mm = 0) => { const d = new Date(day + 'T00:00:00'); d.setHours(hh, mm, 0, 0); return d; };
@@ -2828,7 +2840,7 @@ const battLevel = r => { let v = parseFloat(String(r.level).replace(',', '.')); 
 const battCharging = r => /^(yes|true|1|charging|full)$/i.test(String(r.charging || '').trim());
 const battAgo = iso => { const t = Date.parse(iso); if (!t) return ''; const m = Math.round((Date.now() - t) / 6e4); return m < 2 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + (m < 2880 ? ' day ago' : ' days ago'); };
 async function batteryPull() { const cfg = syncCfg(); if (!cfg.token || state.settings.battOn === false) return; let ch = false;
-  for (const [d] of BATT_DEV) { try { const r = await gh(cfg, '/contents/battery/' + d + '.json'); if (!r.ok) continue; const raw = b64utf8((await r.json()).content || ''), m = raw.match(/\{[^{}]*\}/); const j = JSON.parse(m ? m[0] : raw); if (j && j.at && (!batt[d] || batt[d].at !== j.at || batt[d].level !== j.level)) { batt[d] = j; ch = true; } } catch (_) {} }
+  await Promise.all(BATT_DEV.map(async ([d]) => { try { const r = await gh(cfg, '/contents/battery/' + d + '.json'); if (!r.ok) return; const raw = b64utf8((await r.json()).content || ''), m = raw.match(/\{[^{}]*\}/); const j = JSON.parse(m ? m[0] : raw); if (j && j.at && (!batt[d] || batt[d].at !== j.at || batt[d].level !== j.level)) { batt[d] = j; ch = true; } } catch (_) {} }));
   if (ch) { try { localStorage.setItem(BATT_KEY, JSON.stringify(batt)); } catch (_) {} if (tab === 'today') render(); } }
 function battHow() { const st = (n, t, x) => `<div class="batt-step"><span class="batt-sn">${n}</span><div><b>${t}</b>${x ? `<span class="c-s">${x}</span>` : ''}</div></div>`;
   return `<details class="in-how" data-how="batt"><summary>🔋 Devices</summary><div class="in-how-b">
@@ -4438,7 +4450,7 @@ async function coverCandidates(it) {
 }
 function mediaScanDumps() { if (!state.meta.mediaClean) { (state.dumps || []).forEach(d => { if (d.cat === 'media' && !d.deleted) { d.deleted = true; d.updated = nowISO(); } }); state.meta.mediaClean = nowISO(); save(); render(); }
   if (state.meta.mediaScan || state.settings.mediaOn === false) return; let n = 0;
-  (state.dumps || []).filter(d => !d.deleted && !d.cat).forEach(d => { const p = parseMedia(d.text); if (p) { const it = addMedia(p, 'dump'); it.added = (d.created || nowISO()).slice(0, 10); d.cat = 'media'; d.media = it.id; d.deleted = true; d.updated = nowISO(); n++; } });
+  (state.dumps || []).filter(d => !d.deleted && !d.cat).forEach(d => { const p = parseMedia(d.text); if (p) { const it = addMedia(p, 'dump'); it.added = dayOf(d.created || nowISO()); d.cat = 'media'; d.media = it.id; d.deleted = true; d.updated = nowISO(); n++; } });
   state.meta.mediaScan = nowISO(); save(); if (n) { render(); toast(`Found ${n} in your brain dump for Off duty`); } }
 const mediaBusy = new Set();
 async function mediaCover(id, next) {
@@ -5404,7 +5416,7 @@ const DOMAINS = [['Drugs', /pharm|drug|anaesthetic agent|opioid|relaxant/i], ['V
 function examMap() { const B = BITES(); const out = DOMAINS.map(([name]) => ({ name, n: 0, d: 0, notes: 0, other: 0, last: '' }));
   const add = (name, done, isNote, when) => { const x = out.find(o => o.name === name); if (!x) return; x.n++; if (done) x.d++; if (isNote) x.notes++; else x.other++; const w = (when || '').slice(0, 10); if (/^\d{4}-/.test(w) && w > x.last) x.last = w; };
   B.forEach(b => { const r = brecOf(b.id); add(b.cat, !!r, true, [r && r.last, b.updated, b.created].filter(Boolean).sort().pop()); });
-  state.topics.forEach(t => { const subj = byId(state.subjects || [], t.subjectId); const txt = t.name + ' ' + (subj ? subj.name : ''); const dm = DOMAINS.find(([, rx]) => rx.test(txt)); if (dm) { const L = state.log.filter(l => l.topicId === t.id).map(l => l.date).sort(); add(dm[0], L.length > 0, false, L.pop()); } });
+  state.topics.forEach(t => { const subj = byId(state.subjects || [], t.subjectId); const txt = t.name + ' ' + (subj ? subj.name : ''); const dm = DOMAINS.find(([, rx]) => rx.test(txt)); if (dm) { const L = state.log.filter(l => l.topicId === t.id).map(l => l.date).sort(); add(dm[0], L.length > 0, false, L.length ? dayOf(L.pop()) : ''); } });
   { const R = state.readDone || {}; const add2 = (name, key, d) => { const x = out.find(o => o.name === name); if (!x) return; x.n++; x[key] = (x[key] || 0) + 1; if (d) { x.d++; x[key + 'D'] = (x[key + 'D'] || 0) + 1; if (d > x.last) x.last = d; } };
     BLK().forEach(b => add2('Regional', 'blk', R['blk:' + b.id])); DRG().forEach(x => add2('Drugs', 'drg', R['drg:' + x.id])); }
   BOOKS().forEach(bk => bk.chapters.forEach(c => { const txt = (c.part || '') + ' ' + c.title + ' ' + bk.title; const dm = /physiolog/i.test(bk.title) ? DOMAINS.find(([n]) => n === 'Physiology') : DOMAINS.find(([, rx]) => rx.test((c.part || '') + ' ' + c.title)); const v = state.bookDone[bk.id + '|' + c.n]; if (dm) add(dm[0], !!v, false, typeof v === 'string' ? v : ''); }));
@@ -6291,7 +6303,7 @@ const SL_DEPT = ['General Surgery', 'Gastro Intestinal Surgery', 'Orthopaedic Su
 const SL_LOC = ['OR1', 'OR2', 'OR3', 'OR4', 'OR5', 'OR6', 'OR7', 'OR8', 'OR9', 'OR10', 'OR11', 'OR12', 'Septic OT', 'OST-A', 'OST-B', 'OST-C', 'OST-D', 'OST-E', 'UPR-A', 'UPR-B', 'Laser', 'WC OR1', 'WC OR2', 'WC OR3', 'WCMIN', 'OEU OT', 'OEU SEPTIC OT', 'KHSB-OT1', 'KHSB-OT2', 'KHSB-OT3', 'KHSB-OT4'];
 const SL_MGMT = ['GA + ETT', 'GA + LMA/IGEL', 'GA + MASK HOLDING', 'GA + EPIDURAL', 'GA + NERVE BLOCK', 'SPINAL', 'SPINAL + NERVE BLOCK', 'EPIDURAL', 'GSE', 'NERVE BLOCK', 'MAC'];
 const SL_REMOTE = ['GEC', 'CT', 'MRI', 'Cobalt', 'Radio Cath', 'Cath Lab', 'Pedo', 'MARC', 'MECT'];
-const DEPT_BY_UNIT = { GYN: 'Obstetrics & Gynaecology', OBG: 'Obstetrics & Gynaecology', SUR: 'General Surgery', GEN: 'General Surgery', ENT: 'ENT', ORT: 'Orthopaedic Surgery', URO: 'Urology', NEU: 'Neuro Surgery', NSU: 'Neuro Surgery', CTV: 'Cardiac Surgery', CVT: 'Cardiac Surgery', CAR: 'Cardiac Surgery', PED: 'Paediatric Surgery', PAE: 'Paediatric Surgery', PDS: 'Paediatric Surgery', PLA: 'Plastic Surgery', PLS: 'Plastic Surgery', OPH: 'Opthalmology', EYE: 'Opthalmology', DEN: 'Maxillofacial Surgery', OMF: 'Maxillofacial Surgery', MFS: 'Maxillofacial Surgery', SGE: 'Gastro Intestinal Surgery', GIS: 'Gastro Intestinal Surgery', GAS: 'Gastro Intestinal Surgery', ONC: 'Surgical Oncology', SON: 'Surgical Oncology', SUO: 'Surgical Oncology', PLS: 'Plastic Surgery' };
+const DEPT_BY_UNIT = { GYN: 'Obstetrics & Gynaecology', OBG: 'Obstetrics & Gynaecology', SUR: 'General Surgery', GEN: 'General Surgery', ENT: 'ENT', ORT: 'Orthopaedic Surgery', URO: 'Urology', NEU: 'Neuro Surgery', NSU: 'Neuro Surgery', CTV: 'Cardiac Surgery', CVT: 'Cardiac Surgery', CAR: 'Cardiac Surgery', PED: 'Paediatric Surgery', PAE: 'Paediatric Surgery', PDS: 'Paediatric Surgery', PLA: 'Plastic Surgery', PLS: 'Plastic Surgery', OPH: 'Opthalmology', EYE: 'Opthalmology', DEN: 'Maxillofacial Surgery', OMF: 'Maxillofacial Surgery', MFS: 'Maxillofacial Surgery', SGE: 'Gastro Intestinal Surgery', GIS: 'Gastro Intestinal Surgery', GAS: 'Gastro Intestinal Surgery', ONC: 'Surgical Oncology', SON: 'Surgical Oncology', SUO: 'Surgical Oncology' };
 const deptFor = unit => { const m = /^([A-Za-z]+)/.exec(unit || ''); if (!m) return ''; const k = m[1].toUpperCase(); return DEPT_BY_UNIT[k] || DEPT_BY_UNIT[k.slice(0, 3)] || ''; };
 const isGI = p => /\b(OGD|EUS|ERCP|UGI|endoscop|endosonograph|colonoscop|sigmoidoscop|gastroscop|enteroscop|oesophago|esophago|scopy)\b/i.test(p || '');
 const FACULTY = () => (state.private && state.private.faculty) || [];
@@ -7117,11 +7129,18 @@ async function deviceSync(manual) {
     const files = lr.status === 404 ? [] : lr.ok ? (await lr.json()).filter(f => f.type === 'file' && /\.json$/.test(f.name) && f.name !== device.kid + '.json') : null;
     if (files === null) throw new Error('GitHub answered ' + lr.status);
     const best = {}, gone = {}; const from = [];
-    for (const f of files) {
-      const fr = await gh(cfg, '/contents/sync/' + encodeURIComponent(f.name)); if (!fr.ok) continue;
-      const env = JSON.parse(b64utf8((await fr.json()).content || ''));
-      const out = await openEnvelope(env); if (out.missing) continue;
-      const snap = out.data; from.push(snap.name || snap.device);
+    /* v6.31 faster: the other devices' files are fetched side by side, and a file whose version (sha) was already merged
+       last time is skipped: everything in it is already here. Shas are remembered only after a pull that fully worked. */
+    let shaSeen = {}; try { shaSeen = (!manual && syncBook().joined && JSON.parse(localStorage.getItem('studydesk.syncsha') || '{}')) || {}; } catch (_) {}
+    const shaNow = {};
+    const snaps = await Promise.all(files.map(async f => {
+      if (f.sha && shaSeen[f.name] === f.sha) { shaNow[f.name] = f.sha; const pd = pairedDevices.find(d => d.kid + '.json' === f.name); return { skip: true, name: pd ? pd.name : f.name.replace(/\.json$/, '') }; }
+      const fr = await gh(cfg, '/contents/sync/' + encodeURIComponent(f.name)); if (!fr.ok) return null;
+      const fj = await fr.json(); const env = JSON.parse(b64utf8(fj.content || ''));
+      const out = await openEnvelope(env); if (out.missing) return null;
+      if (fj.sha) shaNow[f.name] = fj.sha; return out.data; }));
+    for (const snap of snaps) {
+      if (!snap) continue; if (snap.skip) { from.push(snap.name); continue; } from.push(snap.name || snap.device);
       for (const k in snap.records || {}) { const r = snap.records[k]; if (!best[k] || r.t > best[k].t) best[k] = r; }
       for (const k in snap.deleted || {}) gone[k] = Math.max(gone[k] || 0, snap.deleted[k]);
     }
@@ -7134,7 +7153,7 @@ async function deviceSync(manual) {
       }
     }
     for (const k in gone) { const st = S.stamps[k]; if (st && gone[k] > st.t) { removeRecord(k); delete S.stamps[k]; S.deleted[k] = gone[k]; changed++; } }
-    S.joined = true; save();
+    S.joined = true; save(); try { localStorage.setItem('studydesk.syncsha', JSON.stringify(shaNow)); } catch (_) {}
     // push: this device's full snapshot (only if it changed since the last push)
     const records = {}; const cur = syncRecords(); for (const k in cur) records[k] = { t: (S.stamps[k] || {}).t || Date.now(), v: cur[k] };
     const me = pairedDevices.find(d => d.kid === device.kid);
@@ -7152,9 +7171,9 @@ async function deviceSync(manual) {
     { const sub = pushSub(); const pp = '/contents/push/' + device.kid + '.json'; const sched = sub ? notifSchedule() : [];
       const psig = fnv(JSON.stringify([sub && sub.endpoint, sched]));
       if (psig !== devSyncPushSig) { const pc = await gh(cfg, pp); const psha = pc.ok ? (await pc.json()).sha : undefined;
-        if (sub) { const pr3 = await gh(cfg, pp, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'push schedule', content: utf8b64(JSON.stringify({ v: 1, device: device.kid, at: nowISO(), sub, schedule: sched }, null, 1)), sha: psha }) }); if (pr3.ok) devSyncPushSig = psig; }
-        else if (psha) { const dr3 = await gh(cfg, pp, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'notifications off', sha: psha }) }); if (dr3.ok) devSyncPushSig = psig; }
-        else devSyncPushSig = psig; } }
+        if (sub) { const pr3 = await gh(cfg, pp, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'push schedule', content: utf8b64(JSON.stringify({ v: 1, device: device.kid, at: nowISO(), sub, schedule: sched }, null, 1)), sha: psha }) }); if (pr3.ok) pushSigSet(psig); }
+        else if (psha) { const dr3 = await gh(cfg, pp, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'notifications off', sha: psha }) }); if (dr3.ok) pushSigSet(psig); }
+        else pushSigSet(psig); } }
     // outbox for Claude: my cases not yet in the logbook (plain JSON, private repository only)
     const pending = MC_LIST().filter(c => !CASES().some(x => x.ref === c.id));
     const loves = state.loveMine || {};
@@ -7509,51 +7528,60 @@ async function openEnvelope(env) {
   return { data: JSON.parse(new TextDecoder().decode(pt)) };
 }
 let syncing = false;
+/* v6.31 faster: the locked files are fetched side by side (not one after another), and when none of them changed since the
+   last good sync (fingerprint in studydesk.privsig) nothing is unlocked, saved or redrawn. Pull down / Sync now always does it all. */
+const PRIV_SIG = 'studydesk.privsig';
 async function privateSync(manual) {
   if (!deviceChecked) await loadDevice();
   if (!device) { syncState = { status: 'off' }; return; }
-  if (syncing) return; syncing = true;
+  if (syncing) return; syncing = true; let quiet = false;
   try {
-    const r = await fetch('data/private/index.json?t=' + Date.now(), { cache: 'no-store' });
+    const r = await fetch('data/private/index.json', { cache: 'no-cache' });
     if (r.status === 404) { syncState = { status: 'waiting', msg: "No locked files on the website yet. Send this phone's code to Claude." }; return; }
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    const idx = await r.json(); let merged = null, opened = 0, missing = 0, shared = 0;
+    const idxTxt = await r.text(); const idx = JSON.parse(idxTxt); let merged = null, opened = 0, missing = 0, shared = 0, relockLeft = 0;
     /* v6.14 hand-on: files locked before a device was paired (e.g. the laptop) can't be opened there. A device that CAN open them
        re-locks a copy for every paired device into the private sync repository (relock/<file>); the newer device picks that copy up.
        Only when sync is set up; the copy is tied to the original file's lock time, so a stale copy is never used. */
     const cfg = syncCfg(); let paired = null;
-    if (cfg.token) { try { const dr = await fetch('keys/devices.json?t=' + Date.now(), { cache: 'no-store' }); paired = dr.ok ? await dr.json() : null; } catch (_) {} }
-    for (const f of (idx.files || [])) {
-      const er = await fetch('data/private/' + encodeURIComponent(f) + '?t=' + Date.now(), { cache: 'no-store' });
-      if (!er.ok) throw new Error(f + ': HTTP ' + er.status);
-      const env = await er.json();
+    if (cfg.token) { try { const dr = await fetch('keys/devices.json', { cache: 'no-cache' }); paired = dr.ok ? await dr.json() : null; } catch (_) {} }
+    const files = idx.files || [];
+    const txts = await Promise.all(files.map(async f => { const er = await fetch('data/private/' + encodeURIComponent(f), { cache: 'no-cache' }); if (!er.ok) throw new Error(f + ': HTTP ' + er.status); return er.text(); }));
+    const all = idxTxt + '\n' + txts.join('\n') + '\n' + JSON.stringify(paired) + '|' + device.kid + '|' + !!cfg.token; const sig = all.length + '.' + fnv(all);
+    let lastSig = ''; try { lastSig = localStorage.getItem(PRIV_SIG) || ''; } catch (_) {}
+    if (!manual && lastSig === sig && state.private && state.private.synced) { quiet = syncState.status === 'ok'; syncState = { ...syncState, status: 'ok', at: nowISO() }; return; }
+    for (let fi = 0; fi < files.length; fi++) {
+      const f = files[fi]; const env = JSON.parse(txts[fi]);
       let out = await openEnvelope(env);
       if (out.missing && cfg.token) { try { const rr = await gh(cfg, '/contents/relock/' + encodeURIComponent(f));
         if (rr.ok) { const box = JSON.parse(b64utf8((await rr.json()).content || '')); if (box.src === env.created) { const o2 = await openEnvelope(box.env); if (!o2.missing) { out = o2; shared++; } } } } catch (_) {} }
       if (out.missing) { missing++; continue; }
       merged = mergePrivate(merged, out.data); opened++;
-      if (paired && paired.some(d => !(env.recipients || []).some(x => x.kid === d.kid))) { try { await relockShare(cfg, f, env, out.data, paired); } catch (_) {} }
+      if (paired && paired.some(d => !(env.recipients || []).some(x => x.kid === d.kid))) { try { if (!(await relockShare(cfg, f, env, out.data, paired))) relockLeft++; } catch (_) { relockLeft++; } }
     }
     if (!opened) { syncState = { status: 'waiting', msg: "This phone's code isn't in the locked files yet. Send it to Claude." }; return; }
     const prev = state.private;
     state.private = { ...merged, synced: true }; seedReminders();
     if (!save()) { state.private = prev; syncState = { status: 'error', msg: "Opened the locked files but couldn't save them on this phone." }; return; }
     syncState = { status: 'ok', at: nowISO(), msg: missing ? missing + ' older file(s) were locked before this device was paired. Open Inemuri on your iPhone once (with sync on) and it will share them here.' : shared ? plural(shared, 'older file') + ' shared from your other devices ✓' : '' };
+    try { if (!missing && !relockLeft) localStorage.setItem(PRIV_SIG, sig); else localStorage.removeItem(PRIV_SIG); } catch (_) {}
     if (manual) toast('Private data synced ✓');
   } catch (e) {
     const offline = e instanceof TypeError || !navigator.onLine;
     syncState = { status: 'error', msg: offline ? "Couldn't reach GitHub just now. Showing the last synced copy." : "Couldn't open the locked files (" + ((e && e.message) || 'unknown error') + '). Showing the last synced copy.' };
     if (manual) toast(offline ? 'No connection. Showing saved copy.' : "Couldn't sync. See Backup & settings.");
-  } finally { syncing = false; render(); }
+  } finally { syncing = false; if (!quiet || tab === 'backup') render(); }
 }
-const relockDone = {};
-async function relockShare(cfg, f, env, data, paired) { /* re-lock one private file for every paired device (private sync repo only) */
-  const key = f + '|' + env.created + '|' + paired.map(d => d.kid).join(','); if (relockDone[key]) return;
+const RELOCK_KEY = 'studydesk.relockdone'; /* v6.31: remembered across launches, so each shared file is checked on GitHub once, not on every open */
+const relockDone = (() => { try { return JSON.parse(localStorage.getItem(RELOCK_KEY) || '{}') || {}; } catch (_) { return {}; } })();
+const relockMark = key => { relockDone[key] = 1; try { localStorage.setItem(RELOCK_KEY, JSON.stringify(relockDone)); } catch (_) {} return true; };
+async function relockShare(cfg, f, env, data, paired) { /* re-lock one private file for every paired device (private sync repo only); true when done */
+  const key = f + '|' + env.created + '|' + paired.map(d => d.kid).join(','); if (relockDone[key]) return true;
   const path = '/contents/relock/' + encodeURIComponent(f); const cr = await gh(cfg, path); let sha;
-  if (cr.ok) { const j = await cr.json(); sha = j.sha; try { const box = JSON.parse(b64utf8(j.content || '')); if (box.src === env.created && paired.every(d => (box.env.recipients || []).some(x => x.kid === d.kid))) { relockDone[key] = 1; return; } } catch (_) {} }
+  if (cr.ok) { const j = await cr.json(); sha = j.sha; try { const box = JSON.parse(b64utf8(j.content || '')); if (box.src === env.created && paired.every(d => (box.env.recipients || []).some(x => x.kid === d.kid))) return relockMark(key); } catch (_) {} }
   const box = { v: 1, src: env.created, by: device.kid, at: nowISO(), env: await sealEnvelope(data, paired) };
   const pr = await gh(cfg, path, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'share ' + f, content: utf8b64(JSON.stringify(box)), sha }) });
-  if (pr.ok) relockDone[key] = 1; }
+  return pr.ok ? relockMark(key) : false; }
 async function copyCode() {
   try { await navigator.clipboard.writeText(pairCode()); toast('Code copied ✓'); }
   catch (_) { const el = $('paircode'); if (el) { const rg = document.createRange(); rg.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(rg); } toast('Select the code and copy it'); }
@@ -7603,7 +7631,8 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 let attHr = new Date().getHours(); setInterval(() => { const hr = new Date().getHours(); if (hr !== attHr) { attHr = hr; if (tab === 'today' && !sheetOpen()) { render(); igCheck(); } } }, 60e3);
 setInterval(() => { if (state.active && !sheetOpen() && (tab === 'study' || tab === 'today')) render(); }, 60e3);
 window.addEventListener('hashchange', () => { const k = location.hash.slice(1); if (SECS[k] && k !== tab) { tab = k; closeDrawer(); render(); window.scrollTo(0, 0); } });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { liveAuto(); if (tab === 'today' && !sheetOpen()) render(); igCheck(); loadData(false); privateSync(false); deviceSync(false); batteryPull(); if (state.settings.weatherOn) fetchWeather(false); } });
+let fgLast = Date.now(); /* v6.31: coming back to the app within a minute doesn't re-check GitHub (pull down still does) */
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { liveAuto(); if (tab === 'today' && !sheetOpen()) render(); igCheck(); if (Date.now() - fgLast > 60e3) { fgLast = Date.now(); loadData(false); privateSync(false); deviceSync(false); batteryPull(); } if (state.settings.weatherOn) fetchWeather(false); } });
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {}));
 </script>
 </body>
