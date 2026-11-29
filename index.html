@@ -4563,7 +4563,10 @@ function mnMonthDetail(M, key) {
     + Object.entries(o || {}).sort((a, b) => b[1] - a[1]).map(([n, v]) => `<div class="mn-r"><span><span class="mn-dot" style="background:${MN_COL[n] || '#8a8fb0'}"></span>${esc(n)}</span><b>${inr2(v)}</b></div>`).join('')
     + (o && Object.keys(o).length === 1 && o['Airtel Wi-Fi'] ? '<div class="mn-note" style="margin:4px 0 0">Card bills before May aren\'t in your emails (CRED emails start in May 2026), so only Wi-Fi shows here.</div>' : '');
   /* where it went in this cycle */
-  const S = M.spend || {}, its = (S.items || []).filter(i => mnBillKey(i.d, i.card) === key);
+  const S = M.spend || {};
+  /* card alerts (HDFC/ICICI emails) arrive in money-live as M.spends; skip one already in receipts (same day, amount, card) */
+  const seen = new Set((S.items || []).map(i => i.d + '|' + i.a + '|' + (i.card || ''))), alerts = (M.spends || []).filter(i => !seen.has(i.d + '|' + i.a + '|' + (i.card || '')));
+  const its = (S.items || []).concat(alerts).filter(i => mnBillKey(i.d, i.card) === key);
   const ord = Object.entries(S.orders || {}).map(([n, ds]) => [n, ds.filter(d => mnBillKey(d, '') === key).length]).filter(x => x[1]);
   if (its.length || ord.length) {
     const groups = {}; its.forEach(i => (groups[i.c] = groups[i.c] || []).push(i));
