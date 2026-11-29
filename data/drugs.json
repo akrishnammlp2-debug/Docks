@@ -136,6 +136,79 @@
     "t": "Khan, Hayes, Buggy. CEACCP 2014 (Table 1) and the SmPCs",
     "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
    }
+  },
+  {
+   "cat": "opioid",
+   "title": "Fentanyl family side by side",
+   "cols": [
+    "",
+    "Fentanyl",
+    "Sufentanil",
+    "Alfentanil",
+    "Remifentanil"
+   ],
+   "rows": [
+    [
+     "Potency vs morphine",
+     "100–300×",
+     "800–1000×",
+     "40–50×",
+     "100–200×"
+    ],
+    [
+     "Onset (min)",
+     "1.5",
+     "1",
+     "0.75",
+     "under 1"
+    ],
+    [
+     "Time to peak (min)",
+     "4.5–8",
+     "2.5–5",
+     "1.5",
+     "1.5"
+    ],
+    [
+     "pKa",
+     "8.4",
+     "8.0",
+     "6.5",
+     "7.1"
+    ],
+    [
+     "Unionised at pH 7.4",
+     "8.5%",
+     "20%",
+     "89%",
+     "67%"
+    ],
+    [
+     "Protein binding",
+     "80–84%",
+     "91–92%",
+     "89–92%",
+     "70%"
+    ],
+    [
+     "Clearance (mL/kg/min)",
+     "13",
+     "12.7",
+     "7.6",
+     "40"
+    ],
+    [
+     "Broken down by",
+     "Liver CYP3A4",
+     "Liver CYP3A4",
+     "Liver CYP3A4",
+     "Blood and tissue esterases"
+    ]
+   ],
+   "src": {
+    "t": "Ziesenitz VC et al. Clin Pharmacokinet 2018, Table 1",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756700/"
+   }
   }
  ],
  "items": [
@@ -214,6 +287,9 @@
      "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents I: intravenous anaesthetic agents. Contin Educ Anaesth Crit Care Pain 2014;14:100–5",
      "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
     }
+   ],
+   "bites": [
+    "body-weight-scalars-drug-dosing"
    ]
   },
   {
@@ -752,6 +828,853 @@
     {
      "t": "A2B trial protocol: clonidine pharmacology (selectivity, peak and duration)",
      "u": "https://cdn.clinicaltrials.gov/large-docs/32/NCT03653832/Prot_000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "morphine",
+   "cat": "opioid",
+   "name": "Morphine",
+   "cls": "Phenanthrene · full μ agonist",
+   "tag": "The reference opioid: slow onset, long action, active metabolites build up in renal failure",
+   "glance": {
+    "dose": "IV 2.5–15 mg, not more often than 4-hourly (titrate)",
+    "onset": "Slower than the fentanyls",
+    "dur": "About 4 h",
+    "half": "2–3 h early; much longer terminal phase"
+   },
+   "moa": [
+    "Full agonist at μ opioid receptors (G-protein coupled): opens K⁺ channels, closes Ca²⁺ channels, cuts transmitter release in the dorsal horn and brain.",
+    "Releases histamine (hence the phaeochromocytoma contraindication)."
+   ],
+   "dose": [
+    "Adult IV 2.5–15 mg, titrated, not more often than every 4 h; IM/SC 10 mg (5–20 mg).",
+    "Children: IV 100–200 mcg/kg over at least 5 min, every 4 h if needed; infusion (1–17 years) 20 mcg/kg/h (= 0.33 mcg/kg/min).",
+    "Elderly: smaller doses.",
+    "PCA (1 mg/mL): loading 1–10 mg (max 15 mg), then patient boluses."
+   ],
+   "pk": [
+    "Protein binding about 35%.",
+    "Liver glucuronidation to morphine-3- and morphine-6-glucuronide (M3G, M6G), plus sulphate.",
+    "About 90% in urine within 24 h (65–70% conjugated, 10% free).",
+    "Half-life 2–3 h for the first 6 h; terminal phase 10–44 h."
+   ],
+   "organ": [
+    "Resp: dose-related respiratory depression.",
+    "CVS: bradycardia, orthostatic hypotension (histamine, venodilatation).",
+    "GI: nausea and vomiting (CTZ), constipation, sphincter of Oddi spasm.",
+    "Other: miosis, pruritus, urinary retention, euphoria or dysphoria."
+   ],
+   "ind": [
+    "Severe acute and chronic pain",
+    "Postoperative PCA",
+    "Dyspnoea of LVF / cardiogenic pulmonary oedema (label)",
+    "Intrathecal and epidural analgesia (preservative-free forms)"
+   ],
+   "adv": [
+    "Respiratory depression",
+    "Nausea, vomiting, constipation, drowsiness",
+    "Pruritus, urinary retention",
+    "Biliary spasm, pancreatitis",
+    "Rare anaphylaxis after IV"
+   ],
+   "ci": [
+    "Acute respiratory depression; acute asthma or COPD",
+    "Head injury, coma, raised ICP",
+    "Biliary colic; paralytic ileus",
+    "MAOIs or within 2 weeks",
+    "Phaeochromocytoma",
+    "Acute alcoholism"
+   ],
+   "organx": [
+    "Renal impairment: lower maintenance doses (children: 75% of dose if CrCl 10–50, 50% if under 10 mL/min/1.73m²); glucuronides accumulate.",
+    "Liver impairment: reduce dose.",
+    "Elderly: more sensitive."
+   ],
+   "ix": [
+    "Benzodiazepines, gabapentinoids, alcohol: additive respiratory depression (can be fatal).",
+    "Delays and reduces absorption of oral P2Y12 inhibitors (clopidogrel, ticagrelor).",
+    "Rifampicin lowers morphine levels."
+   ],
+   "rev": "Naloxone for coma or slow breathing; its action is shorter than morphine's, so watch for re-narcotisation.",
+   "pearls": [
+    "M6G is a strong μ agonist and does most of the analgesia; in renal failure it accumulates (morphine behaves almost like a prodrug) → prolonged sedation and respiratory depression (Klimas & Mikus, BJA 2014).",
+    "Overdose triad: coma, pinpoint pupils, slow breathing.",
+    "Neuraxial morphine is hydrophilic: slow onset, rostral spread, delayed respiratory depression (more than 2 h later); ASA/ASRA advise 24 h of monitoring."
+   ],
+   "refs": [
+    {
+     "t": "Morphine Sulfate 10 mg/mL injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3576/smpc"
+    },
+    {
+     "t": "Morphine 1 mg/mL PCA SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/5008/smpc"
+    },
+    {
+     "t": "Klimas R, Mikus G. Morphine-6-glucuronide is responsible for the analgesic effect after morphine. Br J Anaesth 2014;113:935–44",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24985077"
+    },
+    {
+     "t": "Respiratory depression with neuraxial morphine: review (early vs delayed). Drugs 2011",
+     "u": "https://link.springer.com/article/10.2165/11596250-000000000-00000"
+    },
+    {
+     "t": "ASRA News 2026: intrathecal morphine in ERAS (24 h monitoring)",
+     "u": "https://doi.org/10.52211/asra080126.005"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "fentanyl",
+   "cat": "opioid",
+   "name": "Fentanyl",
+   "cls": "Phenylpiperidine · full μ agonist (about 100× morphine)",
+   "tag": "Fast, lipid-soluble, cardiostable; builds up with long infusions",
+   "calc": "Fentanyl (children)",
+   "glance": {
+    "dose": "Spontaneous breathing 50–200 mcg; ventilated 300–3500 mcg",
+    "onset": "Rapid; peak effect after several minutes",
+    "dur": "About 30 min after up to 100 mcg",
+    "half": "Terminal 3.7 h"
+   },
+   "moa": [
+    "Full μ agonist; very lipid-soluble.",
+    "pKa 8.4: only about 8.5% unionised at pH 7.4 (Ziesenitz 2018)."
+   ],
+   "dose": [
+    "Spontaneous breathing: 50–200 mcg, then 50 mcg. Doses above 200 mcg are for anaesthesia only.",
+    "Ventilated: 300–3500 mcg, then 100–200 mcg; 50 mcg/kg gives intense analgesia for 4–6 h.",
+    "Infusion (ventilated): load about 1 mcg/kg/min for 10 min (= 60 mcg/kg/h), then about 0.1 mcg/kg/min (= 6 mcg/kg/h). Spontaneous breathing 0.05–0.08 mcg/kg/min (= 3–4.8 mcg/kg/h). Stop about 40 min before the end of surgery.",
+    "Children 2–11 years: 1–3 mcg/kg, then 1–1.25 mcg/kg."
+   ],
+   "pk": [
+    "Protein binding up to 80% (80–84%).",
+    "Liver CYP3A4 (N-dealkylation, to norfentanyl); under 10% unchanged in urine.",
+    "High lipid solubility: big Vd, short action after one dose (redistribution) but accumulates with infusions (long context-sensitive half-time)."
+   ],
+   "organ": [
+    "Resp: depression, apnoea; chest wall rigidity with large fast doses.",
+    "CVS: stable; vagal bradycardia.",
+    "No histamine release."
+   ],
+   "ind": [
+    "Analgesia during anaesthesia",
+    "Blunting the pressor response to intubation",
+    "Intrathecal adjunct (10–25 mcg) and epidural",
+    "ICU analgesia; transdermal and transmucosal for chronic pain"
+   ],
+   "adv": [
+    "Nausea (26%), vomiting (19%)",
+    "Muscle rigidity including chest wall (10%)",
+    "Bradycardia (6%)",
+    "Respiratory depression (may be delayed with infusions)"
+   ],
+   "ci": [
+    "Respiratory depression (unless ventilated)",
+    "Obstructive airways disease",
+    "Intolerance to opioids"
+   ],
+   "organx": [
+    "Elderly: lower doses.",
+    "Liver disease: slower clearance.",
+    "Renal failure: safer than morphine (no active metabolite)."
+   ],
+   "ix": [
+    "CYP3A4 inhibitors: ritonavir cut clearance by about two-thirds; fluconazole, voriconazole, diltiazem raise levels.",
+    "Serotonergic drugs (SSRIs, SNRIs, MAOIs): serotonin syndrome.",
+    "Benzodiazepines and other sedatives: additive respiratory depression."
+   ],
+   "rev": "Naloxone. Rigidity: neuromuscular blocker and ventilation.",
+   "pearls": [
+    "Short after a bolus (redistribution) but long after hours of infusion (context-sensitive half-time rises).",
+    "Chest wall rigidity: treat with a muscle relaxant, not just naloxone.",
+    "Intrathecal fentanyl 10–50 mcg prolongs postoperative analgesia by about 114 min and adds pruritus (Pöpping 2012 meta-analysis)."
+   ],
+   "refs": [
+    {
+     "t": "Fentanyl 50 mcg/mL injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6617/smpc"
+    },
+    {
+     "t": "Ziesenitz VC et al. Pharmacokinetics of fentanyl and its derivatives in children: a comprehensive review. Clin Pharmacokinet 2018 (Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756700/"
+    },
+    {
+     "t": "Pöpping DM et al. Opioids added to local anesthetics for single-shot intrathecal anesthesia: meta-analysis. Pain 2012",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22230804/"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "alfentanil",
+   "cat": "opioid",
+   "name": "Alfentanil",
+   "cls": "Phenylpiperidine · full μ agonist (about ¼ fentanyl)",
+   "tag": "Fastest onset of the fentanyls (low pKa), short action",
+   "glance": {
+    "dose": "500 mcg (spontaneous breathing); 30–50 mcg/kg ventilated",
+    "onset": "Peak about 90 s (4× faster than fentanyl)",
+    "dur": "5–10 min after 500 mcg",
+    "half": "Terminal about 90 min"
+   },
+   "moa": [
+    "Full μ agonist.",
+    "pKa 6.5: about 89–90% unionised at pH 7.4, so it reaches the brain fast despite lower lipid solubility."
+   ],
+   "dose": [
+    "Spontaneous breathing: 500 mcg over 30 s, then 250 mcg.",
+    "Ventilated: 30–50 mcg/kg, then 15 mcg/kg.",
+    "Infusion (ventilated): load 50–100 mcg/kg over 10 min, then 0.5–1 mcg/kg/min (= 30–60 mcg/kg/h); stop up to 30 min before the end.",
+    "Last bolus no later than about 10 min before the end of surgery."
+   ],
+   "pk": [
+    "Protein binding 92% (α1-acid glycoprotein); about 75% in newborns.",
+    "Small Vd (0.4–1.0 L/kg) → short half-life (about 90 min).",
+    "Clearance 3.3–8.3 mL/kg/min; liver CYP3A4; 0.4% unchanged in urine."
+   ],
+   "organ": [
+    "Resp: depression, apnoea; rigidity at high, fast doses.",
+    "CVS: bradycardia, hypotension."
+   ],
+   "ind": [
+    "Short painful procedures",
+    "Blunting the response to intubation (e.g. with propofol)",
+    "ICU analgesia (Rapifen IC); useful in renal failure"
+   ],
+   "adv": [
+    "Nausea and vomiting",
+    "Respiratory depression, apnoea",
+    "Bradycardia, hypotension",
+    "Muscle rigidity"
+   ],
+   "ci": [
+    "Obstructive airways disease or respiratory depression if not ventilated",
+    "MAOIs or within 2 weeks",
+    "Labour, or before cord clamping at caesarean (label)",
+    "Opioid intolerance"
+   ],
+   "organx": [
+    "Elderly: lower doses.",
+    "Liver disease: slower clearance."
+   ],
+   "ix": [
+    "CYP3A4 inhibitors (erythromycin, fluconazole, voriconazole, diltiazem, cimetidine, ritonavir): prolonged respiratory depression.",
+    "Raises propofol levels by about 17%.",
+    "Serotonergic drugs: serotonin syndrome.",
+    "β-blockers, non-vagolytic relaxants: more bradycardia."
+   ],
+   "rev": "Naloxone.",
+   "pearls": [
+    "Why faster than fentanyl? Lower pKa (6.5) → 89% unionised vs 8.5% for fentanyl; smaller Vd.",
+    "Potency about ¼ of fentanyl, duration about ⅓.",
+    "Erythromycin interaction: classic exam CYP3A4 example."
+   ],
+   "refs": [
+    {
+     "t": "Rapifen (alfentanil) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/9776/smpc"
+    },
+    {
+     "t": "Ziesenitz VC et al. Pharmacokinetics of fentanyl and its derivatives in children: a comprehensive review. Clin Pharmacokinet 2018 (Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756700/"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "remifentanil",
+   "cat": "opioid",
+   "name": "Remifentanil",
+   "cls": "Anilidopiperidine · ester μ agonist",
+   "tag": "Offset in minutes whatever the infusion length; broken down by tissue esterases",
+   "glance": {
+    "dose": "Infusion 0.05–2 mcg/kg/min (= 3–120 mcg/kg/h)",
+    "onset": "About 1 min",
+    "dur": "No opioid effect 5–10 min after stopping",
+    "half": "Effective 3–10 min"
+   },
+   "moa": [
+    "Selective μ agonist; ester linkage hydrolysed by non-specific blood and tissue esterases (not plasma cholinesterase)."
+   ],
+   "dose": [
+    "Induction: 1 mcg/kg over at least 30 s, or infusion 0.5–1 mcg/kg/min (= 30–60 mcg/kg/h).",
+    "Maintenance with propofol or isoflurane: start 0.25 mcg/kg/min (= 15 mcg/kg/h), range 0.05–2 (= 3–120 mcg/kg/h). With 66% N₂O: start 0.4 (= 24 mcg/kg/h), range 0.1–2.",
+    "ICU (ventilated): start 0.1–0.15 mcg/kg/min (= 6–9 mcg/kg/h), change by 0.025 mcg/kg/min no more often than every 5 min; add a sedative if 0.2 mcg/kg/min is not enough; no boluses; not for more than 3 days.",
+    "TCI (Minto model): 3–8 ng/mL usually, up to 15 ng/mL for very stimulating surgery."
+   ],
+   "pk": [
+    "Clearance 40 mL/kg/min; central Vd 100 mL/kg, steady state 350 mL/kg.",
+    "Protein binding about 70%.",
+    "Metabolite (carboxylic acid) about 1/4600 as potent; half-life 2 h.",
+    "Not a substrate for plasma cholinesterase, so suxamethonium-type deficiency does not matter."
+   ],
+   "organ": [
+    "Resp: profound depression, apnoea.",
+    "CVS: bradycardia and hypotension (dose-related).",
+    "Muscle rigidity (very common)."
+   ],
+   "ind": [
+    "TIVA and balanced anaesthesia",
+    "Blunting intubation response; awake fibreoptic intubation (with care)",
+    "ICU analgesia in ventilated adults",
+    "Labour PCA in some units (off-label)"
+   ],
+   "adv": [
+    "Rigidity, hypotension, nausea, vomiting (very common)",
+    "Bradycardia, apnoea, shivering, pruritus (common)",
+    "Rare asystole after bradycardia",
+    "Acute tolerance and hyperalgesia"
+   ],
+   "ci": [
+    "Epidural or intrathecal use (contains glycine)",
+    "Sole agent for induction",
+    "Hypersensitivity to fentanyl analogues"
+   ],
+   "organx": [
+    "Renal impairment: no dose change (metabolite clearance falls but it is inactive).",
+    "Severe liver impairment: kinetics unchanged, but slightly more sensitive to respiratory depression.",
+    "Over 65: start at half the adult dose.",
+    "Obesity (manual infusion): dose on ideal body weight."
+   ],
+   "ix": [
+    "Hypnotics and volatiles: additive hypotension and bradycardia; reduce their doses."
+   ],
+   "rev": "Naloxone (rarely needed: just stop it). Give long-acting analgesia BEFORE stopping, or the patient wakes in pain.",
+   "pearls": [
+    "Context-sensitive half-time about 3–5 min regardless of infusion duration.",
+    "Clear the line at the end: a bolus flushed later can cause apnoea or rigidity.",
+    "Glycine in the vial: never neuraxial."
+   ],
+   "refs": [
+    {
+     "t": "Remifentanil SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/800/smpc"
+    },
+    {
+     "t": "OpenAnesthesia: Context-sensitive half-time of opioids",
+     "u": "https://www.openanesthesia.org/context-sensitive-half-time"
+    },
+    {
+     "t": "Ziesenitz VC et al. Pharmacokinetics of fentanyl and its derivatives in children: a comprehensive review. Clin Pharmacokinet 2018 (Table 1)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5756700/"
+    }
+   ],
+   "bites": [
+    "remifentanil",
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "pethidine",
+   "cat": "opioid",
+   "name": "Pethidine",
+   "cls": "Phenylpiperidine · μ agonist (meperidine)",
+   "tag": "Toxic metabolite norpethidine; MAOI danger; used for shivering",
+   "glance": {
+    "dose": "IV 25–50 mg; IM/SC 25–100 mg (4-hourly)",
+    "onset": "Minutes IV",
+    "dur": "2–4 h",
+    "half": "3–6 h (norpethidine up to 20 h)"
+   },
+   "moa": [
+    "μ agonist with anticholinergic and local anaesthetic-like actions."
+   ],
+   "dose": [
+    "Pain: IM/SC 25–100 mg, slow IV 25–50 mg, not more often than 4-hourly.",
+    "Labour: IM/SC 50–100 mg, repeat after 1–3 h; max 400 mg in 24 h.",
+    "Elderly: first dose no more than 25 mg.",
+    "Children IM: 0.5–2 mg/kg."
+   ],
+   "pk": [
+    "Protein binding 60–80%; Vd 200–300 L.",
+    "Liver metabolism to norpethidine (active, convulsant; half-life up to 20 h).",
+    "About 70% in urine; more cleared in acidic urine."
+   ],
+   "organ": [
+    "CNS: excitation, tremor, seizures (norpethidine).",
+    "CVS: tachycardia (anticholinergic).",
+    "Resp: depression.",
+    "Less biliary spasm than morphine, but still possible."
+   ],
+   "ind": [
+    "Labour analgesia (still used in some places)",
+    "Postoperative shivering (small IV doses, off-label)"
+   ],
+   "adv": [
+    "Seizures, CNS excitation (norpethidine)",
+    "Tachycardia, hypotension",
+    "Respiratory depression; neonatal depression after labour doses",
+    "Serotonin syndrome with MAOIs"
+   ],
+   "ci": [
+    "MAOIs (including moclobemide, selegiline, rasagiline) or within 2 weeks",
+    "Severe renal or liver impairment",
+    "Epilepsy, status epilepticus, raised ICP",
+    "Ritonavir",
+    "Severe respiratory depression or acute asthma"
+   ],
+   "organx": [
+    "Renal impairment: norpethidine accumulates → seizures; avoid.",
+    "Neonates and infants: slow elimination."
+   ],
+   "ix": [
+    "MAOIs: severe excitatory (serotonin) or depressive reaction; contraindicated.",
+    "SSRIs: serotonergic effects.",
+    "Phenytoin raises norpethidine.",
+    "Anticholinergics: more side effects."
+   ],
+   "rev": "Naloxone reverses respiratory depression but not norpethidine seizures (treat with benzodiazepines).",
+   "pearls": [
+    "MAOI + pethidine = classic fatal interaction (serotonin syndrome).",
+    "Only common opioid with anticholinergic (tachycardia) effect.",
+    "Avoid in renal failure and for repeated dosing."
+   ],
+   "refs": [
+    {
+     "t": "Pethidine 50 mg/mL injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/8941/smpc"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "tramadol",
+   "cat": "opioid",
+   "name": "Tramadol",
+   "cls": "Weak μ agonist + noradrenaline/serotonin reuptake inhibitor",
+   "tag": "Less respiratory depression; seizures and serotonin syndrome; CYP2D6-dependent",
+   "glance": {
+    "dose": "50–100 mg every 4–6 h; max 400 mg/day",
+    "onset": "IV within minutes (give over 2–3 min)",
+    "dur": "4–6 h",
+    "half": "About 6 h"
+   },
+   "moa": [
+    "Non-selective pure agonist at μ, δ, κ (most at μ).",
+    "Inhibits noradrenaline reuptake and increases serotonin release.",
+    "O-desmethyltramadol (made by CYP2D6) is the active metabolite, 2–4× more potent."
+   ],
+   "dose": [
+    "Adults and over 12: 50–100 mg every 4–6 h; max 400 mg/day.",
+    "Post-op: 100 mg, then 50 mg every 10–20 min in the first hour (total up to 250 mg including the first dose).",
+    "IV slowly over 2–3 min.",
+    "Children 1–12 (some labels): 1–2 mg/kg per dose."
+   ],
+   "pk": [
+    "Oral bioavailability about 70%; protein binding about 20%.",
+    "Liver CYP2D6 and CYP3A4 demethylation, then conjugation; almost all renal.",
+    "Half-life about 6 h (1.4× longer over 75)."
+   ],
+   "organ": [
+    "Less respiratory depression and constipation than morphine at equianalgesic doses.",
+    "Nausea and dizziness common.",
+    "Lowers the seizure threshold."
+   ],
+   "ind": [
+    "Moderate to severe pain"
+   ],
+   "adv": [
+    "Nausea, dizziness (over 10%)",
+    "Seizures (even at normal doses; more above 400 mg/day)",
+    "Serotonin syndrome",
+    "Respiratory depression in CYP2D6 ultra-rapid metabolisers"
+   ],
+   "ci": [
+    "MAOIs or within 14 days",
+    "Poorly controlled epilepsy",
+    "Acute intoxication with alcohol, hypnotics, opioids or psychotropics"
+   ],
+   "organx": [
+    "Renal and liver impairment: longer dose intervals.",
+    "Elderly over 75: longer half-life."
+   ],
+   "ix": [
+    "SSRIs, SNRIs, MAOIs: serotonin syndrome and seizures.",
+    "Ondansetron may reduce its analgesic effect (5-HT3 block).",
+    "Carbamazepine shortens and weakens its effect.",
+    "Warfarin: raised INR."
+   ],
+   "rev": "Naloxone partly reverses it (seizures may worsen); benzodiazepines for seizures.",
+   "pearls": [
+    "Poor CYP2D6 metabolisers get weak analgesia; ultra-rapid metabolisers risk toxicity (up to 7% of Caucasians are CYP2D6-deficient).",
+    "Ondansetron raised tramadol requirements in some studies (label), probably by blocking the serotonergic part of its analgesia."
+   ],
+   "refs": [
+    {
+     "t": "Zydol (tramadol) injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/82/smpc"
+    },
+    {
+     "t": "Tramadol 50 mg/mL injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/13177/smpc"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "buprenorphine",
+   "cat": "opioid",
+   "name": "Buprenorphine",
+   "cls": "Oripavine · partial μ agonist, high affinity",
+   "tag": "Long-acting partial agonist; ceiling on respiratory depression; naloxone-resistant (your thesis drug)",
+   "glance": {
+    "dose": "IV/IM 300–600 mcg every 6–8 h",
+    "onset": "Peak plasma within minutes of IM",
+    "dur": "Long (6–8 h dosing)",
+    "half": "Long; slow receptor dissociation"
+   },
+   "moa": [
+    "Partial agonist at μ receptors with very high affinity and slow dissociation.",
+    "High affinity means naloxone struggles to displace it."
+   ],
+   "dose": [
+    "Adults and over 12: 300–600 mcg IV or IM every 6–8 h.",
+    "Children under 12: 3–6 mcg/kg every 6–8 h (up to 9 mcg/kg).",
+    "Anaesthesia: 300 mcg IM premedication or 300–450 mcg IV supplement.",
+    "Sublingual 200–400 mcg every 6–8 h.",
+    "Intrathecal adjuvant (off-label): your thesis dose and the trial doses are in Thesis › Review of literature."
+   ],
+   "pk": [
+    "Liver CYP3A4 (to norbuprenorphine) and glucuronidation; about 70% hepatic, 30% renal clearance.",
+    "Metabolites accumulate in renal failure, but dose change usually not needed.",
+    "Levels rise in moderate and severe liver impairment."
+   ],
+   "organ": [
+    "Resp: depression can happen at normal doses, but it plateaus (ceiling effect) at higher doses.",
+    "Nausea and vomiting (common, also after intrathecal use).",
+    "Less dependence than full agonists."
+   ],
+   "ind": [
+    "Moderate to severe pain (injection, sublingual, patch)",
+    "Opioid substitution therapy",
+    "Intrathecal adjuvant to prolong spinal analgesia (off-label)"
+   ],
+   "adv": [
+    "Nausea, vomiting, dizziness, sedation",
+    "Respiratory depression (hard to reverse)",
+    "Precipitated withdrawal in opioid-dependent patients"
+   ],
+   "ci": [
+    "Hypersensitivity",
+    "Severe respiratory disease (some labels)"
+   ],
+   "organx": [
+    "Renal: usually no change; caution if CrCl under 30.",
+    "Liver: lower doses and careful titration."
+   ],
+   "ix": [
+    "Benzodiazepines and sedatives: risk of fatal respiratory depression.",
+    "CYP3A4 inhibitors raise levels; inducers (rifampicin, carbamazepine, phenytoin) lower them.",
+    "Full agonists may work less well while buprenorphine sits on receptors.",
+    "Serotonergic drugs: serotonin syndrome."
+   ],
+   "rev": "Naloxone may not fully reverse it; higher and repeated naloxone doses or an infusion and ventilatory support may be needed.",
+   "pearls": [
+    "Bell-shaped dose-response for analgesia in animals; ceiling on respiratory depression in humans (Khanna 2015).",
+    "Intrathecal buprenorphine in the elderly gave long analgesia with comfortable breathing; nausea and vomiting were the only side effect (Capogna 1988).",
+    "Compared with intrathecal fentanyl in TURP: longer sensory block and fewer rescue analgesics, more PONV (Khan 2006)."
+   ],
+   "refs": [
+    {
+     "t": "Temgesic 300 mcg/mL injection SmPC (HPRA)",
+     "u": "https://assets.hpra.ie/products/Human/28982/Licence_PA23460-001-002_04042025101713.pdf"
+    },
+    {
+     "t": "Khanna IK, Pillarisetti S. Buprenorphine – an attractive opioid with underutilized potential. J Pain Res 2015",
+     "u": "https://doi.org/10.2147/JPR.S85951"
+    },
+    {
+     "t": "Capogna G et al. Intrathecal buprenorphine for postoperative analgesia in the elderly. Anaesthesia 1988",
+     "u": "https://doi.org/10.1111/j.1365-2044.1988.tb05482.x"
+    },
+    {
+     "t": "Khan FA, Hamdani GA. Intrathecal fentanyl vs buprenorphine in urological surgery. J Pak Med Assoc 2006",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/16827252/"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "oxycodone",
+   "cat": "opioid",
+   "name": "Oxycodone",
+   "cls": "Semi-synthetic · full μ (and κ, δ) agonist",
+   "tag": "Morphine alternative; parenteral 1:1 with morphine",
+   "glance": {
+    "dose": "IV 1–10 mg over 1–2 min, not more often than 4-hourly",
+    "onset": "Minutes IV",
+    "dur": "About 4 h",
+    "half": "3–5 h"
+   },
+   "moa": [
+    "Full agonist (no antagonist action) at μ, κ and δ receptors."
+   ],
+   "dose": [
+    "IV bolus 1–10 mg slowly over 1–2 min, 4-hourly at most.",
+    "IV infusion: start 2 mg/h (= 0.033 mg/min).",
+    "IV PCA: 0.03 mg/kg boluses, lock-out at least 5 min.",
+    "SC: 5 mg 4-hourly; infusion 7.5 mg/day to start.",
+    "Conversion: parenteral morphine → parenteral oxycodone 1:1; oral oxycodone 2 mg = parenteral 1 mg."
+   ],
+   "pk": [
+    "Protein binding about 45%.",
+    "Liver CYP3A4 and CYP2D6 → noroxycodone (weak), oxymorphone, noroxymorphone (potent but poorly crosses BBB).",
+    "Half-life 3–5 h; longer in liver and kidney impairment."
+   ],
+   "organ": [
+    "Typical opioid effects: respiratory depression, nausea, constipation, sedation, pruritus."
+   ],
+   "ind": [
+    "Moderate to severe pain, including postoperative PCA"
+   ],
+   "adv": [
+    "Constipation, nausea, vomiting, drowsiness",
+    "Respiratory depression",
+    "Dependence"
+   ],
+   "ci": [
+    "Severe respiratory depression with hypoxia, raised CO₂",
+    "Paralytic ileus, acute abdomen",
+    "Severe COPD, cor pulmonale, severe asthma",
+    "Moderate to severe liver impairment"
+   ],
+   "organx": [
+    "Renal or liver impairment: halve the starting dose."
+   ],
+   "ix": [
+    "CYP3A4 inhibitors raise levels; inducers lower them.",
+    "Sedatives: additive respiratory depression."
+   ],
+   "rev": "Naloxone.",
+   "pearls": [
+    "Parenteral equivalence with morphine 1:1 (label).",
+    "Oral to parenteral oxycodone is 2:1."
+   ],
+   "refs": [
+    {
+     "t": "OxyNorm injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6795/smpc"
+    }
+   ],
+   "bites": [
+    "opioid-receptors"
+   ]
+  },
+  {
+   "id": "paracetamol",
+   "cat": "analgesic",
+   "name": "Paracetamol (IV)",
+   "cls": "Para-aminophenol · central analgesic and antipyretic",
+   "tag": "Base of multimodal analgesia; dose by weight band; watch liver risk",
+   "glance": {
+    "dose": "Over 50 kg: 1 g every 4–6 h (max 4 g, or 3 g with liver risk)",
+    "onset": "Pain relief within 5–10 min",
+    "dur": "4–6 h",
+    "half": "About 2.7 h"
+   },
+   "moa": [
+    "Exact mechanism not established; the label suggests central and peripheral actions."
+   ],
+   "dose": [
+    "Over 50 kg, no liver risk factors: 1 g, max 4 g/day. Over 50 kg with risk factors: 1 g, max 3 g/day.",
+    "33–50 kg: 15 mg/kg, max 60 mg/kg/day (not over 3 g).",
+    "10–33 kg: 15 mg/kg, max 60 mg/kg/day (not over 2 g).",
+    "10 kg or less (term newborns, infants): 7.5 mg/kg, max 30 mg/kg/day.",
+    "Infuse over 15 min; at least 4 h apart (6 h if CrCl 30 or less); no more than 4 doses a day."
+   ],
+   "pk": [
+    "Little protein binding.",
+    "Liver: glucuronide and sulphate conjugation; under 4% to NAPQI by CYP450, detoxified by glutathione.",
+    "Half-life 2.7 h adults, 3.5 h newborns, 1.5–2 h children."
+   ],
+   "organ": [
+    "No respiratory depression, no bleeding risk, no gastric irritation.",
+    "Liver toxicity in overdose or with low glutathione."
+   ],
+   "ind": [
+    "Mild to moderate pain; part of multimodal analgesia",
+    "Fever"
+   ],
+   "adv": [
+    "Rare: hypotension with fast infusion, rash",
+    "Liver injury in overdose"
+   ],
+   "ci": [
+    "Severe hepatocellular insufficiency",
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Liver risk factors (max 3 g/day): liver disease, chronic alcohol use, malnutrition, dehydration, low weight.",
+    "Severe renal impairment: 6-hourly."
+   ],
+   "ix": [
+    "Enzyme inducers and alcohol increase NAPQI formation.",
+    "Warfarin: INR may rise with regular use."
+   ],
+   "rev": "Overdose: N-acetylcysteine (best within 10 h; still useful later with a longer course).",
+   "pearls": [
+    "Write the dose in mg AND mL for IV paracetamol (10-fold errors in children).",
+    "NAPQI is detoxified by glutathione; NAC replenishes it."
+   ],
+   "refs": [
+    {
+     "t": "Paracetamol 10 mg/mL infusion SmPC (B. Braun, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/15148/smpc"
+    }
+   ]
+  },
+  {
+   "id": "ketorolac",
+   "cat": "analgesic",
+   "name": "Ketorolac",
+   "cls": "NSAID (pyrrolizine carboxylic acid) · non-selective COX inhibitor",
+   "tag": "Strong injectable NSAID; max 2 days; many contraindications",
+   "glance": {
+    "dose": "10 mg, then 10–30 mg every 4–6 h (max 90 mg/day)",
+    "onset": "About 30 min",
+    "dur": "4–6 h",
+    "half": "About 5 h (longer in elderly, renal failure)"
+   },
+   "moa": [
+    "Inhibits cyclo-oxygenase → less prostaglandin; little anti-inflammatory effect at analgesic doses; no opioid action."
+   ],
+   "dose": [
+    "10 mg first, then 10–30 mg every 4–6 h (every 2 h early after surgery if needed).",
+    "Max 90 mg/day; 60 mg/day if elderly, under 50 kg or renally impaired.",
+    "Max 2 days; IV bolus over at least 15 s.",
+    "Not for under 16s (UK label)."
+   ],
+   "pk": [
+    "Protein binding over 99%.",
+    "Half-life about 5 h; 7 h elderly; 10 h renal impairment.",
+    "About 91% excreted in urine."
+   ],
+   "organ": [
+    "Kidney: ↓ renal prostaglandins → AKI risk if dry or on ACEI/diuretics.",
+    "Platelets: reversible inhibition → bleeding.",
+    "GI: ulcer and bleeding risk.",
+    "Lungs: bronchospasm in aspirin-sensitive asthma."
+   ],
+   "ind": [
+    "Short-term moderate to severe postoperative pain"
+   ],
+   "adv": [
+    "GI bleeding, ulcers",
+    "AKI",
+    "Surgical bleeding",
+    "Bronchospasm, allergic reactions"
+   ],
+   "ci": [
+    "Asthma, nasal polyps, NSAID allergy",
+    "Peptic ulcer or GI bleeding history",
+    "Moderate-severe renal impairment (creatinine over 160 µmol/L), hypovolaemia",
+    "Bleeding risk, high-bleeding surgery, prophylactic or intra-operative use",
+    "Anticoagulants including low-dose heparin; other NSAIDs",
+    "Pregnancy, labour, breastfeeding",
+    "Neuraxial use"
+   ],
+   "organx": [
+    "Elderly and renal impairment: max 60 mg/day.",
+    "Severe liver or heart failure: contraindicated."
+   ],
+   "ix": [
+    "Anticoagulants, other NSAIDs, probenecid, lithium, pentoxifylline: contraindicated.",
+    "ACEI/ARB and diuretics: kidney injury; less diuretic effect.",
+    "SSRIs, steroids: more GI bleeding."
+   ],
+   "rev": "No antidote; stop it, support the kidneys, treat bleeding.",
+   "pearls": [
+    "UK label bans intra-operative use (bleeding).",
+    "Max 2 days, max 90 mg/day: the label limits are the viva answer."
+   ],
+   "refs": [
+    {
+     "t": "Toradol (ketorolac) injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/14193/smpc"
+    }
+   ]
+  },
+  {
+   "id": "diclofenac",
+   "cat": "analgesic",
+   "name": "Diclofenac (IV/IM)",
+   "cls": "NSAID (phenylacetic acid) · COX inhibitor",
+   "tag": "Opioid-sparing NSAID; never an IV bolus; max 150 mg/day",
+   "glance": {
+    "dose": "75 mg IV over 30 min–2 h (repeat after 4–6 h); max 150 mg/day",
+    "onset": "IM peak plasma at about 20 min",
+    "dur": "Hours",
+    "half": "1–2 h"
+   },
+   "moa": [
+    "Inhibits cyclo-oxygenase (prostaglandin synthetase); analgesic and anti-inflammatory; opioid-sparing."
+   ],
+   "dose": [
+    "Treatment: 75 mg diluted in 100–500 mL (buffered), infused over 30 min–2 h; may repeat once after 4–6 h.",
+    "Prevention: 25–50 mg over 15 min–1 h after surgery, then about 5 mg/h (= 0.083 mg/min).",
+    "IM: 75 mg deep gluteal, once or twice daily.",
+    "Max 150 mg/day; injection for no more than 2 days. Never as an IV bolus."
+   ],
+   "pk": [
+    "Protein binding 99.7%.",
+    "Liver hydroxylation and glucuronidation; about 60% in urine, under 1% unchanged.",
+    "Half-life 1–2 h."
+   ],
+   "organ": [
+    "Kidney, platelet, GI and asthma risks as for all NSAIDs.",
+    "Raised arterial thrombotic risk (MI, stroke), especially 150 mg/day and long use."
+   ],
+   "ind": [
+    "Postoperative pain (IV in hospital)",
+    "Renal colic (IM)",
+    "Acute musculoskeletal pain, gout"
+   ],
+   "adv": [
+    "GI bleeding",
+    "AKI, fluid retention",
+    "Injection-site reactions (IM: Nicolau syndrome rarely)",
+    "MI and stroke risk"
+   ],
+   "ci": [
+    "Active or past GI ulcer or bleeding",
+    "Heart failure NYHA II–IV, IHD, peripheral or cerebrovascular disease",
+    "Liver or renal failure",
+    "Third trimester",
+    "IV only: other NSAIDs or anticoagulants, bleeding risk, asthma, creatinine over 160 µmol/L, hypovolaemia"
+   ],
+   "organx": [
+    "Elderly: lowest dose, shortest time.",
+    "Kidney disease: avoid IV if moderate-severe."
+   ],
+   "ix": [
+    "Anticoagulants and antiplatelets: bleeding.",
+    "ACEI/ARB, diuretics: AKI.",
+    "Lithium, methotrexate: raised levels."
+   ],
+   "rev": "No antidote; supportive care.",
+   "pearls": [
+    "IV diclofenac must be diluted and buffered; never a bolus.",
+    "Arterial thrombotic risk: the reason for the IHD/heart failure contraindication."
+   ],
+   "refs": [
+    {
+     "t": "Voltarol Ampoules (diclofenac) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1043/smpc"
     }
    ]
   }

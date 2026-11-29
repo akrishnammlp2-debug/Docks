@@ -2413,7 +2413,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.20 · Drugs';
+const APP_VERSION = '6.21 · Drugs: opioids & analgesics';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -6006,6 +6006,7 @@ function drugSheet(id, keep) { const L = DRG(), i = L.findIndex(x => x.id === id
     <h3 class="sh">At a glance</h3><div class="group">${ki.map(([e, l, v]) => `<div class="row kv calc-o"><span class="r-l">${e} ${l}<small>${esc(v)}</small></span></div>`).join('')}</div>
     ${inCalc ? `<div class="group"><button type="button" class="row" data-act="blk-dose"><span class="cat-tx"><b>🧮 Dose for a weight</b><span>Opens OT calculators › Drug doses</span></span>${CHEV}</button></div>` : ''}
     ${x.form ? `<p class="dose-n">${esc(x.form)}</p>` : ''}
+    ${(x.bites || []).map(i => BITES().find(t => t.id === i)).filter(Boolean).length ? `<h3 class="sh">Your bite-size notes</h3><div class="group">${(x.bites || []).map(i => BITES().find(t => t.id === i)).filter(Boolean).map(t => `<button type="button" class="row" data-act="bite" data-id="${esc(t.id)}"><span class="cat-tx"><b>${esc(t.title)}</b><span>Bite-size note</span></span>${CHEV}</button>`).join('')}</div>` : ''}
     ${drgFold(id, 'moa', 'How it works', blkUl(x.moa))}${drgFold(id, 'dose', 'Doses', blkUl(x.dose))}${drgFold(id, 'pk', 'Kinetics', blkUl(x.pk))}${drgFold(id, 'organ', 'Effects on the body', blkUl(x.organ))}
     ${drgFold(id, 'ind', 'Uses', blkUl(x.ind))}${drgFold(id, 'adv', 'Side effects', blkUl(x.adv))}${drgFold(id, 'ci', 'Contraindications', blkUl(x.ci))}${drgFold(id, 'organx', 'Kidney, liver, age, pregnancy', blkUl(x.organx))}
     ${drgFold(id, 'ix', 'Interactions', blkUl(x.ix))}${drgFold(id, 'rev', 'Reversal and overdose', x.rev ? `<p>${esc(x.rev)}</p>` : '')}${drgFold(id, 'viva', '⭐ Viva pearls', blkUl(x.pearls))}
