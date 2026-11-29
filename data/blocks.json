@@ -4059,6 +4059,1056 @@
      "u": "https://clinicaltrials.gov/study/NCT03520907"
     }
    ]
+  },
+  {
+   "id": "cervical-plexus",
+   "cat": "headneck",
+   "short": "Cervical plexus",
+   "name": "Superficial (intermediate) cervical plexus block",
+   "tag": "Neck, ear and 'cape' · C2–C4",
+   "summary": "The four sensory branches of C2–C4 (lesser occipital, great auricular, transverse cervical, supraclavicular) emerge behind the midpoint of the posterior border of sternocleidomastoid. Injecting between the investing and prevertebral fasciae there (strictly an intermediate block) numbs the anterolateral neck, around the ear and over the clavicle.",
+   "ind": [
+    "Carotid endarterectomy (awake)",
+    "Superficial neck surgery: lymph node, thyroid (adjunct)",
+    "Clavicle surgery (with interscalene or superior trunk block)"
+   ],
+   "pos": "Supine or semi-sitting, head turned away",
+   "probe": "Linear, transverse over the midpoint of the posterior border of SCM (where the external jugular vein crosses it)",
+   "needle": "In-plane, lateral to medial",
+   "target": "Deep to SCM, superficial to the prevertebral fascia, beside the small cluster of plexus branches",
+   "vol": "5–15 mL (NYSORA)",
+   "cover": "Anterolateral neck, skin in front of and behind the ear, skin over and just below the clavicle",
+   "spares": "Face (trigeminal); deep neck structures (deep cervical plexus)",
+   "sono": "SCM tapering laterally; under its posterior edge a small honeycomb cluster of nerves sitting on the bright prevertebral fascia over the scalenes. The great auricular nerve may be seen on the surface of SCM.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      120,
+      40,
+      100,
+      18,
+      "SCM"
+     ],
+     [
+      "v",
+      82,
+      84,
+      14,
+      9,
+      "IJV"
+     ],
+     [
+      "a",
+      56,
+      112,
+      14,
+      "Carotid"
+     ],
+     [
+      "f",
+      [
+       150,
+       82,
+       312,
+       86
+      ],
+      "Prevertebral fascia",
+      246,
+      98
+     ],
+     [
+      "m",
+      250,
+      124,
+      52,
+      24,
+      "Scalenes"
+     ],
+     [
+      "g",
+      192,
+      68,
+      9,
+      "Cervical plexus"
+     ]
+    ],
+    "nd": [
+     312,
+     40,
+     198,
+     68
+    ],
+    "la": [
+     200,
+     70,
+     30,
+     8
+    ]
+   },
+   "cov": [
+    "neck",
+    "ear",
+    "cape"
+   ],
+   "cov2": [
+    "chest-up"
+   ],
+   "side": "phrenic block is uncommon with the superficial block but common with the deep block",
+   "anat": [
+    "Sensory branches: lesser occipital (C2), great auricular (C2–3), transverse cervical (C2–3), supraclavicular (C3–4).",
+    "Deep cervical plexus block (injections at the C2–C4 transverse processes) carries risks of vertebral artery and intrathecal injection and phrenic block."
+   ],
+   "steps": [
+    "Find the posterior border of SCM at its midpoint; identify the prevertebral fascia.",
+    "Advance under SCM and inject above the prevertebral fascia; see spread under the muscle edge."
+   ],
+   "comp": [
+    "Intravascular injection (EJV, IJV)",
+    "Deeper injection: phrenic, recurrent laryngeal or brachial plexus block",
+    "Rarely Horner syndrome"
+   ],
+   "tips": [
+    "Stay superficial to the prevertebral fascia: deeper spread reaches the brachial plexus and phrenic nerve.",
+    "For carotid surgery the surgeon often adds local infiltration near the carotid sheath."
+   ],
+   "pearls": [
+    "Erb's point: the four branches appear behind the midpoint of the posterior border of SCM.",
+    "Superficial and deep blocks give similar results for carotid endarterectomy; superficial is safer.",
+    "The mandibular angle is supplied by the great auricular nerve, not the trigeminal."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided cervical plexus block",
+     "u": "https://www.nysora.com/regional-anesthesia/techniques/ultrasound-guided-cervical-plexus-block/"
+    },
+    {
+     "t": "NYSORA: Ultrasound-guided superficial cervical plexus block",
+     "u": "https://www.nysora.com/ultrasound-guided-superficial-cervical-plexus-block"
+    }
+   ]
+  },
+  {
+   "id": "scalp",
+   "cat": "headneck",
+   "short": "Scalp",
+   "name": "Scalp block",
+   "tag": "Craniotomy and awake craniotomy · six nerves",
+   "summary": "Six nerves on each side supply the scalp: supraorbital and supratrochlear (V1), zygomaticotemporal (V2), auriculotemporal (V3), greater and lesser occipital (C2–3). Usually done with landmarks and subcutaneous injections.",
+   "ind": [
+    "Awake craniotomy",
+    "Analgesia after craniotomy; blunting the response to head pins"
+   ],
+   "pos": "Supine or lateral, head accessible; often before draping",
+   "probe": "Usually no ultrasound (landmark technique); ultrasound can help for the occipital nerves",
+   "needle": "Fine needle (25 G), subcutaneous",
+   "target": "Supraorbital notch and medial to it; between the posterior zygomatic arch and orbit; in front of the tragus; along the superior nuchal line",
+   "vol": "About 2 mL per nerve; total for both sides around 20 mL in studies",
+   "cover": "Whole scalp and forehead",
+   "spares": "Face below the eyebrows; dura (surgeon may need to infiltrate)",
+   "cov": [
+    "scalp"
+   ],
+   "anat": [
+    "Supraorbital: notch above the medial iris; supratrochlear about 1 cm medial to it.",
+    "Zygomaticotemporal: between the lateral orbital rim and the zygomatic arch (deep and superficial injections).",
+    "Auriculotemporal: about 1–1.5 cm in front of the tragus, behind the superficial temporal artery.",
+    "Greater occipital: medial third of the line from occipital protuberance to mastoid, beside the occipital artery; lesser occipital: lateral third."
+   ],
+   "steps": [
+    "Protect the eye with the other hand during the supraorbital injection.",
+    "Inject each site subcutaneously after aspiration; massage to spread."
+   ],
+   "comp": [
+    "Intravascular injection (superficial temporal, occipital arteries)",
+    "Facial nerve palsy (auriculotemporal injection too deep or too close to the ear)",
+    "Periorbital bruising, LAST (bilateral volumes, very vascular scalp)"
+   ],
+   "tips": [
+    "The zygomaticotemporal block fails most often: give deep and superficial injections.",
+    "Add adrenaline to reduce absorption if not contraindicated."
+   ],
+   "pearls": [
+    "Six nerves: V1 ×2, V2, V3, C2 ×2 (GON from dorsal ramus of C2, LON from ventral rami C2–3).",
+    "Scalp blocks reduce pain after craniotomy and blunt haemodynamic responses to pinning (meta-analyses)."
+   ],
+   "refs": [
+    {
+     "t": "ASRA How I do it: Scalp blocks for the neuroanesthesiologist 2021",
+     "u": "https://asra.com/guidelines-articles/how-i-do-it/asra-news/2021/11/01/how-i-do-it-scalp-blocks-for-the-neuroanesthesiologist"
+    },
+    {
+     "t": "WFSA tutorial: Scalp block",
+     "u": "https://resources.wfsahq.org/?p=19122"
+    },
+    {
+     "t": "Sato T, Nishiwaki K. Accuracy of landmark scalp blocks in awake craniotomy. JA Clin Rep 2021",
+     "u": "https://doi.org/10.1186/s40981-021-00412-4"
+    }
+   ]
+  },
+  {
+   "id": "spinal",
+   "cat": "neuraxial",
+   "short": "Spinal",
+   "name": "Spinal (subarachnoid) anaesthesia",
+   "tag": "Dense block below a dermatomal level",
+   "summary": "A small dose of local anaesthetic into the CSF below the end of the spinal cord gives fast, dense sensory and motor block. Spread depends mainly on baricity, the shape of the spinal canal and patient position in the first minutes.",
+   "ind": [
+    "Lower abdominal, perineal, lower limb surgery; caesarean section",
+    "TURP and other urology (an awake patient shows early TURP syndrome)"
+   ],
+   "pos": "Sitting or lateral, back flexed",
+   "probe": "Optional: curvilinear for level and midline (paramedian sagittal oblique view)",
+   "needle": "Fine pencil-point (25–27 G) through an introducer, midline or paramedian",
+   "target": "Subarachnoid space at L3–4 or L4–5 (below the conus)",
+   "vol": "Drug, dose and baricity depend on the operation (see your department chart)",
+   "cover": "Bilateral, from the sacral roots up to the planned level",
+   "spares": "Above the level",
+   "sono": "Paramedian sagittal oblique view: laminae as a \"sawtooth\"; in the gaps the posterior complex (ligamentum flavum and dura) and the anterior complex (posterior longitudinal ligament / back of the vertebral body).",
+   "us": {
+    "probe": "curv",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      40,
+      150,
+      18,
+      "Erector spinae"
+     ],
+     [
+      "b",
+      30,
+      92,
+      90,
+      84,
+      "Lamina"
+     ],
+     [
+      "b",
+      130,
+      92,
+      190,
+      84,
+      "Lamina"
+     ],
+     [
+      "b",
+      230,
+      92,
+      290,
+      84,
+      "Lamina"
+     ],
+     [
+      "f",
+      [
+       92,
+       106,
+       128,
+       106
+      ],
+      "Posterior complex (LF + dura)",
+      160,
+      122
+     ],
+     [
+      "f",
+      [
+       92,
+       150,
+       128,
+       150
+      ],
+      "Anterior complex",
+      110,
+      166
+     ]
+    ],
+    "nd": [
+     60,
+     0,
+     110,
+     106
+    ],
+    "la": [
+     110,
+     112,
+     14,
+     5
+    ]
+   },
+   "cov": [
+    "abd-low+",
+    "groin+",
+    "perineum",
+    "buttock+",
+    "thigh-ant+",
+    "thigh-lat+",
+    "thigh-med+",
+    "thigh-post+",
+    "knee+",
+    "knee-post+",
+    "leg-al+",
+    "leg-med+",
+    "leg-post+",
+    "foot+",
+    "sole+",
+    "back-low+"
+   ],
+   "side": "hypotension, bradycardia, high or total spinal, urinary retention",
+   "anat": [
+    "Tuffier's line (top of the iliac crests) crosses about L4 or the L4–5 interspace; palpation is often inaccurate, by a level or more.",
+    "Conus medullaris usually ends at L1–L2 in adults (down to L3 in about 2%); dural sac at S2.",
+    "Midline layers: skin, subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura, arachnoid."
+   ],
+   "steps": [
+    "Check consent, coagulation and anticoagulant timing (ASRA), monitoring and resuscitation drugs.",
+    "Position, find the interspace (ultrasound if difficult), asepsis, local skin infiltration.",
+    "Advance until CSF flows freely; inject; position the patient for the required spread; check the level."
+   ],
+   "comp": [
+    "Hypotension and bradycardia (sympathetic block)",
+    "High or total spinal",
+    "Post-dural puncture headache (less with fine pencil-point needles)",
+    "Failed or patchy block",
+    "Rare: neurological injury, epidural haematoma or abscess, meningitis"
+   ],
+   "tips": [
+    "Hyperbaric solutions follow gravity: position decides the level.",
+    "Failed spinal: work through the steps (puncture, drug, spread, action) before repeating."
+   ],
+   "pearls": [
+    "Level and duration depend on baricity, canal contour and early position.",
+    "Pencil-point needles cause fewer PDPHs than cutting needles.",
+    "Block order: sympathetic > sensory > motor (differential block); sympathetic level about 2 segments higher than sensory."
+   ],
+   "refs": [
+    {
+     "t": "OpenAnesthesia: Spinal anesthesia in adults",
+     "u": "https://www.openanesthesia.org/keywords/spinal-anesthesia-in-adults-pharmacology-technique-and-side-effects/"
+    },
+    {
+     "t": "Fettes PDW et al. Failed spinal anaesthesia. Br J Anaesth 2009",
+     "u": "https://doi.org/10.1093/bja/aep096"
+    },
+    {
+     "t": "Sadeghi A et al. Ultrasound-facilitated neuraxial anaesthesia in obstetrics. BJA Educ 2021",
+     "u": "https://doi.org/10.1016/j.bjae.2021.06.003"
+    }
+   ]
+  },
+  {
+   "id": "epidural",
+   "cat": "neuraxial",
+   "short": "Epidural",
+   "name": "Epidural anaesthesia and analgesia",
+   "tag": "Segmental and titratable · catheter",
+   "summary": "Local anaesthetic (± opioid) in the epidural space through a catheter gives a segmental block that can be topped up and continued after surgery. Placed at the level of the incision: thoracic for chest and upper abdomen, lumbar for labour and lower limbs.",
+   "ind": [
+    "Labour analgesia",
+    "Major abdominal and thoracic surgery analgesia",
+    "Rib fractures",
+    "Combined spinal–epidural for caesarean section or long surgery"
+   ],
+   "pos": "Sitting or lateral, back flexed",
+   "probe": "Optional: curvilinear for level, midline and depth to the ligamentum flavum",
+   "needle": "Tuohy needle (16–18 G), midline or paramedian, loss of resistance to saline or air",
+   "target": "Epidural space at the dermatome of the incision",
+   "vol": "Depends on level and aim (lumbar needs more than thoracic); titrate in increments after a test dose",
+   "cover": "Segmental band around the catheter level",
+   "spares": "Segments well away from the catheter",
+   "sono": "Same views as spinal: the posterior complex marks the depth of the ligamentum flavum, so you can estimate the needle depth.",
+   "us": {
+    "probe": "curv",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      40,
+      150,
+      18,
+      "Erector spinae"
+     ],
+     [
+      "b",
+      30,
+      92,
+      90,
+      84,
+      "Lamina"
+     ],
+     [
+      "b",
+      130,
+      92,
+      190,
+      84,
+      "Lamina"
+     ],
+     [
+      "b",
+      230,
+      92,
+      290,
+      84,
+      "Lamina"
+     ],
+     [
+      "f",
+      [
+       92,
+       106,
+       128,
+       106
+      ],
+      "Posterior complex (LF + dura)",
+      160,
+      122
+     ],
+     [
+      "f",
+      [
+       92,
+       150,
+       128,
+       150
+      ],
+      "Anterior complex",
+      110,
+      166
+     ]
+    ],
+    "nd": [
+     60,
+     0,
+     110,
+     106
+    ],
+    "la": [
+     110,
+     112,
+     14,
+     5
+    ]
+   },
+   "cov": [
+    "abd-low+",
+    "abd-up+",
+    "groin+"
+   ],
+   "cov2": [
+    "thigh-ant+",
+    "back-low+"
+   ],
+   "side": "hypotension, motor block, urinary retention, pruritus (opioid)",
+   "anat": [
+    "Epidural space: between the dura and ligamentum flavum, containing fat, veins and nerve roots; from the foramen magnum to the sacral hiatus.",
+    "Thoracic spinous processes slope steeply, so a paramedian approach is often easier."
+   ],
+   "steps": [
+    "Check coagulation and anticoagulant timing (ASRA); IV access and monitoring.",
+    "Find the space with loss of resistance; thread the catheter 4–5 cm into the space.",
+    "Aspirate, give a test dose, then titrate; record the block height regularly."
+   ],
+   "comp": [
+    "Accidental dural puncture and headache",
+    "Hypotension, high block, intravascular or intrathecal catheter (test dose and incremental dosing)",
+    "Rare: epidural haematoma or abscess, nerve injury",
+    "Catheter problems: migration, failure, unilateral block"
+   ],
+   "tips": [
+    "Back pain, new weakness or numbness out of proportion = urgent MRI (haematoma or abscess).",
+    "Fluid coming back after inserting the catheter is usually the saline from loss of resistance; with air LOR it suggests dural puncture."
+   ],
+   "pearls": [
+    "Segmental: put the catheter at the middle dermatome of the incision.",
+    "Loss of resistance to saline is generally preferred to air (fewer patchy blocks, no pneumocephalus).",
+    "Epidural volume needs are larger at lumbar than thoracic levels."
+   ],
+   "refs": [
+    {
+     "t": "Fettes PDW et al. Failed spinal anaesthesia (LOR and dural puncture signs). Br J Anaesth 2009",
+     "u": "https://doi.org/10.1093/bja/aep096"
+    },
+    {
+     "t": "Poots C, Chin KJ. Lumbar neuraxial in challenging anatomy. BJA Educ 2024",
+     "u": "https://doi.org/10.1016/j.bjae.2023.10.006"
+    },
+    {
+     "t": "Sadeghi A et al. Ultrasound-facilitated neuraxial anaesthesia in obstetrics. BJA Educ 2021",
+     "u": "https://doi.org/10.1016/j.bjae.2021.06.003"
+    }
+   ]
+  },
+  {
+   "id": "caudal",
+   "cat": "neuraxial",
+   "short": "Caudal",
+   "name": "Caudal epidural block",
+   "tag": "Paediatric sub-umbilical · sacral hiatus",
+   "summary": "Epidural injection through the sacrococcygeal ligament at the sacral hiatus. The commonest block in children for surgery below the umbilicus; in adults it is mainly used for chronic back pain.",
+   "ind": [
+    "Children: inguinal hernia, orchidopexy, circumcision, hypospadias, lower limb surgery",
+    "Adults: chronic low back pain (injections)"
+   ],
+   "pos": "Lateral with hips and knees flexed, or prone",
+   "probe": "Optional: linear, transverse (two cornua, \"frog eyes\") then longitudinal over the hiatus",
+   "needle": "22–23 G cannula or short-bevel needle at about 45°, through the ligament (a \"pop\"), then flatten",
+   "target": "Sacral epidural space just through the sacrococcygeal ligament",
+   "vol": "Armitage: 0.5 mL/kg sacral, 1 mL/kg lumbar (up to about T10), 1.25 mL/kg mid-thoracic",
+   "cover": "Sacral and lower lumbar dermatomes, higher with more volume",
+   "spares": "Upper abdomen and chest (unreliable)",
+   "sono": "Longitudinal view: the bright sacrococcygeal ligament bridging the hiatus between the sacral base and the coccyx, with the dark epidural space beneath. In neonates the dural sac can be seen and may end low.",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "b",
+      20,
+      92,
+      140,
+      82,
+      "Sacrum (base)"
+     ],
+     [
+      "b",
+      210,
+      98,
+      300,
+      108,
+      "Coccyx"
+     ],
+     [
+      "f",
+      [
+       140,
+       66,
+       210,
+       72
+      ],
+      "Sacrococcygeal ligament",
+      176,
+      58
+     ],
+     [
+      "t",
+      168,
+      100,
+      "Epidural space"
+     ]
+    ],
+    "nd": [
+     300,
+     20,
+     168,
+     82
+    ],
+    "la": [
+     150,
+     92,
+     34,
+     7
+    ]
+   },
+   "cov": [
+    "perineum",
+    "buttock+",
+    "groin+"
+   ],
+   "cov2": [
+    "thigh-post+",
+    "abd-low+"
+   ],
+   "side": "motor block of legs, urinary retention",
+   "anat": [
+    "The hiatus lies at the apex of an equilateral triangle with the two posterior superior iliac spines, between the sacral cornua.",
+    "Dural sac ends around S3–S4 in neonates and infants (S2 by about 2 years); conus at L3 in term neonates, near L1 by 1 year.",
+    "Neonatal CSF volume per kg is larger than adults: one reason neuraxial blocks wear off faster."
+   ],
+   "steps": [
+    "Find the cornua; insert at 45° through the ligament; flatten and advance a few mm.",
+    "Aspirate; inject slowly, feel for no resistance and no subcutaneous swelling; watch the ECG (T-wave changes suggest intravascular)."
+   ],
+   "comp": [
+    "Intravascular or intraosseous injection (LAST)",
+    "Dural puncture and total spinal (low dural sac in infants)",
+    "Failure, urinary retention, motor block",
+    "Infection (rare)"
+   ],
+   "tips": [
+    "Ultrasound shows the spread and a low-lying dural sac.",
+    "Additives like clonidine or dexmedetomidine prolong analgesia; check your department's practice."
+   ],
+   "pearls": [
+    "Armitage volumes: 0.5 / 1 / 1.25 mL/kg for sacral / lumbar / mid-thoracic.",
+    "Infants have little hypotension with neuraxial blocks (immature sympathetic system).",
+    "The sacral hiatus becomes harder to find after about 7–8 years as the sacrum ossifies."
+   ],
+   "refs": [
+    {
+     "t": "Wiegele M et al. Caudal epidural blocks in paediatric patients. Br J Anaesth 2019",
+     "u": "https://doi.org/10.1016/j.bja.2018.11.030"
+    },
+    {
+     "t": "Paediatric regional anaesthesia: central neuraxial, thoracic and abdominal blocks. BJA Educ 2019",
+     "u": "https://doi.org/10.1016/j.bjae.2018.12.003"
+    },
+    {
+     "t": "Volume and cranial spread (Armitage formula). Local Reg Anesth 2026",
+     "u": "https://www.dovepress.com/correlation-between-injected-volume-and-cranial-spread-in-broad-aged-p-peer-reviewed-fulltext-article-LRA"
+    },
+    {
+     "t": "OpenAnesthesia: Caudal anesthesia in children",
+     "u": "https://www.openanesthesia.org/keywords/caudal-anesthesia-in-children/"
+    }
+   ]
+  },
+  {
+   "id": "p-popliteal",
+   "cat": "paeds",
+   "short": "Popliteal (child)",
+   "name": "Popliteal sciatic nerve block (paediatric)",
+   "tag": "Foot and ankle surgery in children",
+   "see": "popliteal",
+   "summary": "Same anatomy as adults, but shallower and smaller: the sciatic nerve and its split lie close under the skin, so a high-frequency linear probe and a short needle are enough. Usually done under general anaesthesia.",
+   "ind": [
+    "Club foot and tendon surgery, foot and ankle fractures and osteotomies"
+   ],
+   "pos": "Lateral or prone (asleep), or supine with the leg lifted",
+   "probe": "High-frequency linear, transverse in the popliteal fossa",
+   "needle": "Short (35–50 mm) in-plane",
+   "target": "Inside the paraneural sheath at the bifurcation",
+   "vol": "0.3–0.5 mL/kg (NYSORA table); 0.75 mL/kg of ropivacaine 0.2% has been used; keep within ESRA/ASRA dose (0.5–1.5 mg/kg)",
+   "cover": "Below the knee except medial",
+   "spares": "Medial leg (add saphenous / adductor canal)",
+   "cov": [
+    "leg-al",
+    "leg-post",
+    "foot",
+    "sole"
+   ],
+   "comp": [
+    "Compartment syndrome concerns: discuss with the surgeon for high-risk fractures",
+    "Pressure areas on a numb heel"
+   ],
+   "tips": [
+    "Use dilute concentrations; the volume, not concentration, gives the spread."
+   ],
+   "pearls": [
+    "ESRA/ASRA 2018: lower limb blocks 0.5–1.5 mg/kg (bupivacaine, levobupivacaine 0.25% or ropivacaine 0.2%)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Peripheral nerve blocks for children (volume table)",
+     "u": "https://www.nysora.com/topics/sub-specialties/pediatric-anesthesia/peripheral-nerve-blocks-children/"
+    },
+    {
+     "t": "Merella F et al. General principles of regional anaesthesia in children (ESRA/ASRA table). BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807992"
+    },
+    {
+     "t": "NYSORA: Popliteal sciatic block (paediatric data)",
+     "u": "https://nysora.com/regional-anesthesia/techniques/block-sciatic-nerve-popliteal-fossa/"
+    }
+   ]
+  },
+  {
+   "id": "p-femoral",
+   "cat": "paeds",
+   "short": "Femoral (child)",
+   "name": "Femoral nerve block (paediatric)",
+   "tag": "Femoral fracture and thigh surgery in children",
+   "see": "femoral",
+   "summary": "Femoral (or fascia iliaca) block is excellent for femoral shaft fracture pain in children and for thigh and knee surgery. Same anatomy as adults; very superficial in small children.",
+   "ind": [
+    "Femoral shaft fracture analgesia, slipped upper femoral epiphysis (with LFCN)",
+    "Thigh and knee surgery, muscle biopsy"
+   ],
+   "pos": "Supine",
+   "probe": "High-frequency linear at the inguinal crease",
+   "needle": "Short in-plane",
+   "target": "Under the fascia iliaca lateral to the femoral nerve",
+   "vol": "0.2–0.4 mL/kg (NYSORA table); fascia iliaca 0.5 mL/kg",
+   "cover": "Anterior thigh, femur, knee",
+   "spares": "Lateral thigh (LFCN 0.1 mL/kg if needed)",
+   "cov": [
+    "thigh-ant",
+    "knee"
+   ],
+   "cov2": [
+    "leg-med"
+   ],
+   "comp": [
+    "Vascular puncture",
+    "Quadriceps weakness"
+   ],
+   "tips": [
+    "Keep within ESRA/ASRA 0.5–1.5 mg/kg."
+   ],
+   "pearls": [
+    "One of the core paediatric blocks in a 2025 international consensus (with supraclavicular, rectus sheath, TAP, SIFI, adductor canal, popliteal and caudal)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Peripheral nerve blocks for children (volume table)",
+     "u": "https://www.nysora.com/topics/sub-specialties/pediatric-anesthesia/peripheral-nerve-blocks-children/"
+    },
+    {
+     "t": "Merella F et al. General principles of regional anaesthesia in children (ESRA/ASRA table). BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807992"
+    },
+    {
+     "t": "Baby steps to mastery: core paediatric blocks (consensus 2025)",
+     "u": "https://synapse.mskcc.org/synapse/works/227840"
+    }
+   ]
+  },
+  {
+   "id": "penile",
+   "cat": "paeds",
+   "short": "Dorsal penile",
+   "name": "Dorsal penile nerve block (paediatric)",
+   "tag": "Circumcision and distal hypospadias",
+   "summary": "The two dorsal penile nerves (from the pudendal nerve) run in the subpubic space under Buck's fascia on either side of the dorsal vein. Injecting on both sides at the base of the penis gives analgesia for distal penile surgery. Never use adrenaline.",
+   "ind": [
+    "Circumcision",
+    "Distal hypospadias, meatotomy"
+   ],
+   "pos": "Supine (asleep)",
+   "probe": "Landmark technique, or linear probe transverse at the base of the penis below the pubic symphysis",
+   "needle": "Short fine needle; two injections either side of the midline (or one with bilateral spread under ultrasound)",
+   "target": "Subpubic space deep to Buck's fascia, superficial to the corpora cavernosa",
+   "vol": "0.1 mL/kg per side (NYSORA table)",
+   "cover": "Distal penis and glans",
+   "spares": "Ventral base of the penis (genitofemoral / ilioinguinal branches): add a ring of infiltration if needed",
+   "us": {
+    "probe": "lin",
+    "l": "Right",
+    "r": "Left",
+    "s": [
+     [
+      "m",
+      110,
+      124,
+      50,
+      30,
+      "Corpus cav."
+     ],
+     [
+      "m",
+      210,
+      124,
+      50,
+      30,
+      "Corpus cav."
+     ],
+     [
+      "t",
+      160,
+      176,
+      "Dorsal vein (midline) and arteries above"
+     ],
+     [
+      "f",
+      [
+       40,
+       82,
+       280,
+       82
+      ],
+      "Buck's fascia",
+      160,
+      76
+     ],
+     [
+      "v",
+      160,
+      92,
+      6,
+      4,
+      ""
+     ],
+     [
+      "a",
+      138,
+      92,
+      3,
+      ""
+     ],
+     [
+      "a",
+      182,
+      92,
+      3,
+      ""
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     132,
+     90
+    ],
+    "la": [
+     132,
+     92,
+     22,
+     6
+    ]
+   },
+   "cov": [
+    "perineum"
+   ],
+   "anat": [
+    "Dorsal nerves of the penis are terminal branches of the pudendal nerve (S2–4).",
+    "They lie with the dorsal arteries under Buck's fascia; the deep dorsal vein is in the midline."
+   ],
+   "comp": [
+    "Haematoma",
+    "Intravascular injection",
+    "Ischaemia if adrenaline is used (end arteries)"
+   ],
+   "tips": [
+    "Avoid the midline (dorsal vein).",
+    "Low-pressure injection; ensure spread on both sides."
+   ],
+   "pearls": [
+    "Never add adrenaline: end-artery territory.",
+    "Dorsal penile block compares well with caudal for circumcision and avoids leg weakness."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Peripheral nerve blocks for children (volume table)",
+     "u": "https://www.nysora.com/topics/sub-specialties/pediatric-anesthesia/peripheral-nerve-blocks-children/"
+    },
+    {
+     "t": "ESRA Paediatric Plan A blocks: Dorsal penile",
+     "u": "https://esraeurope.org/wp-content/uploads/2024/10/Dorsal-Penile.pdf"
+    },
+    {
+     "t": "Pudendal vs penile block for circumcision: RCT. Reg Anesth Pain Med 2023",
+     "u": "https://rapm.bmj.com/content/48/3/127"
+    }
+   ]
+  },
+  {
+   "id": "p-caudal",
+   "cat": "paeds",
+   "short": "Caudal (child)",
+   "name": "Caudal block (paediatric)",
+   "tag": "Single-shot neuraxial for sub-umbilical surgery",
+   "see": "caudal",
+   "summary": "The paediatric version of the caudal block: see the full Caudal epidural block card for anatomy and steps. Key differences in children: low dural sac, easier hiatus, little hypotension.",
+   "ind": [
+    "Inguinal hernia, orchidopexy, hypospadias, circumcision, lower limb surgery in infants and young children"
+   ],
+   "pos": "Lateral, hips and knees flexed (asleep)",
+   "probe": "Optional linear probe to see the hiatus, dural sac and spread",
+   "needle": "22 G cannula or short-bevel needle",
+   "target": "Sacral epidural space through the sacrococcygeal ligament",
+   "vol": "Armitage: 0.5 mL/kg (sacral), 1 mL/kg (lumbar), 1.25 mL/kg (mid-thoracic); keep the dose within ESRA/ASRA limits",
+   "cover": "Sub-umbilical",
+   "spares": "Above about T10",
+   "cov": [
+    "perineum",
+    "buttock+",
+    "groin+"
+   ],
+   "cov2": [
+    "abd-low+",
+    "thigh-post+"
+   ],
+   "comp": [
+    "Dural puncture (sac ends around S3–4 in infants)",
+    "Intravascular injection: watch for T-wave changes",
+    "Urinary retention, leg weakness delaying discharge"
+   ],
+   "tips": [
+    "Many avoid caudals once the child walks for day-case surgery because leg weakness delays discharge (OpenAnesthesia)."
+   ],
+   "pearls": [
+    "Dural sac S3–S4 in infants vs S1–S2 adults; conus L3 at birth, L1 by 1 year.",
+    "Neonatal CSF about 4 mL/kg vs 2 mL/kg in adults (BJA Educ 2019)."
+   ],
+   "refs": [
+    {
+     "t": "Wiegele M et al. Caudal epidural blocks in paediatric patients. Br J Anaesth 2019",
+     "u": "https://doi.org/10.1016/j.bja.2018.11.030"
+    },
+    {
+     "t": "Paediatric regional anaesthesia: central neuraxial, thoracic and abdominal blocks. BJA Educ 2019",
+     "u": "https://doi.org/10.1016/j.bjae.2018.12.003"
+    },
+    {
+     "t": "OpenAnesthesia: Caudal anesthesia in children",
+     "u": "https://www.openanesthesia.org/keywords/caudal-anesthesia-in-children/"
+    }
+   ]
+  },
+  {
+   "id": "p-ql",
+   "cat": "paeds",
+   "short": "QL (child)",
+   "name": "Quadratus lumborum block (paediatric)",
+   "tag": "Abdominal and renal surgery in children",
+   "see": "ql",
+   "summary": "QL blocks are increasingly used in children for lower abdominal, inguinal and renal surgery, and compare well with caudal and TAP blocks in trials. Anatomy is the same; structures are shallow, so a linear probe often works.",
+   "ind": [
+    "Inguinal hernia, orchidopexy, pyeloplasty, nephrectomy, lower abdominal surgery"
+   ],
+   "pos": "Lateral (asleep)",
+   "probe": "Linear or small curvilinear in the flank",
+   "needle": "Short in-plane",
+   "target": "As in adults (QL1, QL2 or transmuscular)",
+   "vol": "Dose within the ESRA/ASRA fascial-plane range (0.2–0.75 mg/kg)",
+   "cover": "Lower abdominal wall, flank",
+   "spares": "Variable",
+   "cov": [
+    "abd-low",
+    "flank"
+   ],
+   "cov2": [
+    "groin"
+   ],
+   "comp": [
+    "Kidney injury (see the kidney!)",
+    "Leg weakness"
+   ],
+   "tips": [
+    "Check the total dose when doing bilateral blocks in small children."
+   ],
+   "pearls": [
+    "ESRA/ASRA 2018 fascial plane blocks: bupivacaine 0.25% or ropivacaine 0.2%, 0.2–0.75 mg/kg.",
+    "Transversalis fascia plane block was non-inferior to lateral QL after paediatric herniotomy (BMC Anesthesiol 2023)."
+   ],
+   "refs": [
+    {
+     "t": "Merella F et al. General principles of regional anaesthesia in children (ESRA/ASRA table). BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807992"
+    },
+    {
+     "t": "Suresh S et al. ESRA/ASRA recommendations on local anaesthetic dosage in paediatric regional anaesthesia. Reg Anesth Pain Med 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29319604/"
+    },
+    {
+     "t": "TFP vs lateral QL block in children: RCT. BMC Anesthesiol 2023",
+     "u": "https://bmcanesthesiol.biomedcentral.com/articles/10.1186/s12871-023-02043-x"
+    }
+   ]
+  },
+  {
+   "id": "p-rectus",
+   "cat": "paeds",
+   "short": "Rectus sheath (child)",
+   "name": "Rectus sheath block (paediatric)",
+   "tag": "Umbilical hernia and pyloromyotomy · always bilateral",
+   "see": "rectus-sheath",
+   "summary": "Bilateral rectus sheath blocks cover the umbilicus and midline: ideal for umbilical hernia repair and periumbilical pyloromyotomy in infants. Visceral pain still needs systemic analgesia.",
+   "ind": [
+    "Umbilical and epigastric hernia",
+    "Pyloromyotomy (periumbilical incision)",
+    "Laparoscopic port sites"
+   ],
+   "pos": "Supine (asleep)",
+   "probe": "High-frequency linear, transverse beside the umbilicus",
+   "needle": "Short in-plane",
+   "target": "Between rectus abdominis and the posterior rectus sheath",
+   "vol": "0.1 mL/kg per side (NYSORA truncal page) or 0.2–0.3 mL/kg per side (NYSORA paediatric table)",
+   "cover": "Periumbilical and midline",
+   "spares": "Viscera",
+   "cov": [
+    "umb"
+   ],
+   "cov2": [
+    "abd-up+",
+    "abd-low+"
+   ],
+   "comp": [
+    "Peritoneal puncture (the sheath is very thin in infants)",
+    "Epigastric vessel injury"
+   ],
+   "tips": [
+    "Two NYSORA pages quote different volumes; both are small: choose within the mg/kg limit."
+   ],
+   "pearls": [
+    "Always bilateral for midline incisions.",
+    "Systemic analgesia is still needed for visceral pain (pyloromyotomy)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Peripheral nerve blocks for children (volume table)",
+     "u": "https://www.nysora.com/topics/sub-specialties/pediatric-anesthesia/peripheral-nerve-blocks-children/"
+    },
+    {
+     "t": "NYSORA: Truncal and cutaneous nerve blocks (rectus sheath dose)",
+     "u": "https://nysora.com/regional-anesthesia/techniques/truncal-and-cutaneous-blocks/truncal-and-cutaneous-blocks/"
+    },
+    {
+     "t": "Merella F et al. General principles of regional anaesthesia in children (ESRA/ASRA table). BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807992"
+    }
+   ]
+  },
+  {
+   "id": "p-axillary",
+   "cat": "paeds",
+   "short": "Axillary (child)",
+   "name": "Axillary brachial plexus block (paediatric)",
+   "tag": "Forearm and hand surgery in children",
+   "see": "axillary",
+   "summary": "The safest brachial plexus approach in children: superficial, compressible, away from the pleura and phrenic nerve. Same anatomy as adults, with the nerves very close to the skin.",
+   "ind": [
+    "Forearm and hand fractures and surgery (e.g. syndactyly, tendon repair)"
+   ],
+   "pos": "Supine, arm abducted (asleep or sedated)",
+   "probe": "High-frequency linear in the axilla",
+   "needle": "Short in-plane",
+   "target": "Around the axillary artery plus the musculocutaneous nerve",
+   "vol": "Dose within ESRA/ASRA upper limb range (0.5–1.5 mg/kg)",
+   "cover": "Elbow, forearm, hand",
+   "spares": "Shoulder, medial upper arm",
+   "cov": [
+    "forearm",
+    "hand"
+   ],
+   "cov2": [
+    "arm-med"
+   ],
+   "comp": [
+    "Intravascular injection",
+    "Haematoma"
+   ],
+   "tips": [
+    "Supraclavicular is a core paediatric block too, but axillary avoids pneumothorax and phrenic block."
+   ],
+   "pearls": [
+    "ESRA/ASRA 2018: upper limb blocks in children 0.5–1.5 mg/kg; dexmedetomidine can prolong peripheral blocks."
+   ],
+   "refs": [
+    {
+     "t": "Suresh S et al. ESRA/ASRA recommendations on local anaesthetic dosage in paediatric regional anaesthesia. Reg Anesth Pain Med 2018",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29319604/"
+    },
+    {
+     "t": "Merella F et al. General principles of regional anaesthesia in children (ESRA/ASRA table). BJA Educ 2019",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807992"
+    },
+    {
+     "t": "NYSORA: Ultrasound-guided axillary brachial plexus block",
+     "u": "https://www.nysora.com/techniques/upper-extremity/axillary/ultrasound-guided-axillary-brachial-plexus-block/"
+    }
+   ]
   }
  ]
 }

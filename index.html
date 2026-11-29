@@ -2412,7 +2412,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.18 · Nerve blocks';
+const APP_VERSION = '6.19 · Nerve blocks (all 44)';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks'];
 
@@ -4956,6 +4956,7 @@ function prepSheet(id) { const c = PREP().find(x => x.id === id); if (!c) return
   openSheet(`<div class="sheet-in note">${sheetHead(c.title)}
     <h3 class="sh">Think about</h3><ul class="note-ul">${(c.points || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul>
     ${bites.length ? `<h3 class="sh">Your bite-size notes</h3><div class="group">${bites.map(b => `<button type="button" class="row" data-act="bite" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.title)}</span><span class="r-s">${BCAT_ICON[b.cat] || '•'} ${esc(b.cat)}</span></span>${CHEV}</button>`).join('')}</div>` : ''}
+    ${(c.blocks || []).length && typeof BLK === 'function' ? (L => L.length ? `<h3 class="sh">Blocks to consider</h3><div class="group">${L.map(b => `<button type="button" class="row" data-act="blk" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.name)}</span><span class="r-s">${esc(b.tag)}</span></span><span class="r-r">›</span></button>`).join('')}</div>` : '')(c.blocks.map(i => BLK().find(b => b.id === i)).filter(Boolean)) : ''}
     ${(c.read || []).length || arts.length ? `<h3 class="sh">Read</h3><ol class="note-refs">${(c.read || []).map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></li>`).join('')}${arts.map(a => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a> (${esc(a.journal || '')} ${esc(String(a.year || ''))})</li>`).join('')}</ol>` : ''}
     <p class="foot">Short revision points, not a protocol. Follow your department's practice.</p></div>`); }
 
@@ -5968,6 +5969,7 @@ function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === i
     ${b.us ? `<h3 class="sh">Ultrasound (schematic)</h3><div class="pc-chips">${tg('lab', '🏷 Labels')}${tg('nd', '💉 Needle')}${tg('la', '💧 Spread')}</div><div class="us-wrap">${blkUsSVG(b.us)}</div>${b.sono ? `<p class="dose-n">${esc(b.sono)}</p>` : ''}` : ''}
     ${b.cov || b.cov2 ? `<h3 class="sh">Where it works</h3><div class="body-wrap">${blkBodySVG(b.cov, b.cov2)}</div><p class="foot"><span class="bd-key bd-key1"></span> expected <span class="bd-key bd-key2"></span> variable / joint only${b.side ? ' · Side effects: ' + esc(b.side) : ''}</p>` : ''}
     ${blkFold(id, 'anat', 'Anatomy', blkUl(b.anat))}${blkFold(id, 'steps', 'How to do it', blkUl(b.steps))}${blkFold(id, 'comp', 'Complications', blkUl(b.comp))}${blkFold(id, 'tips', 'Tips and pitfalls', blkUl(b.tips))}${blkFold(id, 'viva', '⭐ Viva pearls', blkUl(b.pearls))}
+    ${b.see && L.find(x => x.id === b.see) ? `<button type="button" class="row" data-act="blk" data-id="${esc(b.see)}"><span class="r-l">📖 Full card: ${esc(L.find(x => x.id === b.see).name)}<small>Anatomy, scan and steps as in adults</small></span><span class="r-r">›</span></button>` : ''}
     <div class="btns"><button type="button" class="btn ghost" data-act="blk-dose">LA max dose</button><button type="button" class="btn ghost" data-act="blk-last">LAST</button></div>
     ${(b.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${b.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
     <p class="foot">A revision summary, not a protocol. Follow your department's practice; calculate the maximum dose and have lipid emulsion ready.</p>

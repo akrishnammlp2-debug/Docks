@@ -1,9 +1,10 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "note": "Prep for today's cases: short anaesthetic points per procedure group, matched to OT list procedure names. Articles verified on PubMed. Plain revision notes; follow department protocols.",
   "items": [
     {
       "id": "turp",
+      "blocks": ["spinal"],
       "title": "TURP & endoscopic urology",
       "match": ["turp", "transurethral", "bladder neck", "turbt", "cystoscop", "ureteroscop", "\\burs\\b", "\\bbph\\b", "holep"],
       "points": [
@@ -22,6 +23,7 @@
     },
     {
       "id": "laparoscopy",
+      "blocks": ["tap", "subcostal-tap", "rectus-sheath", "ql"],
       "title": "Laparoscopic & robotic abdominal surgery",
       "match": ["laparoscop", "robotic", "\\blap\\b", "appendicectomy", "cholecystectomy", "fundoplication"],
       "points": [
@@ -40,6 +42,7 @@
     },
     {
       "id": "shoulder",
+      "blocks": ["interscalene", "suprascapular", "axillary-nerve"],
       "title": "Shoulder arthroscopy & surgery",
       "match": ["shoulder", "bankart", "labral", "rotator cuff", "acromio", "spinoglenoid", "remplissage", "glenoid"],
       "points": [
@@ -56,6 +59,7 @@
     },
     {
       "id": "arthroplasty",
+      "blocks": ["adductor-canal", "ipack", "peng", "fascia-iliaca", "spinal"],
       "title": "Knee & hip arthroplasty",
       "match": ["knee replacement", "\\btkr\\b", "\\btka\\b", "hip replacement", "\\bthr\\b", "\\btha\\b", "arthroplasty", "hemiarthroplasty"],
       "points": [
@@ -74,6 +78,7 @@
     },
     {
       "id": "hipfracture",
+      "blocks": ["fascia-iliaca", "sifi", "peng", "femoral", "spinal"],
       "title": "Hip fracture surgery",
       "match": ["hip fracture", "neck of femur", "\\bnof\\b", "\\bdhs\\b", "intertrochanteric", "pfn"],
       "points": [
@@ -137,6 +142,7 @@
     },
     {
       "id": "hysteroscopy",
+      "blocks": ["spinal"],
       "title": "Operative hysteroscopy",
       "match": ["hysteroscop", "\\btcre\\b", "myomectomy \\(hysteroscopic\\)"],
       "points": [
@@ -152,6 +158,7 @@
     },
     {
       "id": "hernia",
+      "blocks": ["ilioinguinal", "tap", "tfp", "spinal"],
       "title": "Inguinal & femoral hernia",
       "match": ["hernia", "hernioplasty", "herniorrhaphy"],
       "points": [
@@ -167,6 +174,7 @@
     },
     {
       "id": "paeds",
+      "blocks": ["p-caudal", "penile", "p-rectus", "p-ql"],
       "title": "Paediatric surgery",
       "match": ["paediatric", "pediatric", "ureteric reimplant", "circumcision", "orchidopexy", "hypospadias", "pyeloplasty", "\\bchild\\b"],
       "points": [
@@ -182,6 +190,7 @@
     },
     {
       "id": "anal",
+      "blocks": ["spinal", "caudal"],
       "title": "Anal & perianal surgery",
       "match": ["sphincterotomy", "haemorrhoid", "hemorrhoid", "fissure", "fistula", "\\banal\\b", "perianal", "pilonidal"],
       "points": [
