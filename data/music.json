@@ -1,16 +1,12 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "lists": [
   {
    "id": "global",
    "label": "Top worldwide",
-   "sub": "Billboard Global 200, week of 21 Nov 2026",
-   "source": "https://ca.billboard.com/charts/billboard-global-200/2026-11-21",
+   "sub": "Billboard Global 200, week of 28 Nov 2026",
+   "source": "https://ca.billboard.com/charts/billboard-global-200/2026-11-28",
    "songs": [
-    {
-     "t": "Housewife",
-     "a": "Tate McRae"
-    },
     {
      "t": "BbY WOW",
      "a": "Karol G ft. Judeline & rusowsky"
@@ -20,12 +16,20 @@
      "a": "Ashe"
     },
     {
-     "t": "Nicole Kidman",
-     "a": "ADELA"
+     "t": "Housewife",
+     "a": "Tate McRae"
     },
     {
-     "t": "Choosin' Texas",
-     "a": "Ella Langley"
+     "t": "Last Christmas",
+     "a": "Wham!"
+    },
+    {
+     "t": "All I Want For Christmas Is You",
+     "a": "Mariah Carey"
+    },
+    {
+     "t": "Nicole Kidman",
+     "a": "ADELA"
     },
     {
      "t": "Babydoll",
@@ -36,36 +40,32 @@
      "a": "ADELA"
     },
     {
-     "t": "Last Christmas",
-     "a": "Wham!"
-    },
-    {
      "t": "The Cure",
      "a": "Olivia Rodrigo"
     },
     {
-     "t": "Dracula",
-     "a": "Tame Impala & JENNIE"
+     "t": "Choosin' Texas",
+     "a": "Ella Langley"
+    },
+    {
+     "t": "Ordinary",
+     "a": "Alex Warren"
+    },
+    {
+     "t": "Rockin' Around The Christmas Tree",
+     "a": "Brenda Lee"
     },
     {
      "t": "Man I Need",
      "a": "Olivia Dean"
     },
     {
-     "t": "Expectations",
-     "a": "Olivia Rodrigo & Chappell Roan"
+     "t": "Flower In A Hurricane",
+     "a": "Justice ft. Tame Impala, SZA & King Gizzard & The Lizard Wizard"
     },
     {
      "t": "Stupid Song",
      "a": "Olivia Rodrigo"
-    },
-    {
-     "t": "All I Want For Christmas Is You",
-     "a": "Mariah Carey"
-    },
-    {
-     "t": "Ordinary",
-     "a": "Alex Warren"
     }
    ]
   },
