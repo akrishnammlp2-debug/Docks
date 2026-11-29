@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "note": "OT list without patient names, ages or sex.",
  "items": [
   {
@@ -320,6 +320,76 @@
    "ot": "KHSBGEC",
    "procedure": "Colonoscopy",
    "unit": "GEC001",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-01",
+   "date": "2026-11-30",
+   "order": 1,
+   "time": "11:00",
+   "ot": "KHSB-OR1",
+   "procedure": "Stenting",
+   "unit": "SUR001",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-02",
+   "date": "2026-11-30",
+   "order": 2,
+   "time": "14:30",
+   "ot": "KHSB-OR1",
+   "procedure": "Implant removal (major)",
+   "unit": "ORT004",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-03",
+   "date": "2026-11-30",
+   "order": 3,
+   "time": "09:00",
+   "ot": "KHSB-OR3",
+   "procedure": "Wide local excision + reconstruction",
+   "unit": "SUO002",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-04",
+   "date": "2026-11-30",
+   "order": 4,
+   "time": "12:30",
+   "ot": "KHSB-OR3",
+   "procedure": "Hysterectomy – vaginal, laparoscopic assisted",
+   "unit": "GYN005",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-05",
+   "date": "2026-11-30",
+   "order": 5,
+   "time": "09:00",
+   "ot": "KHSB-OR4",
+   "procedure": "Total laryngectomy",
+   "unit": "HNS005",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-06",
+   "date": "2026-11-30",
+   "order": 6,
+   "time": "14:00",
+   "ot": "khsbcathLab",
+   "procedure": "Stenting",
+   "unit": "RADIVR",
+   "status": "Approved"
+  },
+  {
+   "id": "2026-11-30-07",
+   "date": "2026-11-30",
+   "order": 7,
+   "time": "09:00",
+   "ot": "KHSBGEC",
+   "procedure": "Colonoscopy",
+   "unit": "GEC002",
    "status": "Approved"
   }
  ]
