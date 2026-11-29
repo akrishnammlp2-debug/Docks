@@ -2373,7 +2373,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.16 · More calculators';
+const APP_VERSION = '6.17 · ICU & lab calculators';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce'];
 
@@ -4138,7 +4138,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
     it('quiet', '🌙 Quiet morning', ['If the roster shows you on duty yesterday, Today stays quiet until 2 PM: only reminders that are due, cat food if due, and a running study timer. Everything else waits under More today. Turn it off for the day from the moon line, or switch it off in Settings.']),
-    it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. Patient details are shared by both tabs. Each shows its formula and source. Always check against your department’s chart.']),
+    it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. ICU & labs: bedside vitals feed NEWS2, MEWS, qSOFA, CURB-65, the Revised Trauma Score and PESI; also a step-by-step blood gas (same reasoning as the daily ABG card), GCS, Wells and sPESI for PE, burns fluid (ABA 2 and Parkland 4 mL/kg/%TBSA), FLACC and CHEOPS, and lab corrections: Cockcroft–Gault, calcium for albumin and sodium for glucose. Patient details are shared by all three tabs. Each shows its formula and source. Always check against your department’s chart.']),
     it('home', '🏠 Today', ['Today shows only the few cards that matter right now (5 by default, change it in Settings). Mornings put the OT, Up next, attendance and your routine first; evenings put bite revision first.', 'Everything else waits under “More today” at the bottom. Cards with nothing to say don’t appear at all: cat food only near reorder time, batteries only when one is low, the backup card only when one is due.']),
     it('dump', '🧠 Brain dump (quick capture)', ['Dump any idea, nothing is sorted.', 'Start with “todo …” and it goes to To-do. Start with “remind me …” and a new reminder opens with the words filled in. “buy …” or a grocery goes to the cart.', 'Type “watched …”, “reading …”, “watching …” or “playing …” and it goes to My year in stories with its cover.']),
     it('cart', '🛒 Shopping cart', ['The cart at the top, next to your photo, holds everything to buy. The red number is how many things are on the list.', 'Typing “buy shampoo” or a grocery (“milk”, “eggs and bread”) in Brain dump still works: it goes straight into the cart.', 'Search in the cart for any everyday thing (food, cleaning, personal care, cat things) and tap + to add it. Grocery staples you buy regularly come back onto the list by themselves when due; tick one when bought and its timer restarts. Under Grocery staples you can add, remove and change how often items come back.', 'A reminder comes on Saturday at 9 AM if anything is due, and on any evening when 3 or more staples are due.']),
@@ -5433,11 +5433,12 @@ function calcResults() { const V = calcV, W = calcBody(), wt = cNum('wt'); const
   else R.paed = '<div class="row empty">Enter weight above (and age in years for tube sizes).</div>';
   R.dose = doseRows(); R.inf = infRes(); R.vent = ventRes(); R.mtp = mtpRes();
   if (calcV.tab === 'pre') Object.assign(R, preopRes());
+  if (calcV.tab === 'icu') Object.assign(R, icuRes());
   return R; }
 /* ---------- v6.16 more calculators (Apoorva, 29 Nov 2026): OT tab additions (infusions, PBW ventilation, LMA size, major haemorrhage, TEG/ROTEM, TCI)
    and a Pre-op risk tab. Every number below was checked against the source named next to it on 29 Nov 2026; never change one without re-checking. ---------- */
 const fN = x => { const a = Math.abs(x); return a >= 100 ? String(r0(x)) : a >= 10 ? String(r1(x)) : a >= 0.1 || !a ? String(Math.round(x * 100) / 100) : String(Number(x.toPrecision(2))); };
-const cSel = (k, label, opts, def) => { const cur = calcV[k] ?? def; const st = opts.some(o => String(o[1]).length > 14 || /[<>≤≥]/.test(o[1])); return `<label class="row field calc-f${st ? ' calc-fs' : ''}"><span class="f-l">${label}</span><select data-calc="${k}">${opts.map(([v, t]) => `<option value="${esc(String(v))}"${String(cur) === String(v) ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`; };
+const cSel = (k, label, opts, def) => { const cur = calcV[k] ?? def; const st = opts.some(o => String(o[1]).length > 14 || /[<>≤≥·]/.test(o[1])); return `<label class="row field calc-f${st ? ' calc-fs' : ''}"><span class="f-l">${label}</span><select data-calc="${k}">${opts.map(([v, t]) => `<option value="${esc(String(v))}"${String(cur) === String(v) ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`; };
 const cTog = (k, label) => `<label class="row toggle"><span>${label}</span><input type="checkbox" data-calc="${k}" ${calcV[k] ? 'checked' : ''}></label>`;
 const cRes = (id, html) => `<div class="group" id="${id}" style="margin-top:8px">${html}</div>`;
 const cEmpty = t => `<div class="row empty">${t}</div>`;
@@ -5587,11 +5588,137 @@ function pagePreop(R) { const W = calcBody(), age = cNum('age'); const opt3 = a 
   h += afold('calc:frail', 'Frailty (FRAIL, Clinical Frailty Scale)', `<div class="group">${FRAIL_ITEMS.map(([k, t]) => cTog(k, t)).join('')}</div>${cRes('calc-frail', R.frail)}<div class="group" style="margin-top:8px">${cSel('p_cfs', 'Clinical Frailty Scale', CFS_LV.map((t, i) => [i + 1, (i + 1) + ' · ' + t]), 1)}</div><p class="foot">CFS describes the person's usual state about 2 weeks before this illness; not validated under 65 or in stable single disabilities.</p>${cSrc(FRAIL_SRC)}`, '');
   h += `</div>${cSrc(BMI_SRC)}`;
   return h; }
+/* ---------- v6.17 ICU & labs tab (Apoorva, 29 Nov 2026). Shared bedside vitals feed NEWS2, MEWS, qSOFA, CURB-65, RTS and PESI.
+   Every cut-off below was checked against the source named next to it on 29 Nov 2026; never change one without re-checking. ---------- */
+const CONS = [['a', 'Alert'], ['c', 'New confusion'], ['v', 'Responds to voice'], ['p', 'Responds to pain'], ['u', 'Unresponsive']];
+const vit = () => ({ rr: cNum('v_rr'), sp: cNum('v_sp'), sbp: cNum('v_sbp'), dbp: cNum('v_dbp'), hr: cNum('v_hr'), t: cNum('v_t'), c: calcV.v_c || 'a', o2: !!calcV.v_o2, s2: !!calcV.v_s2 });
+const miss = (o, ks) => ks.filter(([k]) => o[k] === null).map(([, l]) => l);
+const cRow = (t, small) => `<div class="row kv calc-o"><span class="r-l">${t}${small ? `<small>${small}</small>` : ''}</span></div>`;
+
+/* GCS: Teasdale & Jennett 1974. */
+const GCS_E = ['1 · No eye opening', '2 · To pain', '3 · To sound', '4 · Spontaneous'], GCS_V = ['1 · None', '2 · Sounds', '3 · Words', '4 · Confused', '5 · Oriented'], GCS_M = ['1 · None', '2 · Extension', '3 · Abnormal flexion', '4 · Normal flexion (withdraws)', '5 · Localises', '6 · Obeys'];
+const gcsVal = () => { const e = +(calcV.g_e || 4), v = calcV.g_v === 'T' ? 'T' : +(calcV.g_v || 5), m = +(calcV.g_m || 6); return { e, v, m, n: v === 'T' ? null : e + v + m }; };
+function gcsRes() { const g = gcsVal(); const sev = n => n >= 13 ? 'mild' : n >= 9 ? 'moderate' : 'severe (≤ 8: protect the airway)';
+  return g.n === null ? cOut('GCS', `E${g.e} V T M${g.m}`, 'intubated: report the eye and motor parts; verbal not testable') : cOut('GCS', `${g.n} / 15`, `E${g.e} V${g.v} M${g.m} · ${sev(g.n)} head injury band`); }
+const GCS_SRC = [['Teasdale G, Jennett B. Lancet 1974', 'https://doi.org/10.1016/S0140-6736(74)91639-0'], ['Glasgow Coma Scale (official site)', 'https://www.glasgowcomascale.org/']];
+
+/* NEWS2: Royal College of Physicians 2017, chart 1 and chart 4. */
+function news2Res() { const V = vit(); const m = miss(V, [['rr', 'resp rate'], ['sp', 'SpO₂'], ['sbp', 'systolic'], ['hr', 'pulse'], ['t', 'temperature']]); if (m.length) return cEmpty('NEWS2 needs: ' + m.join(', ') + '.');
+  const rr = V.rr <= 8 ? 3 : V.rr <= 11 ? 1 : V.rr <= 20 ? 0 : V.rr <= 24 ? 2 : 3;
+  const sp = !V.s2 ? (V.sp <= 91 ? 3 : V.sp <= 93 ? 2 : V.sp <= 95 ? 1 : 0) : (V.sp <= 83 ? 3 : V.sp <= 85 ? 2 : V.sp <= 87 ? 1 : V.sp <= 92 || !V.o2 ? 0 : V.sp <= 94 ? 1 : V.sp <= 96 ? 2 : 3);
+  const o2 = V.o2 ? 2 : 0, bp = V.sbp <= 90 ? 3 : V.sbp <= 100 ? 2 : V.sbp <= 110 ? 1 : V.sbp <= 219 ? 0 : 3;
+  const hr = V.hr <= 40 ? 3 : V.hr <= 50 ? 1 : V.hr <= 90 ? 0 : V.hr <= 110 ? 1 : V.hr <= 130 ? 2 : 3, cs = V.c === 'a' ? 0 : 3;
+  const t = V.t <= 35 ? 3 : V.t <= 36 ? 1 : V.t <= 38 ? 0 : V.t <= 39 ? 1 : 2; const parts = [rr, sp, o2, bp, hr, cs, t], s = parts.reduce((a, b) => a + b, 0);
+  const resp = s >= 7 ? 'High: emergency response (critical care team)' : s >= 5 ? 'Medium: urgent response' : parts.includes(3) ? 'Low–medium: a 3 in one parameter, urgent ward review' : s ? 'Low: ward-based review' : 'Routine monitoring';
+  return cOut('NEWS2', String(s), `resp ${rr} · SpO₂ ${sp}${V.s2 ? ' (scale 2)' : ''} · O₂ ${o2} · BP ${bp} · pulse ${hr} · ACVPU ${cs} · temp ${t}`) + cOut('Response', s >= 7 ? 'High' : s >= 5 ? 'Medium' : parts.includes(3) ? 'Low–medium' : 'Low', resp); }
+const NEWS_SRC = [['Royal College of Physicians. NEWS2. 2017', 'https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/']];
+
+/* MEWS: Subbe et al. QJM 2001. */
+function mewsRes() { const V = vit(); const m = miss(V, [['sbp', 'systolic'], ['hr', 'pulse'], ['rr', 'resp rate'], ['t', 'temperature']]); if (m.length) return cEmpty('MEWS needs: ' + m.join(', ') + '.');
+  const bp = V.sbp <= 70 ? 3 : V.sbp <= 80 ? 2 : V.sbp <= 100 ? 1 : V.sbp < 200 ? 0 : 2, hr = V.hr <= 40 ? 2 : V.hr <= 50 ? 1 : V.hr <= 100 ? 0 : V.hr <= 110 ? 1 : V.hr < 130 ? 2 : 3;
+  const rr = V.rr < 9 ? 2 : V.rr <= 14 ? 0 : V.rr <= 20 ? 1 : V.rr < 30 ? 2 : 3, t = V.t < 35 ? 2 : V.t < 38.5 ? 0 : 2, a = { a: 0, c: 0, v: 1, p: 2, u: 3 }[V.c]; const s = bp + hr + rr + t + a;
+  return cOut('MEWS', String(s), `BP ${bp} · pulse ${hr} · resp ${rr} · temp ${t} · AVPU ${a}${V.c === 'c' ? ' (MEWS has no "new confusion" level)' : ''}`) + cOut('Meaning', s >= 5 ? '≥ 5' : '< 5', s >= 5 ? 'linked with higher risk of death and ICU admission (Subbe 2001)' : 'below the trigger used in Subbe 2001'); }
+const MEWS_SRC = [['Subbe CP et al. Validation of a modified Early Warning Score. QJM 2001', 'https://doi.org/10.1093/qjmed/94.10.521']];
+
+/* qSOFA: Sepsis-3 (Singer 2016); SSC 2021 advises against using it alone to screen. */
+function qsofaRes() { const V = vit(); if (V.rr === null || V.sbp === null) return cEmpty('qSOFA needs resp rate and systolic above.');
+  const s = (V.rr >= 22) + (V.sbp <= 100) + (V.c !== 'a');
+  return cOut('qSOFA', s + ' of 3', `RR ≥ 22 ${V.rr >= 22 ? '✓' : '✗'} · SBP ≤ 100 ${V.sbp <= 100 ? '✓' : '✗'} · altered mentation ${V.c !== 'a' ? '✓' : '✗'}`) + `<div class="row calc-note">${s >= 2 ? '2 or more: higher risk of a poor outcome if infection is suspected; look for organ dysfunction (SOFA).' : 'Below 2.'} Surviving Sepsis 2021 recommends against qSOFA as the only screening tool, compared with SIRS, NEWS or MEWS.</div>`; }
+const QSOFA_SRC = [['Singer M et al. Sepsis-3. JAMA 2016', 'https://doi.org/10.1001/jama.2016.0287'], ['Evans L et al. Surviving Sepsis Campaign 2021', 'https://doi.org/10.1007/s00134-021-06506-y']];
+
+/* CURB-65: Lim et al. Thorax 2003 (30-day mortality by score from the derivation cohort). */
+const CURB_MORT = ['0.7%', '3.2%', '13%', '17%', '41.5%', '57%'];
+function curbRes() { const V = vit(), age = cNum('age'), ur = cNum('v_urea'); if (V.rr === null || V.sbp === null || age === null || ur === null) return cEmpty('CURB-65 needs resp rate, systolic (and diastolic), age, and urea.');
+  const u = calcV.v_uu === 'bun' ? ur > 19 : ur > 7; const bp = V.sbp < 90 || (V.dbp !== null && V.dbp <= 60);
+  const s = (V.c !== 'a') + u + (V.rr >= 30) + bp + (age >= 65);
+  return cOut('CURB-65', s + ' of 5', `30-day mortality ${CURB_MORT[s]} · ${s <= 1 ? 'low: consider home treatment' : s === 2 ? 'moderate: consider hospital' : 'high: hospital, consider ICU at 4–5'}`); }
+const CURB_SRC = [['Lim WS et al. Defining CAP severity on presentation. Thorax 2003', 'https://doi.org/10.1136/thorax.58.5.377']];
+
+/* RTS: Champion et al. J Trauma 1989. */
+function rtsRes() { const V = vit(), g = gcsVal(); if (V.rr === null || V.sbp === null) return cEmpty('RTS needs resp rate and systolic above, and the GCS fold.'); if (g.n === null) return cEmpty('RTS needs a full GCS (not intubated).');
+  const cg = g.n >= 13 ? 4 : g.n >= 9 ? 3 : g.n >= 6 ? 2 : g.n >= 4 ? 1 : 0, cb = V.sbp > 89 ? 4 : V.sbp >= 76 ? 3 : V.sbp >= 50 ? 2 : V.sbp >= 1 ? 1 : 0, cr = V.rr >= 10 && V.rr <= 29 ? 4 : V.rr > 29 ? 3 : V.rr >= 6 ? 2 : V.rr >= 1 ? 1 : 0;
+  return cOut('Triage RTS', (cg + cb + cr) + ' of 12', `GCS ${cg} + SBP ${cb} + RR ${cr} (codes 0–4)`) + cOut('RTS (weighted)', (0.9368 * cg + 0.7326 * cb + 0.2908 * cr).toFixed(2), '0.9368 GCS + 0.7326 SBP + 0.2908 RR · range 0–7.84; lower is worse'); }
+const RTS_SRC = [['Champion HR et al. A revision of the Trauma Score. J Trauma 1989', 'https://doi.org/10.1097/00005373-198905000-00017']];
+
+/* Wells PE (Wells 2000) and PESI / sPESI (Aujesky 2005; Jiménez 2010). */
+const WELLS = [['w_dvt', 'Clinical signs of DVT', 3], ['w_alt', 'PE the most likely diagnosis', 3], ['w_imm', 'Immobilised ≥ 3 days or surgery in past 4 weeks', 1.5], ['w_prev', 'Previous DVT or PE', 1.5], ['w_hae', 'Haemoptysis', 1], ['w_ca', 'Cancer (treated in past 6 months or palliative)', 1]];
+const PESI_X = [['pe_ca', 'Cancer'], ['pe_hf', 'Heart failure'], ['pe_lung', 'Chronic lung disease']];
+function wellsRes() { const V = vit(); const s = WELLS.reduce((t, [k, , p]) => t + (calcV[k] ? p : 0), 0) + (V.hr !== null && V.hr > 100 ? 1.5 : 0);
+  return cOut('Wells (PE)', String(s), `two-tier: ${s > 4 ? 'PE likely: imaging' : 'PE unlikely: D-dimer first'} · three-tier: ${s > 6 ? 'high' : s >= 2 ? 'moderate' : 'low'}`) + (V.hr === null ? cRow('Pulse not entered', 'heart rate > 100 adds 1.5') : ''); }
+function pesiRes() { const V = vit(), age = cNum('age'); const m = miss({ ...V, age }, [['age', 'age'], ['hr', 'pulse'], ['sbp', 'systolic'], ['rr', 'resp rate'], ['t', 'temperature'], ['sp', 'SpO₂']]); if (m.length) return cEmpty('PESI needs: ' + m.join(', ') + '.');
+  const x = k => !!calcV[k]; const p = age + (calcV.sex !== 'f' ? 10 : 0) + (x('pe_ca') ? 30 : 0) + (x('pe_hf') ? 10 : 0) + (x('pe_lung') ? 10 : 0) + (V.hr >= 110 ? 20 : 0) + (V.sbp < 100 ? 30 : 0) + (V.rr >= 30 ? 20 : 0) + (V.t < 36 ? 20 : 0) + (V.c !== 'a' ? 60 : 0) + (V.sp < 90 ? 20 : 0);
+  const cls = p <= 65 ? ['I', 'very low', '0–1.6%'] : p <= 85 ? ['II', 'low', '1.7–3.5%'] : p <= 105 ? ['III', 'intermediate', '3.2–7.1%'] : p <= 125 ? ['IV', 'high', '4.0–11.4%'] : ['V', 'very high', '10.0–24.5%'];
+  const sp = (age > 80) + x('pe_ca') + (x('pe_hf') || x('pe_lung')) + (V.hr >= 110) + (V.sbp < 100) + (V.sp < 90);
+  return cOut('PESI', String(p), `class ${cls[0]}, ${cls[1]} · 30-day mortality ${cls[2]}`) + cOut('sPESI', String(sp), sp ? 'high risk · 30-day mortality 10.9%' : 'low risk · 30-day mortality 1.0%'); }
+const PE_SRC = [['Wells PS et al. Thromb Haemost 2000', 'https://pubmed.ncbi.nlm.nih.gov/10744147/'], ['Jiménez D et al. Simplified PESI. Arch Intern Med 2010', 'https://doi.org/10.1001/archinternmed.2010.199'], ['PESI and sPESI table. Clin Med 2019', 'https://doi.org/10.7861/clinmedicine.19-3-247']];
+
+/* Burns: Parkland 4 mL/kg/%TBSA vs American Burn Association 2 mL/kg/%TBSA; half in the first 8 h from the time of burn. Children add maintenance. */
+function burnRes() { const wt = cNum('wt'), tb = cNum('b_tbsa'), age = cNum('age'); if (!wt || !tb) return cEmpty('Enter weight above and % TBSA burned (partial and full thickness only).');
+  const child = age !== null ? age < 16 : wt < 40; const mf = wt <= 10 ? 4 * wt : wt <= 20 ? 40 + 2 * (wt - 10) : 60 + (wt - 20);
+  const row = (n, k) => { const tot = k * wt * tb; return cOut(n, r0(tot) + ' mL in 24 h', `${r0(tot / 2)} mL in first 8 h (${r0(tot / 16)} mL/h) · ${r0(tot / 2)} mL over next 16 h (${r0(tot / 32)} mL/h)`); };
+  return row('ABA 2023: 2 mL/kg/%TBSA', 2) + row('Parkland: 4 mL/kg/%TBSA', 4) + (child ? cOut('Child: add maintenance', r0(mf) + ' mL/h', '4-2-1 rule, on top of the burn fluid') : '')
+    + `<div class="row calc-note">Time starts at the burn, not at arrival. Titrate to urine output: 0.5–1 mL/kg/h adults, 1–1.5 mL/kg/h children. The ABA now advises starting at 2 rather than 4 mL/kg/%TBSA to avoid fluid creep. Viva line: "Parkland says 4; current ABA guidance starts at 2 and titrates to urine output."</div>`; }
+const BURN_SRC = [['Resuscitation of patients with burns: ABA guideline (AAFP summary 2025)', 'https://www.aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns'], ['Hettiaratchy S, Papini R. ABC of burns. BMJ 2004', 'https://doi.org/10.1136/bmj.329.7457.101']];
+
+/* Paediatric pain: FLACC (Merkel 1997) and CHEOPS (McGrath 1985). */
+const FLACC = [['fl1', 'Face', ['No expression or smile', 'Occasional grimace, withdrawn', 'Frequent frown, clenched jaw']], ['fl2', 'Legs', ['Normal, relaxed', 'Uneasy, restless, tense', 'Kicking or drawn up']],
+  ['fl3', 'Activity', ['Lying quietly, moves easily', 'Squirming, tense', 'Arched, rigid or jerking']], ['fl4', 'Cry', ['No cry', 'Moans or whimpers', 'Crying steadily, screams']], ['fl5', 'Consolability', ['Content, relaxed', 'Reassured by touch or talk', 'Difficult to console']]];
+const CHEOPS = [['ch1', 'Cry', [[1, 'No cry'], [2, 'Moaning or crying'], [3, 'Screaming']]], ['ch2', 'Facial', [[0, 'Smiling'], [1, 'Composed'], [2, 'Grimace']]],
+  ['ch3', 'Child verbal', [[0, 'Positive statements'], [1, 'None, or non-pain complaints'], [2, 'Pain complaints']]], ['ch4', 'Torso', [[1, 'Neutral'], [2, 'Shifting, tense, upright or restrained']]],
+  ['ch5', 'Touch', [[1, 'Not touching wound'], [2, 'Reaching, touching or grabbing']]], ['ch6', 'Legs', [[1, 'Neutral'], [2, 'Kicking, drawn up, standing or restrained']]]];
+function flaccRes() { const s = FLACC.reduce((t, [k]) => t + cv(k), 0); return cOut('FLACC', s + ' of 10', s === 0 ? 'relaxed and comfortable' : s <= 3 ? 'mild discomfort' : s <= 6 ? 'moderate pain' : 'severe pain'); }
+function cheopsRes() { const s = CHEOPS.reduce((t, [k, , o]) => t + (calcV[k] !== undefined ? +calcV[k] : o.find(x => x[1].startsWith('Neutral') || x[1].startsWith('No') || x[1].startsWith('Composed') || x[1].startsWith('Not'))[0]), 0); return cOut('CHEOPS', String(s), 'range 4–13; a settled, quiet child scores about 6, a smiling chatty one 4'); }
+const PAIN_SRC = [['Merkel SI et al. FLACC. Pediatr Nurs 1997', 'https://pubmed.ncbi.nlm.nih.gov/9220806/'], ['Blount RL, Loiselle KA. Behavioural assessment of pediatric pain. Pain Res Manag 2009', 'https://doi.org/10.1155/2009/348184']];
+
+/* ABG: uses abgRead(), the same reader as the daily ABG flashcards, so both always agree. */
+function abgCalcRes() { const ph = cNum('a_ph'), c = cNum('a_pco2'), h = cNum('a_hco3'); if (!ph || !c || !h) return cEmpty('Enter pH, PaCO₂ (mmHg) and HCO₃⁻. Add Na⁺, Cl⁻ and albumin for the anion gap; PaO₂ and FiO₂ for oxygenation.');
+  const na = cNum('a_na'), cl = cNum('a_cl'), alb = cNum('a_alb'), pao2 = cNum('a_pao2'), fio2 = cNum('a_fio2'), age = cNum('age');
+  const v = { ph, pco2: c, hco3: h }; if (na && cl) Object.assign(v, { na, cl, alb: alb || 4 }); if (pao2) Object.assign(v, { pao2, fio2: fio2 ? (fio2 > 1 ? fio2 / 100 : fio2) : 0.21, age: age || 40 });
+  const hh = 6.1 + Math.log10(h / (0.03 * c)); let out = abgRead(v).S.map(([t, x]) => cRow(esc(t), esc(x))).join('');
+  if (Math.abs(hh - ph) > 0.03) out += cRow('Check the numbers', `Henderson–Hasselbalch gives pH ${hh.toFixed(2)} from this PaCO₂ and HCO₃⁻, not ${ph.toFixed(2)}. Re-check the values typed in.`);
+  return out; }
+const ABG_SRC = [['Berend K et al. Physiological approach to acid–base disturbances. NEJM 2014', 'https://doi.org/10.1056/NEJMra1003327']];
+
+/* Lab corrections. */
+function cgRes() { const age = cNum('age'), wt = cNum('wt'), cr = cNum('l_cr'); if (!age || !wt || !cr) return cEmpty('Enter age and weight above, and creatinine (mg/dL; µmol/L ÷ 88.4).');
+  const f = calcV.sex === 'f' ? 0.85 : 1, cc = w => f * (140 - age) * w / (72 * cr), W = calcBody();
+  let h = cOut('CrCl, actual weight', r0(cc(wt)) + ' mL/min', `(140 − ${age}) × ${wt} ${f < 1 ? '× 0.85 ' : ''}÷ (72 × ${cr})`);
+  if (W.ibw) { h += cOut('CrCl, ideal weight', r0(cc(W.ibw)) + ' mL/min', 'often used if > 30% over ideal weight') + cOut('CrCl, adjusted weight', r0(cc(W.abw)) + ' mL/min', 'IBW + 0.4 × (actual − IBW)'); }
+  return h + `<div class="row calc-note">Cockcroft and Gault (1976) used actual weight, before obesity was common; many protocols switch to ideal weight when weight is more than 30% above ideal. Unreliable with unstable creatinine, low muscle mass or in AKI.</div>`; }
+function caRes() { const ca = cNum('l_ca'), alb = cNum('l_alb'); if (!ca || !alb) return cEmpty('Enter total calcium and albumin (g/dL).');
+  const mg = calcV.l_cau !== 'mmol', caMg = mg ? ca : ca * 4.008, adj = caMg + 0.8 * (4 - alb), payne = caMg + (4 - alb);
+  const show = x => mg ? r1(x) + ' mg/dL' : (Math.round(x / 4.008 * 100) / 100) + ' mmol/L';
+  return cOut('Adjusted calcium (usual form)', show(adj), mg ? `${ca} + 0.8 × (4 − ${alb})` : `${ca} + 0.02 × (40 − ${r0(alb * 10)} g/L)`) + cOut('Payne 1973 original', show(payne), 'calcium − albumin + 4.0 (mg/dL, g/dL)')
+    + `<div class="row calc-note">Payne's 1973 paper adds 1 mg/dL for each g/dL of albumin below 4; the form most labs and books use adds 0.8 (= 0.02 mmol/L per g/L). Studies now show total calcium tracks ionised calcium as well as or better than "corrected" calcium, so in ICU and theatre measure ionised calcium (normal about 1.15–1.35 mmol/L).</div>`; }
+function naRes() { const na = cNum('l_na'), gl = cNum('l_glu'); if (!na || !gl) return cEmpty('Enter sodium and glucose (mg/dL; mmol/L × 18).');
+  const d = Math.max(0, gl - 100); return cOut('Katz 1973 (1.6)', r1(na + 0.016 * d) + ' mmol/L', `${na} + 0.016 × (${gl} − 100)`) + cOut('Hillier 1999 (2.4)', r1(na + 0.024 * d) + ' mmol/L', `${na} + 0.024 × (${gl} − 100)`)
+    + `<div class="row calc-note">Hillier's experiment found a fall of 2.4 per 100 mg/dL, larger than Katz's calculated 1.6, especially above 400 mg/dL. Viva line: "Corrected sodium is about ${r1(na + 0.016 * d)} by Katz, ${r1(na + 0.024 * d)} by Hillier."</div>`; }
+const LAB_SRC = [['Cockcroft DW, Gault MH. Nephron 1976', 'https://doi.org/10.1159/000180580'], ['Payne RB et al. BMJ 1973', 'https://doi.org/10.1136/bmj.4.5893.643'], ['Hillier TA et al. Am J Med 1999', 'https://doi.org/10.1016/s0002-9343(99)00055-8']];
+
+function icuRes() { return { gcs: gcsRes(), news: news2Res(), mews: mewsRes(), qsofa: qsofaRes(), curb: curbRes(), rts: rtsRes(), wells: wellsRes(), pesi: pesiRes(), burn: burnRes(), flacc: flaccRes(), cheops: cheopsRes(), abg: abgCalcRes(), cg: cgRes(), ca: caRes(), na: naRes() }; }
+function pageIcu(R) { const o = a => a.map((t, i) => [i + 1, t]);
+  let h = `<div class="sec"><h2 class="sh">Bedside vitals</h2><div class="group">${cIn('v_rr', 'Resp rate', '/min')}${cIn('v_sp', 'SpO₂', '%')}${cTog('v_o2', 'On oxygen')}${cTog('v_s2', 'Target 88–92% (use SpO₂ scale 2)')}${cIn('v_sbp', 'Systolic', 'mmHg')}${cIn('v_dbp', 'Diastolic', 'mmHg')}${cIn('v_hr', 'Pulse', '/min')}${cIn('v_t', 'Temperature', '°C')}${cSel('v_c', 'Consciousness', CONS, 'a')}</div><p class="foot">These feed NEWS2, MEWS, qSOFA, CURB-65, RTS and PESI below.</p></div><div class="sec">`;
+  h += afold('calc:abg', 'Blood gas, step by step', `<div class="group">${cIn('a_ph', 'pH', '')}${cIn('a_pco2', 'PaCO₂', 'mmHg')}${cIn('a_hco3', 'HCO₃⁻', 'mmol/L')}${cIn('a_na', 'Na⁺', 'mmol/L')}${cIn('a_cl', 'Cl⁻', 'mmol/L')}${cIn('a_alb', 'Albumin', 'g/dL')}${cIn('a_pao2', 'PaO₂', 'mmHg')}${cIn('a_fio2', 'FiO₂', '0.21–1')}</div>${cRes('calc-abg', R.abg)}<p class="foot">Same reasoning as your daily ABG card. Age for the A–a gradient comes from the patient details.</p>${cSrc(ABG_SRC)}`, '');
+  h += afold('calc:gcs', 'Glasgow Coma Scale', `<div class="group">${cSel('g_e', 'Eyes', o(GCS_E), 4)}${cSel('g_v', 'Verbal', [...o(GCS_V), ['T', 'T · Intubated']], 5)}${cSel('g_m', 'Motor', o(GCS_M), 6)}</div>${cRes('calc-gcs', R.gcs)}${cSrc(GCS_SRC)}`, '');
+  h += afold('calc:news', 'NEWS2', cRes('calc-news', R.news) + cSrc(NEWS_SRC), '');
+  h += afold('calc:mews', 'MEWS', cRes('calc-mews', R.mews) + cSrc(MEWS_SRC), '');
+  h += afold('calc:qsofa', 'qSOFA', cRes('calc-qsofa', R.qsofa) + cSrc(QSOFA_SRC), '');
+  h += afold('calc:curb', 'CURB-65', `<div class="group">${cIn('v_urea', 'Urea', calcV.v_uu === 'bun' ? 'BUN mg/dL' : 'mmol/L')}${cSel('v_uu', 'Urea unit', [['mmol', 'Urea mmol/L (> 7)'], ['bun', 'BUN mg/dL (> 19)']], 'mmol')}</div>${cRes('calc-curb', R.curb)}<p class="foot">Confusion comes from Consciousness above (anything but Alert).</p>${cSrc(CURB_SRC)}`, '');
+  h += afold('calc:rts', 'Revised Trauma Score', cRes('calc-rts', R.rts) + cSrc(RTS_SRC), '');
+  h += afold('calc:pe', 'Pulmonary embolism (Wells, PESI)', `<div class="group">${WELLS.map(([k, t, p]) => cTog(k, `${t} (+${p})`)).join('')}</div>${cRes('calc-wells', R.wells)}<div class="group" style="margin-top:8px">${PESI_X.map(([k, t]) => cTog(k, t)).join('')}</div>${cRes('calc-pesi', R.pesi)}<p class="foot">Pulse, BP, resp rate, temperature, SpO₂ and consciousness come from the vitals above; age and sex from the patient.</p>${cSrc(PE_SRC)}`, '');
+  h += afold('calc:burn', 'Burns fluid', `<div class="group">${cIn('b_tbsa', 'Burn size', '% TBSA')}</div>${cRes('calc-burn', R.burn)}${cSrc(BURN_SRC)}`, '');
+  h += afold('calc:pain', 'Child pain (FLACC, CHEOPS)', `<div class="group">${FLACC.map(([k, t, op]) => cSel(k, t, op.map((x, i) => [i, `${i} · ${x}`]), 0)).join('')}</div>${cRes('calc-flacc', R.flacc)}<p class="foot">FLACC was validated in children 2 months to 7 years after surgery.</p><div class="group" style="margin-top:8px">${CHEOPS.map(([k, t, op]) => cSel(k, t, op.map(([v, x]) => [v, `${v} · ${x}`]), op.find(x => /^(Neutral|No|Composed|Not)/.test(x[1]))[0])).join('')}</div>${cRes('calc-cheops', R.cheops)}${cSrc(PAIN_SRC)}`, '');
+  h += `</div><div class="sec"><h2 class="sh">Lab corrections</h2>`;
+  h += afold('calc:cg', 'Creatinine clearance (Cockcroft–Gault)', `<div class="group">${cIn('l_cr', 'Creatinine', 'mg/dL')}</div>${cRes('calc-cg', R.cg)}`, '');
+  h += afold('calc:ca', 'Calcium adjusted for albumin', `<div class="group">${cSel('l_cau', 'Calcium unit', [['mg', 'mg/dL'], ['mmol', 'mmol/L']], 'mg')}${cIn('l_ca', 'Total calcium', calcV.l_cau === 'mmol' ? 'mmol/L' : 'mg/dL')}${cIn('l_alb', 'Albumin', 'g/dL')}</div>${cRes('calc-ca', R.ca)}`, '');
+  h += afold('calc:na', 'Sodium corrected for glucose', `<div class="group">${cIn('l_na', 'Sodium', 'mmol/L')}${cIn('l_glu', 'Glucose', 'mg/dL')}</div>${cRes('calc-na', R.na)}`, '');
+  return h + `${cSrc(LAB_SRC)}</div>`; }
 function pageCalc() { const V = calcV, R = calcResults();
   let h = head('OT calculators', 'Quick numbers with their formulas. Check against your department’s chart.', 'Hospital');
-  const pre = V.tab === 'pre';
-  h += `<div class="sec"><div class="seg"><button type="button" data-act="calc-set" data-k="tab" data-v="ot" aria-pressed="${!pre}">In OT</button><button type="button" data-act="calc-set" data-k="tab" data-v="pre" aria-pressed="${pre}">Pre-op risk</button></div></div>`;
+  const pre = V.tab === 'pre', icu = V.tab === 'icu';
+  h += `<div class="sec"><div class="seg"><button type="button" data-act="calc-set" data-k="tab" data-v="ot" aria-pressed="${!pre && !icu}">In OT</button><button type="button" data-act="calc-set" data-k="tab" data-v="pre" aria-pressed="${pre}">Pre-op risk</button><button type="button" data-act="calc-set" data-k="tab" data-v="icu" aria-pressed="${icu}">ICU & labs</button></div></div>`;
   h += `<div class="sec"><h2 class="sh">Patient</h2><div class="seg"><button type="button" data-act="calc-set" data-k="sex" data-v="m" aria-pressed="${V.sex !== 'f'}">Male</button><button type="button" data-act="calc-set" data-k="sex" data-v="f" aria-pressed="${V.sex === 'f'}">Female</button></div><div class="group" style="margin-top:8px">${cIn('wt', 'Weight', 'kg')}${cIn('ht', 'Height', 'cm')}${cIn('age', 'Age', 'years')}</div></div>`;
+  if (icu) return h + pageIcu(R) + `<p class="foot">Scores guide a decision; they don't replace clinical judgement. Nothing you enter here leaves this device.</p>`;
   if (pre) return h + pagePreop(R) + `<p class="foot">Scores guide a discussion; they don't replace clinical judgement. Nothing you enter here leaves this device.</p>`;
   h += `<div class="sec"><h2 class="sh">Body weight scalars</h2><div class="group" id="calc-body">${R.body}</div></div>`;
   h += `<div class="sec"><h2 class="sh">Maximum allowable blood loss</h2><div class="group"><label class="row field calc-f"><span class="f-l">Patient</span><select data-calc="ebvg">${EBV_K.map(e => `<option value="${e[0]}"${(V.ebvg || ebvDefault()) === e[0] ? ' selected' : ''}>${e[1]} (${e[2]} mL/kg)</option>`).join('')}</select></label>${cIn('ebvk', 'Own mL/kg', 'optional')}${cIn('hi', 'Starting Hct', '%')}${cIn('hf', 'Lowest Hct', '%')}</div><div class="group" id="calc-mabl" style="margin-top:8px">${R.mabl}</div></div>`;
@@ -5616,10 +5743,10 @@ function pageCalc() { const V = calcV, R = calcResults();
     ${DOSE_SRC.map(x => `<li><a href="${x[1]}" target="_blank" rel="noopener">${esc(x[0])}</a> (drug doses)</li>`).join('')}</ol></div></div>`;
   return h; }
 function calcRefresh() { try { localStorage.setItem('studydesk.calc', JSON.stringify(calcV)); } catch (_) {} const R = calcResults();
-  [['calc-body', 'body'], ['calc-mabl', 'mabl'], ['calc-la', 'la'], ['calc-paed', 'paed'], ['calc-dose', 'dose'], ['calc-inf', 'inf'], ['calc-vent', 'vent'], ['calc-mtp', 'mtp'], ['calc-bmi', 'bmi'], ['calc-rcri', 'rcri'], ['calc-stop', 'stop'], ['calc-dasi', 'dasi'], ['calc-wil', 'wil'], ['calc-cop', 'cop'], ['calc-cp', 'cp'], ['calc-meld', 'meld'], ['calc-cha', 'cha'], ['calc-frail', 'frail']].forEach(([id, k]) => { const el = $(id); if (el) el.innerHTML = R[k]; }); }
+  [['calc-body', 'body'], ['calc-mabl', 'mabl'], ['calc-la', 'la'], ['calc-paed', 'paed'], ['calc-dose', 'dose'], ['calc-inf', 'inf'], ['calc-vent', 'vent'], ['calc-mtp', 'mtp'], ['calc-bmi', 'bmi'], ['calc-rcri', 'rcri'], ['calc-stop', 'stop'], ['calc-dasi', 'dasi'], ['calc-wil', 'wil'], ['calc-cop', 'cop'], ['calc-cp', 'cp'], ['calc-meld', 'meld'], ['calc-cha', 'cha'], ['calc-frail', 'frail'], ['calc-gcs', 'gcs'], ['calc-news', 'news'], ['calc-mews', 'mews'], ['calc-qsofa', 'qsofa'], ['calc-curb', 'curb'], ['calc-rts', 'rts'], ['calc-wells', 'wells'], ['calc-pesi', 'pesi'], ['calc-burn', 'burn'], ['calc-flacc', 'flacc'], ['calc-cheops', 'cheops'], ['calc-abg', 'abg'], ['calc-cg', 'cg'], ['calc-ca', 'ca'], ['calc-na', 'na']].forEach(([id, k]) => { const el = $(id); if (el) el.innerHTML = R[k]; }); }
 function calcRun() {}
 document.addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; calcRefresh(); });
-document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; if (k === 'infd') calcV.infu = infDrug()[2]; calcRefresh(); if (k === 'la' || k === 'ebvg' || k === 'infd' || k === 'infu' || (k === 'age' && !calcV.ebvg) || (calcV.tab === 'pre' && (k === 'wt' || k === 'ht' || k === 'age'))) render(); });
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.calc; if (!k) return; calcV[k] = e.target.type === 'checkbox' ? e.target.checked : e.target.value; if (k === 'infd') calcV.infu = infDrug()[2]; calcRefresh(); if (k === 'la' || k === 'ebvg' || k === 'infd' || k === 'infu' || k === 'v_uu' || k === 'l_cau' || (k === 'age' && !calcV.ebvg) || (calcV.tab === 'pre' && (k === 'wt' || k === 'ht' || k === 'age'))) render(); });
 
 /* ---------- v5.68 appearance helpers ---------- */
 /* 10: Fudge, Apoorva's cat: cream-peach long-haired Persian, fluffy ruff, tufted ears, round amber eyes (drawn from her photo, 22 Nov 2026) */
