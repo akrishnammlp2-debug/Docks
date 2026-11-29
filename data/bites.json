@@ -63,6 +63,10 @@
       [
        "Wilkins score",
        "Mobility, leaflet thickening, subvalvular thickening, calcification, each 1–4 (total 4–16). ≤8 favourable for PBMV"
+      ],
+      [
+       "Why two 'severe' cut-offs?",
+       "Old ACC/AHA 2006 & ASE/EAE 2009 grading: mild >1.5, moderate 1.0–1.5, severe <1.0 cm². ACC/AHA 2014 (kept in 2020) moved 'severe' up to ≤1.5 cm² because that is where symptoms and intervention begin; <1.0 became 'very severe'. ESC calls ≤1.5 'clinically significant'. Neither is wrong – quote the current one and mention the old one in viva"
       ]
      ]
     },
@@ -184,11 +188,15 @@
     {
      "title": "Paul A, Das S. Valvular heart disease and anaesthesia. Indian J Anaesth 2017;61:721–7",
      "url": "https://doi.org/10.4103/ija.IJA_378_17"
+    },
+    {
+     "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease (Circulation 2021)",
+     "url": "https://doi.org/10.1161/CIR.0000000000000923"
     }
    ],
    "created": "2026-11-21",
-   "updated": "2026-11-23",
-   "seen": 2
+   "updated": "2026-11-29",
+   "seen": 3
   },
   {
    "id": "asa-ps",
