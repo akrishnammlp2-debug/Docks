@@ -2413,7 +2413,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.26 · Drugs: gases, antiemetics, TXA';
+const APP_VERSION = '6.27 · Search finds calculators';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -6324,6 +6324,56 @@ function finishSheet() {
   focusFirst();
 }
 
+/* v6.27 search finds calculators (29 Nov 2026): [name, tab, fold key or element id, extra words people type] */
+const CALC_INDEX = [
+ ['Body weight scalars (IBW, LBW, ABW)', 'ot', 'calc-body', 'ideal lean adjusted body weight obese dosing scalar bmi'],
+ ['Maximum allowable blood loss', 'ot', 'calc-mabl', 'mabl abl ebv estimated blood volume haematocrit transfusion'],
+ ['Local anaesthetic maximum dose', 'ot', 'calc-la', 'la max toxic dose last lidocaine bupivacaine ropivacaine levobupivacaine prilocaine'],
+ ['Airway and paediatric numbers', 'ot', 'calc-paed', 'ett tube size length lma laryngeal mask 4-2-1 fluids maintenance children'],
+ ['Drug doses by weight', 'ot', 'calc-dose', 'dose calculator propofol rocuronium suxamethonium sugammadex neostigmine adrenaline atropine dantrolene lipid amiodarone'],
+ ['Infusion rates', 'ot', 'calc:inf', 'infusion pump syringe mcg/kg/min ml/h noradrenaline vasopressor'],
+ ['Ventilation by predicted body weight', 'ot', 'calc:vent', 'pbw tidal volume ardsnet ards lung protective'],
+ ['Major haemorrhage', 'ot', 'calc:mtp', 'massive transfusion mtp blood products ffp platelets cryo tranexamic'],
+ ['TEG / ROTEM guide', 'ot', 'calc:vet', 'viscoelastic thromboelastography coagulation'],
+ ['TCI models', 'ot', 'calc:tci', 'target controlled infusion marsh schnider eleveld minto propofol remifentanil'],
+ ['BMI', 'pre', 'calc-bmi', 'body mass index obesity asian indian'],
+ ['Revised Cardiac Risk Index (RCRI)', 'pre', 'calc:rcri', 'rcri lee cardiac risk index preop mace'],
+ ['STOP-Bang (OSA)', 'pre', 'calc:stop', 'obstructive sleep apnoea apnea osa snoring'],
+ ['Functional capacity (DASI, METs)', 'pre', 'calc:dasi', 'dasi mets exercise tolerance duke activity'],
+ ['Wilson risk score (airway)', 'pre', 'calc:wil', 'difficult airway intubation prediction'],
+ ['COPUR (paediatric airway)', 'pre', 'calc:cop', 'children uri upper respiratory infection cold'],
+ ['Child-Pugh', 'pre', 'calc:cp', 'liver cirrhosis hepatic'],
+ ['MELD-Na and MELD 3.0', 'pre', 'calc:meld', 'meld liver cirrhosis sodium'],
+ ['CHA₂DS₂-VA / VASc', 'pre', 'calc:cha', 'cha2ds2 chads atrial fibrillation af stroke anticoagulation'],
+ ['Frailty (FRAIL, Clinical Frailty Scale)', 'pre', 'calc:frail', 'cfs rockwood frail elderly'],
+ ['NEWS2', 'icu', 'calc:news', 'news early warning score deterioration'],
+ ['MEWS', 'icu', 'calc:mews', 'modified early warning'],
+ ['qSOFA', 'icu', 'calc:qsofa', 'sepsis sofa quick'],
+ ['CURB-65', 'icu', 'calc:curb', 'pneumonia curb65 crb'],
+ ['Revised Trauma Score', 'icu', 'calc:rts', 'rts trauma'],
+ ['Pulmonary embolism (Wells, PESI)', 'icu', 'calc:pe', 'pe wells pesi spesi dvt embolism'],
+ ['Blood gas, step by step', 'icu', 'calc:abg', 'abg arterial blood gas acid base anion gap winters delta'],
+ ['Glasgow Coma Scale', 'icu', 'calc:gcs', 'gcs coma consciousness'],
+ ['Burns fluid', 'icu', 'calc:burn', 'parkland aba burn fluid tbsa'],
+ ['Child pain (FLACC, CHEOPS)', 'icu', 'calc:pain', 'pain score paediatric flacc cheops'],
+ ['Creatinine clearance (Cockcroft–Gault)', 'icu', 'calc:cg', 'crcl gfr cockcroft gault kidney renal'],
+ ['Calcium adjusted for albumin', 'icu', 'calc:ca', 'corrected calcium albumin payne'],
+ ['Sodium corrected for glucose', 'icu', 'calc:na', 'corrected sodium hyperglycaemia katz hillier'],
+];
+const CALC_TAB = { ot: 'In OT', pre: 'Pre-op risk', icu: 'ICU & labs' };
+function calcGo(i) { const c = CALC_INDEX[+i]; if (!c) return; closeSheet(); calcV.tab = c[1]; try { localStorage.setItem('studydesk.calc', JSON.stringify(calcV)); } catch (_) {}
+  if (c[2].startsWith('calc:')) { aFold.add(c[2]); aFoldSave(); }
+  goTab('calc');
+  setTimeout(() => { const el = c[2].startsWith('calc:') ? document.querySelector(`[data-afold="${c[2]}"]`) : $(c[2]); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 120); }
+/* forgiving match: drop filler words; a long word may be one letter off (typo) or a different ending */
+const S_STOP = new Set(['the', 'of', 'a', 'an', 'and', 'for', 'in', 'to', 'on', 'my', 'with', 'by']);
+function sNorm(x) { return String(x || '').toLowerCase().replace(/[₀-₉]/g, d => String(d.charCodeAt(0) - 8320)).normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+function sNear(a, b) { if (Math.abs(a.length - b.length) > 1) return false; let i = 0, j = 0, e = 0;
+  while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; } }
+  return e + (a.length - i) + (b.length - j) <= 1; }
+function sFuzzy(term, hay) { if (term.length < 4) return false; const stem = term.slice(0, Math.max(4, term.length - 2));
+  return hay.split(/[^a-z0-9]+/).some(w => w && (w.startsWith(stem) || (term.length >= 5 && sNear(term, w)))); }
+
 /* ---------- search ---------- */
 function hl(text, terms) {
   const t = String(text ?? '');
@@ -6340,13 +6390,14 @@ function searchSheet() {
 }
 function renderSearch(q) {
   const box = $('s-res'); if (!box) return;
-  const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-  if (!terms.length) { box.innerHTML = '<p class="foot">Searches Topics notes and PDFs, textbook chapters, study topics, to-dos, academic sessions, your entries, the OT list, your cases, the duty roster and NBA teams. Everything is searched on this phone.</p>'; return; }
-  const hit = (...fields) => { const h = fields.filter(Boolean).join(' ').toLowerCase(); return terms.every(t => h.includes(t)); };
+  const all = sNorm(q).split(/\s+/).filter(Boolean); const terms = all.filter(t => !S_STOP.has(t)).length ? all.filter(t => !S_STOP.has(t)) : all; const fuzzy = renderSearch.fuzzy === q;
+  if (!terms.length) { box.innerHTML = '<p class="foot">Searches calculators, drugs, nerve blocks, bite-size notes, Topics notes and PDFs, textbook chapters, study topics, to-dos, academic sessions, your entries, the OT list, your cases, the duty roster and NBA teams. Everything is searched on this phone.</p>'; return; }
+  const hit = (...fields) => { const h = sNorm(fields.filter(Boolean).join(' ')); return terms.every(t => h.includes(t) || (fuzzy && sFuzzy(t, h))); };
   const groups = [];
   const add = (title, rows) => { if (rows.length) groups.push({ title, rows }); };
   const row = (attrs, title, sub, side) => `<button class="row" type="button" ${attrs}><span class="r-main"><span class="r-t">${hl(title, terms)}</span>${sub ? `<span class="r-s">${hl(sub, terms)}</span>` : ''}</span>${side ? `<span class="r-k" style="--c:var(--fg-3)">${esc(side)}</span>` : ''}${CHEV}</button>`;
 
+  add('Calculators', CALC_INDEX.map((c, i) => [c, i]).filter(([c]) => hit(c[0], c[3], CALC_TAB[c[1]])).map(([c, i]) => row(`data-act="calc-go" data-i="${i}"`, c[0], 'OT calculators · ' + CALC_TAB[c[1]])));
   add('Study topics', state.topics.filter(t => { const s = byId(state.subjects, t.subjectId); return hit(t.name, t.pointer, s && s.name, ...state.log.filter(l => l.topicId === t.id).map(l => l.note)); })
     .map(t => { const s = byId(state.subjects, t.subjectId); const notes = state.log.filter(l => l.topicId === t.id && l.note && hit(l.note)).map(l => l.note);
       return row(`data-act="sres-topic" data-id="${t.id}"`, t.name, [s && s.name, t.pointer, notes[0] && '“' + notes[0] + '”'].filter(Boolean).join(' · ')); }));
@@ -6380,6 +6431,7 @@ function renderSearch(q) {
   if (D.nba) add('NBA', Object.keys(D.nba.names).filter(ab => hit(ab, D.nba.names[ab])).map(ab => {
     const st = D.nba.west.concat(D.nba.east).find(x => x[0] === ab); return row(`data-act="sres-nba"`, D.nba.names[ab], st ? st[1] + '-' + st[2] : '', ab); }));
 
+  if (!groups.length && !fuzzy) { renderSearch.fuzzy = q; renderSearch(q); renderSearch.fuzzy = null; const b2 = $('s-res'); if (b2 && !/Nothing found/.test(b2.innerHTML)) b2.insertAdjacentHTML('afterbegin', `<p class="foot">No exact match for “${esc(q)}”. Showing close matches.</p>`); return; }
   box.innerHTML = groups.length ? groups.map(g => `<div class="sec"><h3 class="sh"><span>${g.title}</span><span>${g.rows.length}</span></h3><div class="group">${g.rows.slice(0, 12).join('')}</div>${g.rows.length > 12 ? `<p class="foot">${g.rows.length - 12} more. Type a few more letters to narrow it down.</p>` : ''}</div>`).join('')
     : `<p class="foot">Nothing found for “${esc(q)}”.</p>`;
 }
@@ -6406,6 +6458,7 @@ document.addEventListener('click', e => {
   const id = b.dataset.id;
   switch (b.dataset.act) {
     case 'tab': case 'goto': closeSheet(); if (b.dataset.at) { const [tb, f] = b.dataset.at.split(':'); if (b.dataset.tab === 'study') { acadTab = tb; if (f) { aFold.add(f); aFoldSave(); } } } goTab(b.dataset.tab); break;
+    case 'calc-go': calcGo(b.dataset.i); break;
     case 'drawer': openDrawer(); break;
     case 'drawerclose': closeDrawer(); break;
     case 'close': closeSheet(); break;
