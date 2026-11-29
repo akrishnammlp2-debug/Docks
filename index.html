@@ -2375,6 +2375,34 @@ body.wide .wrap-s{flex-basis:60%}
 .pc-chip{border:1px solid var(--sep);font:inherit;font-size:13px;cursor:pointer}
 .pen-empty{display:flex!important;flex-direction:row!important;align-items:center;gap:6px}
 .pen-empty .cat-tx{margin-left:8px}
+/* v6.33 ink swatches, tattoo ideas, Dota hero of the day */
+.ink-sw{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--fg)}
+.ink-sw i{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px var(--line),inset 0 0 0 1px rgba(0,0,0,.22)}
+.pen-hd{display:flex;align-items:center;gap:12px}
+.ink-sw.empty i{opacity:.35}
+.ink-ed{display:grid!important;grid-template-columns:auto 1fr;grid-template-areas:"n t" "c i";gap:8px 10px;align-items:center}
+.ink-pn{grid-area:n}.ink-tg{grid-area:t;justify-self:end;display:flex;align-items:center;gap:6px;font-size:14px;color:var(--fg)}
+.ink-col{grid-area:c;width:40px;height:34px;padding:0;border:1px solid var(--line);border-radius:9px;background:none}
+.ink-nm{grid-area:i;min-width:0;width:100%;box-sizing:border-box;font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface,#fff);color:var(--fg)!important}
+.tt-add{align-items:center}
+.tt-cam{flex:none;cursor:pointer}
+.tt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0 6px}
+.tt-it{display:flex!important;flex-direction:column;gap:6px;padding:10px!important;margin:0!important}
+.tt-im{padding:0;border:0;background:var(--line);border-radius:10px;overflow:hidden;aspect-ratio:1;display:flex;align-items:center;justify-content:center;cursor:pointer;font:inherit}
+.tt-im img{width:100%;height:100%;object-fit:cover;display:block}
+.tt-ph{font-size:12px;color:var(--fg-3);padding:8px;text-align:center}
+.tt-im:not(.away) .tt-ph{visibility:hidden}
+.tt-tx{font-size:14px;line-height:1.35;color:var(--fg);white-space:pre-wrap}
+.tt-ft{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.tt-ft .link{font-size:13px}
+.tt-big{width:100%;border-radius:12px;display:block}
+.dh-card>summary{list-style:none;display:flex;flex-direction:column;gap:3px;cursor:pointer}
+.dh-card>summary::-webkit-details-marker{display:none}
+.dh-n{font-size:17px;color:var(--fg)}
+.dh-lore{margin-top:2px}
+.dh-card[open] .dh-more-l{display:none}
+.dh-more{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+.dh-more p{margin:0}
 .pen-row{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
 .pen-card{flex:none;width:118px;display:flex!important;flex-direction:column;align-items:center;gap:4px;text-align:center}
 /* v6.14 pen cards flip to show a few checked facts (28 Nov 2026) */
@@ -2436,9 +2464,9 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.32 · More room, steadier timer';
+const APP_VERSION = '6.33 · Ink swatches, tattoo ideas, Dota hero of the day';
 const KEY = 'studydesk.v1';
-const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
+const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes'];
 
 /* ---------- icons ---------- */
 const IC = {
@@ -2493,7 +2521,7 @@ const byId = (arr, id) => arr.find(x => x.id === id);
 /* ---------- personal data (on this phone) ---------- */
 const banners = { save: null, info: null };
 function blank() {
-  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {}, readDone: {},
+  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {}, readDone: {}, penInk: {}, inkLog: {}, tattoo: [],
     settings: { weatherOn: true, backupLine: true, myName: '', countdownOn: true, attOn: true, readOn: true, examLabel: 'MD final exams', examDate: '2027-12-20', igOn: true, igSince: '2026-11-06', revisionsOn: true, intervals: [1, 3, 7, 14, 30] },
     meta: { lastExport: null, created: nowISO() } };
 }
@@ -2502,7 +2530,7 @@ function normalise(s) {
   const n = { version: 2, subjects: s.subjects || [], topics: s.topics || [], log: s.log || [], todos: s.todos || [],
     events: s.events || [], otDone: s.otDone || {}, private: s.private || null,
     reminders: s.reminders || [], remDone: s.remDone || {}, remSeeded: s.remSeeded || {}, profile: s.profile || {}, loc: s.loc || null, weather: s.weather || null, advSeen: s.advSeen || '', advSaved: s.advSaved || {}, bookDone: s.bookDone || {}, myCases: s.myCases || {}, habits: Array.isArray(s.habits) ? s.habits : null, habitDone: s.habitDone || {}, sync: s.sync || null, active: s.active || null,
-    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, thesisSteps: s.thesisSteps || {},
+    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, penInk: s.penInk || {}, inkLog: s.inkLog || {}, tattoo: Array.isArray(s.tattoo) ? s.tattoo : [], thesisSteps: s.thesisSteps || {},
     settings: { ...b.settings, ...(s.settings || {}) }, meta: { ...b.meta, ...(s.meta || {}) } };
   /* v5.50: she has been off Instagram since 6 Nov, not 13 Nov. Corrected once; a date she picks herself afterwards is left alone. */
   /* v5.97: Fudge's care dates as she told Claude on 26 Nov 2026 (vaccine a year ago, deworming 6 months ago; grooming counted from that day). Seeded once. */
@@ -4149,6 +4177,7 @@ function dotaMatches() { const base = ((D.dota || {}).matches || []).map(m => ({
   return base; }
 function pageDota() {
   const N = D.dota; let h = head('Dota 2', N ? esc(N.asOf || '') + (dotaLiveD ? ' · results ' + esc(ago(dotaLiveD.at)) : '') : '', 'Off duty') + offSeg();
+  h += dotaHeroCard();
   if (!N) return h + '<div class="card"><span class="c-s">No Dota 2 data yet.</span></div>';
   h += `<div class="seg">${[['matches', 'Matches'], ['events', 'Events'], ['news', 'Patch & news']].map(([k, l]) => `<button type="button" data-act="dsub" data-s="${k}" aria-pressed="${dotaSub === k}">${l}</button>`).join('')}</div>`;
   const EV = (N.events || []).map(e => ({ ...e, st: dotaEvStatus(e) })), ev = id => EV.find(e => e.id === id) || {};
@@ -4223,7 +4252,7 @@ function syncCard() {
 }
 /* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
 const HOW_GROUPS = [['📅 Daily', ['home', 'dump', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'brev', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
-  ['🏥 Hospital', ['ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
+  ['🏥 Hospital', ['ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'tattoo', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
 function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
   const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
   const left = Object.keys(by).filter(k => !used.has(k)).map(k => by[k]); if (left.length) out += `<details class="how-g"><summary>✨ Other<span class="af-m">${left.length}</span></summary><div class="how-gb">${left.join('')}</div></details>`;
@@ -4254,7 +4283,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('ig', '🌱 Off Instagram', ['The small line under the Today banner counts the days since you left. Tap it for your badges; tap a badge you have earned to replay it.', 'A new badge unlocks on days 1, 3, 7, 15, 30, 45, 60, 90, 120, 180, 270 and 365, then every year. It pops up once on the day.', 'To change the start date or hide it, use More settings.']),
     it('fest', '🎉 Festive and season look', ['The tab bar and the Today title at the top (it takes turns with the festival or season name) change 10 days before a festival and go back the day after.', 'On ordinary days they show the season: winter (Dec–Jan), spring (Feb–Mar), summer (Apr–May), monsoon (Jun–Sep) and autumn (Oct–Nov).', 'Turn both off with the Festive look switch in More settings.']),
     it('icon', '🐈‍⬛ Festive app icon', ['Around a festival the cat on the app icon dresses up. The iPhone only reads an icon at the moment you add Inemuri to the Home Screen, so the icon already on your phone stays as it is until you add Inemuri again.', 'Removing the old icon also removes the data saved on that device, so export a backup first and restore it in the new one.']),
-    it('dota', '⚔️ Dota 2', ['Only tier 1 tournaments are followed, using Liquipedia’s tiers. Tier 2 and 3 events are left out.', 'Matches shows series that are live, coming up (in your time) and results from the last 7 days. Events keeps a finished tournament and its winner for 30 days.', 'Patch & news has the live gameplay patch and Dota updates from the last 30 days. Pull down on Matches to get the latest results.']),
+    it('dota', '⚔️ Dota 2', ['Hero of the day sits at the top of the Dota 2 tab: one hero’s story in a line, its attribute, attack type and roles. Tap it for how it plays and its complexity. Everything comes from the official Dota 2 hero data.', 'Only tier 1 tournaments are followed, using Liquipedia’s tiers. Tier 2 and 3 events are left out.', 'Matches shows series that are live, coming up (in your time) and results from the last 7 days. Events keeps a finished tournament and its winner for 30 days.', 'Patch & news has the live gameplay patch and Dota updates from the last 30 days. Pull down on Matches to get the latest results.']),
     it('brev', '🧠 Daily bite revision', ['Today shows up to 3 Bite-size notes a day to revise, starting the day after a note is added. Open one, read it, then tap Got it or Again tomorrow.', 'Got it spaces it out: back in 3 days, then 7, 21, 60 and 120 days. Again tomorrow starts it over. Oldest due notes come first.', 'Your revision progress syncs between iPhone and iPad and is in your backup. Switch it off in More settings.']),
     it('week', '🗓️ Sunday round-up', ['From 5 PM on Sunday (and through Monday), Today shows what you got done in the last 7 days: notes added and revised, cases logged, thesis patients done in OT, topics studied, to-dos done, academic sessions, articles added, days off Instagram, and anything Fudge needs. Facts only. Tap Got it to hide it until next Sunday.']),
     it('pc', '🌙 Post-call mode', ['After a call night, tap the 🌙 Post-call chip under the Today banner (it shows between 5 AM and 6 PM). Today then shows only rest: sleep, eat, hydrate, and one tiny optional thing. Everything else waits under More today.', 'It ends by itself at midnight, or tap Turn off. The automatic quiet morning after a rostered duty is off; you can turn it back on with the switch above.']),
@@ -4277,7 +4306,8 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('pack', '🧳 Packing lists', ['Calendar › Personal has reusable packing lists (Conference, Going home, Night duty bag to start). Tick as you pack, add or remove items, and Untick all for the next trip.']),
     it('siri', '🗣️ Siri and the Action button', ['Make an iPhone Shortcut: Shortcuts app → + → Add Action → Ask for Input (Text) → then Open URLs with: https://akrishnammlp2-debug.github.io/Docks/?add= followed by Provided Input. Name it "Add to Inemuri". Now say "Hey Siri, add to Inemuri" or put it on the Action button. Whatever you say goes through the Brain dump box: "buy cat litter" lands in To buy, "todo …" in To-do, anything else in Brain dump.']),
     it('wrap', '🎁 Inemuri Wrapped', ['From 24 December to 7 January, Today offers your year as swipeable cards: cases and the procedures you did most, your most common anaesthetic, bite-size notes and revisions, thesis patients, viva stories, to-dos, days off Instagram, saved paintings and Fudge\'s collection. Only real counts from the app. Preview it any time from Settings.']),
-    it('pens', '🖋️ Fountain pens', ['Off duty has a pen shelf. Send Claude a photo of your pens and each one is drawn there, with its ink once you say which.']),
+    it('pens', '🖋️ Fountain pens', ['Off duty has a pen shelf. Send Claude a photo of your pens and each one is drawn there, with its ink once you say which.', 'Each pen shows its ink as a colour dot, with Inked or Empty. Tap Inks (next to the pen count) to rename an ink, pick its colour, or mark a pen empty.', 'When you change a pen’s ink name, the old ink moves to the Ink log with the date it came out, so you can see every ink you’ve used.']),
+    it('tattoo', '🐾 Tattoo ideas', ['A fold at the bottom of Off duty for tattoo ideas. Type an idea and tap Add, or tap 📷 to add a picture (whatever you typed becomes its caption).', 'Notes show on all your devices. Pictures stay on the device you added them on, so sync stays quick and private; other devices say where the picture is.', 'Pictures aren’t in Backup & settings exports. Remove has an Undo for a few seconds.']),
     it('bkn', '☁️ Backup reminder', ['If your last backup is over 30 days old, Today shows a small reminder with a Back up button. Later hides it for 3 days.']),
     it('money', '💳 Money', ['Card bills come from your CRED emails and the Wi-Fi bill from Airtel, checked every other day. Each card shows how much is due, the minimum and the due date; tap it to flip. The ring counts the days left to pay.', 'A bill turns Paid when a CRED payment email arrives. You also pay outside CRED, so once the due date passes the bill counts as paid unless you tell Claude it wasn\'t (switch this off in Settings).', 'The year view adds up your card bills and Wi-Fi by bill month. Tap a month to see each card. CRED emails start in May 2026.', 'Investments are your Coin SIP allotments. Where the money went groups your order emails by kind; those purchases are mostly inside the card bills, so they are not added on top. Swiggy, Instamart and Amazon are not in that total yet.', 'Everything here is locked so only your paired devices can open it. The app only shows money; it never moves it.']),
     it('ord', '🛍️ My orders', ['Orders come from your order emails, kept locked so only your paired devices can open them. Refreshed every Sunday evening.'])]; const body = howGroups(items);
@@ -4315,6 +4345,8 @@ function pageBackup() {
     <label class="row toggle"><span>Inemuri Wrapped (24 Dec – 7 Jan)</span><input type="checkbox" data-setting="wrapOn" ${S.wrapOn !== false ? 'checked' : ''}></label>
     <button type="button" class="row" data-act="wrap-preview"><span>Preview this year's Wrapped</span>${CHEV}</button>
     <label class="row toggle"><span>Pen shelf in Off duty</span><input type="checkbox" data-setting="pensOn" ${S.pensOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Tattoo ideas in Off duty</span><input type="checkbox" data-setting="tattooOn" ${S.tattooOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Dota 2 hero of the day (Dota 2 tab)</span><input type="checkbox" data-setting="dotaHeroOn" ${S.dotaHeroOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Money: count a bill as paid once its due date passes (unless you say it wasn't)</span><input type="checkbox" data-setting="moneyAssume" ${S.moneyAssume !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Fudge's care reminders (deworming, vet check, grooming)</span><input type="checkbox" data-setting="careOn" ${S.careOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Ask “Did it arrive?” for parcels on or after their expected day</span><input type="checkbox" data-setting="delAskOn" ${S.delAskOn !== false ? 'checked' : ''}></label>
@@ -4390,6 +4422,7 @@ function pageOthers() {
   h += heroShelf();
   h += mediaShelf();
   h += penShelf();
+  h += tattooFold();
   return h; }
 /* ---------- v5.97 Off duty: fountain pen shelf (pens drawn from her photo; inks added when she says) ---------- */
 const PENS = () => ((D.pens || {}).pens || []);
@@ -4400,11 +4433,62 @@ function penSVG(p, i) { const c = p.colour || '#3B3552', tr = p.trim || '#D9B26A
     <path d="M14 132 L26 132 L20 156 Z" fill="${tr}"/><line x1="20" y1="138" x2="20" y2="154" stroke="#2A2630" stroke-width="1"/>
     ${ink ? `<circle class="pen-ink" cx="20" cy="157" r="2.4" fill="${ink}"/>` : ''}</g></svg>`; }
 function penShelf() { if (state.settings.pensOn === false) return ''; const P = PENS();
-  let h = `<div class="sec"><div class="cf-head"><h2 class="sh">🖋️ Pen shelf</h2>${P.length ? `<span class="c-m">${plural(P.length, 'pen')}</span>` : ''}</div>`;
+  let h = `<div class="sec"><div class="cf-head"><h2 class="sh">🖋️ Pen shelf</h2>${P.length ? `<span class="pen-hd"><span class="c-m">${plural(P.length, 'pen')}</span><button type="button" class="link" data-act="ink-sheet">Inks</button></span>` : ''}</div>`;
   if (!P.length) return h + `<div class="card pen-empty">${penSVG({ colour: '#7A5C8E', trim: '#D9B26A' }, 0)}${penSVG({ colour: '#C9577A', trim: '#E8D3A0' }, 1)}${penSVG({ colour: '#2F3A57', trim: '#C8C8D0' }, 2)}<span class="cat-tx"><b>Your pens will live here</b><span>Send Claude a photo of all of them. Each one gets drawn here, and its ink added when you say.</span></span></div></div>`;
-  return h + `<div class="pen-row">${P.map((p, i) => { const F = (p.facts || []).slice(0, 3), front = `<div class="card pen-card">${penSVG(p, i)}<b>${esc(p.name)}</b><span class="c-m">${p.ink ? esc(p.ink) : 'Ink: not set yet'}${p.nib ? ' · ' + esc(p.nib) + ' nib' : ''}</span></div>`;
+  return h + `<div class="pen-row">${P.map((p, i) => { const F = (p.facts || []).slice(0, 3), k = penInkOf(p);
+    const front = `<div class="card pen-card">${penSVG({ ...p, inkHex: k.inked ? k.hex : '' }, i)}<b>${esc(p.name)}</b>${k.ink ? `<span class="ink-sw${k.inked ? '' : ' empty'}"><i style="background:${esc(k.hex || '#888')}"></i>${esc(k.ink)}</span>` : '<span class="c-m">Ink: not set yet</span>'}<span class="c-m">${k.ink ? (k.inked ? 'Inked' : 'Empty') : ''}${k.ink && p.nib ? ' · ' : ''}${p.nib ? esc(p.nib) + ' nib' : ''}</span></div>`;
     if (!F.length) return front;
     return `<button type="button" class="pen-flip" data-act="pen-flip" aria-pressed="false" aria-label="${esc(p.name)}. Tap to flip for a few facts"><div class="pen-in">${front}<div class="card pen-card pen-back"><b>${esc(p.name)}</b><ul>${F.map(f => `<li>${esc(f)}</li>`).join('')}</ul><span class="c-m">Tap to flip back</span></div></div></button>`; }).join('')}</div></div>`; }
+/* ---------- v6.33 ink swatches (30 Nov 2026): each pen shows its ink as a colour dot with Inked / Empty. She renames inks and picks
+   colours in the Inks sheet (state.penInk, synced); data/pens.json only gives the starting ink. Changing a pen's ink name moves the
+   old ink into the ink log (state.inkLog, synced) with the dates it was in that pen. ---------- */
+const penInkOf = p => { const o = (state.penInk || {})[p.id]; return o ? { ink: o.ink || '', hex: o.hex || p.inkHex || '', inked: o.inked !== false, at: o.at || '' } : { ink: p.ink || '', hex: p.inkHex || '', inked: !!p.ink, at: '' }; };
+const INK_LOG = () => Object.entries(state.inkLog || {}).map(([id, x]) => ({ id, ...x })).sort((a, b) => (b.to || '').localeCompare(a.to || ''));
+function inkSheet(keep) { const P = PENS(), L = INK_LOG();
+  const rows = P.map(p => { const k = penInkOf(p); return `<div class="row ink-ed"><b class="ink-pn">${esc(p.name)}</b><label class="ink-tg"><input type="checkbox" data-ink="inked" data-pen="${esc(p.id)}"${k.inked ? ' checked' : ''}> Inked</label>
+    <input type="color" class="ink-col" data-ink="hex" data-pen="${esc(p.id)}" value="${esc(/^#[0-9a-f]{6}$/i.test(k.hex) ? k.hex : '#1f8c9c')}" aria-label="Ink colour for ${esc(p.name)}"><input class="ink-nm" type="text" maxlength="40" data-ink="name" data-pen="${esc(p.id)}" value="${esc(k.ink)}" placeholder="Ink name" aria-label="Ink name for ${esc(p.name)}" enterkeyhint="done"></div>`; }).join('');
+  const log = L.length ? `<h3 class="sh" style="margin-top:16px">Ink log</h3><div class="group">${moreCut('inklog', L, 4).map(x => `<div class="row"><span class="ink-sw"><i style="background:${esc(x.hex || '#888')}"></i>${esc(x.name)}</span><span class="r-v">${esc(x.pen || '')}${x.to ? ' · until ' + esc(dShort(x.to)) : ''}</span></div>`).join('')}${moreBtn('inklog', L.length, 4, 'ink')}</div>` : '';
+  openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>Inks</h2><button type="button" class="link strong" data-act="close">Done</button></div><div class="group">${rows}</div>${log}</div>`, keep); }
+document.addEventListener('change', e => { const el = e.target, f = el.dataset && el.dataset.ink; if (!f) return; const p = PENS().find(x => x.id === el.dataset.pen); if (!p) return;
+  const cur = penInkOf(p), next = { ink: cur.ink, hex: cur.hex, inked: cur.inked, at: cur.at };
+  if (f === 'name') { next.ink = el.value.trim(); if (next.ink !== cur.ink) { next.at = today(); next.inked = !!next.ink;
+    if (cur.ink) state.inkLog = { ...(state.inkLog || {}), [uid()]: { name: cur.ink, hex: cur.hex, pen: p.name, from: cur.at, to: today() } }; } }
+  if (f === 'hex') next.hex = el.value;
+  if (f === 'inked') next.inked = el.checked;
+  state.penInk = { ...(state.penInk || {}), [p.id]: next }; commit(f === 'inked' ? (next.inked ? 'Inked ✓' : 'Marked empty') : 'Ink saved'); inkSheet(true); });
+
+/* ---------- v6.33 tattoo idea board (30 Nov 2026), Off duty fold: her Dota 2 + cat tattoo ideas. Notes sync to every device
+   (state.tattoo); pictures stay on the device they were added on (IndexedDB 'inemuri-tattoo', shrunk to 1200 px), so sync stays
+   fast and private. Other devices show where the picture is. Switch: settings.tattooOn. ---------- */
+const devName = () => { const ua = navigator.userAgent || ''; return /iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'iPad' : /iPhone/.test(ua) ? 'iPhone' : 'laptop'; };
+let ttDbP = null; const ttUrl = new Map();
+const ttDb = () => ttDbP || (ttDbP = new Promise((res, rej) => { if (!window.indexedDB) return rej(new Error('no IndexedDB')); const r = indexedDB.open('inemuri-tattoo', 1); r.onupgradeneeded = () => r.result.createObjectStore('pics'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }));
+const ttTx = (mode, fn) => ttDb().then(db => new Promise((res, rej) => { const tx = db.transaction('pics', mode); const out = fn(tx.objectStore('pics')); tx.oncomplete = () => res(out && out.result); tx.onerror = () => rej(tx.error); }));
+const TATTOO = () => (state.tattoo || []).slice().sort((a, b) => (b.created || '').localeCompare(a.created || ''));
+function tattooFold() { if (state.settings.tattooOn === false) return ''; const T = TATTOO();
+  const card = t => `<div class="card tt-it">${t.pic ? `<button type="button" class="tt-im" data-act="tt-open" data-id="${esc(t.id)}" data-pic="${esc(t.pic)}" aria-label="Open picture"><span class="tt-ph">📷 Picture is on your ${esc(t.picOn || 'other device')}</span></button>` : ''}${t.text ? `<span class="tt-tx">${esc(t.text)}</span>` : ''}<span class="tt-ft"><span class="c-m">${esc(dShort(dayOf(t.created)))}</span><button type="button" class="link" data-act="tt-remove" data-id="${esc(t.id)}" aria-label="Remove this idea">Remove</button></span></div>`;
+  const html = `<form data-form="tattoo" class="dump-f tt-add" autocomplete="off"><input name="text" maxlength="300" placeholder="An idea: Fudge curled on a Dota rune…" aria-label="New tattoo idea" enterkeyhint="done" autocapitalize="sentences"><label class="btn small ghost tt-cam" aria-label="Add a picture">📷<input type="file" accept="image/*" id="tt-file" hidden></label><button type="submit" class="btn small">Add</button></form>
+    ${T.length ? `<div class="tt-grid">${moreCut('tattoo', T, 3).map(card).join('')}</div>${moreBtn('tattoo', T.length, 3, 'idea', 'btn ghost wide')}` : `<p class="c-s" style="margin:10px 2px">Nothing here yet. Jot an idea or add a picture you like.</p>`}`;
+  return `<div class="sec">${afold('tattoo', '🐾 Tattoo ideas', html, T.length ? plural(T.length, 'idea') : '')}</div>`; }
+async function ttFill(root) { const ids = [...new Set([...root.querySelectorAll('.tt-im[data-pic]')].map(el => el.dataset.pic))];
+  for (const id of ids) { let url = ttUrl.get(id);
+    if (!url) { try { const b = await ttTx('readonly', st => st.get(id)); if (b) { url = URL.createObjectURL(b); ttUrl.set(id, url); } } catch (_) {} }
+    document.querySelectorAll('.tt-im[data-pic="' + CSS.escape(id) + '"]').forEach(el => { if (url) el.innerHTML = `<img src="${url}" alt="Tattoo idea picture">`; else el.classList.add('away'); }); } }
+function ttShrink(file) { return new Promise((res, rej) => { const img = new Image(), u = URL.createObjectURL(file);
+  img.onload = () => { const m = 1200, sc = Math.min(1, m / Math.max(img.naturalWidth, img.naturalHeight)); const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * sc); c.height = Math.round(img.naturalHeight * sc);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(u); c.toBlob(b => b ? res(b) : rej(new Error('could not shrink')), 'image/jpeg', 0.85); };
+  img.onerror = () => { URL.revokeObjectURL(u); rej(new Error("couldn't read that picture")); }; img.src = u; }); }
+async function ttAddPic(file) { const inp = document.querySelector('form[data-form="tattoo"] input[name=text]'); const text = inp ? inp.value.trim() : '';
+  try { const b = await ttShrink(file); const pic = uid(); await ttTx('readwrite', st => st.put(b, pic));
+    state.tattoo = (state.tattoo || []).concat([{ id: uid(), text, pic, picOn: devName(), created: nowISO() }]); if (inp) { inp.value = ''; inp.blur(); } commit('Added to tattoo ideas ✓'); }
+  catch (e) { toast("Couldn't keep that picture on this device" + (e && e.message ? ' (' + e.message + ')' : '') + '. The idea wasn’t added.'); } }
+document.addEventListener('change', e => { if (e.target && e.target.id === 'tt-file' && e.target.files && e.target.files[0]) { const f = e.target.files[0]; e.target.value = ''; ttAddPic(f); } });
+
+/* ---------- v6.33 Dota 2 hero of the day (Dota 2 tab only; data/dotaheroes.json from Valve's official hero data). Switch: settings.dotaHeroOn ---------- */
+function dotaHeroCard() { if (state.settings.dotaHeroOn === false) return ''; const H = (D.dotaheroes && D.dotaheroes.heroes) || []; if (!H.length) return '';
+  const n = Math.round(dt(today()) / 864e5), x = H[((n % H.length) + H.length) % H.length];
+  return `<div class="sec"><details class="card dh-card"><summary><span class="c-lab">⚔️ Hero of the day</span><b class="dh-n">${esc(x.name)}</b><span class="c-m">${esc([x.attr, x.atk].concat(x.roles || []).join(' · '))}</span><span class="c-s dh-lore">${esc(x.lore)}</span><span class="c-m dh-more-l">How it plays ›</span></summary>
+    <div class="dh-more"><p class="c-s">${esc(x.play)}</p><p class="c-m">${x.also && x.also.length ? 'Also: ' + esc(x.also.join(', ')) + ' · ' : ''}Complexity <span aria-label="${x.cx} of 3">${'●'.repeat(x.cx)}${'○'.repeat(3 - x.cx)}</span></p><a class="link" href="${esc(x.url)}" target="_blank" rel="noopener">Hero page on dota2.com ›</a></div></details></div>`; }
 /* ---------- Off duty: my year in stories (books, movies, series, games) ---------- */
 const MEDIA_TYPES = [['book', '📚', 'Books', 'Reading', 'Read'], ['movie', '🎬', 'Movies', 'Watching', 'Watched'], ['series', '📺', 'Series', 'Watching', 'Watched'], ['game', '🎮', 'Games', 'Playing', 'Played']];
 const MT = k => MEDIA_TYPES.find(t => t[0] === k) || MEDIA_TYPES[1];
@@ -4879,7 +4963,7 @@ function render() { try { fudgeCheck(); } catch (_) {} try { addParam(); } catch
   { const f = { advances: 'advances', ot: 'ot', nba: 'nba', dota: 'dota', music: 'music', calendar: 'schedule' }[tab], st = f && dataStatus[f], w = pg.querySelector('.lt-wrap'); /* honest freshness label (v5.65) */
     if (st && w && st.at) w.insertAdjacentHTML('beforeend', st.from === 'saved' ? `<span class="fresh off">Offline · saved copy from ${esc(agoT(st.at))}</span>` : `<span class="fresh">Checked ${esc(agoT(st.at))}</span>`);
     else if (st && w && st.from === 'none') w.insertAdjacentHTML('beforeend', '<span class="fresh off">Not loaded yet · pull down to try again</span>'); }
-  if (tab === 'others') cfInit();
+  if (tab === 'others') { cfInit(); ttFill(pg); }
   if (keepY !== null) { pg.scrollTop = keepPg; window.scrollTo(0, keepY); requestAnimationFrame(() => window.scrollTo(0, keepY)); [...pg.querySelectorAll('.strip,.hab-row,.otw')].forEach((e, i) => { if (strips[i]) e.scrollLeft = strips[i]; }); }
   render.lastTab = tab;
   if (false) $('dock').innerHTML = DOCK.map(k => `<button type="button" data-act="tab" data-tab="${k}" style="--c:var(--f-${k})" aria-label="${SECS[k]}"${k === tab ? ' aria-current="page"' : ''}>${svg(k)}<span>${DOCK_LABEL[k]}</span></button>`).join('');
@@ -6804,6 +6888,12 @@ document.addEventListener('click', e => {
       (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => toast(l + ' copied ✓'), () => toast("Couldn't copy here. Select the number and copy it instead.")); break; }
     case 'mn-card': { const w = $('mn-wallet'); if (!w) break; const was = mnOpen === id; mnOpen = was ? null : id; w.querySelectorAll('.mn-card').forEach(c => { const on = !was && c.dataset.id === id; c.classList.toggle('open', on); c.setAttribute('aria-pressed', on); }); mnLayout(w); if (!was && b.classList.contains('mn-rg')) w.scrollIntoView({ block: 'start', behavior: animOn() ? 'smooth' : 'auto' }); break; }
     case 'mn-month': { const M = MONEY(); if (!M) break; mnMonth = id; document.querySelectorAll('.mn-m').forEach(x => x.classList.toggle('sel', x.dataset.id === id)); const d = $('mn-det'); if (d) d.innerHTML = mnMonthDetail(M, id); break; }
+    case 'ink-sheet': inkSheet(); break;
+    case 'tt-open': { const u = ttUrl.get(b.dataset.pic); if (!u) break; const t = (state.tattoo || []).find(x => x.id === b.dataset.id) || {};
+      openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>Tattoo idea</h2><button type="button" class="link strong" data-act="close">Done</button></div><img class="tt-big" src="${u}" alt="Tattoo idea picture">${t.text ? `<p class="c-s" style="margin-top:10px">${esc(t.text)}</p>` : ''}</div>`); break; }
+    case 'tt-remove': { const t = (state.tattoo || []).find(x => x.id === b.dataset.id); if (!t) break; state.tattoo = state.tattoo.filter(x => x.id !== t.id); let undone = false;
+      commit('Idea removed', () => { undone = true; state.tattoo = (state.tattoo || []).concat([t]); commit('Back ✓'); });
+      if (t.pic) setTimeout(() => { if (!undone && !(state.tattoo || []).some(x => x.pic === t.pic)) { ttTx('readwrite', st => st.delete(t.pic)).catch(() => {}); const u = ttUrl.get(t.pic); if (u) { URL.revokeObjectURL(u); ttUrl.delete(t.pic); } } }, 7000); break; }
     case 'pen-flip': { const on = !b.classList.contains('flip'); b.classList.toggle('flip', on); b.setAttribute('aria-pressed', on); if (on) setTimeout(() => b.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: animOn() ? 'smooth' : 'auto' }), 460); break; }
     case 'th-flip': { const on = !b.classList.contains('flip'); b.classList.toggle('flip', on); b.setAttribute('aria-pressed', on); break; }
     case 'th-day': { const y0 = window.scrollY; thSel = b.dataset.k; render(); window.scrollTo(0, y0); const el = document.querySelector('.th-dayinfo'); if (el) { const rc = el.getBoundingClientRect(); if (rc.top > innerHeight - 120) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } break; }
@@ -7038,6 +7128,8 @@ document.addEventListener('submit', e => {
     case 'logany': {
       const tid = logTopicFor(fd.get('topic') || 'new', fd); if (!tid) { toast('Type what you read'); return; } const mins = Math.max(0, parseInt(fd.get('mins'), 10) || 0), page = Math.max(0, parseInt(fd.get('page'), 10) || 0);
       { const tt = byId(state.topics, tid); state.log.push({ id: uid(), topicId: tid, date: nowISO(), note: (fd.get('note') || '').trim(), mins, page, ...(tt && tt.link ? { src: siteName(tt.link) } : {}) }); } closeSheet(); commit('Session logged ✓' + ((byId(state.topics, tid) || {}).link ? ' · ' + siteName(byId(state.topics, tid).link) : '')); break; }
+    case 'tattoo': { const text = (fd.get('text') || '').trim(); if (!text) { toast('Type an idea, or tap 📷 to add a picture'); return; }
+      state.tattoo = (state.tattoo || []).concat([{ id: uid(), text, created: nowISO() }]); f.reset(); commit('Added to tattoo ideas ✓'); break; }
     case 'dump': { const inp = f.querySelector('input[name=text]'); const text = (fd.get('text') || '').trim(); if (!text) return;
       { /* one capture box (v5.65): "todo …" goes to To-do, "remind me …" opens a new reminder */
         const td = text.match(/^(?:to-?\s?do|task)\s*[:\-–]?\s+(.+)$/i);
@@ -7086,7 +7178,7 @@ document.addEventListener('change', e => {
    The access key is typed into this device only (never in code or chat) and is limited to the sync repository. */
 const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrepo';
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
-const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone'], SYNC_OBJ = ['settings', 'profile'];
+const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries', 'tattoo'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone', 'penInk', 'inkLog'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 function syncRecords() {
   const r = {};

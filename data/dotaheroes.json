@@ -1,0 +1,374 @@
+{
+ "rule": "Dota 2 hero of the day (Off duty › Dota 2 tab only). Every field from Valve’s official hero data (dota2.com/datafeed/herodata); lore and play lines written fresh in plain words, never copied. attr/atk/roles/complexity exactly as the official data says. Add heroes the same way; never invent lore.",
+ "checked": "2026-11-30",
+ "src": "https://www.dota2.com/heroes",
+ "heroes": [
+  {
+   "id": 1,
+   "name": "Anti-Mage",
+   "attr": "Agility",
+   "atk": "Melee",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "also": [
+    "Nuker"
+   ],
+   "cx": 1,
+   "lore": "The last monk of Turstarkuri, whose order was wiped out by the Legion of the Dead God. He swore to destroy its magic users, and in the end magic itself.",
+   "play": "Burns enemy mana with every hit and blinks short distances to slip away.",
+   "url": "https://www.dota2.com/hero/antimage"
+  },
+  {
+   "id": 2,
+   "name": "Axe",
+   "attr": "Strength",
+   "atk": "Melee",
+   "roles": [
+    "Disabler",
+    "Durable",
+    "Initiator"
+   ],
+   "also": [
+    "Carry"
+   ],
+   "cx": 1,
+   "lore": "Born Mogul Khan, he climbed the Army of Red Mist by cutting down his own commanders, then named himself Red Mist General. He now fights alone: a one-man army.",
+   "play": "Charges in first, forces enemies to hit him, and spins back at every attack.",
+   "url": "https://www.dota2.com/hero/axe"
+  },
+  {
+   "id": 5,
+   "name": "Crystal Maiden",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "also": [],
+   "cx": 1,
+   "lore": "Rylai froze her warm homeland’s crops so often that her family sent her north to Icewrack, where an Ice Wizard trained her. She is Lina’s younger sister.",
+   "play": "Feeds her team mana, slows enemies, and her ultimate freezes a whole area.",
+   "url": "https://www.dota2.com/hero/crystalmaiden"
+  },
+  {
+   "id": 8,
+   "name": "Juggernaut",
+   "attr": "Agility",
+   "atk": "Melee",
+   "roles": [
+    "Carry"
+   ],
+   "also": [
+    "Escape",
+    "Pusher"
+   ],
+   "cx": 1,
+   "lore": "Yurnero was exiled from the Isle of Masks for defying a corrupt lord, just before the island sank. He is the last keeper of its sword rituals.",
+   "play": "Spins through fights and becomes very hard to stop once his flurry of strikes starts.",
+   "url": "https://www.dota2.com/hero/juggernaut"
+  },
+  {
+   "id": 9,
+   "name": "Mirana",
+   "attr": "Agility",
+   "atk": "Ranged",
+   "roles": [
+    "Escape"
+   ],
+   "also": [
+    "Carry",
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "cx": 2,
+   "lore": "Once heir to the Solar Throne, she gave it up to serve the moon goddess Selemene and guards the Nightsilver Woods. She rides a great cat into battle.",
+   "play": "Fires a long-range arrow that stuns, leaps into fights, and can hide her whole team.",
+   "url": "https://www.dota2.com/hero/mirana"
+  },
+  {
+   "id": 11,
+   "name": "Shadow Fiend",
+   "attr": "Agility",
+   "atk": "Ranged",
+   "roles": [
+    "Carry",
+    "Nuker"
+   ],
+   "also": [],
+   "cx": 2,
+   "lore": "Nevermore is said to have gathered countless souls, heroes included. Nobody knows what he does with them: the Abysm he reaches into has never been explored.",
+   "play": "Grows stronger with every soul he collects, then releases them all in one blast.",
+   "url": "https://www.dota2.com/hero/shadowfiend"
+  },
+  {
+   "id": 14,
+   "name": "Pudge",
+   "attr": "Strength",
+   "atk": "Melee",
+   "roles": [
+    "Disabler",
+    "Durable",
+    "Initiator"
+   ],
+   "also": [
+    "Nuker"
+   ],
+   "cx": 2,
+   "lore": "South of Quoidge, in the Fields of Endless Carnage where nothing rots, the Butcher works through the night to clear the battlefield before dawn.",
+   "play": "His hook drags enemies to him, and he grows tougher with each kill.",
+   "url": "https://www.dota2.com/hero/pudge"
+  },
+  {
+   "id": 17,
+   "name": "Storm Spirit",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Carry",
+    "Nuker",
+    "Escape"
+   ],
+   "also": [
+    "Disabler",
+    "Initiator"
+   ],
+   "cx": 2,
+   "lore": "The elementalist Thunderkeg summoned the storm spirit Raijin to end a famine, then trapped the raging spirit inside himself. The two became one cheerful hero.",
+   "play": "Turns into lightning to zip across the map and strike from every side.",
+   "url": "https://www.dota2.com/hero/stormspirit"
+  },
+  {
+   "id": 18,
+   "name": "Sven",
+   "attr": "Strength",
+   "atk": "Melee",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Durable",
+    "Initiator"
+   ],
+   "also": [
+    "Nuker"
+   ],
+   "cx": 1,
+   "lore": "Son of a Vigil Knight and a Pallid Meranth, he trained with the Knights for thirteen years, then took the Outcast Blade, burned their codex and left as the Rogue Knight.",
+   "play": "Stuns groups of enemies, then his ultimate makes each sword swing huge.",
+   "url": "https://www.dota2.com/hero/sven"
+  },
+  {
+   "id": 22,
+   "name": "Zeus",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Nuker"
+   ],
+   "also": [
+    "Carry"
+   ],
+   "cx": 1,
+   "lore": "The Lord of Heaven sees the other heroes as unruly children. He fights to prove he deserves to return to his wife as an immortal husband.",
+   "play": "Chains lightning between enemies and strikes everyone on the map at once.",
+   "url": "https://www.dota2.com/hero/zeus"
+  },
+  {
+   "id": 25,
+   "name": "Lina",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Nuker"
+   ],
+   "also": [
+    "Carry",
+    "Support",
+    "Disabler"
+   ],
+   "cx": 1,
+   "lore": "Always fighting with her younger sister Rylai, she was sent to a relative in the Desert of Misrule, where the scorching heat suited her perfectly.",
+   "play": "Fragile but deadly: fire and lightning spells, and faster attacks after each spell.",
+   "url": "https://www.dota2.com/hero/lina"
+  },
+  {
+   "id": 26,
+   "name": "Lion",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Support",
+    "Nuker",
+    "Disabler",
+    "Initiator"
+   ],
+   "also": [],
+   "cx": 1,
+   "lore": "Once a great master of the Demon Witch arts who fought for good, he was lured into evil by a demon. He killed it in hell, took its hand, and now is the art’s only living practitioner.",
+   "play": "Stuns with a line of spikes, turns enemies into harmless critters, and finishes them with a finger of death.",
+   "url": "https://www.dota2.com/hero/lion"
+  },
+  {
+   "id": 33,
+   "name": "Enigma",
+   "attr": "Universal",
+   "atk": "Ranged",
+   "roles": [
+    "Disabler",
+    "Pusher",
+    "Initiator"
+   ],
+   "also": [],
+   "cx": 2,
+   "lore": "Legends call him a cursed alchemist, a primordial void or a living black hole. Whatever he is, he swallows worlds.",
+   "play": "His ultimate pulls enemies into a black hole while his eidolons keep up the pressure.",
+   "url": "https://www.dota2.com/hero/enigma"
+  },
+  {
+   "id": 35,
+   "name": "Sniper",
+   "attr": "Agility",
+   "atk": "Ranged",
+   "roles": [
+    "Carry"
+   ],
+   "also": [
+    "Nuker"
+   ],
+   "cx": 1,
+   "lore": "Kardel Sharpeye of the Keen Folk hunts in the mountains of Knollen. A perfect shot in his coming-of-age test led to a prophecy that sent him away until he becomes a legend.",
+   "play": "Wears enemies down from very far away, then finishes them with one aimed shot.",
+   "url": "https://www.dota2.com/hero/sniper"
+  },
+  {
+   "id": 41,
+   "name": "Faceless Void",
+   "attr": "Agility",
+   "atk": "Melee",
+   "roles": [
+    "Carry",
+    "Disabler",
+    "Initiator"
+   ],
+   "also": [
+    "Durable",
+    "Escape"
+   ],
+   "cx": 2,
+   "lore": "Darkterror comes from Claszureme, another dimension, to compete for the Nemesis Stones, because imbalances in our world spill into his.",
+   "play": "Bends time: dodges attacks, jumps back, and freezes enemies inside a time bubble.",
+   "url": "https://www.dota2.com/hero/facelessvoid"
+  },
+  {
+   "id": 44,
+   "name": "Phantom Assassin",
+   "attr": "Agility",
+   "atk": "Melee",
+   "roles": [
+    "Carry"
+   ],
+   "also": [
+    "Escape"
+   ],
+   "cx": 1,
+   "lore": "Raised by the Sisters of the Veil to have no identity of her own, she still whispers her real name, Mortred, when no one can hear.",
+   "play": "Leaps onto a target, dodges hits, and any strike can suddenly be a critical one.",
+   "url": "https://www.dota2.com/hero/phantomassassin"
+  },
+  {
+   "id": 51,
+   "name": "Clockwerk",
+   "attr": "Strength",
+   "atk": "Melee",
+   "roles": [
+    "Disabler",
+    "Initiator"
+   ],
+   "also": [
+    "Nuker",
+    "Durable"
+   ],
+   "cx": 2,
+   "lore": "Rattletrap of the Keen Folk, related to Sniper and Tinker, built himself battle armour after war destroyed his village and his clockmaker father died.",
+   "play": "Hookshots onto enemies, traps them with cogs and scouts ahead with rocket flares.",
+   "url": "https://www.dota2.com/hero/clockwerk"
+  },
+  {
+   "id": 53,
+   "name": "Nature's Prophet",
+   "attr": "Universal",
+   "atk": "Ranged",
+   "roles": [
+    "Pusher"
+   ],
+   "also": [
+    "Carry",
+    "Nuker",
+    "Escape"
+   ],
+   "cx": 2,
+   "lore": "When the forest goddess Verodicia died, she swallowed one last seed. It ripened in spring into the Prophet, who carries her foresight and protects green places.",
+   "play": "Teleports anywhere on the map and calls up walking trees to fight for him.",
+   "url": "https://www.dota2.com/hero/naturesprophet"
+  },
+  {
+   "id": 74,
+   "name": "Invoker",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Nuker",
+    "Disabler"
+   ],
+   "also": [
+    "Carry",
+    "Escape",
+    "Pusher"
+   ],
+   "cx": 3,
+   "lore": "A prodigy whose memory let him master ten spells, one of which has kept him alive since the world’s first days. Now he amuses himself with magic as the world slowly ends.",
+   "play": "Mixes three elements in different orders to cast any of ten spells.",
+   "url": "https://www.dota2.com/hero/invoker"
+  },
+  {
+   "id": 86,
+   "name": "Rubick",
+   "attr": "Intelligence",
+   "atk": "Ranged",
+   "roles": [
+    "Support"
+   ],
+   "also": [
+    "Nuker",
+    "Disabler"
+   ],
+   "cx": 3,
+   "lore": "A bored duelist who provoked the whole community of magi into fighting each other. The Hidden Council named him Grand Magus for it.",
+   "play": "Steals an enemy’s best spell and uses it against them; lifts and flings foes.",
+   "url": "https://www.dota2.com/hero/rubick"
+  },
+  {
+   "id": 106,
+   "name": "Ember Spirit",
+   "attr": "Agility",
+   "atk": "Melee",
+   "roles": [
+    "Carry",
+    "Escape"
+   ],
+   "also": [
+    "Nuker",
+    "Disabler",
+    "Initiator"
+   ],
+   "cx": 2,
+   "lore": "The warrior-teacher Xin of the Fortress of Flares died long ago. The Burning Celestial raised his image from the ashes of his pyre, wrapped in flame.",
+   "play": "Chains enemies with fire and dashes between fiery remnants he leaves behind.",
+   "url": "https://www.dota2.com/hero/emberspirit"
+  }
+ ]
+}
