@@ -2391,6 +2391,12 @@ body.reading #nb-read{width:auto;padding:0 12px;border-radius:19px;background:va
 body.reading .page{padding-bottom:40px}
 .rd-time{display:inline-flex;gap:8px;align-items:center;font-variant-numeric:tabular-nums}
 .rd-w{margin:14px 0 4px}.rd-on{color:var(--st-done)}.rd-tick{color:var(--st-done);font-weight:700;padding:0 4px}
+.bp-box{display:flex;flex-direction:column;gap:14px;margin-bottom:6px}.bp-f{margin:0}.bp-img{display:block;width:100%;padding:0;border-radius:12px;overflow:hidden;background:#000}.bp-img img{display:block;width:100%;height:auto}
+.bp-f figcaption{font-size:13px;line-height:1.4;color:#4a4446;margin-top:6px}.bp-n{color:#6b6366;white-space:nowrap}
+.bp-zoom{position:fixed;inset:0;z-index:9999;background:#000;display:flex;flex-direction:column;justify-content:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.bp-zs{overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom;max-height:82vh}.bp-zs img{display:block;width:100%;height:auto}
+body.wide .bp-zs img{max-width:1100px;margin:0 auto}
+.bp-zoom p{color:#ddd;font-size:14px;padding:10px 16px;margin:0}.bp-x{position:absolute;top:calc(env(safe-area-inset-top) + 10px);right:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:18px}
 .rd-pick{display:flex;flex-direction:column;gap:10px;margin-top:14px}
 </style>
 </head>
@@ -2420,7 +2426,7 @@ body.reading .page{padding-bottom:40px}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.28 · Reading mode, mark as read';
+const APP_VERSION = '6.29 · Real nerve block pictures';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -5942,7 +5948,7 @@ function blocksSection() { const all = BLK(); if (!all.length) return '';
   const cats = BLK_CATS().filter(c => all.some(b => b.cat === c.id)); const L = blkCat === 'all' ? all : all.filter(b => b.cat === blkCat);
   const chips = `<div class="pc-chips"><button type="button" aria-pressed="${blkCat === 'all'}" data-act="blk-cat" data-id="all">All ${all.length}</button>${cats.map(c => `<button type="button" aria-pressed="${blkCat === c.id}" data-act="blk-cat" data-id="${esc(c.id)}">${esc(c.icon || '')} ${esc(c.name)} ${all.filter(b => b.cat === c.id).length}</button>`).join('')}</div>`;
   return `<div class="sec">${chips}<div class="group">${moreCut('blk|' + blkCat, L, 5).map(b => `<button type="button" class="row" data-act="blk" data-id="${esc(b.id)}"><span class="cat-tx"><b>${esc(b.name)}</b><span>${esc(b.tag)}</span></span>${rdDone('blk', b.id) ? '<span class="rd-tick" aria-label="read">✓</span>' : CHEV}</button>`).join('')}${moreBtn('blk|' + blkCat, L.length, 5, 'block')}</div>
-    <p class="foot">Written from NYSORA, BJA Education and the original papers; every block lists its sources. Drawings are simplified schematics. <button type="button" class="link" data-act="blk-last">LAST: what to do</button></p></div>`; }
+    <button type="button" class="btn ghost wide" data-act="bp-save" style="margin-top:10px">📷 Save all block pictures for offline</button><p class="foot">Written from NYSORA, BJA Education and the original papers; every block lists its sources. Drawings are simplified schematics. <button type="button" class="link" data-act="blk-last">LAST: what to do</button></p></div>`; }
 
 /* Ultrasound schematic from a block's `us` spec. Shapes: m muscle, n nerve, g plexus cluster, a artery, v vein, b bone, p pleura, f fascia (points list), t text. */
 function blkUsSVG(us) { if (!us) return ''; const W = 320, H = 200, L = blkUS; const T = (x, y, s, a) => L.lab ? `<text x="${x}" y="${y}" text-anchor="${a || 'middle'}" class="us-t">${esc(s)}</text>` : '';
@@ -5981,6 +5987,34 @@ function blkBodySVG(cov, cov2) { const C = new Set(cov || []), C2 = new Set(cov2
 function blkFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${blkOpen.has(k) ? ' open' : ''} data-blkf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
 const blkUl = a => a && a.length ? `<ul class="note-ul">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
 /* v6.28 Mark as read (29 Nov 2026): blocks count in the Regional ring, drugs in the Drugs ring (Exam map). state.readDone['blk:<id>' | 'drg:<id>'] = date */
+/* v6.29 real block pictures (29 Nov 2026): figures from her own copy of Hadzic's Peripheral Nerve Blocks 3e, locked for her paired devices only
+   (data/private/pics/pic-<id>.enc.json, NOT in index.json, so they never sit in phone storage). Fetched when a block card opens, kept in the
+   'inemuri-blk-pics' cache (still encrypted) for offline, decrypted in memory. Paediatric cards show their adult card's pictures (see). */
+const BLK_PICS = {"interscalene": 2, "supraclavicular": 2, "infraclavicular": 2, "axillary": 2, "axillary-nerve": 2, "suprascapular": 4, "femoral": 3, "fascia-iliaca": 2, "sifi": 2, "peng": 2, "adductor-canal": 2, "ipack": 2, "popliteal": 2, "sciatic-subgluteal": 2, "sciatic-transgluteal": 2, "sciatic-anterior": 1, "obturator": 4, "lumbar-plexus": 2, "ankle": 5, "lfcn": 2, "pecs": 2, "serratus": 2, "esp": 2, "paravertebral": 2, "tap": 4, "subcostal-tap": 2, "rectus-sheath": 2, "ql": 3, "ilioinguinal": 2, "cervical-plexus": 3};
+const blkPicId = b => BLK_PICS[b.id] ? b.id : (b.see && BLK_PICS[b.see] ? b.see : null);
+const blkPicMem = {};
+async function blkPicLoad(pid) { if (blkPicMem[pid]) return blkPicMem[pid];
+  if (!deviceChecked) await loadDevice(); if (!device) throw new Error('nodevice');
+  const url = 'data/private/pics/pic-' + pid + '.enc.json'; let env = null;
+  try { const r = await fetch(url + '?t=' + Date.now(), { cache: 'no-store' }); if (r.ok) { env = await r.clone().json(); try { (await caches.open('inemuri-blk-pics')).put(url, r); } catch (_) {} } } catch (_) {}
+  if (!env) { try { const h = await (await caches.open('inemuri-blk-pics')).match(url); if (h) env = await h.json(); } catch (_) {} }
+  if (!env) throw new Error('offline');
+  const out = await openEnvelope(env); if (out.missing) throw new Error('notfor');
+  const x = (out.data.blockPics || {})[pid]; if (!x) throw new Error('empty'); blkPicMem[pid] = x; return x; }
+function blkPicBox(b) { const pid = blkPicId(b); if (!pid) return '';
+  return `<h3 class="sh"><span>📷 Real pictures</span><span>${BLK_PICS[pid]}</span></h3><div class="bp-box" id="bp-box" data-pid="${esc(pid)}"><p class="foot">Opening your locked pictures…</p></div>`; }
+async function blkPicFill() { const box = $('bp-box'); if (!box) return; const pid = box.dataset.pid;
+  try { const x = await blkPicLoad(pid); const bx = $('bp-box'); if (!bx || bx.dataset.pid !== pid) return;
+    bx.innerHTML = x.pics.map((p, i) => `<figure class="bp-f"><button type="button" class="bp-img" data-act="bp-zoom" data-pid="${esc(pid)}" data-i="${i}" aria-label="Enlarge picture"><img src="${p.img}" alt="${esc(p.cap)}" width="${p.w}" height="${p.h}" loading="lazy"></button><figcaption>${esc(p.cap)} <span class="bp-n">Fig ${esc(p.n)}</span></figcaption></figure>`).join('')
+      + `<p class="foot">From your copy of ${esc(x.src.replace(/\.$/, ''))}. Private: locked to your own devices, never on the public site. Tap a picture to enlarge.</p>`; }
+  catch (e) { const bx = $('bp-box'); if (!bx) return; const m = e && e.message;
+    bx.innerHTML = `<p class="foot">${m === 'nodevice' ? 'These pictures are locked to your paired devices. Pair this device in Backup & settings › Private sync, then send Claude its code.' : m === 'notfor' ? 'These pictures weren’t locked for this device. Ask Claude to lock them again for it.' : m === 'offline' ? "Couldn't load the pictures: no connection, and they aren't saved on this device yet. They save automatically the first time you open them online." : "Couldn't open the pictures just now. Try again in a moment."}</p>`; } }
+function bpZoom(pid, i) { const x = blkPicMem[pid]; if (!x || !x.pics[+i]) return; const p = x.pics[+i];
+  const o = document.createElement('div'); o.className = 'bp-zoom'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', p.cap);
+  o.innerHTML = `<button type="button" class="bp-x" aria-label="Close">✕</button><div class="bp-zs"><img src="${p.img}" alt="${esc(p.cap)}"></div><p>${esc(p.cap)} · Fig ${esc(p.n)}</p>`;
+  o.addEventListener('click', e => { if (e.target.closest('.bp-x') || e.target === o) o.remove(); }); document.body.appendChild(o); }
+async function blkPicsSaveAll() { const ids = Object.keys(BLK_PICS); let ok = 0; toast('Saving ' + ids.length + ' sets of pictures…');
+  for (const id of ids) { try { await blkPicLoad(id); ok++; } catch (_) {} } toast(ok === ids.length ? 'All block pictures saved for offline ✓' : ok + ' of ' + ids.length + ' saved. Try again with a connection.'); }
 const rdDone = (kind, id) => (state.readDone || {})[kind + ':' + id];
 function rdBtn(kind, id) { const d = rdDone(kind, id);
   return `<div class="rd-w">${d ? `<button type="button" class="btn ghost wide rd-on" data-act="rd-toggle" data-k="${kind}" data-id="${esc(id)}">✓ Read on ${esc(dShort(d))} · tap to undo</button>` : `<button type="button" class="btn wide" data-act="rd-toggle" data-k="${kind}" data-id="${esc(id)}">✓ Mark as read</button>`}</div>`; }
@@ -5991,6 +6025,7 @@ function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === i
     <div class="card"><span class="c-lab">${esc(cat.icon || '')} ${esc(cat.name || '')}</span><b>${esc(b.tag)}</b><span class="c-s">${esc(b.summary || '')}</span></div>
     ${b.ind && b.ind.length ? `<h3 class="sh">Indications</h3>${blkUl(b.ind)}` : ''}
     <h3 class="sh">At a glance</h3><div class="group">${ki.map(([e, l, v]) => `<div class="row kv calc-o"><span class="r-l">${e} ${l}<small>${esc(v)}</small></span></div>`).join('')}</div>
+    ${blkPicBox(b)}
     ${b.us ? `<h3 class="sh">Ultrasound (schematic)</h3><div class="pc-chips">${tg('lab', '🏷 Labels')}${tg('nd', '💉 Needle')}${tg('la', '💧 Spread')}</div><div class="us-wrap">${blkUsSVG(b.us)}</div>${b.sono ? `<p class="dose-n">${esc(b.sono)}</p>` : ''}` : ''}
     ${b.cov || b.cov2 ? `<h3 class="sh">Where it works</h3><div class="body-wrap">${blkBodySVG(b.cov, b.cov2)}</div><p class="foot"><span class="bd-key bd-key1"></span> expected <span class="bd-key bd-key2"></span> variable / joint only${b.side ? ' · Side effects: ' + esc(b.side) : ''}</p>` : ''}
     ${blkFold(id, 'anat', 'Anatomy', blkUl(b.anat))}${blkFold(id, 'steps', 'How to do it', blkUl(b.steps))}${blkFold(id, 'comp', 'Complications', blkUl(b.comp))}${blkFold(id, 'tips', 'Tips and pitfalls', blkUl(b.tips))}${blkFold(id, 'viva', '⭐ Viva pearls', blkUl(b.pearls))}
@@ -5999,7 +6034,7 @@ function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === i
     ${(b.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${b.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
     <p class="foot">A revision summary, not a protocol. Follow your department's practice; calculate the maximum dose and have lipid emulsion ready.</p>
     ${rdBtn('blk', b.id)}
-    <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="blk" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].short || L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="blk" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].short || L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); }
+    <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="blk" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].short || L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="blk" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].short || L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); blkPicFill(); }
 document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.blkf) d.open ? blkOpen.add(d.dataset.blkf) : blkOpen.delete(d.dataset.blkf); }, true);
 /* LAST: Association of Anaesthetists 2010 safety guideline (same numbers as the Drug doses table). */
 function blkLastSheet() { openSheet(`<div class="sheet-in note">${sheetHead('Local anaesthetic systemic toxicity')}
@@ -6715,6 +6750,8 @@ document.addEventListener('click', e => {
     case 'pack-reset': { const x = (state.packs || {})[id]; if (!x) break; x.items = x.items.map(i => ({ ...i, on: 0 })); state.packs = { ...state.packs, [id]: { ...x } }; commit('Ready for the next trip'); packSheet(id, true); break; }
     case 'pack-rm': { const P = { ...(state.packs || {}) }; delete P[id]; state.packs = P; commit('List deleted'); closeSheet(); break; }
     case 'osce-set': osceSetSheet(b.dataset.id); break;
+    case 'bp-zoom': bpZoom(b.dataset.pid, b.dataset.i); break;
+    case 'bp-save': blkPicsSaveAll(); break;
     case 'rd-toggle': { const k = b.dataset.k + ':' + id; const R = { ...(state.readDone || {}) }; if (R[k]) delete R[k]; else R[k] = today(); state.readDone = R; save(); syncSoon();
       const sc = $('sheet') && $('sheet').querySelector('.sheet-in'); const y = sc ? sc.scrollTop : 0;
       if (b.dataset.k === 'blk') blockSheet(id, true); else drugSheet(id, true); toast(R[k] ? 'Marked as read ✓' : 'Unmarked');

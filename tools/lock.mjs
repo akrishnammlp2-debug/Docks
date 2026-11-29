@@ -9,7 +9,7 @@
 //
 // <plain.json> uses the private-file format: { "app": "study-desk-private", "updated": "...",
 //   "profile"?, "roster"?, "presenters"?, "ot"?: { "<ot id>": "Name · age sex · UHID" }, "cases"?: { "<n>": "UHID" } }
-// Names: roster-YYYY-MM, presenters-YYYY-MM, profile, cases, ot-YYYY-MM-DD (one file each; same name = replaced).
+// Names: pic-<block id> (nerve block pictures, kept out of index.json), roster-YYYY-MM, presenters-YYYY-MM, profile, cases, ot-YYYY-MM-DD (one file each; same name = replaced).
 import { readFileSync, writeFileSync, mkdirSync, existsSync, unlinkSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -72,6 +72,8 @@ async function lock(plainPath, name) {
   // a new month's duty roster replaces the older ones (they are not kept)
   const rm = name.match(/^roster-(\d{4}-\d{2})$/);
   if (rm) { const idx0 = readJson(INDEX, { files: [] }); idx0.files = idx0.files.filter(f => { const m = f.match(/^roster-(\d{4}-\d{2})\.enc\.json$/); if (m && m[1] < rm[1]) { const p = join(PRIV, f); if (existsSync(p)) unlinkSync(p); console.log('removed old roster', f); return false; } return true; }); writeJson(INDEX, idx0); }
+  // pictures (pic-*) go to data/private/pics/ and stay OUT of index.json: the app fetches one only when its card opens (too big for phone storage)
+  if (name.startsWith('pic-')) { writeJson(join(PRIV, 'pics', file), { v: 1, alg: 'ECDH-P256+SHA256+A256GCM', created: new Date().toISOString(), recipients, iv: b64u.enc(iv), ct: b64u.enc(ct) }); console.log(`locked picture ${name} for ${devices.length} device(s)`); return; }
   writeJson(join(PRIV, file), { v: 1, alg: 'ECDH-P256+SHA256+A256GCM', created: new Date().toISOString(), recipients, iv: b64u.enc(iv), ct: b64u.enc(ct) });
   const idx = readJson(INDEX, { files: [] });
   if (!idx.files.includes(file)) idx.files.push(file);
