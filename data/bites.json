@@ -5138,7 +5138,7 @@
      ]
     },
     {
-     "h": "Preparation and adult dosing (label)",
+     "h": "Preparation and adult dosing (label) — all rates per MINUTE, hourly in brackets",
      "rows": [
       [
        "Reconstitute",
@@ -5146,23 +5146,23 @@
       ],
       [
        "Induction",
-       "0.5–1 mcg/kg/min with a hypnotic; optional 1 mcg/kg bolus over 30–60 s if intubating within 8 min"
+       "0.5–1 mcg/kg/min (30–60 mcg/kg/h) with a hypnotic; optional 1 mcg/kg bolus over 30–60 s if intubating within 8 min"
       ],
       [
        "Maintenance",
-       "0.25 mcg/kg/min with propofol or isoflurane (range 0.05–2); 0.4 with 66% N₂O; boluses of 1 mcg/kg"
+       "0.25 mcg/kg/min (15 mcg/kg/h) with propofol or isoflurane (range 0.05–2 mcg/kg/min = 3–120 mcg/kg/h); 0.4 mcg/kg/min (24 mcg/kg/h) with 66% N₂O; boluses of 1 mcg/kg"
       ],
       [
        "Post-op continuation",
-       "0.1 mcg/kg/min (0.025–0.2), adjust by 0.025 every 5 min; no boluses; above 0.2 the respiratory rate may drop below 8"
+       "0.1 mcg/kg/min (6 mcg/kg/h), range 0.025–0.2 (1.5–12 mcg/kg/h); adjust by 0.025 mcg/kg/min every 5 min; no boluses; above 0.2 mcg/kg/min the respiratory rate may drop below 8"
       ],
       [
        "Sedation / MAC",
-       "Alone: 0.1 mcg/kg/min from 5 min before the block, then about 0.05; halve with 2 mg midazolam"
+       "Alone: 0.1 mcg/kg/min (6 mcg/kg/h) from 5 min before the block, then about 0.05 mcg/kg/min (3 mcg/kg/h); halve with 2 mg midazolam"
       ],
       [
        "Cardiac surgery",
-       "About 1 mcg/kg/min (maintenance range 0.125–4)"
+       "About 1 mcg/kg/min (60 mcg/kg/h); maintenance range 0.125–4 mcg/kg/min (7.5–240 mcg/kg/h)"
       ],
       [
        "Elderly / obese",
@@ -5170,7 +5170,11 @@
       ],
       [
        "Blood level",
-       "Each 0.1 mcg/kg/min rise adds about 2.5 ng/mL; spontaneous breathing returns at about 4–5 ng/mL (no other agents)"
+       "Each 0.1 mcg/kg/min (6 mcg/kg/h) rise adds about 2.5 ng/mL; spontaneous breathing returns at about 4–5 ng/mL (no other agents)"
+      ],
+      [
+       "Worked example (60 kg)",
+       "0.25 mcg/kg/min = 15 mcg/min = 900 mcg/h → 45 mL/h of 20 mcg/mL, or 18 mL/h of 50 mcg/mL. A pump set to mcg/kg/h by mistake gives 60× less"
       ]
      ]
     },
