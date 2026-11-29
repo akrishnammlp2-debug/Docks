@@ -299,7 +299,7 @@
     [
      "Adrenaline",
      "α, β1, β2",
-     "Infusion from about 0.05 mcg/kg/min",
+     "Titrated infusion (anaphylaxis start 0.08–0.17 mcg/kg/min)",
      "↑↑",
      "↑ (↓ at low dose)",
      "↑↑"
@@ -2872,6 +2872,806 @@
     {
      "t": "Primacor (milrinone) SmPC (emc)",
      "u": "https://www.medicines.org.uk/emc/product/1460/smpc"
+    }
+   ]
+  },
+  {
+   "id": "amiodarone",
+   "cat": "cardiac",
+   "name": "Amiodarone",
+   "cls": "Class III antiarrhythmic (also class I and IV actions, non-competitive α/β block)",
+   "tag": "Broad-spectrum antiarrhythmic; 300 mg in shock-resistant VF; long half-life",
+   "calc": "Amiodarone, VF/pVT (children)",
+   "glance": {
+    "dose": "Arrest 300 mg IV; otherwise 5 mg/kg over 20 min–2 h, then up to 1200 mg/24 h",
+    "onset": "Maximal effect about 15 min after IV",
+    "dur": "Very long",
+    "half": "Terminal 20–100 days"
+   },
+   "moa": [
+    "Blocks IKr potassium current → longer action potential and refractory period (class III); also sodium (class I) and calcium (class IV) channel block and non-competitive α/β antagonism.",
+    "Inhibits thyroid hormone deiodination; metabolite N-desethylamiodarone is also active."
+   ],
+   "dose": [
+    "Shock-resistant VF/pVT: 300 mg (or 5 mg/kg) IV push; consider a further 150 mg (2.5 mg/kg).",
+    "Other arrhythmias: 5 mg/kg in 250 mL glucose 5% over 20 min–2 h; repeat up to 1200 mg (about 15 mg/kg) per 24 h.",
+    "Extreme emergency: 150–300 mg over at least 3 min, not repeated within 15 min.",
+    "Dilute only in glucose 5% (incompatible with saline per label); repeated or continuous infusion via a central line.",
+    "RCUK algorithm (stable broad-complex/VT): 300 mg over 10–60 min, then 900 mg over 24 h; the 2025 algorithm prefers procainamide where available.",
+    "Children: 5 mg/kg load, 10–15 mg/kg/day."
+   ],
+   "pk": [
+    "Protein binding over 95%; huge tissue distribution.",
+    "Liver and bile elimination (about 10% renal); not dialysable.",
+    "Terminal half-life 20–100 days; each 300 mg syringe has about 112 mg iodine."
+   ],
+   "organ": [
+    "Acute IV: phlebitis, bradycardia, hypotension; torsades or heart block with fast boluses.",
+    "Chronic: thyroid (hypo or hyper), lung fibrosis, liver toxicity, corneal deposits, optic neuropathy, skin reactions."
+   ],
+   "ind": [
+    "Shock-resistant VF/pVT",
+    "AF rate/rhythm control, VT, SVT (including WPW-related) where others fail"
+   ],
+   "adv": [
+    "Hypotension, bradycardia, phlebitis",
+    "QT prolongation, torsades",
+    "Thyroid, lung, liver, eye, skin toxicity with long use"
+   ],
+   "ci": [
+    "Sinus bradycardia, SA block, sick sinus without pacemaker",
+    "Thyroid dysfunction; iodine hypersensitivity",
+    "Severe hypotension, circulatory collapse",
+    "Other QT-prolonging drugs",
+    "(None of these apply in shock-resistant VF arrest)"
+   ],
+   "organx": [
+    "Pregnancy: only if life-threatening.",
+    "Neonates: benzyl alcohol in the syringe."
+   ],
+   "ix": [
+    "Warfarin (↑ INR), digoxin (halve the dose), flecainide (halve), simvastatin/atorvastatin (myopathy), ciclosporin.",
+    "QT-prolonging drugs: contraindicated.",
+    "β-blockers, verapamil, diltiazem: bradycardia, block.",
+    "Sofosbuvir: severe bradycardia.",
+    "General anaesthesia: bradycardia, hypotension; tell the anaesthetist."
+   ],
+   "rev": "No antidote; long half-life. Pacing or isoprenaline for bradycardia.",
+   "pearls": [
+    "Class III but with features of all four classes.",
+    "Glucose 5% only for dilution; central line for infusions."
+   ],
+   "refs": [
+    {
+     "t": "Amiodarone 30 mg/mL prefilled syringe SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3453/smpc"
+    },
+    {
+     "t": "Amiodarone 150 mg/3 mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/8739/smpc"
+    },
+    {
+     "t": "Resuscitation Council UK. Adult tachyarrhythmia algorithm 2025",
+     "u": "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20tachyarrhythmia%20algorithm%202025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "adenosine",
+   "cat": "cardiac",
+   "name": "Adenosine",
+   "cls": "Endogenous purine nucleoside · AV-node blocker",
+   "tag": "Terminates AV-node re-entry SVT; seconds-long action; give fast with a flush",
+   "glance": {
+    "dose": "RCUK: 6 mg → 12 mg → 18 mg rapid IV boluses with flush",
+    "onset": "Seconds",
+    "dur": "Seconds",
+    "half": "Under 10 s"
+   },
+   "moa": [
+    "Slows AV-node conduction (negative dromotropy), breaking re-entry circuits that involve the AV node.",
+    "Does not convert AF, flutter or VT, but slowing AV conduction can reveal flutter waves."
+   ],
+   "dose": [
+    "RCUK 2021 and 2025 algorithms (adult): 6 mg rapid IV bolus; if unsuccessful 12 mg; if unsuccessful 18 mg (only if no pre-excitation).",
+    "Children: 0.1 mg/kg (max 6 mg), increments of 0.1 mg/kg to max 12 mg.",
+    "Give into a proximal vein, followed immediately by a fast saline flush.",
+    "UK label: 3 mg, then 6 mg, then 12 mg, each after 1–2 min; no higher doses."
+   ],
+   "pk": [
+    "Taken up by red cells and endothelium and deaminated; half-life under 10 s."
+   ],
+   "organ": [
+    "Transient flushing, chest pain, dyspnoea, sense of doom.",
+    "Bradycardia, sinus pause, AV block, short asystole.",
+    "Bronchospasm in asthma."
+   ],
+   "ind": [
+    "Paroxysmal SVT (including WPW-related orthodromic AVRT)",
+    "Diagnosis of broad or narrow complex tachycardia"
+   ],
+   "adv": [
+    "Flushing, chest pain, dyspnoea (very common)",
+    "AV block, asystole (usually brief)",
+    "AF (very rare), bronchospasm"
+   ],
+   "ci": [
+    "Asthma or bronchospastic COPD",
+    "Sick sinus, 2nd/3rd-degree AV block without pacemaker",
+    "Long QT",
+    "Severe hypotension, decompensated heart failure"
+   ],
+   "organx": [
+    "Pre-excitation (WPW with AF): avoid (RCUK: only if no pre-excitation)."
+   ],
+   "ix": [
+    "Dipyridamole: effect about 4× (asystole); avoid or greatly reduce dose.",
+    "Aminophylline/theophylline and caffeine: block it (avoid caffeine 12 h, xanthines 24 h before)."
+   ],
+   "rev": "Effects end in seconds; aminophylline/theophylline for persistent effects.",
+   "pearls": [
+    "Three versions: UK label 3 → 6 → 12 mg; older ALS (2015) 6 → 12 → 12 mg; current RCUK (2021, 2025) 6 → 12 → 18 mg. Viva: \"6, 12, 18 mg as fast boluses with a flush, per RCUK 2021/2025.\"",
+    "Caution in AF with an accessory pathway: may speed conduction down the pathway."
+   ],
+   "refs": [
+    {
+     "t": "Adenosine 3 mg/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3337/smpc"
+    },
+    {
+     "t": "Resuscitation Council UK. Adult tachycardia algorithm 2021",
+     "u": "https://www.resus.org.uk/sites/default/files/2021-04/Tachycardia%20Algorithm%202021.pdf"
+    },
+    {
+     "t": "Resuscitation Council UK. Adult tachyarrhythmia algorithm 2025",
+     "u": "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20tachyarrhythmia%20algorithm%202025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "esmolol",
+   "cat": "cardiac",
+   "name": "Esmolol",
+   "cls": "Cardioselective β1 blocker (ultra-short)",
+   "tag": "Titratable β-block: intubation response, peri-op tachycardia, AF rate",
+   "glance": {
+    "dose": "Load 500 mcg/kg/min for 1 min; 50–200 mcg/kg/min",
+    "onset": "Within minutes",
+    "dur": "Effects gone within about 30 min",
+    "half": "About 9 min"
+   },
+   "moa": [
+    "Selective β1 antagonist; no intrinsic sympathomimetic or membrane-stabilising activity."
+   ],
+   "dose": [
+    "SVT: load 500 mcg/kg/min (= 30 mg/kg/h) for 1 min, then 50 mcg/kg/min (= 3 mg/kg/h) for 4 min; step up by 50 (100, 150, 200 mcg/kg/min = 6, 9, 12 mg/kg/h) with repeat loads.",
+    "Intra-op immediate control: 80 mg bolus over 15–30 s, then 150 mcg/kg/min (= 9 mg/kg/h), up to 300 (= 18 mg/kg/h).",
+    "Little extra effect above 200 mcg/kg/min."
+   ],
+   "pk": [
+    "Hydrolysed by red cell esterases (not plasma cholinesterase) to an acid metabolite and methanol.",
+    "Distribution half-life 2 min; elimination 9 min; Vd 3.4 L/kg; 55% protein bound.",
+    "Metabolite half-life 3.7 h (10× longer in renal failure)."
+   ],
+   "organ": [
+    "Hypotension (most common, dose-related), bradycardia.",
+    "Bronchospasm less likely than non-selective β-blockers but possible."
+   ],
+   "ind": [
+    "Peri-operative tachycardia and hypertension (intubation, emergence)",
+    "AF/flutter rate control; sinus tachycardia"
+   ],
+   "adv": [
+    "Hypotension",
+    "Bradycardia, heart block",
+    "Infusion-site thrombophlebitis and necrosis"
+   ],
+   "ci": [
+    "Severe bradycardia, sick sinus, 2nd/3rd-degree block",
+    "Cardiogenic shock, decompensated heart failure, severe hypotension",
+    "Verapamil within 48 h",
+    "Untreated phaeochromocytoma, acute asthma"
+   ],
+   "organx": [
+    "Renal impairment: metabolite builds up; caution."
+   ],
+   "ix": [
+    "Prolongs suxamethonium block (about 5 → 8 min) and mivacurium.",
+    "Verapamil: contraindicated together.",
+    "Morphine raises esmolol levels 46%."
+   ],
+   "rev": "Stop the infusion (short half-life); fluids, atropine, glucagon or pacing if severe.",
+   "pearls": [
+    "Red cell esterases: unaffected by liver function or cholinesterase deficiency.",
+    "Ideal \"test\" of β-blockade in an unstable patient because it wears off fast."
+   ],
+   "refs": [
+    {
+     "t": "Esmolol 10 mg/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/3057/smpc"
+    }
+   ]
+  },
+  {
+   "id": "labetalol",
+   "cat": "cardiac",
+   "name": "Labetalol",
+   "cls": "Combined α1 and non-selective β blocker",
+   "tag": "First-line IV antihypertensive in severe pre-eclampsia",
+   "glance": {
+    "dose": "50 mg IV over 1 min, repeat every 5 min (max 200 mg)",
+    "onset": "Max effect within 5 min",
+    "dur": "About 6 h (up to 18 h)",
+    "half": "About 4 h"
+   },
+   "moa": [
+    "α1 blockade lowers SVR; β blockade stops reflex tachycardia; cardiac output largely kept."
+   ],
+   "dose": [
+    "Severe hypertension: 50 mg IV over at least 1 min, repeat every 5 min; total max 200 mg.",
+    "Pregnancy infusion (1 mg/mL): 20 mg/h, double every 30 min to 160 mg/h.",
+    "Post-MI: 15 mg/h, up to 120 mg/h. Other: about 2 mg/min (= 120 mg/h) until response.",
+    "Hypotensive anaesthesia: 10–20 mg, then 5–10 mg."
+   ],
+   "pk": [
+    "Protein binding about 50%; liver glucuronidation; half-life about 4 h.",
+    "Crosses the placenta; in breast milk."
+   ],
+   "organ": [
+    "↓ BP with little fall in cardiac output; postural hypotension (keep supine 3 h after IV).",
+    "Bronchospasm in asthmatics.",
+    "Neonatal bradycardia, hypotension, hypoglycaemia after maternal use."
+   ],
+   "ind": [
+    "Severe hypertension, including pre-eclampsia",
+    "Controlled hypotension during anaesthesia",
+    "Hypertension after MI"
+   ],
+   "adv": [
+    "Postural hypotension, dizziness",
+    "Bradycardia, heart block, heart failure",
+    "Bronchospasm",
+    "Rare severe liver injury"
+   ],
+   "ci": [
+    "Asthma or history of wheeze",
+    "Cardiogenic shock, uncontrolled heart failure",
+    "Heart block (2nd/3rd), sick sinus, bradycardia under 45–50",
+    "Untreated phaeochromocytoma, hypotension, metabolic acidosis"
+   ],
+   "organx": [
+    "Pregnancy: watch the neonate for bradycardia and hypoglycaemia."
+   ],
+   "ix": [
+    "Verapamil/diltiazem: avoid (contractility, AV block).",
+    "Halothane: synergistic hypotension."
+   ],
+   "rev": "Atropine 1–2 mg for severe bradycardia; glucagon or pacing if refractory.",
+   "pearls": [
+    "Asthma is the key contraindication: choose another antihypertensive.",
+    "Keep the patient lying down for 3 h after IV doses (postural drop)."
+   ],
+   "refs": [
+    {
+     "t": "Trandate (labetalol) injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/9165/smpc"
+    }
+   ]
+  },
+  {
+   "id": "gtn",
+   "cat": "cardiac",
+   "name": "Glyceryl trinitrate (GTN, IV)",
+   "cls": "Organic nitrate · NO donor, venodilator",
+   "tag": "Preload reduction, ischaemia, controlled hypotension; tolerance; PVC binds it",
+   "glance": {
+    "dose": "10–200 mcg/min (up to 400)",
+    "onset": "1–2 min",
+    "dur": "Minutes after stopping",
+    "half": "2–3 min"
+   },
+   "moa": [
+    "Releases nitric oxide → cGMP → smooth muscle relaxation; veins more than arteries → ↓ preload (and some afterload), ↓ myocardial O₂ demand; dilates coronaries."
+   ],
+   "dose": [
+    "Surgery/controlled hypotension: start 25 mcg/min (= 1.5 mg/h), +25 mcg/min every 5 min; usual 10–200 mcg/min (= 0.6–12 mg/h), up to 400 (= 24 mg/h).",
+    "Perioperative ischaemia: 15–20 mcg/min, +10–15 mcg/min.",
+    "Heart failure: 20–25 mcg/min, adjust every 15–30 min.",
+    "Use glass, polyethylene or polypropylene: PVC absorbs up to 50%."
+   ],
+   "pk": [
+    "Plasma half-life 2–3 min; very high clearance."
+   ],
+   "organ": [
+    "↓ BP, reflex tachycardia; headache (very common).",
+    "Raised ICP is a contraindication (label).",
+    "Methaemoglobinaemia (label warning)."
+   ],
+   "ind": [
+    "Perioperative hypertension and ischaemia",
+    "Acute heart failure / pulmonary oedema",
+    "Controlled hypotension"
+   ],
+   "adv": [
+    "Headache, hypotension, reflex tachycardia",
+    "Methaemoglobinaemia",
+    "Tolerance with continuous use"
+   ],
+   "ci": [
+    "PDE5 inhibitors (sildenafil, tadalafil, vardenafil) or riociguat",
+    "Hypovolaemia, shock",
+    "Raised ICP, head injury, cerebral haemorrhage",
+    "HOCM, constrictive pericarditis, tamponade, aortic or mitral stenosis",
+    "Severe anaemia"
+   ],
+   "organx": [
+    "Elderly: start low."
+   ],
+   "ix": [
+    "PDE5 inhibitors: profound hypotension (contraindicated).",
+    "Other antihypertensives, alcohol: additive."
+   ],
+   "rev": "Stop the infusion; raise the legs, fluids. Methaemoglobinaemia: methylene blue (not in G6PD deficiency).",
+   "pearls": [
+    "PVC tubing absorbs it: the delivered dose can halve.",
+    "Fixed-output lesions (AS, HOCM) cannot compensate for the preload drop."
+   ],
+   "refs": [
+    {
+     "t": "Glyceryl trinitrate 1 mg/mL infusion SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6296/smpc"
+    },
+    {
+     "t": "Glyceryl trinitrate infusion SmPC (methaemoglobinaemia, PDE5 interaction)",
+     "u": "https://www.medicines.org.uk/emc/medicine/20943"
+    }
+   ]
+  },
+  {
+   "id": "atropine",
+   "cat": "emergency",
+   "name": "Atropine",
+   "cls": "Tertiary antimuscarinic",
+   "tag": "Bradycardia, antisialagogue, organophosphate antidote; crosses the BBB",
+   "calc": "Atropine, bradycardia",
+   "glance": {
+    "dose": "Bradycardia 500 mcg IV every 3–5 min (max 3 mg)",
+    "onset": "About 1 min IV",
+    "dur": "Hours",
+    "half": "2–5 h"
+   },
+   "moa": [
+    "Competitive antagonist at muscarinic receptors (glands, smooth muscle, heart, CNS): ↑ sinus rate and AV conduction."
+   ],
+   "dose": [
+    "Peri-arrest bradycardia (adult): 500 mcg IV every 3–5 min, max 3 mg.",
+    "Intra-op/vagal bradycardia: 300–600 mcg; children 10–20 mcg/kg.",
+    "Premedication: 300–600 mcg IV/IM; children 20 mcg/kg IV (max 600 mcg).",
+    "With neostigmine: 0.6–1.2 mg IV (children 20 mcg/kg).",
+    "Organophosphate poisoning: 2 mg IV every 5 min until secretions dry (children 20 mcg/kg, max 2 mg per dose); seek NPIS advice."
+   ],
+   "pk": [
+    "Protein binding up to 50%; crosses BBB and placenta.",
+    "Partly liver metabolised; 50% excreted in 4 h, 90% in 24 h."
+   ],
+   "organ": [
+    "Tachycardia (an initial slowing can occur).",
+    "Dry mouth, less sweating, mydriasis, urinary retention.",
+    "CNS: confusion (elderly), delirium at high doses."
+   ],
+   "ind": [
+    "Symptomatic bradycardia",
+    "Reducing secretions",
+    "With neostigmine",
+    "Organophosphate/nerve agent poisoning"
+   ],
+   "adv": [
+    "Tachycardia, arrhythmias",
+    "Confusion, delirium",
+    "Urinary retention, dry mouth, blurred vision"
+   ],
+   "ci": [
+    "Narrow-angle glaucoma",
+    "Prostatic enlargement / bladder outflow obstruction",
+    "Paralytic ileus, pyloric stenosis",
+    "Myasthenia (unless with anticholinesterase)"
+   ],
+   "organx": [
+    "Elderly: confusion; consider glycopyrrolate.",
+    "Heart transplant: denervated heart, little response (paradoxical block reported)."
+   ],
+   "ix": [
+    "Propofol may blunt the heart-rate response.",
+    "With phenylephrine: severe hypertension.",
+    "Other antimuscarinics (TCAs, antihistamines): additive."
+   ],
+   "rev": "Severe central toxicity: physostigmine (specialist), supportive care.",
+   "pearls": [
+    "Tertiary amine crosses the BBB (sedation, confusion); glycopyrrolate (quaternary) does not.",
+    "Heart rate can dip briefly before it rises (label)."
+   ],
+   "refs": [
+    {
+     "t": "Atropine 600 mcg/mL SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6282/smpc"
+    }
+   ]
+  },
+  {
+   "id": "dantrolene",
+   "cat": "emergency",
+   "name": "Dantrolene",
+   "cls": "Hydantoin derivative · ryanodine receptor (RyR1) antagonist",
+   "tag": "The antidote for malignant hyperthermia; big volumes to mix",
+   "calc": "Dantrolene, malignant hyperthermia",
+   "glance": {
+    "dose": "2.5 mg/kg IV bolus, then 1 mg/kg boluses",
+    "onset": "Minutes",
+    "dur": "Hours",
+    "half": "4–8 h (12 h in one MH patient)"
+   },
+   "form": "Dantrium IV: 20 mg dantrolene + 3 g mannitol per vial; mix with 60 mL water for injection; pH 9.5 (necrosis if extravasated). A 70 kg adult needs about 9 vials first.",
+   "moa": [
+    "Reduces calcium release from the sarcoplasmic reticulum, uncoupling excitation from contraction in skeletal muscle."
+   ],
+   "dose": [
+    "AAGBI 2011 crisis guideline: 2.5 mg/kg immediately, then 1 mg/kg as needed up to 10 mg/kg.",
+    "Association of Anaesthetists QRH 2021: 2–3 mg/kg (adult about 200 mg), repeat 1 mg/kg every 5 min until ETCO₂ under 6 kPa and temperature under 38.5 °C, even beyond 10 mg/kg.",
+    "Label: at least 2.5 mg/kg; about 10 mg/kg per 24 h usually enough; up to 40 mg/kg described."
+   ],
+   "pk": [
+    "Elimination half-life 4–8 h; liver metabolism."
+   ],
+   "organ": [
+    "Muscle weakness (can affect breathing), drowsiness, dizziness.",
+    "Mannitol diuresis (catheterise).",
+    "Thrombophlebitis."
+   ],
+   "ind": [
+    "Malignant hyperthermia"
+   ],
+   "adv": [
+    "Muscle weakness, respiratory depression",
+    "Phlebitis, extravasation necrosis",
+    "Liver damage (reported)"
+   ],
+   "ci": [
+    "Hypersensitivity (not a reason to withhold in MH crisis)"
+   ],
+   "organx": [
+    "Breastfeeding: wait 60 h after the last dose."
+   ],
+   "ix": [
+    "Verapamil and diltiazem: heart failure reported, do not combine.",
+    "Enhances non-depolarising relaxants."
+   ],
+   "rev": "Supportive.",
+   "pearls": [
+    "Sources differ: 2011 guideline max 10 mg/kg vs 2021 QRH \"keep going past 10 mg/kg if still needed\". Viva: \"2.5 mg/kg now, 1 mg/kg every 5 min, guided by ETCO₂ and temperature, no fixed ceiling in a crisis.\"",
+    "Each 20 mg vial needs 60 mL: one person just to mix."
+   ],
+   "refs": [
+    {
+     "t": "Dantrium IV SmPC (emc)",
+     "u": "https://medicines.org.uk/emc/medicine/1609/spc"
+    },
+    {
+     "t": "AAGBI Safety Guideline: Malignant hyperthermia crisis 2011",
+     "u": "https://rightdecisions.scot.nhs.uk/media/1497/malignant-hyperthermia-crisis-aagbi-2011.pdf"
+    },
+    {
+     "t": "Association of Anaesthetists QRH 3-8: Malignant hyperthermia (2021)",
+     "u": "https://wuth.nhs.uk/media/21631/qrh-mh.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lipid",
+   "cat": "emergency",
+   "name": "Lipid emulsion 20% (LAST)",
+   "cls": "Intravenous fat emulsion used as an antidote",
+   "tag": "Local anaesthetic toxicity rescue; keep giving CPR",
+   "calc": "Lipid emulsion 20%, LAST",
+   "glance": {
+    "dose": "1.5 mL/kg over 1 min, then 15 mL/kg/h",
+    "onset": "Minutes",
+    "dur": "Continue until stable",
+    "half": "—"
+   },
+   "moa": [
+    "Used to treat severe local anaesthetic toxicity; the exact mechanism is not settled."
+   ],
+   "dose": [
+    "Bolus 1.5 mL/kg over 1 min, then infusion 15 mL/kg/h.",
+    "After 5 min if still unstable: up to 2 more boluses (5 min apart) and double the infusion to 30 mL/kg/h.",
+    "Maximum cumulative 12 mL/kg.",
+    "Keep going with CPR; recovery may take over 1 h."
+   ],
+   "pk": [
+    "Cleared like nutritional fat."
+   ],
+   "organ": [
+    "Large lipid load."
+   ],
+   "ind": [
+    "Severe LAST with cardiovascular collapse or arrest",
+    "Considered in some other lipid-soluble drug toxicities (specialist advice)"
+   ],
+   "adv": [
+    "Lipid overload with excessive doses (respect the 12 mL/kg maximum)"
+   ],
+   "ci": [
+    "None in LAST arrest"
+   ],
+   "organx": [
+    "Children: same mL/kg doses."
+   ],
+   "ix": [
+    "Propofol is not a substitute (too little lipid)."
+   ],
+   "rev": "—",
+   "pearls": [
+    "Propofol is not a substitute for lipid.",
+    "Keep CPR going: recovery from LA-induced arrest may take more than an hour."
+   ],
+   "refs": [
+    {
+     "t": "AAGBI Safety Guideline: Management of severe local anaesthetic toxicity (2010)",
+     "u": "https://rcoa.ac.uk/media/7791"
+    }
+   ]
+  },
+  {
+   "id": "magnesium",
+   "cat": "emergency",
+   "name": "Magnesium sulphate",
+   "cls": "Electrolyte · physiological calcium antagonist",
+   "tag": "Eclampsia, torsades, asthma, hypomagnesaemia; watch reflexes and breathing",
+   "glance": {
+    "dose": "Eclampsia 4 g IV over 5–15 min, then 1 g/h for 24 h",
+    "onset": "Immediate IV",
+    "dur": "About 30 min after a bolus",
+    "half": "Renal clearance"
+   },
+   "form": "1 g MgSO₄·7H₂O ≈ 4 mmol Mg²⁺. 50% = 2 mmol/mL (dilute to 20% or less for IV injection).",
+   "moa": [
+    "Blocks calcium entry (and NMDA channels); vasodilator at 1.5–2.5 mmol/L; site of action in eclampsia not fully known."
+   ],
+   "dose": [
+    "Eclampsia: 4 g (16 mmol) IV over 5–15 min (sometimes 5 g), then 1 g/h (4 mmol/h) for 24 h after the last fit.",
+    "Recurrent fit: further 2–4 g over 5 min (2 g if under 70 kg).",
+    "Hypomagnesaemia: up to 40 g (160 mmol) over up to 5 days; IV rate no more than 2 g/h (label).",
+    "Severe renal impairment: max 20 g in 48 h."
+   ],
+   "pk": [
+    "Renally excreted; accumulates in renal failure.",
+    "Normal plasma 0.75–0.95 mmol/L."
+   ],
+   "organ": [
+    "Toxicity: loss of tendon reflexes, weakness, respiratory depression, hypotension, bradycardia, prolonged PR/QRS/QT, cardiac arrest.",
+    "Potentiates neuromuscular blockers.",
+    "Neonate: hypotonia, respiratory depression."
+   ],
+   "ind": [
+    "Eclampsia and severe pre-eclampsia (seizure prevention)",
+    "Torsades de pointes (RCUK: 2 g / 8 mmol over 10 min), hypomagnesaemia"
+   ],
+   "adv": [
+    "Flushing, hypotension, nausea",
+    "Hypermagnesaemia toxicity",
+    "Fetal effects with use beyond 5–7 days"
+   ],
+   "ci": [
+    "Renal failure (label)",
+    "Hepatic coma with risk of renal failure",
+    "Heart block (avoid)"
+   ],
+   "organx": [
+    "Renal impairment: lower doses, check levels.",
+    "Myasthenia: risk of crisis."
+   ],
+   "ix": [
+    "Non-depolarising relaxants and aminoglycosides: enhanced block.",
+    "Nifedipine: profound hypotension reported.",
+    "IV calcium antagonises it."
+   ],
+   "rev": "Calcium gluconate (2.5–5 mmol Ca²⁺ IV) reverses magnesium-induced weakness; stop the infusion, support breathing.",
+   "pearls": [
+    "Check patellar reflex, respiratory rate and urine output during the infusion: reflexes go first.",
+    "Reduce relaxant doses and monitor neuromuscular function in women on magnesium."
+   ],
+   "refs": [
+    {
+     "t": "Magnesium sulfate 10% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/10502/smpc"
+    },
+    {
+     "t": "Magnesium sulfate 50% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/31514/spc"
+    },
+    {
+     "t": "Resuscitation Council UK. Adult tachyarrhythmia algorithm 2025 (torsades)",
+     "u": "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20tachyarrhythmia%20algorithm%202025.pdf"
+    }
+   ]
+  },
+  {
+   "id": "calcium",
+   "cat": "emergency",
+   "name": "Calcium chloride / gluconate",
+   "cls": "Calcium salts · membrane stabiliser",
+   "tag": "Hyperkalaemia, low calcium, calcium-blocker and magnesium toxicity; not dose-equivalent",
+   "glance": {
+    "dose": "6.8 mmol Ca²⁺ = 10 mL CaCl₂ 10% = 30 mL Ca gluconate 10%",
+    "onset": "Minutes",
+    "dur": "Short (repeat if ECG changes persist)",
+    "half": "—"
+   },
+   "form": "10 mL calcium chloride 10% = 6.8 mmol Ca²⁺. 10 mL calcium gluconate 10% ≈ 2.2 mmol Ca²⁺ (one third).",
+   "moa": [
+    "Raises extracellular calcium → restores the threshold potential in hyperkalaemia (stabilises the myocardium) without lowering K⁺."
+   ],
+   "dose": [
+    "Severe hyperkalaemia (K⁺ 6.5 or more) or hyperkalaemic arrest: 6.8 mmol = 30 mL calcium gluconate 10% or 10 mL calcium chloride 10%; slow IV if not in arrest, bolus in arrest; repeat if ECG still abnormal after 5–10 min.",
+    "Symptomatic hypocalcaemia: 10 mL calcium gluconate 10% (2.25 mmol) slowly.",
+    "Magnesium toxicity: 2.5–5 mmol Ca²⁺."
+   ],
+   "pk": [
+    "Filtered and mostly reabsorbed by the kidney."
+   ],
+   "organ": [
+    "Bradycardia, arrhythmias if given fast.",
+    "Tissue necrosis if extravasated (chloride worse; central line preferred)."
+   ],
+   "ind": [
+    "Severe hyperkalaemia",
+    "Hypocalcaemia (including after massive transfusion)",
+    "Calcium channel blocker and magnesium toxicity"
+   ],
+   "adv": [
+    "Bradycardia, arrhythmias",
+    "Extravasation necrosis",
+    "Hypercalcaemia"
+   ],
+   "ci": [
+    "Digoxin toxicity (caution: arrhythmias)",
+    "Hypercalcaemia"
+   ],
+   "organx": [
+    "Neonates on ceftriaxone: precipitation risk."
+   ],
+   "ix": [
+    "Digoxin: arrhythmias.",
+    "Precipitates with bicarbonate and ceftriaxone in the same line."
+   ],
+   "rev": "—",
+   "pearls": [
+    "MHRA National Patient Safety Alert 2023: three times more gluconate than chloride is needed for the same calcium.",
+    "Calcium protects the heart but does not lower K⁺: give insulin-glucose next."
+   ],
+   "refs": [
+    {
+     "t": "MHRA Drug Safety Update: calcium chloride vs gluconate underdosing (2023)",
+     "u": "https://www.gov.uk/drug-safety-update/calcium-chloride-calcium-gluconate-potential-risk-of-underdosing-with-calcium-gluconate-in-severe-hyperkalaemia"
+    },
+    {
+     "t": "Calcium gluconate 10% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/15226/smpc"
+    }
+   ]
+  },
+  {
+   "id": "naloxone",
+   "cat": "reversal",
+   "name": "Naloxone",
+   "cls": "Pure competitive opioid antagonist",
+   "tag": "Reverses opioids; shorter-acting than most of them, so watch for re-narcotisation",
+   "glance": {
+    "dose": "Post-op 100–200 mcg IV (1.5–3 mcg/kg); overdose 0.4–2 mg",
+    "onset": "About 2 min IV",
+    "dur": "45 min–4 h",
+    "half": "1–1.5 h (neonates 3 h)"
+   },
+   "moa": [
+    "Displaces opioids from receptors with very high affinity; no effect without opioids."
+   ],
+   "dose": [
+    "Post-op respiratory depression: 100–200 mcg IV, then 100 mcg every 2 min.",
+    "Overdose: 0.4–2 mg IV (or IM), repeat every 2–3 min; reconsider the diagnosis if 10 mg fails.",
+    "Children: 10–20 mcg/kg IV; overdose 10 mcg/kg, then 100 mcg/kg. Neonates: 10 mcg/kg.",
+    "Infusion for long-acting opioids: e.g. 2 mg in 500 mL (4 mcg/mL), rate titrated to response."
+   ],
+   "pk": [
+    "Liver glucuronidation; high first-pass (oral useless); Vd about 2 L/kg; crosses placenta."
+   ],
+   "organ": [
+    "Too fast or too much: pain, hypertension, tachycardia, arrhythmias, pulmonary oedema, cardiac arrest; withdrawal in dependent patients."
+   ],
+   "ind": [
+    "Opioid-induced respiratory or CNS depression",
+    "Suspected opioid overdose",
+    "Neonatal depression after maternal opioids"
+   ],
+   "adv": [
+    "Acute withdrawal",
+    "Hypertension, arrhythmias, pulmonary oedema",
+    "Loss of analgesia"
+   ],
+   "ci": [
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Neonates of dependent mothers: can trigger withdrawal."
+   ],
+   "ix": [
+    "Buprenorphine: reversal may be incomplete (very high affinity); ventilate if needed.",
+    "Clonidine overdose: severe hypertension reported."
+   ],
+   "rev": "—",
+   "pearls": [
+    "Titrate in small steps after surgery to keep analgesia.",
+    "Duration is shorter than morphine, methadone or infusions: observe and infuse if needed."
+   ],
+   "refs": [
+    {
+     "t": "Naloxone 400 mcg/mL SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6344/smpc"
+    }
+   ]
+  },
+  {
+   "id": "flumazenil",
+   "cat": "reversal",
+   "name": "Flumazenil",
+   "cls": "Imidazobenzodiazepine · competitive benzodiazepine-site antagonist",
+   "tag": "Reverses benzodiazepines; short-acting; seizure risk",
+   "glance": {
+    "dose": "200 mcg over 15 s, then 100 mcg every 60 s (max 1 mg)",
+    "onset": "1–2 min",
+    "dur": "Shorter than most benzodiazepines",
+    "half": "40–80 min"
+   },
+   "moa": [
+    "Competitive antagonist at the benzodiazepine site of GABA-A; also reverses zopiclone-type drugs; not barbiturates or propofol."
+   ],
+   "dose": [
+    "Anaesthesia: 200 mcg IV over 15 s, then 100 mcg every 60 s; max 1 mg (usual 300–600 mcg).",
+    "ICU: 300 mcg, then 100 mcg steps to 2 mg; infusion 100–400 mcg/h.",
+    "Children over 1 year: 10 mcg/kg (max 200 mcg), repeat up to 4 times; total max 50 mcg/kg or 1 mg."
+   ],
+   "pk": [
+    "Liver metabolism to an inactive acid; half-life 40–80 min (children about 40 min); longer in liver disease."
+   ],
+   "organ": [
+    "Seizures (epileptics on long-term benzodiazepines, mixed overdose).",
+    "Withdrawal, anxiety, panic."
+   ],
+   "ind": [
+    "Reversal of benzodiazepine sedation (procedures, ICU)"
+   ],
+   "adv": [
+    "Re-sedation",
+    "Seizures",
+    "Arrhythmias in mixed overdoses (e.g. tricyclics)"
+   ],
+   "ci": [
+    "Benzodiazepine given for a life-threatening condition (status epilepticus, raised ICP)"
+   ],
+   "organx": [
+    "Liver impairment: longer monitoring."
+   ],
+   "ix": [
+    "Mixed overdose with TCAs: may unmask seizures and arrhythmias."
+   ],
+   "rev": "—",
+   "pearls": [
+    "Not a routine overdose antidote: risk of seizures in mixed or chronic users.",
+    "Do not give until neuromuscular block is fully reversed."
+   ],
+   "refs": [
+    {
+     "t": "Flumazenil 100 mcg/mL SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6300/smpc"
     }
    ]
   }
