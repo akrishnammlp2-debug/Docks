@@ -2436,7 +2436,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.31 · Faster start and sync';
+const APP_VERSION = '6.32 · More room, steadier timer';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -2560,13 +2560,38 @@ function trimData(f, j) {
    with GitHub and gets a tiny "not changed" answer instead of downloading the whole file again. */
 const DATA_H = (() => { try { return JSON.parse(localStorage.getItem('studydesk.datah') || '{}') || {}; } catch (_) { return {}; } })();
 const DATA_AT = (() => { try { return JSON.parse(localStorage.getItem('studydesk.dataat') || '{}') || {}; } catch (_) { return {}; } })();
-DATA_FILES.forEach(f => {
-  try { const c = JSON.parse(localStorage.getItem('studydesk.data.' + f) || 'null'); if (c) { D[f] = trimData(f, c.data); dataStatus[f] = { from: 'saved', at: DATA_AT[f] && DATA_AT[f] > c.at ? DATA_AT[f] : c.at }; } else delete DATA_H[f]; } catch (_) { delete DATA_H[f]; }
-  if (!dataStatus[f]) dataStatus[f] = { from: 'none' };
-});
+/* v6.32 room to grow (30 Nov 2026): the saved copies of the data files used to sit in localStorage, which holds only about 5 MB
+   for everything; bites, drugs and blocks are never pruned, so one day saving her own logs would have failed. They now live in
+   IndexedDB ('inemuri-data', store 'files', key = file name, value {at, data}), which has far more room. Old copies are moved
+   over once and then removed from localStorage. If IndexedDB isn't available the app keeps using localStorage as before. */
+let dataDbP = null, dataIdb = false;
+const dataDb = () => dataDbP || (dataDbP = new Promise((res, rej) => { if (!window.indexedDB) return rej(new Error('no IndexedDB'));
+  const r = indexedDB.open('inemuri-data', 1); r.onupgradeneeded = () => r.result.createObjectStore('files'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }));
+const dataTx = (mode, fn) => dataDb().then(db => new Promise((res, rej) => { const tx = db.transaction('files', mode); const out = fn(tx.objectStore('files'));
+  tx.oncomplete = () => res(out && out.result); tx.onerror = () => rej(tx.error); tx.onabort = () => rej(tx.error || new Error('aborted')); }));
+async function dataSave(f, c) { if (dataIdb) await dataTx('readwrite', st => st.put(c, f)); else localStorage.setItem('studydesk.data.' + f, JSON.stringify(c)); }
+function dataUse(f, c) { if (!c || !c.data) return; D[f] = trimData(f, c.data); dataStatus[f] = { from: 'saved', at: DATA_AT[f] && DATA_AT[f] > c.at ? DATA_AT[f] : c.at }; }
+DATA_FILES.forEach(f => { dataStatus[f] = { from: 'none' }; });
+const dataReady = (async () => {
+  const old = {}; DATA_FILES.forEach(f => { try { const c = JSON.parse(localStorage.getItem('studydesk.data.' + f) || 'null'); if (c && c.data) old[f] = c; } catch (_) {} });
+  try {
+    const keys = await dataTx('readonly', st => st.getAllKeys()), vals = await dataTx('readonly', st => st.getAll());
+    const have = {}; (keys || []).forEach((k, i) => { have[k] = vals[i]; });
+    dataIdb = true;
+    const move = DATA_FILES.filter(f => old[f] && (!have[f] || (old[f].at || '') > (have[f].at || '')));
+    if (move.length) await dataTx('readwrite', st => { move.forEach(f => st.put(old[f], f)); });
+    move.forEach(f => { have[f] = old[f]; delete DATA_H[f]; }); /* fetched and saved fresh once */
+    Object.keys(old).forEach(f => { try { localStorage.removeItem('studydesk.data.' + f); } catch (_) {} });
+    DATA_FILES.forEach(f => { if (!D[f]) dataUse(f, have[f]); });
+  } catch (_) { dataIdb = false; DATA_FILES.forEach(f => { if (!D[f]) dataUse(f, old[f]); }); }
+  DATA_FILES.forEach(f => { if (!D[f]) delete DATA_H[f]; });
+})();
+/* the first screen waits for the saved copies, but never more than 1.5 s */
+const bootReady = Promise.race([dataReady.catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
 let dataTrimDay = today();
 async function loadData(manual) {
   let failed = 0, changed = 0; const newDay = dataTrimDay !== today(); dataTrimDay = today();
+  await dataReady.catch(() => {});
   await Promise.all(DATA_FILES.map(async f => {
     try {
       const r = await fetch('data/' + f + '.json', { cache: 'no-cache' });
@@ -2574,7 +2599,7 @@ async function loadData(manual) {
       const txt = await r.text(); const h = txt.length + '.' + fnv(txt); const at = nowISO();
       if (DATA_H[f] === h && D[f]) { if (newDay) D[f] = trimData(f, JSON.parse(txt)); }
       else { const j = JSON.parse(txt); D[f] = trimData(f, j); changed++;
-        try { localStorage.setItem('studydesk.data.' + f, JSON.stringify({ at, data: j })); DATA_H[f] = h; } catch (_) { delete DATA_H[f]; } }
+        try { await dataSave(f, { at, data: j }); DATA_H[f] = h; } catch (_) { delete DATA_H[f]; } }
       if (dataStatus[f].from !== 'network') changed++;
       dataStatus[f] = { from: 'network', at }; DATA_AT[f] = at;
     } catch (e) { failed++; if (dataStatus[f].from === 'network') dataStatus[f].from = 'saved'; }
@@ -4314,6 +4339,7 @@ function pageBackup() {
     <label class="row field"><span class="f-l">Off Instagram since</span><input type="date" data-setting="igSince" max="${today()}" value="${esc(S.igSince || '')}"></label>
     <label class="row toggle"><span>Revision schedule</span><input type="checkbox" data-setting="revisionsOn" ${S.revisionsOn ? 'checked' : ''}></label>
     <label class="row field"><span class="f-l">Revise after (days)</span><input type="text" inputmode="numeric" data-setting="intervals" value="${esc(S.intervals.join(', '))}"></label>
+    <label class="row toggle"><span>Open the Finish sheet straight away when you come back mid-session (off: a small “Still studying” note)</span><input type="checkbox" data-setting="finishPopOn" ${S.finishPopOn ? 'checked' : ''}></label>
     <label class="row toggle"><span>Prep for these cases on the OT list</span><input type="checkbox" data-setting="prepOn" ${S.prepOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Exam map in Academics</span><input type="checkbox" data-setting="examMapOn" ${S.examMapOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Daily bite revision on Today (3 notes a day)</span><input type="checkbox" data-setting="biteRevOn" ${S.biteRevOn !== false ? 'checked' : ''}></label>
@@ -7619,7 +7645,7 @@ async function checkPersist() {
 }
 
 /* ---------- start ---------- */
-renderBanner(); render(); igCheck(); checkPersist(); loadData(false); setTimeout(liveAuto, 800); loadDevice().then(() => { render(); privateSync(false); deviceSync(false); batteryPull(); }); if (state.settings.weatherOn) fetchWeather(false);
+renderBanner(); checkPersist(); bootReady.then(() => { render(); igCheck(); loadData(false); setTimeout(liveAuto, 800); return loadDevice(); }).then(() => { render(); privateSync(false); deviceSync(false); batteryPull(); }); if (state.settings.weatherOn) fetchWeather(false);
 (() => {
   let x0 = null, y0 = null, from = null;
   document.addEventListener('touchstart', e => { const t = e.touches[0]; x0 = t.clientX; y0 = t.clientY;
@@ -7627,9 +7653,18 @@ renderBanner(); render(); igCheck(); checkPersist(); loadData(false); setTimeout
   document.addEventListener('touchend', e => { if (!from) return; const t = e.changedTouches[0]; const dx = t.clientX - x0, dy = Math.abs(t.clientY - y0);
     if (dy < 60) { if (from === 'edge' && dx > 60) openDrawer(); if (from === 'drawer' && dx < -60) closeDrawer(); } from = null; }, { passive: true });
 })();
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.active && !state.active.pausedAt && activeMins() >= 1 && !sheetOpen()) setTimeout(finishSheet, 600); });
+/* v6.32 (30 Nov 2026): coming back mid-session shows a small "Still studying · 42 min  Finish" note for 8 s instead of opening
+   the Finish sheet every time. Settings › More settings › "Open the Finish sheet straight away" brings the old way back. */
+function stillStudying() { const a = state.active, t = a && byId(state.topics, a.topicId); if (!t || a.pausedAt || sheetOpen()) return;
+  if (state.settings.finishPopOn) { finishSheet(); return; }
+  const el = $('toast'), name = t.name.length > 22 ? t.name.slice(0, 21) + '…' : t.name;
+  el.innerHTML = esc('📚 ' + name + ' · ' + fmtMins(activeMins())) + '<button type="button" id="undoBtn">Finish</button>';
+  el.classList.add('show'); clearTimeout(toastTimer); $('undoBtn').onclick = () => { el.classList.remove('show'); finishSheet(); };
+  toastTimer = setTimeout(() => el.classList.remove('show'), 8000); }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && state.active && !state.active.pausedAt && activeMins() >= 1 && !sheetOpen()) setTimeout(stillStudying, 600); });
 let attHr = new Date().getHours(); setInterval(() => { const hr = new Date().getHours(); if (hr !== attHr) { attHr = hr; if (tab === 'today' && !sheetOpen()) { render(); igCheck(); } } }, 60e3);
-setInterval(() => { if (state.active && !sheetOpen() && (tab === 'study' || tab === 'today')) render(); }, 60e3);
+/* v6.32: the study timer's minutes tick in place; the page isn't redrawn every minute (that could jump while scrolling) */
+setInterval(() => { const a = state.active; if (!a || a.pausedAt) return; const txt = '⏱ ' + fmtMins(activeMins()); document.querySelectorAll('.t-min').forEach(el => { if (el.textContent !== txt) el.textContent = txt; }); }, 20e3);
 window.addEventListener('hashchange', () => { const k = location.hash.slice(1); if (SECS[k] && k !== tab) { tab = k; closeDrawer(); render(); window.scrollTo(0, 0); } });
 let fgLast = Date.now(); /* v6.31: coming back to the app within a minute doesn't re-check GitHub (pull down still does) */
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { liveAuto(); if (tab === 'today' && !sheetOpen()) render(); igCheck(); if (Date.now() - fgLast > 60e3) { fgLast = Date.now(); loadData(false); privateSync(false); deviceSync(false); batteryPull(); } if (state.settings.weatherOn) fetchWeather(false); } });

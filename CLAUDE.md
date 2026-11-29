@@ -8,6 +8,7 @@ It is built only for her and will never be monetised.
 - She is not a developer. Use plain, step-by-step language. Work in small batches: plan → her OK → build → test → feedback.
 - Bigger changes: describe the plan first and wait for her OK. Data-only updates (OT lists, bites, schedules, articles) can go straight in.
 - Commit messages are short and plain ("Bites: <title>", "December academic program: ..."). Push to `main`.
+- **Before every push run `python3 tools/check.py`** (about 2–3 min; `--quick` for data-only updates). Push only when it says "Safe to push". If you add a feature, add a check for it in `tools/checks/`.
 - When she says "Bye", she is shutting her PC off and going to work.
 - Once her Claude usage passes 85%, don't start expensive updates unless truly necessary.
 
@@ -140,3 +141,9 @@ It is built only for her and will never be monetised.
 - `deviceSync`: other devices' files fetched side by side; a file whose sha was already merged (`studydesk.syncsha`) is skipped (Sync now always fetches all). The notification schedule fingerprint is kept in `studydesk.pushsig`.
 - Coming back to the app within 60 s doesn't re-check GitHub (`fgLast`).
 - sw.js: page check waits 1.5 s (was 3 s) before using the saved copy; a GitHub error page never replaces the saved app; Google fonts kept in `inemuri-fonts`.
+
+## More room, steadier timer (v6.32, 30 Nov 2026)
+- Saved copies of the data files live in IndexedDB (`inemuri-data`, store `files`, key = file name, value `{at, data}`; `dataSave`, `dataTx`), not localStorage (only ~5 MB, shared with her own data). Old localStorage copies are moved over once and removed. Falls back to localStorage if IndexedDB is missing. First screen waits for them (`bootReady`, max 1.5 s).
+- The study timer's minutes tick in place every 20 s (`.t-min`); the page is no longer redrawn every minute.
+- Coming back mid-session shows a small "📚 topic · 42 min  Finish" note for 8 s (`stillStudying`) instead of opening the Finish sheet. Switch: `settings.finishPopOn` (Settings › More settings) brings the sheet back.
+- Safety net: `tools/check.py` + browser tests in `tools/checks/` (every button at 390 and 1440 px, data loading, sync with a throwaway test key, offline opening). They run on a local copy only.
