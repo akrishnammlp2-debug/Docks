@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -4957,6 +4957,141 @@
    ],
    "created": "2026-11-28",
    "updated": "2026-11-28",
+   "seen": 1
+  },
+  {
+   "id": "awake-fibreoptic-intubation",
+   "cat": "Airway",
+   "title": "Awake fibreoptic intubation (AFOI) – steps & airway local anaesthesia",
+   "aliases": [
+    "AFOI",
+    "ATI",
+    "awake tracheal intubation",
+    "awake FOB",
+    "awake fibreoptic",
+    "airway topicalisation",
+    "airway blocks",
+    "SLN block",
+    "transtracheal block",
+    "glossopharyngeal block"
+   ],
+   "summary": "Awake fibreoptic intubation secures the airway with a flexible bronchoscope while the patient keeps breathing and protecting their airway. It is the safe choice when difficult mask ventilation, intubation or front-of-neck access is predicted. DAS (2020) breaks it into sTOP: sedation (small s, optional), Topicalisation, Oxygenation and Performance. Good local anaesthesia, not sedation, is what makes it work.",
+   "sections": [
+    {
+     "h": "Indications & set-up",
+     "items": [
+      "Predicted difficult airway: limited mouth opening, fixed neck, airway tumour/abscess, previous failed intubation, unstable C-spine, morbid obesity with poor reserve",
+      "Contraindications: refusal/uncooperative patient, LA allergy; relative – bleeding into airway, near-total obstruction (consider awake FONA)",
+      "Use the DAS ATI checklist; two anaesthetists ideally (one airway, one sedation/monitoring)",
+      "Explain and consent; IV access, full monitoring incl. capnography; difficult airway trolley and FONA kit open",
+      "Antisialagogue: glycopyrrolate 200–400 mcg IV/IM ~20–30 min before so the LA sticks and the view is clear",
+      "Patient sitting up/semi-recumbent; face-to-face or from behind; screen and monitor in your line of sight"
+     ]
+    },
+    {
+     "h": "Step-by-step (oral or nasal)",
+     "items": [
+      "1. Oxygenate: HFNO 30–70 L/min started early and kept on throughout",
+      "2. Topicalise (see LA section) and keep a running total of lidocaine",
+      "3. Test it: gentle Yankauer/oral airway or soft suction to the back of the tongue – no gag = ready; if not, top up",
+      "4. Sedate only if needed (minimal, patient talking): remifentanil TCI Ce 1–3 ng/ml, or dexmedetomidine; midazolam 0.5–1 mg only with a second anaesthetist",
+      "5. Load a warmed, lubricated tube (6.0–7.0 ID, reinforced/Parker-tip ideal) on the scope; nasal – vasoconstricted, more patent nostril",
+      "6. Advance the scope midline, identify epiglottis → cords; 'spray as you go' 2% lidocaine (2 ml aliquots) on cords and into the trachea via the working channel, wait 30–60 s each time",
+      "7. Enter the trachea, see rings and carina; keep the scope just above the carina",
+      "8. Railroad the tube over the scope; if it hangs up, withdraw slightly and rotate 90° anticlockwise",
+      "9. Two-point check: tube tip seen above carina on withdrawing the scope + sustained capnography trace",
+      "10. Then induce GA, secure the tube; limit to 3 attempts + 1 by a more experienced operator"
+     ]
+    },
+    {
+     "h": "Local anaesthetic: topical",
+     "rows": [
+      [
+       "Max dose",
+       "Lidocaine 9 mg/kg lean body weight (DAS) – add up every spray, gel, nebuliser and block"
+      ],
+      [
+       "Lidocaine 10% spray",
+       "1 spray = 0.1 ml = 10 mg; ~20–30 sprays to tongue/oropharynx over ~5 min"
+      ],
+      [
+       "Lidocaine 2% (SAYGO)",
+       "1 ml = 20 mg; 2–3 ml aliquots via scope channel above and below cords"
+      ],
+      [
+       "Lidocaine 4% nebulised",
+       "4–5 ml (160–200 mg) over 10–15 min – easy, but slower and less dense block"
+      ],
+      [
+       "Co-phenylcaine (nasal)",
+       "5% lidocaine + 0.5% phenylephrine; 2.5 ml = 125 mg lidocaine; decongests + numbs the nose"
+      ],
+      [
+       "Cocaine 10% (nasal)",
+       "Topical LA + vasoconstrictor; low max dose (~1.5 mg/kg); avoid in IHD/HTN, MAOI – rarely used now"
+      ],
+      [
+       "Lidocaine 2% viscous / 5% ointment",
+       "Gargle or on an oral airway for tongue and pharynx"
+      ]
+     ]
+    },
+    {
+     "h": "Local anaesthetic: nerve blocks",
+     "rows": [
+      [
+       "Glossopharyngeal (IX) – posterior 1/3 tongue, vallecula, pharynx: gag",
+       "Intraoral: 2 ml 1–2% lidocaine submucosal at the base of the anterior tonsillar pillar (palatoglossal arch), each side; aspirate – carotid lies close"
+      ],
+      [
+       "Superior laryngeal (internal branch) – base of tongue to above cords: cough/glottic closure",
+       "Just below the greater horn of hyoid, through the thyrohyoid membrane; 2 ml 2% each side (landmark or ultrasound); can also be done with Krause forceps in the piriform fossa"
+      ],
+      [
+       "Recurrent laryngeal via transtracheal – below cords and trachea",
+       "Needle/cannula through cricothyroid membrane in the midline, aspirate air, inject 3–5 ml 2–4% lidocaine quickly; the cough spreads it up and down"
+      ],
+      [
+       "Nasal (sphenopalatine/anterior ethmoidal)",
+       "Cotton pledgets soaked in LA + vasoconstrictor along the floor and middle turbinate"
+      ]
+     ]
+    },
+    {
+     "h": "Complications & rescue",
+     "items": [
+      "Over-sedation → obstruction/apnoea: stop sedation, reverse (naloxone/flumazenil), 'breathe', FiO2 up",
+      "Hypoxia: check HFNO, clear secretions, stop and replan",
+      "LA toxicity: perioral numbness, tinnitus, confusion, seizures, arrhythmia – stop, Lipid emulsion 20% 1.5 ml/kg per AAGBI LAST",
+      "Laryngospasm, coughing, bleeding (nasal), airway collapse after topicalisation in critical obstruction",
+      "Failed ATI: stop, wake/ reassess, try VL-guided ATI, postpone, or awake tracheostomy/FONA"
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Say sTOP: sedation optional, Topicalisation, Oxygenation, Performance",
+      "Know nerve supply: nose – trigeminal (V1/V2); post. tongue/pharynx – IX; above cords – internal SLN; below cords – RLN",
+      "Lidocaine max 9 mg/kg LBW (topical) vs 3 mg/kg (plain) / 7 mg/kg (with adrenaline) for infiltration",
+      "Sedation never replaces poor topicalisation; test before you go",
+      "Confirm with carina view + EtCO2 before inducing",
+      "Awake VL-guided ATI is a valid alternative with similar success"
+     ]
+    }
+   ],
+   "pearl": "Numb it, test it, oxygenate it — then scope. 10% spray = 10 mg/puff; stop at 9 mg/kg lean body weight.",
+   "refs": [
+    {
+     "title": "DAS guidelines for awake tracheal intubation (ATI) in adults. Anaesthesia 2020",
+     "url": "https://doi.org/10.1111/anae.14904"
+    },
+    {
+     "title": "Vora J et al. Awake tracheal intubation. BJA Educ 2022",
+     "url": "https://doi.org/10.1016/j.bjae.2022.03.006"
+    }
+   ],
+   "created": "2026-11-29",
+   "updated": "2026-11-29",
    "seen": 1
   }
  ]

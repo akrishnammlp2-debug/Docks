@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
+  {
+   "id": "36097573",
+   "added": "2026-11-29",
+   "topic": "awake fibreoptic",
+   "title": "Awake tracheal intubation",
+   "journal": "BJA Educ",
+   "year": 2022,
+   "type": "Review",
+   "why": "Clear review of ATI set-up, topicalisation doses, airway blocks, sedation and troubleshooting.",
+   "doi": "10.1016/j.bjae.2022.03.006",
+   "pmid": "36097573",
+   "url": "https://doi.org/10.1016/j.bjae.2022.03.006"
+  },
   {
    "id": "42003958",
    "added": "2026-11-28",
