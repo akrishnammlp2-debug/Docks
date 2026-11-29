@@ -2834,6 +2834,1231 @@
      "u": "https://nysora.com/regional-anesthesia/topics/regional-anesthesia-for-specific-surgical-procedures/lower-extremity-regional-anesthesia-for-specific-surgical-procedures/foot-and-anckle/ultrasound-guided-saphenous-subsartorius-adductor-canal-nerve-block/"
     }
    ]
+  },
+  {
+   "id": "pecs",
+   "cat": "chest",
+   "short": "PECS I & II",
+   "name": "PECS I and II blocks",
+   "tag": "Breast and anterior chest wall",
+   "summary": "Blanco's pectoral nerve blocks. PECS I: local anaesthetic between pectoralis major and minor for the lateral and medial pectoral nerves. PECS II adds a second, deeper injection between pectoralis minor and serratus anterior to reach the lateral branches of the intercostal nerves (T2–T6), the long thoracic and thoracodorsal nerves.",
+   "ind": [
+    "PECS I: breast expanders, subpectoral implants, pacemaker and port insertion",
+    "PECS II: mastectomy, tumour resection, axillary surgery"
+   ],
+   "pos": "Supine, arm abducted 90°",
+   "probe": "Linear, below the clavicle (find the axillary vessels), then slide inferolaterally to the 3rd–4th ribs",
+   "needle": "In-plane, medial to lateral",
+   "target": "PECS I: plane between pectoralis major and minor beside the pectoral branch of the thoracoacromial artery. PECS II: plane between pectoralis minor and serratus anterior over the 3rd–4th rib",
+   "vol": "About 10 mL for PECS I and 15–20 mL for PECS II (NYSORA)",
+   "cover": "Anterior chest wall, lateral breast, axilla (PECS II)",
+   "spares": "Medial breast and sternum (anterior cutaneous branches: add a parasternal block)",
+   "sono": "Pectoralis major, then pectoralis minor, then serratus anterior on the ribs and the bright pleura. The pectoral branch of the thoracoacromial artery lies between the two pectorals: the PECS I landmark.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      160,
+      34,
+      150,
+      16,
+      "Pectoralis major"
+     ],
+     [
+      "m",
+      192,
+      72,
+      110,
+      14,
+      "Pectoralis minor"
+     ],
+     [
+      "m",
+      222,
+      110,
+      88,
+      13,
+      "Serratus anterior"
+     ],
+     [
+      "b",
+      50,
+      150,
+      120,
+      148,
+      "3rd rib"
+     ],
+     [
+      "b",
+      210,
+      150,
+      290,
+      148,
+      "4th rib"
+     ],
+     [
+      "p",
+      120,
+      160,
+      210,
+      160,
+      "Pleura"
+     ],
+     [
+      "a",
+      150,
+      54,
+      4,
+      "Pectoral br. TAA",
+      120,
+      50
+     ]
+    ],
+    "nd": [
+     8,
+     22,
+     214,
+     94
+    ],
+    "la": [
+     214,
+     94,
+     58,
+     6
+    ]
+   },
+   "cov": [
+    "chest-up",
+    "breast",
+    "chest-lat"
+   ],
+   "cov2": [
+    "axilla"
+   ],
+   "anat": [
+    "Lateral pectoral nerve (C5–7) runs between pectoralis major and minor with the pectoral artery; medial pectoral (C8–T1) runs deep to pectoralis minor.",
+    "Lateral cutaneous branches of T2–T6 emerge in the mid-axillary line deep to serratus anterior.",
+    "Medial breast is supplied by the anterior cutaneous branches, which PECS blocks do not reach."
+   ],
+   "steps": [
+    "Find the axillary artery and vein under the clavicle; slide to the 3rd–4th ribs.",
+    "PECS I: inject between the pectorals near the pectoral artery.",
+    "PECS II: advance deeper and inject between pectoralis minor and serratus anterior."
+   ],
+   "comp": [
+    "Pneumothorax (needle over the ribs, keep the tip in view)",
+    "Vascular puncture (thoracoacromial artery)",
+    "LAST with large bilateral volumes"
+   ],
+   "tips": [
+    "Count the ribs from the clavicle: the first rib seen under the clavicle with pleura is usually the 2nd.",
+    "Add a parasternal (deep or superficial) block for medial breast and sternal incisions."
+   ],
+   "pearls": [
+    "Blanco described PECS I in 2011 and PECS II in 2012.",
+    "PECS II deep injection spreads in the same plane as a serratus block.",
+    "In RCTs PECS blocks reduced opioid use after mastectomy (e.g. Bashandy and Abbas 2015)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Pectoralis and serratus plane blocks",
+     "u": "https://www.nysora.com/regional-anesthesia/techniques/pectoralis-serratus-plane-blocks/"
+    },
+    {
+     "t": "NYSORA: Tips for a PEC II block",
+     "u": "https://www.nysora.com/education-news/tips-for-a-pec-ii-block/"
+    },
+    {
+     "t": "ASRA Update: PECS I and PECS II blocks",
+     "u": "https://asra.com/news-publications/asra-updates/blog-landing/legacy-b-blog-posts/2019/08/07/pecs-i-and-pecs-ii-blocks"
+    }
+   ]
+  },
+  {
+   "id": "serratus",
+   "cat": "chest",
+   "short": "Serratus",
+   "name": "Serratus anterior plane block",
+   "tag": "Lateral hemithorax · T2–T9",
+   "summary": "Local anaesthetic superficial (between latissimus dorsi and serratus anterior) or deep to serratus anterior at the 5th rib in the mid-axillary line. Blocks the lateral cutaneous branches of the intercostal nerves; Blanco's volunteers had T2–T9 sensory loss.",
+   "ind": [
+    "Rib fractures",
+    "Thoracoscopic surgery and thoracotomy (analgesia)",
+    "Breast surgery (lateral part), chest drains"
+   ],
+   "pos": "Supine or lateral, arm abducted",
+   "probe": "Linear, sagittal over the 5th rib in the mid-axillary line (count down from the clavicle)",
+   "needle": "In-plane",
+   "target": "Superficial: between latissimus dorsi and serratus anterior. Deep: between serratus anterior and the rib/intercostals",
+   "vol": "0.4 mL/kg was used in the volunteer study; clinical studies commonly 20–30 mL",
+   "cover": "Lateral chest wall T2–T9 (variable)",
+   "spares": "Anterior chest near the sternum; posterior chest; viscera",
+   "sono": "Latissimus dorsi on top (posterior), serratus anterior on the ribs, bright pleura between the ribs. The thoracodorsal artery runs in the superficial plane.",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      200,
+      40,
+      110,
+      14,
+      "Latissimus dorsi"
+     ],
+     [
+      "m",
+      160,
+      80,
+      150,
+      14,
+      "Serratus anterior"
+     ],
+     [
+      "b",
+      36,
+      130,
+      110,
+      128,
+      "5th rib"
+     ],
+     [
+      "b",
+      200,
+      130,
+      280,
+      128,
+      "6th rib"
+     ],
+     [
+      "p",
+      110,
+      142,
+      200,
+      142,
+      "Pleura"
+     ],
+     [
+      "a",
+      190,
+      60,
+      4,
+      "Thoracodorsal a.",
+      236,
+      62
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     168,
+     62
+    ],
+    "la": [
+     168,
+     62,
+     72,
+     6
+    ]
+   },
+   "cov": [
+    "chest-lat"
+   ],
+   "cov2": [
+    "breast",
+    "axilla",
+    "back-up"
+   ],
+   "anat": [
+    "Serratus anterior arises from the upper 8–9 ribs; latissimus dorsi lies over it posteriorly.",
+    "Lateral cutaneous branches of the intercostal nerves pierce serratus anterior in the mid-axillary line."
+   ],
+   "steps": [
+    "Count to the 5th rib in the mid-axillary line.",
+    "Inject above or below serratus anterior; see a linear spread along the plane."
+   ],
+   "comp": [
+    "Pneumothorax",
+    "Thoracodorsal vessel puncture",
+    "LAST with high volume"
+   ],
+   "tips": [
+    "Good for rib fractures in anticoagulated patients: superficial and compressible.",
+    "Catheter possible for continuous analgesia."
+   ],
+   "pearls": [
+    "Blanco 2013 volunteer study: T2–T9 paraesthesia lasting about 12 hours (752 minutes) after the superficial injection.",
+    "Somatic analgesia only: no visceral cover."
+   ],
+   "refs": [
+    {
+     "t": "Blanco R et al. Serratus plane block. Anaesthesia 2013",
+     "u": "https://researchrepository.universityofgalway.ie/entities/publication/a7fbdc7d-ad73-4517-b956-614b225c057e"
+    },
+    {
+     "t": "NYSORA: Pectoralis and serratus plane blocks",
+     "u": "https://nysora.com/regional-anesthesia/techniques/pectoralis-serratus-plane-blocks/"
+    },
+    {
+     "t": "WFSA tutorial: Serratus plane block",
+     "u": "https://resources.wfsahq.org/?p=9317"
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "cat": "chest",
+   "short": "ESP",
+   "name": "Erector spinae plane block",
+   "tag": "Thoracic / abdominal analgesia · paraspinal",
+   "summary": "Forero 2016: a large volume deep to erector spinae on the tip of the transverse process. It spreads several levels up and down; how much reaches the ventral rami and paravertebral space varies, so the mechanism is still debated.",
+   "ind": [
+    "Rib fractures, thoracic and spine surgery",
+    "Breast, cardiac, abdominal surgery analgesia",
+    "Acute and chronic thoracic pain"
+   ],
+   "pos": "Sitting, lateral or prone",
+   "probe": "Linear (or curvilinear), parasagittal about 3 cm from the midline at the chosen level (T5 for the chest)",
+   "needle": "In-plane, cephalad to caudad",
+   "target": "On the tip of the transverse process, deep to erector spinae",
+   "vol": "20–30 mL of ropivacaine 0.2% for adults over 50 kg (UCSF), or 0.3–0.5 mL/kg",
+   "cover": "Posterior and lateral chest over several dermatomes; variable anterior spread",
+   "spares": "Visceral pain is covered unreliably",
+   "sono": "Square, flat bright transverse processes with dark shadows. Above T5: trapezius, rhomboid major and erector spinae. The pleura should not be visible at the injection point (if it is, you are over the ribs, not the TPs).",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      28,
+      150,
+      12,
+      "Trapezius"
+     ],
+     [
+      "m",
+      160,
+      54,
+      150,
+      10,
+      "Rhomboid major"
+     ],
+     [
+      "m",
+      160,
+      92,
+      150,
+      24,
+      "Erector spinae"
+     ],
+     [
+      "b",
+      36,
+      128,
+      100,
+      128,
+      "TP"
+     ],
+     [
+      "b",
+      136,
+      128,
+      204,
+      128,
+      "T5 TP"
+     ],
+     [
+      "b",
+      240,
+      128,
+      304,
+      128,
+      "TP"
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     168,
+     120
+    ],
+    "la": [
+     170,
+     122,
+     92,
+     6
+    ]
+   },
+   "cov": [
+    "back-up"
+   ],
+   "cov2": [
+    "chest-lat",
+    "abd-up"
+   ],
+   "anat": [
+    "Erector spinae lies over the transverse processes; the dorsal rami pass through this plane.",
+    "Injectate may pass through the superior costotransverse ligament and intertransverse tissues to the paravertebral space and ventral rami."
+   ],
+   "steps": [
+    "Count to the level; find the TP (square shadow, no pleura).",
+    "Contact the TP tip, inject 1–3 mL and see erector spinae lift off the bone; complete the volume."
+   ],
+   "comp": [
+    "Rare: pneumothorax, LAST (bilateral volumes), motor block of lower limbs reported at lumbar levels"
+   ],
+   "tips": [
+    "Bony endpoint makes it relatively safe; a good option when neuraxial is contraindicated.",
+    "Bilateral blocks double the dose: check the maximum."
+   ],
+   "pearls": [
+    "Forero et al. 2016 first described ESP for thoracic neuropathic pain.",
+    "Mechanism debated: dorsal rami consistently, ventral rami and paravertebral spread variably.",
+    "Paravertebral spread increases with volume but inconsistently (cadaver study, PLoS One 2019)."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Erector spinae plane block",
+     "u": "https://www.nysora.com/erector-spinae-plane-block/"
+    },
+    {
+     "t": "Chin KJ, El-Boghdadly K. Mechanisms of action of the ESP block. Can J Anaesth 2021",
+     "u": "https://link.springer.com/10.1007/s12630-020-01875-2"
+    },
+    {
+     "t": "Nair S, Gallagher H, Conlon N. Paravertebral blocks and novel alternatives. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.01.006"
+    }
+   ]
+  },
+  {
+   "id": "paravertebral",
+   "cat": "chest",
+   "short": "Paravertebral",
+   "name": "Thoracic paravertebral block",
+   "tag": "Unilateral segmental somatic and sympathetic block",
+   "summary": "Local anaesthetic in the wedge-shaped space beside the vertebrae, between the superior costotransverse ligament and the pleura. Spinal nerves here have little covering, so the block is dense, segmental and includes the sympathetic chain.",
+   "ind": [
+    "Breast surgery, thoracotomy, VATS",
+    "Rib fractures",
+    "Renal and upper abdominal surgery (unilateral)"
+   ],
+   "pos": "Sitting or lateral",
+   "probe": "Linear, parasagittal (TPs and pleura between them) or transverse over the TP and rib",
+   "needle": "In-plane",
+   "target": "Through the superior costotransverse ligament into the space above the pleura",
+   "vol": "About 20 mL at a single level is common; it often spreads to several levels",
+   "cover": "Unilateral dermatomes, somatic and sympathetic (chest wall, some visceral)",
+   "spares": "Opposite side",
+   "sono": "Transverse processes with the superior costotransverse ligament running between them; the pleura below. Correct injection pushes the pleura down (anterior displacement).",
+   "us": {
+    "probe": "lin",
+    "l": "Cephalad",
+    "r": "Caudal",
+    "s": [
+     [
+      "m",
+      160,
+      50,
+      150,
+      22,
+      "Erector spinae"
+     ],
+     [
+      "b",
+      30,
+      95,
+      100,
+      95,
+      "TP"
+     ],
+     [
+      "b",
+      220,
+      95,
+      290,
+      95,
+      "TP"
+     ],
+     [
+      "f",
+      [
+       100,
+       108,
+       220,
+       112
+      ],
+      "SCTL",
+      160,
+      104
+     ],
+     [
+      "p",
+      100,
+      152,
+      220,
+      150,
+      "Pleura"
+     ],
+     [
+      "t",
+      160,
+      136,
+      "Paravertebral space"
+     ]
+    ],
+    "nd": [
+     8,
+     42,
+     160,
+     126
+    ],
+    "la": [
+     160,
+     128,
+     42,
+     10
+    ]
+   },
+   "cov": [
+    "chest-up",
+    "chest-lat",
+    "back-up",
+    "breast"
+   ],
+   "side": "hypotension (sympathetic block), epidural spread, Horner syndrome (high levels)",
+   "anat": [
+    "Boundaries: parietal pleura anterolaterally, superior costotransverse ligament posteriorly, vertebral body and foramen medially, rib heads above and below.",
+    "Continuous with the epidural space medially and the intercostal space laterally."
+   ],
+   "steps": [
+    "Identify TPs, SCTL and pleura.",
+    "Advance through the SCTL; inject and look for the pleura being pushed down."
+   ],
+   "comp": [
+    "Pneumothorax",
+    "Epidural or intrathecal spread, hypotension",
+    "Vascular puncture",
+    "Failed block"
+   ],
+   "tips": [
+    "Pleural depression on injection is the sign of success.",
+    "Lower risk of hypotension than thoracic epidural for unilateral surgery."
+   ],
+   "pearls": [
+    "Wedge-shaped space from T1 to L1 on each side.",
+    "Somatic plus sympathetic, unilateral: compare with epidural (bilateral) and ESP (variable spread)."
+   ],
+   "refs": [
+    {
+     "t": "Nair S, Gallagher H, Conlon N. Paravertebral blocks and novel alternatives. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.01.006"
+    },
+    {
+     "t": "Thoracic paravertebral block: anatomy and techniques. Curr Anesthesiol Rep 2019",
+     "u": "https://link.springer.com/article/10.1007/s40140-019-00328-x"
+    }
+   ]
+  },
+  {
+   "id": "tap",
+   "cat": "abdo",
+   "short": "TAP",
+   "name": "Transversus abdominis plane (TAP) block",
+   "tag": "Anterior abdominal wall · somatic only",
+   "summary": "Local anaesthetic between internal oblique and transversus abdominis, where the T6–L1 nerves run. The lateral (mid-axillary) approach covers mainly T10–T12, i.e. below the umbilicus. Somatic analgesia only.",
+   "ind": [
+    "Lower abdominal surgery: caesarean section, hernia, appendicectomy, laparoscopic ports",
+    "When neuraxial analgesia is not possible"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, transverse in the mid-axillary line between costal margin and iliac crest",
+   "needle": "In-plane, anterior to posterior",
+   "target": "Plane between internal oblique and transversus abdominis",
+   "vol": "About 20 mL per side (NYSORA contrast work used 20 mL)",
+   "cover": "Lower abdominal wall T10–T12 (below the umbilicus)",
+   "spares": "Viscera; upper abdomen (needs subcostal TAP); L1 (needs anterior TAP or II/IH)",
+   "sono": "Three muscle layers: external oblique, internal oblique (thickest) and transversus abdominis (thin, dark), with peritoneum and moving bowel below.",
+   "us": {
+    "probe": "lin",
+    "l": "Anterior",
+    "r": "Posterior",
+    "s": [
+     [
+      "m",
+      160,
+      40,
+      150,
+      12,
+      "External oblique"
+     ],
+     [
+      "m",
+      160,
+      72,
+      150,
+      16,
+      "Internal oblique"
+     ],
+     [
+      "m",
+      160,
+      104,
+      150,
+      10,
+      "Transversus abdominis"
+     ],
+     [
+      "f",
+      [
+       0,
+       124,
+       320,
+       126
+      ],
+      "Peritoneum",
+      40,
+      138
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     170,
+     92
+    ],
+    "la": [
+     170,
+     93,
+     82,
+     6
+    ]
+   },
+   "cov": [
+    "abd-low"
+   ],
+   "cov2": [
+    "flank"
+   ],
+   "anat": [
+    "T6–L1 anterior rami run in the TAP between internal oblique and transversus abdominis.",
+    "Umbilicus = T10. Upper TAP plexus is subcostal; the lower plexus lies near the deep circumflex iliac artery."
+   ],
+   "steps": [
+    "Get the three-layer view in the mid-axillary line.",
+    "Advance to the plane under internal oblique; inject and see a dark lens open between IO and TA."
+   ],
+   "comp": [
+    "Peritoneal or bowel puncture",
+    "Liver or spleen injury (high approach)",
+    "LAST with bilateral volumes",
+    "Transient femoral nerve block"
+   ],
+   "tips": [
+    "Spread should split the fascia, not swell the muscle (intramuscular).",
+    "For upper abdominal incisions add subcostal TAP; for midline add rectus sheath blocks."
+   ],
+   "pearls": [
+    "Somatic only: no visceral analgesia (QL may give some).",
+    "Lateral TAP ≈ T10–T12; misses L1.",
+    "Triangle of Petit was the original landmark site (two \"pops\")."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided TAP and quadratus lumborum blocks",
+     "u": "https://www.nysora.com/regional-anesthesia/techniques/ultrasound-guided-transversus-abdominis-plane-quadratus-lumborum-blocks/"
+    },
+    {
+     "t": "StatPearls: TAP block",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK547730/"
+    }
+   ]
+  },
+  {
+   "id": "subcostal-tap",
+   "cat": "abdo",
+   "short": "Subcostal TAP",
+   "name": "Subcostal TAP block",
+   "tag": "Upper and medial abdominal wall · above the umbilicus",
+   "summary": "TAP injection just under the costal margin, between the posterior rectus sheath (or rectus) and transversus abdominis, to reach the upper intercostal nerves (T6–T9).",
+   "ind": [
+    "Upper abdominal surgery: open cholecystectomy, laparoscopic ports, upper midline (bilateral)",
+    "Liver and gastric surgery analgesia"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, oblique along the costal margin near the xiphoid, moving laterally",
+   "needle": "In-plane, medial to lateral along the costal margin",
+   "target": "Plane between rectus abdominis / posterior rectus sheath and transversus abdominis",
+   "vol": "Similar to TAP, about 20 mL per side (hydrodissection along the margin)",
+   "cover": "Upper abdominal wall T6–T9",
+   "spares": "Lower abdomen; viscera",
+   "sono": "Rectus abdominis medially with its posterior sheath, transversus abdominis appearing deep to it just under the costal margin.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      82,
+      60,
+      76,
+      22,
+      "Rectus abdominis"
+     ],
+     [
+      "f",
+      [
+       8,
+       90,
+       168,
+       92
+      ],
+      "Post. rectus sheath",
+      70,
+      104
+     ],
+     [
+      "m",
+      232,
+      100,
+      80,
+      10,
+      "Transversus abdominis"
+     ],
+     [
+      "f",
+      [
+       0,
+       130,
+       320,
+       132
+      ],
+      "Peritoneum",
+      260,
+      146
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     172,
+     94
+    ],
+    "la": [
+     164,
+     94,
+     62,
+     6
+    ]
+   },
+   "cov": [
+    "abd-up"
+   ],
+   "anat": [
+    "T6–T9 enter the TAP near the costal margin before running into the rectus sheath."
+   ],
+   "steps": [
+    "Find rectus and transversus abdominis under the costal margin.",
+    "Inject in the plane and hydrodissect laterally along the margin."
+   ],
+   "comp": [
+    "Liver, gallbladder or pleura puncture if too deep",
+    "LAST with bilateral volumes"
+   ],
+   "tips": [
+    "Keep the needle tip in view along the margin.",
+    "Combine with lateral TAP (bilateral dual TAP) for whole-abdomen wall analgesia."
+   ],
+   "pearls": [
+    "Subcostal TAP ≈ T6–T9; lateral TAP ≈ T10–T12."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided TAP and quadratus lumborum blocks",
+     "u": "https://www.nysora.com/regional-anesthesia/techniques/ultrasound-guided-transversus-abdominis-plane-quadratus-lumborum-blocks/"
+    }
+   ]
+  },
+  {
+   "id": "rectus-sheath",
+   "cat": "abdo",
+   "short": "Rectus sheath",
+   "name": "Rectus sheath block",
+   "tag": "Periumbilical and midline · T9–T11",
+   "summary": "Local anaesthetic between the rectus muscle and the posterior rectus sheath, where the anterior cutaneous branches of T9–T11 run before piercing the muscle. Done on both sides for midline and umbilical incisions.",
+   "ind": [
+    "Umbilical and paraumbilical hernia",
+    "Midline laparotomy (bilateral, often with catheters)",
+    "Laparoscopic umbilical port"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, transverse just lateral to the umbilicus over the rectus muscle",
+   "needle": "In-plane, lateral to medial (or medial to lateral)",
+   "target": "Between the rectus abdominis and the posterior rectus sheath",
+   "vol": "10 mL per side in adults; 0.1 mL/kg per side in children (NYSORA)",
+   "cover": "Periumbilical and midline skin, rectus muscle",
+   "spares": "Lateral abdominal wall; viscera",
+   "sono": "Oval rectus muscle with its bright posterior sheath beneath it and peritoneum below. The inferior epigastric vessels may be seen in or deep to the muscle.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral",
+    "s": [
+     [
+      "m",
+      160,
+      60,
+      140,
+      26,
+      "Rectus abdominis"
+     ],
+     [
+      "f",
+      [
+       10,
+       94,
+       310,
+       96
+      ],
+      "Posterior rectus sheath",
+      160,
+      110
+     ],
+     [
+      "f",
+      [
+       10,
+       116,
+       310,
+       118
+      ],
+      "",
+      0,
+      0
+     ],
+     [
+      "a",
+      184,
+      80,
+      4,
+      "Epigastric a.",
+      222,
+      78
+     ]
+    ],
+    "nd": [
+     312,
+     40,
+     152,
+     90
+    ],
+    "la": [
+     150,
+     91,
+     72,
+     6
+    ]
+   },
+   "cov": [
+    "umb"
+   ],
+   "cov2": [
+    "abd-low+",
+    "abd-up+"
+   ],
+   "anat": [
+    "T7–T12 anterior cutaneous branches enter the rectus sheath laterally, run behind the rectus, then pierce it to the skin.",
+    "Below the arcuate line the posterior sheath is absent."
+   ],
+   "steps": [
+    "Find the rectus muscle and posterior sheath beside the umbilicus.",
+    "Inject between muscle and sheath; see the muscle lift. Repeat on the other side."
+   ],
+   "comp": [
+    "Peritoneal puncture",
+    "Epigastric vessel puncture, rectus haematoma"
+   ],
+   "tips": [
+    "Below the arcuate line there is no posterior sheath: block above it."
+   ],
+   "pearls": [
+    "Anterior cutaneous branches: why TAP alone may miss the midline."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Truncal and cutaneous nerve blocks",
+     "u": "https://nysora.com/regional-anesthesia/techniques/truncal-and-cutaneous-blocks/truncal-and-cutaneous-blocks/"
+    }
+   ]
+  },
+  {
+   "id": "ql",
+   "cat": "abdo",
+   "short": "QL",
+   "name": "Quadratus lumborum block",
+   "tag": "Abdominal wall ± visceral · T7–L1",
+   "summary": "Local anaesthetic around the quadratus lumborum: lateral (QL1), posterior (QL2) or anterior / transmuscular (QL3, between QL and psoas). Spread to the thoracic paravertebral space via the thoracolumbar fascia may give wider and some visceral analgesia, but evidence is still limited.",
+   "ind": [
+    "Caesarean section, nephrectomy, hip surgery, abdominal surgery analgesia"
+   ],
+   "pos": "Lateral (or supine with a wedge for QL1/QL2)",
+   "probe": "Curvilinear, transverse in the flank above the iliac crest",
+   "needle": "In-plane, posterior to anterior (QL3) or anterior to posterior",
+   "target": "QL1: lateral edge (anterolateral). QL2: posterior surface. QL3: between QL and psoas",
+   "vol": "About 20 mL per side (NYSORA contrast work used 20 mL)",
+   "cover": "Abdominal wall, described up to T4–L1 for transmuscular / QL2 (vs T6–T12 for TAP)",
+   "spares": "Variable: evidence is limited",
+   "sono": "Shamrock-like view: QL lies on the transverse process with psoas in front and erector spinae behind. Always find the kidney (it can reach L4 on deep inspiration).",
+   "us": {
+    "probe": "curv",
+    "l": "Posterior",
+    "r": "Anterior",
+    "s": [
+     [
+      "m",
+      60,
+      104,
+      40,
+      26,
+      "Erector spinae"
+     ],
+     [
+      "m",
+      150,
+      92,
+      50,
+      22,
+      "Quadratus lumborum"
+     ],
+     [
+      "m",
+      192,
+      146,
+      50,
+      28,
+      "Psoas"
+     ],
+     [
+      "b",
+      98,
+      120,
+      150,
+      118,
+      "L4 TP"
+     ],
+     [
+      "m",
+      262,
+      60,
+      54,
+      14,
+      "Abdominal wall"
+     ]
+    ],
+    "nd": [
+     12,
+     20,
+     170,
+     114
+    ],
+    "la": [
+     170,
+     114,
+     30,
+     8
+    ]
+   },
+   "cov": [
+    "abd-low",
+    "flank"
+   ],
+   "cov2": [
+    "abd-up",
+    "hip"
+   ],
+   "side": "lower limb weakness (spread to the lumbar plexus), hypotension",
+   "anat": [
+    "Quadratus lumborum: from iliac crest to 12th rib and L1–L5 TPs, enclosed by layers of the thoracolumbar fascia.",
+    "Transversalis fascia joins the endothoracic fascia behind the diaphragm (arcuate ligaments): a route to the thoracic paravertebral space."
+   ],
+   "steps": [
+    "Get the view at L3–L4 with QL, psoas and the TP; locate the kidney.",
+    "Choose your target plane; inject and confirm spread in that plane."
+   ],
+   "comp": [
+    "Kidney injury, retroperitoneal haematoma",
+    "Lower limb weakness (quadriceps), falls",
+    "LAST"
+   ],
+   "tips": [
+    "Treat QL3 as a deep block for anticoagulation decisions.",
+    "Warn about leg weakness before mobilising."
+   ],
+   "pearls": [
+    "QL1 lateral, QL2 posterior, QL3 anterior (transmuscular).",
+    "Blanco first described the QL block (the lateral, QL1 version); posterior and transmuscular variants followed.",
+    "Evidence base is still small and the variants probably act differently."
+   ],
+   "refs": [
+    {
+     "t": "NYSORA: Ultrasound-guided TAP and quadratus lumborum blocks",
+     "u": "https://www.nysora.com/regional-anesthesia/techniques/ultrasound-guided-transversus-abdominis-plane-quadratus-lumborum-blocks/"
+    }
+   ]
+  },
+  {
+   "id": "tfp",
+   "cat": "abdo",
+   "short": "TFP",
+   "name": "Transversalis fascia plane block",
+   "tag": "Groin and lower abdominal wall · T12–L1",
+   "summary": "Hebbard 2009: local anaesthetic between transversus abdominis and its deep investing transversalis fascia, posteriorly, reaching the T12 and L1 nerves before they enter the TAP (which a lateral TAP block usually misses).",
+   "ind": [
+    "Inguinal hernia repair",
+    "Iliac crest bone graft harvest",
+    "Caesarean section (adjunct)"
+   ],
+   "pos": "Supine with a wedge or lateral",
+   "probe": "Linear or curvilinear, transverse at the posterior axillary line above the iliac crest",
+   "needle": "In-plane, anterior to posterior",
+   "target": "Deep to transversus abdominis, above the transversalis fascia, near where it tapers into its aponeurosis",
+   "vol": "Children: 0.4 mL/kg of 0.25% bupivacaine or levobupivacaine in RCTs; adult volumes vary between studies",
+   "cover": "Groin, lower abdomen and iliac crest skin (T12–L1)",
+   "spares": "Upper abdomen",
+   "sono": "The three abdominal muscles tapering posteriorly into the transversus aponeurosis; the transversalis fascia is the thin bright line deep to transversus abdominis with fat and peritoneum below.",
+   "us": {
+    "probe": "lin",
+    "l": "Anterior",
+    "r": "Posterior",
+    "s": [
+     [
+      "m",
+      160,
+      40,
+      150,
+      12,
+      "External oblique"
+     ],
+     [
+      "m",
+      160,
+      70,
+      150,
+      14,
+      "Internal oblique"
+     ],
+     [
+      "m",
+      160,
+      100,
+      150,
+      10,
+      "Transversus abdominis"
+     ],
+     [
+      "f",
+      [
+       0,
+       118,
+       320,
+       120
+      ],
+      "Transversalis fascia",
+      70,
+      134
+     ]
+    ],
+    "nd": [
+     8,
+     30,
+     172,
+     114
+    ],
+    "la": [
+     172,
+     114,
+     60,
+     5
+    ]
+   },
+   "cov": [
+    "groin"
+   ],
+   "cov2": [
+    "abd-low",
+    "hip"
+   ],
+   "anat": [
+    "T12 (subcostal) and L1 (iliohypogastric, ilioinguinal) run deep to transversus abdominis before entering the TAP more anteriorly."
+   ],
+   "steps": [
+    "Find the three muscles at the posterior axillary line.",
+    "Pass through transversus abdominis and inject so the fascia separates from the muscle."
+   ],
+   "comp": [
+    "Peritoneal or bowel puncture",
+    "Femoral nerve spread (leg weakness)"
+   ],
+   "tips": [
+    "Inject just through transversus abdominis: too deep is intraperitoneal."
+   ],
+   "pearls": [
+    "Targets T12–L1 proximally, which lateral TAP blocks rarely reach."
+   ],
+   "refs": [
+    {
+     "t": "Hebbard PD. Transversalis fascia plane block (letter). Can J Anaesth 2009",
+     "u": "https://www.doi.org/10.1007/s12630-009-9110-1"
+    },
+    {
+     "t": "TFP vs QL block in children: RCT. BMC Anesthesiol 2023",
+     "u": "https://bmcanesthesiol.biomedcentral.com/articles/10.1186/s12871-023-02043-x"
+    }
+   ]
+  },
+  {
+   "id": "ilioinguinal",
+   "cat": "abdo",
+   "short": "II/IH",
+   "name": "Ilioinguinal and iliohypogastric nerve block",
+   "tag": "Inguinal region · L1",
+   "summary": "Both L1 nerves run between internal oblique and transversus abdominis just medial and superior to the ASIS. With ultrasound they are seen as two small ovals side by side, often with the deep circumflex iliac artery nearby.",
+   "ind": [
+    "Inguinal hernia repair (adults and children)",
+    "Orchidopexy (with genital branch cover)",
+    "Caesarean section Pfannenstiel (adjunct)"
+   ],
+   "pos": "Supine",
+   "probe": "Linear, on a line from the ASIS to the umbilicus, just medial to the ASIS",
+   "needle": "In-plane, medial to lateral",
+   "target": "Plane between internal oblique and transversus abdominis, around both nerves",
+   "vol": "Children: 0.1 mL/kg of 0.25% in RCTs; ultrasound allows small volumes",
+   "cover": "Groin, upper medial thigh, anterior scrotum or labia",
+   "spares": "Genital branch of the genitofemoral nerve (spermatic cord); peritoneum",
+   "sono": "The ASIS casts a bony shadow; medial to it the three layers (EO aponeurosis, IO, TA) with the two nerves in the IO–TA plane and the DCIA close by.",
+   "us": {
+    "probe": "lin",
+    "l": "Medial",
+    "r": "Lateral (ASIS)",
+    "s": [
+     [
+      "b",
+      240,
+      72,
+      300,
+      90,
+      "ASIS"
+     ],
+     [
+      "m",
+      120,
+      38,
+      110,
+      10,
+      "EO aponeurosis"
+     ],
+     [
+      "m",
+      120,
+      68,
+      110,
+      16,
+      "Internal oblique"
+     ],
+     [
+      "m",
+      120,
+      104,
+      110,
+      12,
+      "Transversus abdominis"
+     ],
+     [
+      "n",
+      160,
+      88,
+      4,
+      "IH",
+      152,
+      78
+     ],
+     [
+      "n",
+      188,
+      89,
+      4,
+      "II",
+      196,
+      78
+     ],
+     [
+      "a",
+      210,
+      92,
+      3,
+      ""
+     ]
+    ],
+    "nd": [
+     8,
+     40,
+     168,
+     88
+    ],
+    "la": [
+     176,
+     89,
+     30,
+     6
+    ]
+   },
+   "cov": [
+    "groin"
+   ],
+   "side": "transient femoral nerve block (leg weakness) in some patients",
+   "anat": [
+    "Iliohypogastric (L1) and ilioinguinal (L1) pierce transversus abdominis near the iliac crest and run between IO and TA medial to the ASIS.",
+    "Landmark technique: 2 cm medial and 2 cm superior to the ASIS, injecting in the EO/IO and IO/TA planes."
+   ],
+   "steps": [
+    "Find the ASIS and the three layers medial to it; identify the two nerves.",
+    "Inject around both nerves in the IO–TA plane."
+   ],
+   "comp": [
+    "Femoral nerve block (spread under fascia iliaca)",
+    "Bowel puncture (rare)",
+    "Haematoma"
+   ],
+   "tips": [
+    "Inject close to the ASIS where the nerves are reliably in the IO–TA plane.",
+    "Surgeon can infiltrate the cord (genital branch) if needed."
+   ],
+   "pearls": [
+    "II/IH block misses the genital branch of the genitofemoral nerve.",
+    "Ultrasound improves success and lowers the volume in children (Willschke 2005)."
+   ],
+   "refs": [
+    {
+     "t": "Ilioinguinal/iliohypogastric block in children (PMC4744206)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744206/"
+    },
+    {
+     "t": "Springer: Ilioinguinal and iliohypogastric nerve blocks (landmarks)",
+     "u": "https://link.springer.com/10.1007/978-0-387-79964-3_31"
+    },
+    {
+     "t": "TFP vs II/IH block in children: trial NCT03520907",
+     "u": "https://clinicaltrials.gov/study/NCT03520907"
+    }
+   ]
   }
  ]
 }
