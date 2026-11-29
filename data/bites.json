@@ -5093,6 +5093,141 @@
    "created": "2026-11-29",
    "updated": "2026-11-29",
    "seen": 1
+  },
+  {
+   "id": "remifentanil",
+   "cat": "Drugs",
+   "title": "Remifentanil",
+   "aliases": [
+    "Ultiva",
+    "remi",
+    "remifentanil infusion",
+    "remifentanil TCI",
+    "remifentanil PCA",
+    "ultrashort opioid"
+   ],
+   "summary": "Remifentanil is an ultra-short-acting µ-opioid agonist, about as potent as fentanyl. Its ester side chain is broken down by esterases in blood and tissues, so it does not build up however long you run it. That makes it easy to titrate as an infusion, but its effect also disappears within minutes of stopping, so you must plan analgesia for afterwards.",
+   "sections": [
+    {
+     "h": "Pharmacology",
+     "rows": [
+      [
+       "Class",
+       "Anilidopiperidine (fentanyl family), selective µ-agonist"
+      ],
+      [
+       "Metabolism",
+       "Non-specific esterases in plasma, RBCs and tissues → remifentanil acid (very weak, renally excreted). Not affected by liver or kidney failure or pseudocholinesterase deficiency"
+      ],
+      [
+       "Onset / offset",
+       "Onset about 1 min; offset 3–10 min"
+      ],
+      [
+       "Half-lives",
+       "Elimination t½ about 10 min; context-sensitive half-time about 3–4 min (3.2 min), flat even after 8+ h infusions"
+      ],
+      [
+       "Other numbers",
+       "pKa 7.07 (mostly un-ionised at body pH → fast brain entry); ~70% protein bound; clearance 3–4× liver blood flow"
+      ],
+      [
+       "Potency",
+       "Similar to fentanyl; 16–70× alfentanil"
+      ]
+     ]
+    },
+    {
+     "h": "Preparation and adult dosing (label)",
+     "rows": [
+      [
+       "Reconstitute",
+       "1 mL per mg → 1 mg/mL; dilute to 20, 25 or 50 mcg/mL (e.g. 1 mg in 50 mL = 20 mcg/mL)"
+      ],
+      [
+       "Induction",
+       "0.5–1 mcg/kg/min with a hypnotic; optional 1 mcg/kg bolus over 30–60 s if intubating within 8 min"
+      ],
+      [
+       "Maintenance",
+       "0.25 mcg/kg/min with propofol or isoflurane (range 0.05–2); 0.4 with 66% N₂O; boluses of 1 mcg/kg"
+      ],
+      [
+       "Post-op continuation",
+       "0.1 mcg/kg/min (0.025–0.2), adjust by 0.025 every 5 min; no boluses; above 0.2 the respiratory rate may drop below 8"
+      ],
+      [
+       "Sedation / MAC",
+       "Alone: 0.1 mcg/kg/min from 5 min before the block, then about 0.05; halve with 2 mg midazolam"
+      ],
+      [
+       "Cardiac surgery",
+       "About 1 mcg/kg/min (maintenance range 0.125–4)"
+      ],
+      [
+       "Elderly / obese",
+       "Over 65: halve the starting dose. Obese (over 30% above IBW): dose on ideal body weight"
+      ],
+      [
+       "Blood level",
+       "Each 0.1 mcg/kg/min rise adds about 2.5 ng/mL; spontaneous breathing returns at about 4–5 ng/mL (no other agents)"
+      ]
+     ]
+    },
+    {
+     "h": "Uses",
+     "items": [
+      "Opioid part of TIVA/balanced anaesthesia when fast, predictable wake-up is wanted (neuro, day case, short stimulating procedures)",
+      "Blunting the intubation and laryngoscopy response; intubation without relaxant (with propofol)",
+      "Conscious sedation, awake fibreoptic intubation, sedation for blocks",
+      "Labour PCA when neuraxial is not possible: typical 40 mcg bolus, 2 min lockout (range 10–50 mcg), no background infusion",
+      "ICU analgesia-based sedation (EU-approved for up to 3 days in ventilated adults)"
+     ]
+    },
+    {
+     "h": "Side effects and cautions",
+     "items": [
+      "Respiratory depression and apnoea, especially with boluses in spontaneously breathing patients",
+      "Chest wall (muscle) rigidity with rapid boluses or high doses; treat by slowing/stopping, NMBA or naloxone",
+      "Bradycardia (responds to atropine/glycopyrrolate or ephedrine) and hypotension",
+      "Rapid loss of analgesia on stopping: give longer-acting opioid, regional block or non-opioids before the end",
+      "Remifentanil-induced hyperalgesia / acute tolerance: higher intra-op doses linked to more pain and morphine use after surgery",
+      "Flush the line at the end: drug left in the cannula or tubing has caused apnoea and rigidity later",
+      "Formulation contains glycine: not for epidural or intrathecal use",
+      "Not recommended as the sole agent for general anaesthesia",
+      "CPB: levels fall at bypass start; in hypothermia reduce the rate by about 30% per 5 °C drop",
+      "Labour PCA: continuous SpO₂, 1:1 midwife in the room, oxygen and bag-mask ready"
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Why does the CSHT stay flat? Elimination by esterases is so fast that it, not redistribution, drives the fall in level",
+      "Metabolite remifentanil acid is 1/300–1/4600 as potent; renally excreted, clinically insignificant",
+      "Plasma cholinesterase deficiency does not prolong it (unlike succinylcholine and mivacurium)",
+      "Infusion-only drug (no long-acting effect): plan the 'transition analgesia'",
+      "Compare: fentanyl CSHT climbs with infusion time (about 200 min after a 6 h infusion); remifentanil stays about 3–4 min at any duration"
+     ]
+    }
+   ],
+   "pearl": "Remi stops when the pump stops: give the long-acting analgesic before you switch it off, and flush the line.",
+   "refs": [
+    {
+     "title": "Beers R, Camporesi E. Remifentanil update: clinical science and utility. CNS Drugs 2004;18:1085–104",
+     "url": "https://doi.org/10.2165/00023210-200418150-00004"
+    },
+    {
+     "title": "Fletcher D, Martinez V. Opioid-induced hyperalgesia in patients after surgery: systematic review and meta-analysis. Br J Anaesth 2014;112:991–1004",
+     "url": "https://doi.org/10.1093/bja/aeu137"
+    },
+    {
+     "title": "Ronel I, Weiniger CF. Non-regional analgesia for labour: remifentanil in obstetrics. BJA Educ 2019;19:357–61",
+     "url": "https://doi.org/10.1016/j.bjae.2019.07.002"
+    }
+   ],
+   "created": "2026-11-29",
+   "updated": "2026-11-29",
+   "seen": 1
   }
  ]
 }

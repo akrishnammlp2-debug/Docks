@@ -3,6 +3,19 @@
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
   {
+   "id": "15581380",
+   "added": "2026-11-29",
+   "topic": "remifentanil",
+   "title": "Remifentanil update: clinical science and utility.",
+   "journal": "CNS Drugs",
+   "year": 2004,
+   "type": "Review",
+   "why": "Covers remifentanil's esterase metabolism, flat CSHT, clinical uses and the post-op analgesia gap.",
+   "doi": "10.2165/00023210-200418150-00004",
+   "pmid": "15581380",
+   "url": "https://doi.org/10.2165/00023210-200418150-00004"
+  },
+  {
    "id": "36097573",
    "added": "2026-11-29",
    "topic": "awake fibreoptic",
