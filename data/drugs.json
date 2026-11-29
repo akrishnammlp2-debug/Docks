@@ -283,6 +283,88 @@
     "t": "UK SmPCs on emc (suxamethonium, rocuronium, vecuronium, atracurium, cisatracurium)",
     "u": "https://www.medicines.org.uk/emc/"
    }
+  },
+  {
+   "cat": "pressor",
+   "title": "Pressors and inotropes side by side",
+   "cols": [
+    "",
+    "Receptors",
+    "Usual dose",
+    "HR",
+    "SVR",
+    "Output"
+   ],
+   "rows": [
+    [
+     "Adrenaline",
+     "α, β1, β2",
+     "Infusion from about 0.05 mcg/kg/min",
+     "↑↑",
+     "↑ (↓ at low dose)",
+     "↑↑"
+    ],
+    [
+     "Noradrenaline",
+     "α > β1",
+     "0.05–1 mcg/kg/min",
+     "↔/↓",
+     "↑↑",
+     "↔/↑"
+    ],
+    [
+     "Phenylephrine",
+     "α1",
+     "25–100 mcg/min",
+     "↓ (reflex)",
+     "↑↑",
+     "↔/↓"
+    ],
+    [
+     "Ephedrine",
+     "α, β + indirect",
+     "3–6 mg boluses",
+     "↑",
+     "↑",
+     "↑"
+    ],
+    [
+     "Dobutamine",
+     "β1 > β2, α1",
+     "2.5–10 mcg/kg/min",
+     "↑",
+     "↓/↔",
+     "↑↑"
+    ],
+    [
+     "Dopamine",
+     "DA → β1 → α",
+     "2.5–20 mcg/kg/min",
+     "↑",
+     "Dose-dependent",
+     "↑"
+    ],
+    [
+     "Vasopressin",
+     "V1a",
+     "0.01–0.03 IU/min",
+     "↔/↓",
+     "↑↑",
+     "↔"
+    ],
+    [
+     "Milrinone",
+     "PDE3 (no receptor)",
+     "0.375–0.75 mcg/kg/min",
+     "↔",
+     "↓",
+     "↑↑"
+    ]
+   ],
+   "src": {
+    "t": "UK SmPCs on emc and Surviving Sepsis Campaign 2021",
+    "u": "https://sccm.org/sepsisguidelines"
+   }
   }
  ],
  "items": [
@@ -2230,6 +2312,566 @@
     {
      "t": "Bridion (sugammadex) prescribing information (FDA)",
      "u": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/022225Orig1s012lbl.pdf"
+    }
+   ]
+  },
+  {
+   "id": "adrenaline",
+   "cat": "pressor",
+   "name": "Adrenaline (epinephrine)",
+   "cls": "Endogenous catecholamine · α + β1 + β2 agonist",
+   "tag": "Anaphylaxis, cardiac arrest, inotrope; IM for anaphylaxis",
+   "calc": "Adrenaline, cardiac arrest",
+   "glance": {
+    "dose": "Anaphylaxis 0.5 mg IM (1:1000); arrest 1 mg IV every 3–5 min",
+    "onset": "Rapid (IM faster and more reliable than SC in shock)",
+    "dur": "Minutes; IM effect may last longer (local vasoconstriction)",
+    "half": "About 2–3 min"
+   },
+   "moa": [
+    "Stimulates α and β receptors: α vasoconstriction (reverses anaphylactic vasodilatation and leak), β1 inotropy and chronotropy, β2 bronchodilatation; stabilises mast cells (less urticaria, angioedema).",
+    "Net effect depends on dose."
+   ],
+   "dose": [
+    "Anaphylaxis IM (1 mg/mL, anterolateral thigh): adult and over 12: 500 mcg (0.5 mL); 6–12 years 300 mcg; 6 months–6 years 150 mcg; under 6 months 100–150 mcg. Repeat after 5 min if no better.",
+    "Refractory anaphylaxis (RCUK 2021, peripheral low-dose): 1 mg in 100 mL saline (10 mcg/mL) at 0.5–1 mL/kg/h (= 5–10 mcg/kg/h = 0.08–0.17 mcg/kg/min), titrate.",
+    "Cardiac arrest: 1 mg IV/IO every 3–5 min (children 10 mcg/kg, max 1 mg).",
+    "IV boluses in anaphylaxis only by experienced specialists (life-threatening hypertension and arrhythmias)."
+   ],
+   "pk": [
+    "Half-life 2–3 min; inactivated mainly in the liver by COMT and MAO; metabolites in urine."
+   ],
+   "organ": [
+    "CVS: ↑ HR, contractility, BP; arrhythmias, angina.",
+    "Resp: bronchodilatation.",
+    "Metabolic: hyperglycaemia (inhibits insulin), hypokalaemia, metabolic acidosis with prolonged use (lactate rises)."
+   ],
+   "ind": [
+    "Anaphylaxis",
+    "Cardiac arrest",
+    "Low cardiac output / septic shock (added when noradrenaline + vasopressin are not enough, SSC 2021)",
+    "Local vasoconstrictor with local anaesthetic"
+   ],
+   "adv": [
+    "Hypertension (cerebral haemorrhage if IV by accident), tachycardia, VF",
+    "Pulmonary oedema",
+    "Hyperglycaemia, hypokalaemia",
+    "Ischaemic necrosis at injection sites"
+   ],
+   "ci": [
+    "None absolute in anaphylaxis or arrest",
+    "With local anaesthesia of digits, ear lobes, penis (end arteries)"
+   ],
+   "organx": [
+    "Pregnancy: avoid during labour (label) except emergencies."
+   ],
+   "ix": [
+    "Non-selective β-blockers: unopposed α → severe hypertension and reflex bradycardia; poor response in anaphylaxis (glucagon may help).",
+    "TCAs: potentiate it.",
+    "Volatile anaesthetics: arrhythmias.",
+    "MAOIs: little potentiation (label)."
+   ],
+   "rev": "Overdose: short-acting; α-blocker (phentolamine) for severe hypertension, treat arrhythmias.",
+   "pearls": [
+    "IM in anaphylaxis: 0.5 mL of 1:1000 in the thigh, repeat every 5 min; two doses and still unwell = refractory → IV infusion.",
+    "Lactate rises on adrenaline infusions through faster aerobic glycolysis (β2), not always hypoperfusion (Levy, Crit Care 2006)."
+   ],
+   "refs": [
+    {
+     "t": "Adrenaline 1:1000 SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6595/smpc"
+    },
+    {
+     "t": "Resuscitation Council UK. Emergency treatment of anaphylaxis 2021 (and refractory algorithm)",
+     "u": "https://resus.org.uk/media/334/download"
+    },
+    {
+     "t": "Adrenaline 1:10,000 prefilled syringe SmPC (cardiac arrest doses)",
+     "u": "https://www.medicines.org.uk/emc/product/3448/smpc"
+    },
+    {
+     "t": "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063–e1143",
+     "u": "https://sccm.org/sepsisguidelines"
+    },
+    {
+     "t": "Levy B. Bench-to-bedside review: epinephrine in septic shock (aerobic glycolysis and lactate). Crit Care 2006",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1414043"
+    }
+   ]
+  },
+  {
+   "id": "noradrenaline",
+   "cat": "pressor",
+   "name": "Noradrenaline (norepinephrine)",
+   "cls": "Endogenous catecholamine · mainly α, some β1",
+   "tag": "First-line vasopressor in septic shock; central line preferred",
+   "glance": {
+    "dose": "0.05–1 mcg/kg/min base (70 kg start about 0.4–0.8 mg/h)",
+    "onset": "About 1 min",
+    "dur": "BP falls 1–2 min after stopping",
+    "half": "Minutes"
+   },
+   "form": "Labels state noradrenaline BASE; 2 mg tartrate = 1 mg base. Standard UK dilution 40 mcg/mL (base).",
+   "moa": [
+    "α-adrenergic vasoconstriction (main effect in vessels) and β1 inotropy in the heart; reflex bradycardia."
+   ],
+   "dose": [
+    "Start: 0.4–0.8 mg/h base for 70 kg (some start 0.2 mg/h); titrate in 0.05–0.1 mcg/kg/min steps.",
+    "Examples (70 kg): 0.05 mcg/kg/min = 0.21 mg/h; 0.1 = 0.42 mg/h; 1 = 4.2 mg/h.",
+    "SSC 2021 starting dose (common): 0.05–0.15 mcg/kg/min.",
+    "Target MAP 65 mmHg or more (SSC 2021). Wean gradually."
+   ],
+   "pk": [
+    "Very short action; up to 16% unchanged in urine, the rest as methylated and deaminated metabolites."
+   ],
+   "organ": [
+    "CVS: ↑ SVR and BP; reflex bradycardia; can cut cardiac output and organ/limb perfusion at high doses.",
+    "Uterus: may contract it and reduce placental flow."
+   ],
+   "ind": [
+    "Septic and vasodilatory shock (first line)",
+    "Hypotension under anaesthesia (low-dose peripheral infusions in many units)"
+   ],
+   "adv": [
+    "Hypertension, reflex bradycardia, arrhythmias",
+    "Peripheral, mesenteric, digital ischaemia",
+    "Extravasation necrosis",
+    "Stress cardiomyopathy"
+   ],
+   "ci": [
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Correct hypovolaemia first (or alongside).",
+    "Elderly: more sensitive."
+   ],
+   "ix": [
+    "Volatiles, MAOIs, linezolid, TCAs: severe hypertension and arrhythmias."
+   ],
+   "rev": "Extravasation: stop and infiltrate with phentolamine promptly.",
+   "pearls": [
+    "SSC 2021: noradrenaline first line; if MAP is still low add vasopressin (usually at 0.25–0.5 mcg/kg/min of noradrenaline) rather than escalating; then adrenaline.",
+    "Base vs tartrate: 4 mg base = 8 mg tartrate. Always check which your ampoule states.",
+    "Peripheral start is acceptable short term (SSC 2021) while central access is arranged."
+   ],
+   "refs": [
+    {
+     "t": "Noradrenaline 1 mg/mL concentrate SmPC (Hospira, emc)",
+     "u": "https://www.medicines.org.uk/emc/product/4115/smpc"
+    },
+    {
+     "t": "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063–e1143",
+     "u": "https://sccm.org/sepsisguidelines"
+    }
+   ]
+  },
+  {
+   "id": "phenylephrine",
+   "cat": "pressor",
+   "name": "Phenylephrine",
+   "cls": "Synthetic direct α1 agonist",
+   "tag": "Pure vasoconstrictor; first line for spinal hypotension at caesarean",
+   "glance": {
+    "dose": "Bolus 50–100 mcg (max 100 mcg per bolus); infusion 25–100 mcg/min",
+    "onset": "Within about 1 min",
+    "dur": "About 20 min after IV",
+    "half": "Short; titrates well"
+   },
+   "moa": [
+    "Almost exclusively α1 agonist → arterial and venous constriction; reflex bradycardia; no direct β effect."
+   ],
+   "dose": [
+    "Bolus 50–100 mcg, repeat to effect; one bolus no more than 100 mcg (UK label).",
+    "Infusion: start 25–50 mcg/min (= 1.5–3 mg/h), effective range 25–100 mcg/min (= 1.5–6 mg/h).",
+    "Caesarean (consensus 2018): prophylactic infusion 25–50 mcg/min from the spinal, keep SBP at 90% or more of baseline."
+   ],
+   "pk": [
+    "Vd about 340 L; renal elimination as m-hydroxymandelic acid and conjugates."
+   ],
+   "organ": [
+    "↑ SVR and BP, ↓ HR (baroreflex), cardiac output may fall.",
+    "Worse in heart failure (afterload)."
+   ],
+   "ind": [
+    "Hypotension during spinal, epidural or GA",
+    "Where tachycardia is unwanted (AS, HOCM)"
+   ],
+   "adv": [
+    "Reflex bradycardia (commonest)",
+    "Hypertension, nausea, vomiting",
+    "Extravasation necrosis"
+   ],
+   "ci": [
+    "Severe hypertension, peripheral vascular disease",
+    "Severe hyperthyroidism",
+    "Non-selective MAOIs or within 2 weeks"
+   ],
+   "organx": [
+    "Renal impairment: lower doses; cirrhosis: higher doses (label)."
+   ],
+   "ix": [
+    "MAOIs: paroxysmal hypertension, fatal hyperthermia.",
+    "Oxytocics: severe hypertension.",
+    "TCAs, volatiles, linezolid: avoid."
+   ],
+   "rev": "Bradycardia from phenylephrine: stop or reduce; anticholinergic if needed.",
+   "pearls": [
+    "Better fetal acid–base than ephedrine at caesarean (consensus): ephedrine crosses the placenta and raises fetal metabolism.",
+    "Treat HR, not just BP: if bradycardic and hypotensive, choose ephedrine or a mixed agent."
+   ],
+   "refs": [
+    {
+     "t": "Phenylephrine 50/100 mcg/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/2065/smpc"
+    },
+    {
+     "t": "Kinsella SM et al. International consensus statement on vasopressors for spinal hypotension at caesarean section. Anaesthesia 2018",
+     "u": "https://doi.org/10.1111/anae.14080"
+    },
+    {
+     "t": "Bower JR, Kinsella SM. Preventing and treating hypotension during spinal for caesarean. BJA Educ 2020",
+     "u": "https://doi.org/10.1016/j.bjae.2020.08.001"
+    }
+   ],
+   "bites": [
+    "phenylephrine"
+   ]
+  },
+  {
+   "id": "ephedrine",
+   "cat": "pressor",
+   "name": "Ephedrine",
+   "cls": "Sympathomimetic amine · direct α/β + indirect (noradrenaline release)",
+   "tag": "Raises BP and HR; tachyphylaxis; crosses the placenta",
+   "glance": {
+    "dose": "3–6 mg IV (max 9 mg per dose), every 3–4 min to 30 mg",
+    "onset": "Minutes",
+    "dur": "Longer than phenylephrine",
+    "half": "About 3 h (acidic urine) to 6 h (alkaline)"
+   },
+   "moa": [
+    "Direct α and β agonist plus indirect action (releases noradrenaline from nerve endings); weak MAO inhibitor."
+   ],
+   "dose": [
+    "3–6 mg slow IV (max 9 mg), repeated every 3–4 min, up to 30 mg; reconsider if no effect after 30 mg.",
+    "Max 150 mg in 24 h.",
+    "Under 12 years: not established."
+   ],
+   "pk": [
+    "About 77% excreted unchanged in urine; more in acidic urine.",
+    "Half-life 3 h at urine pH 5, 6 h at pH 6.3."
+   ],
+   "organ": [
+    "↑ HR, contractility, BP; bronchodilatation; CNS stimulation."
+   ],
+   "ind": [
+    "Hypotension from spinal or epidural (especially with low heart rate)"
+   ],
+   "adv": [
+    "Tachycardia, hypertension, arrhythmias",
+    "Anxiety, tremor, nausea",
+    "Fetal acidosis when used alone in large doses at caesarean"
+   ],
+   "ci": [
+    "With other indirect sympathomimetics or α agonists",
+    "Non-selective MAOIs or within 14 days"
+   ],
+   "organx": [
+    "Breastfeeding: excreted; may cause infant irritability."
+   ],
+   "ix": [
+    "Volatiles: hypertensive crisis and arrhythmias.",
+    "MAOIs: hypertension, hyperthermia.",
+    "Reserpine, methyldopa: weaker effect (depleted noradrenaline stores).",
+    "Oxytocin: hypertension."
+   ],
+   "rev": "Supportive.",
+   "pearls": [
+    "Tachyphylaxis: repeated doses work less as noradrenaline stores run down (indirect action).",
+    "Phenylephrine is preferred first line at caesarean; ephedrine is useful when HR is low."
+   ],
+   "refs": [
+    {
+     "t": "Ephedrine 3 mg/mL SmPC (Aguettant, emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/28804/spc"
+    },
+    {
+     "t": "Kinsella SM et al. International consensus statement on vasopressors for spinal hypotension at caesarean section. Anaesthesia 2018",
+     "u": "https://doi.org/10.1111/anae.14080"
+    }
+   ]
+  },
+  {
+   "id": "dobutamine",
+   "cat": "pressor",
+   "name": "Dobutamine",
+   "cls": "Synthetic catecholamine (racemate) · mainly β1",
+   "tag": "Inotrope for low cardiac output; may drop BP (β2)",
+   "glance": {
+    "dose": "2.5–10 mcg/kg/min (up to 40)",
+    "onset": "1–2 min; steady state 10–12 min",
+    "dur": "Minutes after stopping",
+    "half": "2–3 min"
+   },
+   "moa": [
+    "β1 agonist (inotropy) with some cardiac α1; peripheral β2 (vasodilatation) and slight α effects."
+   ],
+   "dose": [
+    "Most adults 2.5–10 mcg/kg/min (= 0.15–0.6 mg/kg/h); up to 40 mcg/kg/min in some.",
+    "Children: 5 mcg/kg/min start, 2–20 mcg/kg/min.",
+    "Stress echo protocols go up to 50 mcg/kg/min."
+   ],
+   "pk": [
+    "Tissue and liver metabolism to glucuronides and inactive 3-O-methyldobutamine."
+   ],
+   "organ": [
+    "↑ contractility and cardiac output; HR rises (30 bpm or more is very common).",
+    "BP may rise or fall (β2 vasodilatation).",
+    "Arrhythmias."
+   ],
+   "ind": [
+    "Cardiogenic shock / low output",
+    "Septic shock with poor cardiac function (added to noradrenaline, SSC 2021)",
+    "Stress echocardiography"
+   ],
+   "adv": [
+    "Tachycardia, ventricular ectopics, VT, AF",
+    "Hypotension or hypertension",
+    "Tolerance after 72 h"
+   ],
+   "ci": [
+    "Obstruction to filling or outflow (tamponade, constrictive pericarditis, HOCM, severe AS)",
+    "Hypovolaemia",
+    "Phaeochromocytoma"
+   ],
+   "organx": [
+    "Correct hypovolaemia first."
+   ],
+   "ix": [
+    "β-blockers block its effect (α effects may then raise BP)."
+   ],
+   "rev": "Stop or reduce: effects fade within minutes.",
+   "pearls": [
+    "Inodilator: improves output without much rise in SVR.",
+    "SSC 2021: add dobutamine (or switch to adrenaline) for septic shock with cardiac dysfunction and ongoing hypoperfusion."
+   ],
+   "refs": [
+    {
+     "t": "Dobutamine SmPC (hameln, emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/21491/spc"
+    },
+    {
+     "t": "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063–e1143",
+     "u": "https://sccm.org/sepsisguidelines"
+    }
+   ]
+  },
+  {
+   "id": "dopamine",
+   "cat": "pressor",
+   "name": "Dopamine",
+   "cls": "Endogenous catecholamine · dose-dependent DA, β1, α",
+   "tag": "Dose decides the receptor; no longer used for \"renal protection\"",
+   "glance": {
+    "dose": "2.5–5 mcg/kg/min start; up to 20–50 mcg/kg/min",
+    "onset": "Minutes",
+    "dur": "Minutes",
+    "half": "About 2 min"
+   },
+   "moa": [
+    "0.5–2 mcg/kg/min: dopaminergic (renal and mesenteric vasodilatation).",
+    "2–10 mcg/kg/min: adds β1 (inotropy).",
+    "Higher: α vasoconstriction. Little β2 effect.",
+    "About 25% is converted to noradrenaline in nerve terminals."
+   ],
+   "dose": [
+    "Start 2.5 mcg/kg/min (= 0.15 mg/kg/h); in severe cases 5 mcg/kg/min, rising by 5–10 to 20–50 mcg/kg/min.",
+    "Large vein; never in alkaline solutions (inactivated).",
+    "On MAOIs: start at one tenth of the usual dose."
+   ],
+   "pk": [
+    "MAO and COMT in liver, kidney, plasma → homovanillic acid; half-life about 2 min."
+   ],
+   "organ": [
+    "Tachycardia and arrhythmias (more than noradrenaline).",
+    "Gangrene at 10–14 mcg/kg/min or more in vascular disease.",
+    "Suppresses prolactin and TSH."
+   ],
+   "ind": [
+    "Shock when noradrenaline is unavailable (SSC 2021 alternative, careful in arrhythmia-prone patients)"
+   ],
+   "adv": [
+    "Tachycardia, ectopics, fatal ventricular arrhythmias (rare)",
+    "Nausea, vomiting",
+    "Limb ischaemia, extravasation necrosis"
+   ],
+   "ci": [
+    "Phaeochromocytoma, hyperthyroidism",
+    "Uncorrected tachyarrhythmias or VF",
+    "Halogenated anaesthetics (label)"
+   ],
+   "organx": [
+    "Correct hypovolaemia first."
+   ],
+   "ix": [
+    "MAOIs: potentiate (one tenth dose).",
+    "IV phenytoin: hypotension, bradycardia.",
+    "Volatiles: arrhythmias."
+   ],
+   "rev": "Extravasation: infiltrate 5–10 mg phentolamine in 10–15 mL saline.",
+   "pearls": [
+    "\"Renal dose\" dopamine (2 mcg/kg/min) gave no renal protection in the ANZICS trial (Lancet 2000).",
+    "SOAP II (NEJM 2010): dopamine caused more arrhythmias than noradrenaline in shock, one reason noradrenaline is first line."
+   ],
+   "refs": [
+    {
+     "t": "Dopamine 40 mg/mL SmPC (Hospira, emc)",
+     "u": "https://medicines.org.uk/emc/product/3789/smpc"
+    },
+    {
+     "t": "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063–e1143",
+     "u": "https://sccm.org/sepsisguidelines"
+    },
+    {
+     "t": "Bellomo R et al (ANZICS). Low-dose dopamine in early renal dysfunction. Lancet 2000",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/11191541/"
+    },
+    {
+     "t": "De Backer D et al. Dopamine vs norepinephrine in shock (SOAP II). N Engl J Med 2010",
+     "u": "https://doi.org/10.1056/NEJMoa0907118"
+    }
+   ]
+  },
+  {
+   "id": "vasopressin",
+   "cat": "pressor",
+   "name": "Vasopressin (argipressin)",
+   "cls": "Peptide hormone · V1a (vessels), V2 (kidney) agonist",
+   "tag": "Catecholamine-sparing second pressor in septic shock; doses in IU/min",
+   "glance": {
+    "dose": "0.01 IU/min, up to 0.03 IU/min",
+    "onset": "Steady state about 30 min",
+    "dur": "Minutes",
+    "half": "Under 10 min"
+   },
+   "moa": [
+    "V1a on arterial smooth muscle → ↑ intracellular Ca²⁺ → vasoconstriction (not adrenergic, so works in acidosis and catecholamine resistance).",
+    "V2 → antidiuresis; also haemostatic and CNS effects."
+   ],
+   "dose": [
+    "Septic shock: 0.01 IU/min (= 0.6 IU/h), increase every 15–20 min to max 0.03 IU/min (= 1.8 IU/h); target MAP 65–75.",
+    "Above 0.03 IU/min only in emergencies (skin and gut necrosis, cardiac arrest).",
+    "Only with catecholamines; taper slowly; never as a rapid bolus for shock."
+   ],
+   "pk": [
+    "Metabolised in kidney and liver; about 5% unchanged in urine; half-life under 10 min."
+   ],
+   "organ": [
+    "↑ SVR and BP; HR may fall; less noradrenaline needed.",
+    "Gut, digital and myocardial ischaemia.",
+    "Hyponatraemia; diabetes insipidus after stopping (rare)."
+   ],
+   "ind": [
+    "Catecholamine-refractory septic shock (added to noradrenaline)",
+    "Variceal bleeding (older use)"
+   ],
+   "adv": [
+    "Arrhythmia, myocardial ischaemia",
+    "Mesenteric and digital ischaemia, skin necrosis",
+    "Hyponatraemia, water overload"
+   ],
+   "ci": [
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Caution in coronary or vascular disease, epilepsy, asthma, heart failure."
+   ],
+   "ix": [
+    "Carbamazepine, TCAs, fludrocortisone: more antidiuresis.",
+    "Lithium, demeclocycline, noradrenaline: less antidiuresis.",
+    "Ganglion blockers: more pressor sensitivity."
+   ],
+   "rev": "Stop gradually; treat ischaemia.",
+   "pearls": [
+    "SSC 2021: add vasopressin rather than escalating noradrenaline (usually at 0.25–0.5 mcg/kg/min noradrenaline).",
+    "Units matter: IU (argipressin) are not \"pressor units\" of other products."
+   ],
+   "refs": [
+    {
+     "t": "Empressin (argipressin) SmPC (AEMPS, Spain)",
+     "u": "https://cima.aemps.es/cima/dochtml/ft/83405/FT_83405.html"
+    },
+    {
+     "t": "Argipressin 20 IU/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/4117/smpc"
+    },
+    {
+     "t": "Evans L et al. Surviving Sepsis Campaign: international guidelines 2021. Crit Care Med 2021;49:e1063–e1143",
+     "u": "https://sccm.org/sepsisguidelines"
+    }
+   ]
+  },
+  {
+   "id": "milrinone",
+   "cat": "pressor",
+   "name": "Milrinone",
+   "cls": "Bipyridine · phosphodiesterase-3 inhibitor",
+   "tag": "Inodilator: more output, lower SVR and PVR; renally cleared",
+   "glance": {
+    "dose": "Load 50 mcg/kg over 10 min; 0.375–0.75 mcg/kg/min",
+    "onset": "Minutes (with load)",
+    "dur": "Hours (half-life 2.3–2.4 h)",
+    "half": "2.3–2.4 h (heart failure)"
+   },
+   "moa": [
+    "Inhibits PDE3 → ↑ cAMP in heart (inotropy, better relaxation) and vessels (vasodilatation); bypasses β receptors."
+   ],
+   "dose": [
+    "Load 50 mcg/kg over 10 min; then 0.375–0.75 mcg/kg/min (= 22.5–45 mcg/kg/h); max 1.13 mg/kg/day.",
+    "Renal impairment (same load): CrCl 50 → 0.43; 30 → 0.33; 10 → 0.23; 5 → 0.2 mcg/kg/min.",
+    "Usually 48–72 h in heart failure; after cardiac surgery rarely more than 12 h."
+   ],
+   "pk": [
+    "Mainly renal (90% in 8 h; active secretion).",
+    "Half-life 2.3–2.4 h in heart failure; longer in renal failure."
+   ],
+   "organ": [
+    "↑ cardiac output, ↓ PCWP and SVR, little change in HR or myocardial O₂ use.",
+    "Hypotension (vasodilatation)."
+   ],
+   "ind": [
+    "Low output after cardiac surgery",
+    "Acute severe heart failure",
+    "Right heart failure / pulmonary hypertension (off-label uses)",
+    "Patients on β-blockers needing inotropy"
+   ],
+   "adv": [
+    "Ventricular and supraventricular arrhythmias",
+    "Hypotension",
+    "Thrombocytopenia (longer infusions, children)",
+    "Headache, hypokalaemia"
+   ],
+   "ci": [
+    "Severe hypovolaemia",
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Renal impairment: lower maintenance (table).",
+    "Not straight after acute MI (label)."
+   ],
+   "ix": [
+    "Precipitates with furosemide or bumetanide in the same line.",
+    "Do not dilute in sodium bicarbonate."
+   ],
+   "rev": "No antidote; long half-life, so stop early and support BP with a vasopressor.",
+   "pearls": [
+    "Works when β receptors are down-regulated or blocked.",
+    "Often paired with noradrenaline to offset the fall in SVR."
+   ],
+   "refs": [
+    {
+     "t": "Primacor (milrinone) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/1460/smpc"
     }
    ]
   }
