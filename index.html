@@ -2323,6 +2323,7 @@ body.wide .fdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bd-key{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 3px 0 6px}
 .bd-key1{background:var(--accent);opacity:.62}
 .bd-key2{border:1px dashed var(--accent)}
+.drg-t{border-collapse:collapse;font-size:13px;min-width:600px}.drg-t thead th{white-space:nowrap}.drg-t th,.drg-t td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.drg-t thead th{font-weight:700}.drg-t tbody th{font-weight:600;white-space:nowrap}#sheet .tblwrap{background:#fff}#sheet .drg-t th,#sheet .drg-t td{border-color:#e2dde0;color:#22201f}
 .blk-f summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none}
 .blk-f summary::-webkit-details-marker{display:none}
 .blk-f[open] summary .lv-chev{transform:rotate(90deg)}
@@ -2412,9 +2413,9 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.19 · Nerve blocks (all 44)';
+const APP_VERSION = '6.20 · Drugs';
 const KEY = 'studydesk.v1';
-const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks'];
+const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
 /* ---------- icons ---------- */
 const IC = {
@@ -3242,6 +3243,7 @@ function pageStudy() {
     h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
     h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((a, x) => a + osceN(x), 0), 'card') : '');
     h += afold('blocks', '💉 Nerve blocks', blocksSection(), BLK().length ? plural(BLK().length, 'block') : '');
+    h += afold('drugs', '💊 Drugs', drugsSection(), DRG().length ? plural(DRG().length, 'drug') : '');
     return h;
   }
   h += w;
@@ -4175,6 +4177,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
+    it('drugs', '💊 Drugs', ['Academics › Library › Drugs. Filter by group with the chips; tap a drug for its class, an at-a-glance card (dose, onset, duration, half-life) and folds for how it works, doses, kinetics, effects on the body, uses, side effects, contraindications, kidney/liver/age/pregnancy, interactions, reversal and viva pearls. Groups with a ⚖️ table compare the drugs side by side.', 'Every card lists its sources (drug label/SmPC, BJA Education). Infusion rates are always given per minute and per hour. Dose for a weight opens OT calculators, which own the weight-based numbers.']),
     it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Got it brings the card back after 4, 10, 25 and then 60 days; Again brings it back in 2 days. ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
@@ -5982,6 +5985,37 @@ function blkLastSheet() { openSheet(`<div class="sheet-in note">${sheetHead('Loc
   <h3 class="sh">Lipid emulsion 20%</h3><ul class="note-ul"><li>Bolus 1.5 mL/kg over 1 minute, then infusion 15 mL/kg/h.</li><li>After 5 minutes, if still unstable: up to 2 more boluses (5 minutes apart) and double the infusion to 30 mL/kg/h.</li><li>Maximum 12 mL/kg in total.</li></ul>
   <div class="btns"><button type="button" class="btn ghost" data-act="blk-dose">Weight-based numbers</button></div>
   <ol class="note-refs"><li><a href="https://rcoa.ac.uk/media/7791" target="_blank" rel="noopener">AAGBI Safety Guideline: Management of severe local anaesthetic toxicity (2010)</a></li></ol></div>`); }
+/* ---------- v6.20 Drugs (Academics › Library), from data/drugs.json. Written fresh from SmPC / BJA Education; doses for a weight come from DOSE_TBL (OT calculators). ---------- */
+const DRG = () => ((D.drugs || {}).items || []);
+const DRG_CATS = () => ((D.drugs || {}).cats || []);
+let drgCat = (() => { try { return localStorage.getItem('studydesk.drgcat') || 'all'; } catch (_) { return 'all'; } })();
+const drgOpen = new Set();
+function drugsSection() { const all = DRG(); if (!all.length) return '';
+  const cats = DRG_CATS().filter(c => all.some(x => x.cat === c.id)); const L = drgCat === 'all' ? all : all.filter(x => x.cat === drgCat);
+  const tbl = ((D.drugs || {}).tables || []).filter(t => drgCat === 'all' || t.cat === drgCat);
+  const chips = `<div class="pc-chips"><button type="button" aria-pressed="${drgCat === 'all'}" data-act="drg-cat" data-id="all">All ${all.length}</button>${cats.map(c => `<button type="button" aria-pressed="${drgCat === c.id}" data-act="drg-cat" data-id="${esc(c.id)}">${esc(c.icon || '')} ${esc(c.name)} ${all.filter(x => x.cat === c.id).length}</button>`).join('')}</div>`;
+  return `<div class="sec">${chips}<div class="group">${moreCut('drg|' + drgCat, L, 5).map(x => `<button type="button" class="row" data-act="drg" data-id="${esc(x.id)}"><span class="cat-tx"><b>${esc(x.name)}</b><span>${esc(x.tag)}</span></span>${CHEV}</button>`).join('')}${moreBtn('drg|' + drgCat, L.length, 5, 'drug')}
+    ${tbl.map(t => `<button type="button" class="row" data-act="drg-tbl" data-id="${esc(t.cat)}"><span class="cat-tx"><b>⚖️ ${esc(t.title)}</b><span>Compare at a glance</span></span>${CHEV}</button>`).join('')}</div>
+    <p class="foot">Written from the drug labels (SmPC) and BJA Education; every card lists its sources. Weight-based numbers live in OT calculators.</p></div>`; }
+function drgFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${drgOpen.has(k) ? ' open' : ''} data-drgf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
+function drugSheet(id, keep) { const L = DRG(), i = L.findIndex(x => x.id === id), x = L[i]; if (!x) return; const cat = DRG_CATS().find(c => c.id === x.cat) || {}; const g = x.glance || {};
+  const ki = [['💉', 'Dose', g.dose], ['⏱', 'Onset', g.onset], ['⏳', 'Duration', g.dur], ['📉', 'Half-life', g.half]].filter(r => r[2]);
+  const inCalc = x.calc && typeof DOSE_TBL !== 'undefined' && DOSE_TBL.some(d => d.n === x.calc);
+  openSheet(`<div class="sheet-in note">${sheetHead(x.name)}
+    <div class="card"><span class="c-lab">${esc(cat.icon || '')} ${esc(cat.name || '')}</span><b>${esc(x.cls)}</b><span class="c-s">${esc(x.tag)}</span></div>
+    <h3 class="sh">At a glance</h3><div class="group">${ki.map(([e, l, v]) => `<div class="row kv calc-o"><span class="r-l">${e} ${l}<small>${esc(v)}</small></span></div>`).join('')}</div>
+    ${inCalc ? `<div class="group"><button type="button" class="row" data-act="blk-dose"><span class="cat-tx"><b>🧮 Dose for a weight</b><span>Opens OT calculators › Drug doses</span></span>${CHEV}</button></div>` : ''}
+    ${x.form ? `<p class="dose-n">${esc(x.form)}</p>` : ''}
+    ${drgFold(id, 'moa', 'How it works', blkUl(x.moa))}${drgFold(id, 'dose', 'Doses', blkUl(x.dose))}${drgFold(id, 'pk', 'Kinetics', blkUl(x.pk))}${drgFold(id, 'organ', 'Effects on the body', blkUl(x.organ))}
+    ${drgFold(id, 'ind', 'Uses', blkUl(x.ind))}${drgFold(id, 'adv', 'Side effects', blkUl(x.adv))}${drgFold(id, 'ci', 'Contraindications', blkUl(x.ci))}${drgFold(id, 'organx', 'Kidney, liver, age, pregnancy', blkUl(x.organx))}
+    ${drgFold(id, 'ix', 'Interactions', blkUl(x.ix))}${drgFold(id, 'rev', 'Reversal and overdose', x.rev ? `<p>${esc(x.rev)}</p>` : '')}${drgFold(id, 'viva', '⭐ Viva pearls', blkUl(x.pearls))}
+    ${(x.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${x.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
+    <p class="foot">A revision summary, not a prescribing guide. Check the current label and your department's protocols.</p>
+    <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="drg" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="drg" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); }
+function drugTableSheet(cat) { const t = ((D.drugs || {}).tables || []).find(x => x.cat === cat); if (!t) return;
+  openSheet(`<div class="sheet-in note">${sheetHead(t.title)}<div class="tblwrap"><table class="drg-t"><thead><tr>${t.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, j) => j ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>
+    ${t.src ? `<ol class="note-refs"><li><a href="${esc(t.src.u)}" target="_blank" rel="noopener">${esc(t.src.t)}</a></li></ol>` : ''}</div>`); }
+document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.drgf) d.open ? drgOpen.add(d.dataset.drgf) : drgOpen.delete(d.dataset.drgf); }, true);
 /* ---------- v6.04 Marvel & DC countdown (Off duty), from data/heroes.json (sourced dates; past ones drop off) ---------- */
 const HEROES = () => ((D.heroes || {}).items || []).filter(x => x.d >= today()).sort((a, b) => a.d.localeCompare(b.d));
 function heroShelf() { if (state.settings.heroOn === false) return ''; const L = HEROES(); if (!L.length) return '';
@@ -6316,6 +6350,7 @@ function renderSearch(q) {
     .map(t => { const s = byId(state.subjects, t.subjectId); const notes = state.log.filter(l => l.topicId === t.id && l.note && hit(l.note)).map(l => l.note);
       return row(`data-act="sres-topic" data-id="${t.id}"`, t.name, [s && s.name, t.pointer, notes[0] && '“' + notes[0] + '”'].filter(Boolean).join(' · ')); }));
   add('Bite-size', BITES().filter(x => hit(x.title, x.cat, x.pearl, x.summary, ...(x.aliases || []), ...(x.points || []), ...(x.sections || []).flatMap(sc => [sc.h, ...(sc.items || []), ...(sc.rows || []).flat()]))).map(x => row(`data-act="bite" data-id="${esc(x.id)}"`, x.title, 'Bite · ' + x.cat)));
+  add('Drugs', DRG().filter(x => hit(x.name, x.cls, x.tag, ...(x.ind || []), ...(x.pearls || []))).map(x => row(`data-act="drg" data-id="${esc(x.id)}"`, x.name, 'Drug · ' + x.cls)));
   add('Nerve blocks', BLK().filter(x => hit(x.name, x.short, x.tag, x.summary, x.cover, ...(x.ind || []), ...(x.pearls || []))).map(x => row(`data-act="blk" data-id="${esc(x.id)}"`, x.name, 'Block · ' + x.tag)));
   { const A = ART(); add('Paintings', [A.today, ...(A.history || [])].filter(Boolean).filter((x, i, arr) => arr.findIndex(y => y.date === x.date) === i).map((x, i) => [x, i]).filter(([x]) => hit(x.title, x.artist, x.movement, x.where)).map(([x, i]) => row(`data-act="art-past" data-i="${i}"`, x.title, 'Painting · ' + x.artist))); }
   { const S = SHOP().stores || {}; const hits = []; Object.entries(S).forEach(([k, st]) => (st.orders || []).forEach(o => o.items.forEach(i => { if (hit(i.n)) hits.push(row(`data-act="shop-open" data-id="${esc(k)}"`, i.n, 'My orders · ' + st.name + ' · ' + catDate(o.date))); }))); add('My orders', hits.slice(0, 12)); }
@@ -6556,6 +6591,9 @@ document.addEventListener('click', e => {
     case 'pack-rm': { const P = { ...(state.packs || {}) }; delete P[id]; state.packs = P; commit('List deleted'); closeSheet(); break; }
     case 'osce-set': osceSetSheet(b.dataset.id); break;
     case 'blk': blockSheet(b.dataset.id); break;
+    case 'drg': drugSheet(b.dataset.id); break;
+    case 'drg-cat': drgCat = b.dataset.id; try { localStorage.setItem('studydesk.drgcat', drgCat); } catch (_) {} render(); break;
+    case 'drg-tbl': drugTableSheet(b.dataset.id); break;
     case 'blk-cat': blkCat = b.dataset.id; try { localStorage.setItem('studydesk.blkcat', blkCat); } catch (_) {} render(); break;
     case 'blk-us': blkUS[b.dataset.k] = !blkUS[b.dataset.k]; blockSheet(b.dataset.id, true); break;
     case 'blk-last': blkLastSheet(); break;

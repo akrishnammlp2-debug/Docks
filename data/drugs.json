@@ -1,0 +1,759 @@
+{
+ "updated": "2026-11-29",
+ "rule": "Every fact checked against the drug label (UK SmPC on emc, EMA or FDA) and BJA Education or the original paper before it goes in, written in our own words. Infusion rates always give per minute and per hour. Weight-based numbers come from DOSE_TBL in index.html (one owner). Never remove a drug.",
+ "cats": [
+  {
+   "id": "induction",
+   "name": "Induction agents",
+   "icon": "😴"
+  },
+  {
+   "id": "sedative",
+   "name": "Sedatives",
+   "icon": "🌙"
+  },
+  {
+   "id": "opioid",
+   "name": "Opioids",
+   "icon": "🌿"
+  },
+  {
+   "id": "analgesic",
+   "name": "Non-opioid analgesics",
+   "icon": "💊"
+  },
+  {
+   "id": "nmb",
+   "name": "Muscle relaxants",
+   "icon": "⚡"
+  },
+  {
+   "id": "reversal",
+   "name": "Reversal",
+   "icon": "🔄"
+  },
+  {
+   "id": "pressor",
+   "name": "Pressors & inotropes",
+   "icon": "❤️"
+  },
+  {
+   "id": "cardiac",
+   "name": "Cardiac & BP",
+   "icon": "🫀"
+  },
+  {
+   "id": "la",
+   "name": "Local anaesthetics",
+   "icon": "💉"
+  },
+  {
+   "id": "emergency",
+   "name": "Emergency",
+   "icon": "🚨"
+  },
+  {
+   "id": "obstetric",
+   "name": "Obstetric",
+   "icon": "🤰"
+  },
+  {
+   "id": "other",
+   "name": "Other",
+   "icon": "🧪"
+  }
+ ],
+ "tables": [
+  {
+   "cat": "induction",
+   "title": "Induction agents side by side",
+   "cols": [
+    "",
+    "Propofol",
+    "Thiopental",
+    "Ketamine",
+    "Etomidate"
+   ],
+   "rows": [
+    [
+     "Dose (mg/kg)",
+     "1.5–2.5",
+     "4–6",
+     "1–4.5 (usually 2)",
+     "0.3"
+    ],
+    [
+     "Protein binding",
+     "98%",
+     "80%",
+     "12%",
+     "75%"
+    ],
+    [
+     "Vd (L/kg)",
+     "4.6",
+     "2.4",
+     "3",
+     "5.4"
+    ],
+    [
+     "Clearance (mL/kg/min)",
+     "25",
+     "11",
+     "19",
+     "18"
+    ],
+    [
+     "BP",
+     "↓↓",
+     "↓",
+     "↑",
+     "↔"
+    ],
+    [
+     "Breathing",
+     "Apnoea",
+     "Apnoea",
+     "Kept",
+     "Little change"
+    ],
+    [
+     "ICP",
+     "↓",
+     "↓",
+     "↑ (label)",
+     "↓"
+    ],
+    [
+     "Special",
+     "Antiemetic; PRIS",
+     "Porphyria; anticonvulsant",
+     "Bronchodilator; emergence",
+     "Adrenal block; myoclonus"
+    ]
+   ],
+   "src": {
+    "t": "Khan, Hayes, Buggy. CEACCP 2014 (Table 1) and the SmPCs",
+    "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "propofol",
+   "cat": "induction",
+   "name": "Propofol",
+   "cls": "Alkylphenol (2,6-diisopropylphenol) · GABA-A potentiator",
+   "tag": "The everyday induction agent: smooth, quick wake-up, antiemetic",
+   "calc": "Propofol",
+   "glance": {
+    "dose": "Induction 1.5–2.5 mg/kg (adults under 55)",
+    "onset": "About 30 s (one arm–brain time)",
+    "dur": "Minutes after a bolus (redistribution)",
+    "half": "Elimination 30–60 min, then a slow terminal phase"
+   },
+   "form": "1% (10 mg/mL) oil-in-water emulsion: soya bean oil, glycerol, egg lecithin; disodium edetate added to limit bacterial growth.",
+   "moa": [
+    "Potentiates GABA-A receptors, mainly through the β subunits.",
+    "May also inhibit NMDA receptors and acetylcholine release in the hippocampus and prefrontal cortex."
+   ],
+   "dose": [
+    "Induction: titrate about 40 mg every 10 s; most adults under 55 need 1.5–2.5 mg/kg. ASA 3–4: about 20 mg every 10 s.",
+    "Maintenance: 4–12 mg/kg/h (= 67–200 mcg/kg/min), or boluses of 25–50 mg.",
+    "Procedural sedation: 0.5–1 mg/kg over 1–5 min, then 1.5–4.5 mg/kg/h (= 25–75 mcg/kg/min).",
+    "ICU sedation: 0.3–4 mg/kg/h (= 5–67 mcg/kg/min); try not to exceed 4 mg/kg/h."
+   ],
+   "pk": [
+    "Clearance 1.5–2 L/min, higher than liver blood flow (extrahepatic metabolism); blood-flow dependent.",
+    "Half-lives: distribution 2–4 min, elimination 30–60 min, then a slow terminal phase.",
+    "Protein binding 98%; Vd about 4.6 L/kg (Khan 2014).",
+    "Liver conjugation to inactive metabolites; excreted in urine."
+   ],
+   "organ": [
+    "CVS: falls in SVR, contractility and preload → hypotension, worst in the elderly, shocked or hypovolaemic.",
+    "Resp: profound depression, apnoea after induction; depresses upper airway reflexes (good for LMA insertion).",
+    "CNS: lowers CMRO₂, cerebral blood flow and ICP; burst suppression at high doses; has been used to stop status epilepticus.",
+    "Antiemetic."
+   ],
+   "ind": [
+    "Induction and maintenance (TIVA, TCI)",
+    "Procedural sedation",
+    "ICU sedation in adults (not for ventilated patients aged 16 or younger)"
+   ],
+   "adv": [
+    "Hypotension, bradycardia, apnoea",
+    "Pain on injection (lidocaine or MCT emulsions reduce it)",
+    "Rare: anaphylaxis, epileptiform movements",
+    "Propofol infusion syndrome (PRIS): metabolic acidosis, rhabdomyolysis, hyperkalaemia, lipaemia, hepatomegaly, renal failure, arrhythmia, Brugada-type ECG, cardiac failure"
+   ],
+   "ci": [
+    "Hypersensitivity to propofol or excipients",
+    "ICU sedation in patients aged 16 or younger",
+    "Label: do not use if hypersensitive to peanut or soya"
+   ],
+   "organx": [
+    "Liver and kidney disease: little effect on recovery from a bolus (high clearance).",
+    "Elderly and ASA 3–4: lower and slower doses."
+   ],
+   "ix": [
+    "Opioids and benzodiazepines add to hypotension and apnoea.",
+    "Raises midazolam exposure (AUC about 1.6-fold)."
+   ],
+   "rev": "No antagonist. Stop it; supportive care. For PRIS: stop propofol at once and support organs.",
+   "pearls": [
+    "PRIS threshold: the SmPC says usually above 4 mg/kg/h for more than 48 h; the BJA CEACCP review quotes a guideline maximum of 4.8 mg/kg/h for long-term ICU sedation. Viva: \"PRIS risk rises above about 4 mg/kg/h for more than 48 h, especially with sepsis, brain injury, catecholamines and steroids.\"",
+    "Egg allergy: the excipient is purified egg lecithin; the UK label carries no egg warning (soya/peanut only).",
+    "Clearance exceeds hepatic blood flow → extrahepatic metabolism (lungs, kidneys)."
+   ],
+   "refs": [
+    {
+     "t": "Propofol 1% SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/medicine/2275/spc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents I: intravenous anaesthetic agents. Contin Educ Anaesth Crit Care Pain 2014;14:100–5",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
+    }
+   ]
+  },
+  {
+   "id": "thiopental",
+   "cat": "induction",
+   "name": "Thiopental",
+   "cls": "Thiobarbiturate · GABA-A agonist",
+   "tag": "Fast, smooth induction; anticonvulsant; lowers ICP",
+   "calc": "Thiopental",
+   "glance": {
+    "dose": "Induction 4–6 mg/kg (SmPC)",
+    "onset": "One arm–brain time",
+    "dur": "5–10 min after one dose (redistribution)",
+    "half": "Elimination 9–11 h"
+   },
+   "form": "Yellowish powder with sodium carbonate; reconstituted to 2.5% (25 mg/mL); strongly alkaline (pH about 10–11).",
+   "moa": [
+    "Binds the GABA-A receptor at the β subunit (separate from the GABA and benzodiazepine sites); prolongs chloride channel opening; directly opens it at high doses."
+   ],
+   "dose": [
+    "Adult induction: 4–6 mg/kg (SmPC); individual response varies a lot. Test dose of 25–75 mg is advised.",
+    "Children 5–6 mg/kg; infants 5–8 mg/kg; newborns 3–4 mg/kg; top-ups 1 mg/kg.",
+    "Raised ICP (ventilated): 1.5–3 mg/kg boluses.",
+    "Convulsions: 75–125 mg IV as soon as possible."
+   ],
+   "pk": [
+    "Protein binding 80–90%; Vd about 2.4 L/kg.",
+    "Wakes by redistribution from brain to muscle and fat, not by metabolism.",
+    "Liver metabolism about 10–15% per hour; half-lives 2–4 h (distribution) and 9–11 h (elimination).",
+    "Repeated doses or infusion build up in fat → long recovery."
+   ],
+   "organ": [
+    "CVS: myocardial depression and venodilatation → hypotension with reflex tachycardia.",
+    "Resp: depresses ventilation; laryngospasm and bronchospasm are common (a poor choice for LMA or asthmatics).",
+    "CNS: lowers CMRO₂, CBF and ICP; anticonvulsant; burst suppression at high doses.",
+    "Antanalgesic at low doses."
+   ],
+   "ind": [
+    "Induction (classic RSI agent)",
+    "Refractory seizures, including local anaesthetic toxicity",
+    "Lowering ICP in ventilated patients"
+   ],
+   "adv": [
+    "Hypotension, laryngospasm, bronchospasm",
+    "Intra-arterial injection: arterial spasm, pain, blanching, gangrene risk",
+    "Extravasation: tissue necrosis (alkaline)",
+    "Acute porphyric crisis"
+   ],
+   "ci": [
+    "Porphyria (any barbiturate)",
+    "Respiratory obstruction, acute asthma",
+    "Severe shock",
+    "Dystrophia myotonica",
+    "Barbiturate hypersensitivity"
+   ],
+   "organx": [
+    "Liver disease and elderly: reduce the dose.",
+    "Crosses the placenta; pause breastfeeding for 12 h."
+   ],
+   "ix": [
+    "Enzyme inducer: lowers levels of warfarin, steroids, oestrogens, some antiepileptics.",
+    "Alkaline: precipitates with acidic drugs in the same line (the ketamine label warns against mixing with barbiturates)."
+   ],
+   "rev": "No antagonist. Intra-arterial injection: leave the cannula in, give saline and vasodilator through it, consider sympathetic block and heparin (department protocol).",
+   "pearls": [
+    "Dose: the SmPC says 4–6 mg/kg; the WFSA tutorial (used in your dose calculator) says 4–5 mg/kg. Viva: \"about 5 mg/kg, less in the elderly and shocked.\"",
+    "Recovery from one dose = redistribution; after infusions = slow liver metabolism (saturable, close to zero order).",
+    "Absolute contraindication: porphyria."
+   ],
+   "refs": [
+    {
+     "t": "Thiopental SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/665/smpc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents I: intravenous anaesthetic agents. Contin Educ Anaesth Crit Care Pain 2014;14:100–5",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
+    },
+    {
+     "t": "WFSA tutorial: Intravenous induction agents",
+     "u": "https://resources.wfsahq.org/?p=10965"
+    }
+   ]
+  },
+  {
+   "id": "ketamine",
+   "cat": "induction",
+   "name": "Ketamine",
+   "cls": "Phencyclidine derivative · NMDA antagonist",
+   "tag": "Dissociative: keeps BP and airway reflexes, analgesic, bronchodilator",
+   "calc": "Ketamine IV",
+   "glance": {
+    "dose": "IV 1–4.5 mg/kg (usually 2 mg/kg); IM 6.5–13 mg/kg",
+    "onset": "IV about 30 s",
+    "dur": "IV 5–10 min; IM 10 mg/kg 12–25 min",
+    "half": "Elimination about 2–3 h"
+   },
+   "moa": [
+    "Blocks NMDA receptors (glutamate); also acts at opioid, monoamine and muscarinic receptors.",
+    "Sympathomimetic: raises HR, BP and myocardial and cerebral O₂ demand."
+   ],
+   "dose": [
+    "IV induction 1–4.5 mg/kg over 60 s (2 mg/kg gives 5–10 min); IM 6.5–13 mg/kg.",
+    "Maintenance infusion 10–45 mcg/kg/min (= 0.6–2.7 mg/kg/h); top-ups ½ to full induction dose.",
+    "Analgesic and opioid-sparing doses are lower (check your department chart)."
+   ],
+   "pk": [
+    "Protein binding about 12%; Vd about 3 L/kg (Khan 2014).",
+    "Distribution half-life 10–15 min; elimination 2–3 h.",
+    "Liver CYP3A4 (also 2B6, 2C9) N-demethylation to norketamine (active, weaker); renal excretion as conjugates."
+   ],
+   "organ": [
+    "CVS: ↑ BP, HR, cardiac output, pulmonary artery pressure (direct myocardial depression may show in catecholamine-depleted patients).",
+    "Resp: little depression of drive; potent bronchodilator; airway reflexes largely kept (aspiration still possible); more secretions.",
+    "CNS: dissociative state; ↑ CBF, ICP (label) and IOP; emergence dreams, hallucinations, delirium.",
+    "Analgesia at sub-anaesthetic doses."
+   ],
+   "ind": [
+    "Induction in shock or asthma",
+    "Sedation and analgesia for procedures, burns dressings",
+    "Field and low-resource anaesthesia (IM route)",
+    "Opioid-sparing analgesia"
+   ],
+   "adv": [
+    "Emergence reactions (hallucinations, nightmares, delirium); fewer with quiet recovery and benzodiazepines",
+    "Hypertension, tachycardia",
+    "Hypersalivation",
+    "Raised IOP; nystagmus"
+   ],
+   "ci": [
+    "Where a rise in BP would be dangerous",
+    "Eclampsia or pre-eclampsia",
+    "Severe coronary or myocardial disease, stroke, head injury (label)",
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Liver disease: longer action (hepatic metabolism).",
+    "Crosses the placenta; 1.5 mg/kg or more at delivery has caused neonatal depression."
+   ],
+   "ix": [
+    "Do not mix with barbiturates or diazepam (precipitate).",
+    "CYP3A4 inhibitors raise levels; inducers lower them.",
+    "Theophylline/aminophylline lower the seizure threshold.",
+    "Volatiles prolong elimination."
+   ],
+   "rev": "No antagonist. Benzodiazepines for emergence reactions.",
+   "pearls": [
+    "ICP: the UK label still lists head injury as a contraindication; systematic reviews found no ICP rise in sedated, ventilated TBI patients (Zeiler 2014) and no evidence of harm (Gregers 2020). Viva: \"label caution, but acceptable in ventilated head injury if it keeps CPP up.\"",
+    "Only induction agent that raises BP and keeps airway reflexes.",
+    "Low protein binding (about 12%) vs propofol 98%."
+   ],
+   "refs": [
+    {
+     "t": "Ketamine SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/100751/smpc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents I: intravenous anaesthetic agents. Contin Educ Anaesth Crit Care Pain 2014;14:100–5",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
+    },
+    {
+     "t": "Zeiler FA et al. The ketamine effect on ICP in TBI. Neurocrit Care 2014",
+     "u": "https://doi.org/10.1007/s12028-013-9950-y"
+    },
+    {
+     "t": "Gregers MCT et al. Ketamine as an anesthetic for patients with acute brain injury: a systematic review. Neurocrit Care 2020",
+     "u": "https://doi.org/10.1007/s12028-020-00975-7"
+    }
+   ]
+  },
+  {
+   "id": "etomidate",
+   "cat": "induction",
+   "name": "Etomidate",
+   "cls": "Carboxylated imidazole · GABA-A (β2/β3) agonist",
+   "tag": "Most cardiovascularly stable induction agent; adrenal suppression",
+   "calc": "Etomidate",
+   "glance": {
+    "dose": "0.3 mg/kg (elderly 0.15–0.2 mg/kg); max 60 mg",
+    "onset": "One arm–brain time",
+    "dur": "Sleep 4–5 min",
+    "half": "Terminal 3–5 h"
+   },
+   "moa": [
+    "GABA-A agonist; hypnotic effect depends on β2 and β3 subunits (first IV agent shown to be subunit-selective)."
+   ],
+   "dose": [
+    "0.3 mg/kg IV; elderly 0.15–0.2 mg/kg.",
+    "Do not exceed 3 ampoules (60 mg) per procedure.",
+    "Children under 15 may need up to 30% more."
+   ],
+   "pk": [
+    "Protein binding about 76.5%; Vd about 4.5 L/kg.",
+    "Liver and plasma esterase hydrolysis; 75% in urine as metabolites in 24 h, 2% unchanged.",
+    "Terminal half-life 3–5 h."
+   ],
+   "organ": [
+    "CVS: very stable at 0.3 mg/kg (little change in SVR, contractility or HR).",
+    "Resp: little depression; apnoea uncommon at clinical doses.",
+    "CNS: lowers CMRO₂, CBF and ICP; CPP well kept.",
+    "Endocrine: blocks 11β-hydroxylase → cortisol and aldosterone fall for 6–8 h, back to baseline within 24 h."
+   ],
+   "ind": [
+    "Induction in cardiovascular instability (shock, severe cardiac disease)"
+   ],
+   "adv": [
+    "Myoclonus (most common; fentanyl beforehand reduces it)",
+    "Pain on injection",
+    "Nausea and vomiting",
+    "Adrenocortical suppression"
+   ],
+   "ci": [
+    "Hypersensitivity",
+    "Not for infusion or ICU sedation (adrenal suppression)"
+   ],
+   "organx": [
+    "Elderly: lower dose; cardiac output falls with higher doses."
+   ],
+   "ix": [
+    "Fentanyl reduces clearance and Vd 2–3-fold; alfentanil shortens the terminal half-life."
+   ],
+   "rev": "No antagonist. Consider steroid cover in septic shock (discuss locally).",
+   "pearls": [
+    "Mechanism of adrenal suppression: the imidazole nitrogen binds the haem iron of 11β-hydroxylase.",
+    "1983: Ledingham and Watt (Glasgow) found higher mortality in ventilated trauma patients sedated with etomidate infusions; the maker stopped promoting it for ICU sedation → never infuse.",
+    "Single dose in sepsis: evidence is mixed; that is why many use ketamine instead."
+   ],
+   "refs": [
+    {
+     "t": "Hypnomidate (etomidate) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/9777/smpc"
+    },
+    {
+     "t": "Khan KS, Hayes I, Buggy DJ. Pharmacology of anaesthetic agents I: intravenous anaesthetic agents. Contin Educ Anaesth Crit Care Pain 2014;14:100–5",
+     "u": "https://doi.org/10.1093/bjaceaccp/mkt039"
+    },
+    {
+     "t": "Etomidate history and the 1983 Lancet letters (West J Emerg Med review)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2908652"
+    }
+   ]
+  },
+  {
+   "id": "midazolam",
+   "cat": "sedative",
+   "name": "Midazolam",
+   "cls": "Imidazobenzodiazepine · GABA-A (benzodiazepine site)",
+   "tag": "Sedation, amnesia, premedication; reversible with flumazenil",
+   "glance": {
+    "dose": "Sedation 2–2.5 mg, then 1 mg steps (total 3.5–7.5 mg)",
+    "onset": "About 2 min IV; peak 5–10 min",
+    "dur": "Short after one dose; long after infusion",
+    "half": "1.5–2.5 h (young adults)"
+   },
+   "moa": [
+    "Binds the benzodiazepine site between α and γ subunits of GABA-A; increases how often the chloride channel opens (needs GABA present)."
+   ],
+   "dose": [
+    "Conscious sedation (adult under 60): 2–2.5 mg IV over 2–3 min, then 1 mg steps; total 3.5–7.5 mg. Over 60: start 0.5–1 mg, total under 3.5 mg.",
+    "Induction: 0.15–0.2 mg/kg IV (0.3–0.35 without premedication).",
+    "ICU: loading 0.03–0.3 mg/kg in 1–2.5 mg steps; maintenance 0.03–0.2 mg/kg/h (= 0.5–3.3 mcg/kg/min).",
+    "Children: IV 6 months–5 years 0.05–0.1 mg/kg (total under 6 mg); 6–12 years 0.025–0.05 mg/kg (total under 10 mg); rectal 0.3–0.5 mg/kg."
+   ],
+   "pk": [
+    "Protein binding 96–98%; Vd 0.7–1.2 L/kg; clearance 300–500 mL/min.",
+    "CYP3A4/5 → 1′-hydroxymidazolam (active, about 10% of effect), then glucuronide.",
+    "Half-life longer: elderly up to 4×, obesity (5.9 vs 2.3 h), critical illness up to 6×, neonates 6–12 h, liver and heart failure.",
+    "Glucuronide builds up in severe renal failure → prolonged sedation."
+   ],
+   "organ": [
+    "CNS: sedation, anxiolysis, anterograde amnesia, anticonvulsant.",
+    "Resp: depression and apnoea, worse with opioids and fast injection.",
+    "CVS: mild fall in BP."
+   ],
+   "ind": [
+    "Procedural sedation, premedication",
+    "ICU sedation",
+    "Status epilepticus (buccal, IM, IV)"
+   ],
+   "adv": [
+    "Respiratory depression, apnoea, hypotension",
+    "Paradoxical agitation (children, elderly)",
+    "Prolonged amnesia",
+    "Dependence and withdrawal (including seizures) after long use"
+   ],
+   "ci": [
+    "Benzodiazepine hypersensitivity",
+    "Conscious sedation in severe respiratory failure or acute respiratory depression"
+   ],
+   "organx": [
+    "Reduce dose in elderly, liver, heart and renal failure, obesity."
+   ],
+   "ix": [
+    "CYP3A4 inhibitors raise levels: ketoconazole about 5×, ritonavir-lopinavir 5.4×, voriconazole 3×, clarithromycin up to 2.5×, erythromycin 1.6–2×, fluconazole 2–3×.",
+    "Rifampicin lowers levels about 60%.",
+    "Opioids, alcohol, other sedatives: additive respiratory depression."
+   ],
+   "rev": "Flumazenil (half-life about 1 h, shorter than midazolam → watch for re-sedation). Caution in seizure-prone patients and tricyclic overdose.",
+   "pearls": [
+    "pH-dependent ring: in the acidic ampoule (pH about 3) part of the diazepine ring is open and water-soluble; above pH 5 at least 99% is closed and lipid-soluble, so it crosses into the brain quickly.",
+    "Context-sensitive: rapid offset after a bolus, but builds up during ICU infusions.",
+    "Active metabolite + renal failure = long sedation."
+   ],
+   "refs": [
+    {
+     "t": "Midazolam 1 mg/mL SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/6419/smpc"
+    },
+    {
+     "t": "Midazolam injection label: ring opening and pH (Pfizer)",
+     "u": "https://www.pfizermedicalinformation.com/midazolam-2/description"
+    }
+   ]
+  },
+  {
+   "id": "remimazolam",
+   "cat": "sedative",
+   "name": "Remimazolam",
+   "cls": "Ultra-short-acting benzodiazepine (ester) · GABA-A",
+   "tag": "Fast on, fast off; broken down by tissue esterases; flumazenil-reversible",
+   "glance": {
+    "dose": "Sedation 5 mg over 1 min (with opioid); GA 6 mg/min infusion",
+    "onset": "Peak sedation 3–3.5 min after a sedation bolus",
+    "dur": "Fully alert 12–14 min after the last sedation dose",
+    "half": "Elimination 7–11 min"
+   },
+   "moa": [
+    "Binds the benzodiazepine site of GABA-A with high affinity; its acid metabolite CNS7054 binds about 300 times less strongly."
+   ],
+   "dose": [
+    "Procedural sedation, adult under 65 (20 mg vial, 2.5 mg/mL): with opioid 5 mg over 1 min, without opioid 7 mg; top-ups 2.5 mg over 15 s, at least 2 min apart.",
+    "Elderly 65+, ASA 3–4 or under 50 kg: 2.5–5 mg, top-ups 1.25–2.5 mg.",
+    "If 5 doses in 15 min do not work, add or switch sedative.",
+    "General anaesthesia (50 mg vial): induction 6 mg/min (= 360 mg/h), up to 12 mg/min; most adults need 10–40 mg. Maintenance 1 mg/min (= 60 mg/h), range 0.1–2.5 mg/min (= 6–150 mg/h)."
+   ],
+   "pk": [
+    "Hydrolysed by carboxylesterase-1 (mainly liver) to CNS7054; at least 80% in urine as CNS7054 within 24 h.",
+    "Distribution half-life 0.5–2 min; elimination 7–11 min; Vd 0.9 L/kg; clearance 68 L/h, not weight-related.",
+    "Context-sensitive half-time 6.6 min after a 4 h infusion.",
+    "Protein binding about 90%."
+   ],
+   "organ": [
+    "CNS: sedation and amnesia.",
+    "CVS: hypotension (51% in GA trials) and bradycardia, more in elderly and ASA 3–4.",
+    "Resp: respiratory depression, especially with opioids."
+   ],
+   "ind": [
+    "Procedural sedation in adults",
+    "Induction and maintenance of general anaesthesia in adults"
+   ],
+   "adv": [
+    "Hypotension, bradycardia, nausea, vomiting",
+    "Respiratory depression",
+    "Hiccups, headache, prolonged effect",
+    "Anaphylaxis (dextran 40 excipient)"
+   ],
+   "ci": [
+    "Hypersensitivity to remimazolam, other benzodiazepines or excipients (dextran 40)",
+    "Unstable myasthenia gravis"
+   ],
+   "organx": [
+    "Mild and moderate liver impairment: no change. Severe (Child-Pugh 10–15): titrate carefully.",
+    "Renal impairment: no adjustment needed."
+   ],
+   "ix": [
+    "Opioids and other CNS depressants: deeper sedation and respiratory depression."
+   ],
+   "rev": "Flumazenil reverses it; re-sedation is unlikely because their half-lives are similar.",
+   "pearls": [
+    "Like remifentanil: an ester broken down by tissue esterases, so offset barely depends on infusion length.",
+    "The GA label gives rates in mg/min, not mg/kg/h (mg/kg/h appears only in the trial description).",
+    "Less hypotension than propofol in trials, but still common in the elderly."
+   ],
+   "refs": [
+    {
+     "t": "Byfavo 50 mg (general anaesthesia) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/15066/smpc"
+    },
+    {
+     "t": "Byfavo 20 mg (procedural sedation) SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/12746/smpc"
+    }
+   ]
+  },
+  {
+   "id": "dexmedetomidine",
+   "cat": "sedative",
+   "name": "Dexmedetomidine",
+   "cls": "Imidazole · selective α2 agonist (α2:α1 = 1620:1)",
+   "tag": "Rousable sedation with little respiratory depression; sympatholytic",
+   "glance": {
+    "dose": "ICU 0.7 mcg/kg/h start, 0.2–1.4 mcg/kg/h",
+    "onset": "Distribution half-life about 6 min; new steady state up to 1 h",
+    "dur": "Recovery about 1 h",
+    "half": "Elimination 1.9–2.5 h (about 1.5 h in ICU)"
+   },
+   "moa": [
+    "Stimulates α2 receptors in the locus coeruleus (sedation, like natural sleep) and spinal cord (analgesia); cuts noradrenaline release.",
+    "Eight times more α2-selective than clonidine (1620:1 vs 220:1)."
+   ],
+   "dose": [
+    "ICU: start 0.7 mcg/kg/h (= 0.012 mcg/kg/min), adjust 0.2–1.4 mcg/kg/h (= 0.003–0.023 mcg/kg/min). Max 1.4 mcg/kg/h. No loading dose in ICU.",
+    "Procedural sedation: load 1 mcg/kg over 10 min (0.5 mcg/kg for minor procedures), then 0.6–0.7 mcg/kg/h, range 0.2–1 mcg/kg/h.",
+    "Dilute to 4 or 8 mcg/mL; never as a bolus.",
+    "No experience beyond 14 days."
+   ],
+   "pk": [
+    "Protein binding about 94%.",
+    "Extensive liver metabolism; about 95% recovered in urine as metabolites.",
+    "Liver impairment prolongs half-life (3.9, 5.4, 7.4 h for mild, moderate, severe).",
+    "No change needed in renal impairment."
+   ],
+   "organ": [
+    "CNS: sedation, patients easily roused; anxiolysis; analgesic-sparing.",
+    "CVS: hypotension and bradycardia; hypertension with the loading dose (peripheral α2 vasoconstriction).",
+    "Resp: little depression alone, but respiratory depression is common in sedation practice (with other drugs)."
+   ],
+   "ind": [
+    "ICU sedation (RASS 0 to −3)",
+    "Procedural and awake sedation (e.g. awake fibreoptic intubation)",
+    "Adjunct to anaesthesia and nerve blocks (off-label)"
+   ],
+   "adv": [
+    "Hypotension (about 25% in ICU), hypertension (15%), bradycardia (13%)",
+    "Respiratory depression in non-intubated patients",
+    "Withdrawal-type rebound after long use"
+   ],
+   "ci": [
+    "Heart block grade 2 or 3 unless paced",
+    "Uncontrolled hypotension",
+    "Acute cerebrovascular conditions",
+    "Hypersensitivity"
+   ],
+   "organx": [
+    "Liver impairment: reduce the maintenance dose.",
+    "Frail patients: lower starting rate."
+   ],
+   "ix": [
+    "Other sedatives, anaesthetics, opioids: additive effect.",
+    "Drugs that slow the heart: more bradycardia."
+   ],
+   "rev": "No specific antagonist (atipamezole is veterinary). Atropine for bradycardia; fluids and vasopressors for hypotension.",
+   "pearls": [
+    "SPICE III (3904 ICU patients): no overall difference in 90-day mortality, but higher mortality in patients 65 or younger (OR 1.26), mainly with early high-dose deep sedation.",
+    "Infusion rate is per hour (very potent): don't confuse with per minute.",
+    "Biphasic BP: a fast load causes hypertension with reflex bradycardia (peripheral α2 vasoconstriction), then BP falls as central sympatholysis takes over."
+   ],
+   "refs": [
+    {
+     "t": "Dexdor SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/4783/smpc"
+    },
+    {
+     "t": "Weerink MAS et al. Clinical pharmacokinetics and pharmacodynamics of dexmedetomidine. Clin Pharmacokinet 2017;56:893–913",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28105598/"
+    },
+    {
+     "t": "OpenAnesthesia: Dexmedetomidine CV effects",
+     "u": "https://www.openanesthesia.org/dexmedetomidine-cv-effects/"
+    }
+   ]
+  },
+  {
+   "id": "clonidine",
+   "cat": "sedative",
+   "name": "Clonidine",
+   "cls": "Imidazoline · α2 agonist (α2:α1 = 220:1)",
+   "tag": "Antihypertensive, sedative and analgesic adjunct; never stop suddenly",
+   "glance": {
+    "dose": "IV 150–300 mcg slowly over 10–15 min (hypertensive crisis)",
+    "onset": "Peak 10–60 min after one IV dose",
+    "dur": "3–7 h",
+    "half": "About 13 h (10–20 h); up to 41 h in renal failure"
+   },
+   "moa": [
+    "Central α2 (and imidazoline) stimulation reduces sympathetic outflow → lower SVR, HR and BP; renal blood flow and GFR kept.",
+    "Less α2-selective than dexmedetomidine."
+   ],
+   "dose": [
+    "Hypertensive crisis: 150–300 mcg by slow IV injection over 10–15 min (avoids a transient pressor effect); max 750 mcg in 24 h.",
+    "Infusion (Swedish SmPC): 0.2 mcg/kg/min (= 12 mcg/kg/h), not faster than 0.5 mcg/kg/min (= 30 mcg/kg/h), no more than 150 mcg per infusion.",
+    "Continue usual oral clonidine before, during and after anaesthesia."
+   ],
+   "pk": [
+    "Protein binding 30–40%.",
+    "About 70% excreted in urine (40–60% unchanged), 20% in faeces.",
+    "Half-life 13 h (10–20); up to 41 h in severe renal failure."
+   ],
+   "organ": [
+    "CVS: hypotension, bradycardia; transient hypertension if given fast (peripheral α2 vasoconstriction).",
+    "CNS: sedation, anxiolysis, reduced anaesthetic and opioid needs.",
+    "Dry mouth."
+   ],
+   "ind": [
+    "Hypertensive crisis",
+    "Premedication, sedation, analgesic adjunct (off-label; also neuraxial and nerve-block adjunct)",
+    "Opioid and alcohol withdrawal (off-label)"
+   ],
+   "adv": [
+    "Orthostatic hypotension, dizziness, dry mouth, sedation",
+    "Bradycardia, AV block",
+    "Rebound hypertension if stopped suddenly"
+   ],
+   "ci": [
+    "Severe bradyarrhythmia (sick sinus, 2nd or 3rd degree AV block)",
+    "Hypersensitivity",
+    "UK injection label: children"
+   ],
+   "organx": [
+    "Renal failure: half-life up to 41 h; reduce the dose."
+   ],
+   "ix": [
+    "β-blockers: more hypotension and bradycardia; worse rebound if clonidine is stopped first.",
+    "Digoxin: bradyarrhythmias.",
+    "Other sedatives: additive sedation."
+   ],
+   "rev": "No antidote. Atropine for bradycardia, fluids and inotropes for hypotension, α-blocker for severe hypertension; naloxone may help respiratory depression.",
+   "pearls": [
+    "Rebound: stop the β-blocker first, then taper clonidine (unopposed α effect otherwise).",
+    "Selectivity 220:1 vs dexmedetomidine 1620:1, so clonidine is a weaker sedative.",
+    "Paediatric caudal and nerve-block adjunct: prolongs analgesia (check local practice)."
+   ],
+   "refs": [
+    {
+     "t": "Clonidine 150 mcg/mL injection SmPC (emc)",
+     "u": "https://www.medicines.org.uk/emc/product/100410/smpc"
+    },
+    {
+     "t": "Clotaxip (clonidine) injection SmPC, infusion rate (FASS, Sweden)",
+     "u": "https://fass.se/health/product/20200730000057/smpc"
+    },
+    {
+     "t": "Weerink MAS et al. Clinical pharmacokinetics and pharmacodynamics of dexmedetomidine. Clin Pharmacokinet 2017;56:893–913",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28105598/"
+    },
+    {
+     "t": "A2B trial protocol: clonidine pharmacology (selectivity, peak and duration)",
+     "u": "https://cdn.clinicaltrials.gov/large-docs/32/NCT03653832/Prot_000.pdf"
+    }
+   ]
+  }
+ ]
+}
