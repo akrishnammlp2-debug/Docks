@@ -1726,7 +1726,7 @@ body.sketchy .ip-opt:not(.sk) .ip-row svg>*{filter:none}
 .more-card{width:100%;justify-content:center;text-align:center;padding:12px!important}
 #sheet .more-row{color:#2B6448!important}
 .page .more-row{color:#2B6448!important}
-@media (prefers-color-scheme:dark){.page .more-row,#sheet .more-row{color:#A8D5B8!important}}
+@media (prefers-color-scheme:dark){.page .more-row{color:#A8D5B8!important}}
 .groc-h{display:flex;align-items:center;justify-content:flex-start;gap:10px}.groc-t{font-size:13px;font-weight:600;text-align:left}
 .groc-on{flex:none;width:28px;height:28px;display:grid;place-items:center;font-weight:700;color:#2B6448!important}
 .groc-plus{flex:none;width:28px;height:28px;border-radius:50%;background:#2B6448;color:#FFFFFF!important;font-size:19px;line-height:1;display:grid;place-items:center}
@@ -2385,6 +2385,13 @@ body.no-anim .pen-flip,body.no-anim .pen-in{transition:none}
 @keyframes penInk{0%,100%{opacity:.4}50%{opacity:1}}
 body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 @media (prefers-reduced-motion:reduce){.pen-g,.pen-ink{animation:none}}
+/* v6.28 reading mode: everything but reading material goes away */
+body.reading #tabbar,body.reading #dock,body.reading #nb-money,body.reading #nb-cart,body.reading #nb-add,body.reading #nb-av,body.reading #fest-fx,body.reading #banner{display:none!important}
+body.reading #nb-read{width:auto;padding:0 12px;border-radius:19px;background:var(--surface-2);font-weight:600;font-size:15px;gap:6px;display:inline-flex;align-items:center}
+body.reading .page{padding-bottom:40px}
+.rd-time{display:inline-flex;gap:8px;align-items:center;font-variant-numeric:tabular-nums}
+.rd-w{margin:14px 0 4px}.rd-on{color:var(--st-done)}.rd-tick{color:var(--st-done);font-weight:700;padding:0 4px}
+.rd-pick{display:flex;flex-direction:column;gap:10px;margin-top:14px}
 </style>
 </head>
 <body data-sec="today">
@@ -2392,7 +2399,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <header class="navbar"><div class="nb-in">
   <span class="nb-l"><button class="avbtn" id="nb-av" type="button" data-act="drawer" aria-label="Open menu">S</button><button class="iconbtn cartbtn" id="nb-cart" type="button" data-act="cart" aria-label="Shopping list"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 10.2a1.6 1.6 0 001.6 1.3h8.4a1.6 1.6 0 001.6-1.2L20.5 8H6.1"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span class="cart-n" id="nb-cart-n" hidden></span></button></span>
   <span class="nb-t" id="nb-title">Today</span>
-  <span class="nb-r"><button class="iconbtn moneybtn" id="nb-money" type="button" data-act="tab" data-tab="money" aria-label="Money"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg><span class="money-dot" id="nb-money-dot" hidden></span></button><button class="iconbtn" type="button" data-act="search" aria-label="Search everything"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><button class="iconbtn" id="nb-add" type="button" data-act="add" aria-label="Add entry"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></span>
+  <span class="nb-r"><button class="iconbtn moneybtn" id="nb-money" type="button" data-act="tab" data-tab="money" aria-label="Money"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg><span class="money-dot" id="nb-money-dot" hidden></span></button><button class="iconbtn" id="nb-read" type="button" data-act="read-toggle" aria-label="Reading mode"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/></svg></button><button class="iconbtn" type="button" data-act="search" aria-label="Search everything"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><button class="iconbtn" id="nb-add" type="button" data-act="add" aria-label="Add entry"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></span>
 </div></header>
 <div id="banner"></div>
 <main class="page" id="page"></main>
@@ -2413,7 +2420,7 @@ body.no-anim .pen-g,body.no-anim .pen-ink{animation:none}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.27 · Search finds calculators';
+const APP_VERSION = '6.28 · Reading mode, mark as read';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs'];
 
@@ -2437,7 +2444,7 @@ const svg = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}
 const CHEV = '<svg class="chev" viewBox="0 0 8 13" aria-hidden="true"><path d="M1.5 1.5l5 5-5 5"/></svg>';
 const SECS = {
   calc: 'OT calculators', today: 'Today', study: 'Academics', todos: 'To-do', calendar: 'Calendar', ot: 'OT list',
-  roster: 'Duty roster', cases: 'SLCM cases', nba: 'NBA', dota: 'Dota 2', music: 'Music', advances: 'New advances', reminders: 'Reminders', backup: 'Backup & settings', others: 'Off duty', orders: 'My orders', money: 'Money', thesis: 'Thesis', fudge: 'Fudge'
+  roster: 'Duty roster', cases: 'SLCM cases', nba: 'NBA', dota: 'Dota 2', music: 'Music', advances: 'New advances', reminders: 'Reminders', backup: 'Backup & settings', others: 'Off duty', orders: 'My orders', money: 'Money', thesis: 'Thesis', fudge: 'Fudge', read: 'Reading'
 };
 const DOCK = ['today', 'study', 'todos', 'calendar', 'ot'];
 const DOCK_LABEL = { today: 'Today', study: 'Study', todos: 'To-do', calendar: 'Acad', ot: 'OT' };
@@ -2470,7 +2477,7 @@ const byId = (arr, id) => arr.find(x => x.id === id);
 /* ---------- personal data (on this phone) ---------- */
 const banners = { save: null, info: null };
 function blank() {
-  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {},
+  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {}, readDone: {},
     settings: { weatherOn: true, backupLine: true, myName: '', countdownOn: true, attOn: true, readOn: true, examLabel: 'MD final exams', examDate: '2027-12-20', igOn: true, igSince: '2026-11-06', revisionsOn: true, intervals: [1, 3, 7, 14, 30] },
     meta: { lastExport: null, created: nowISO() } };
 }
@@ -2479,7 +2486,7 @@ function normalise(s) {
   const n = { version: 2, subjects: s.subjects || [], topics: s.topics || [], log: s.log || [], todos: s.todos || [],
     events: s.events || [], otDone: s.otDone || {}, private: s.private || null,
     reminders: s.reminders || [], remDone: s.remDone || {}, remSeeded: s.remSeeded || {}, profile: s.profile || {}, loc: s.loc || null, weather: s.weather || null, advSeen: s.advSeen || '', advSaved: s.advSaved || {}, bookDone: s.bookDone || {}, myCases: s.myCases || {}, habits: Array.isArray(s.habits) ? s.habits : null, habitDone: s.habitDone || {}, sync: s.sync || null, active: s.active || null,
-    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, thesisSteps: s.thesisSteps || {},
+    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, thesisSteps: s.thesisSteps || {},
     settings: { ...b.settings, ...(s.settings || {}) }, meta: { ...b.meta, ...(s.meta || {}) } };
   /* v5.50: she has been off Instagram since 6 Nov, not 13 Nov. Corrected once; a date she picks herself afterwards is left alone. */
   /* v5.97: Fudge's care dates as she told Claude on 26 Nov 2026 (vaccine a year ago, deworming 6 months ago; grooming counted from that day). Seeded once. */
@@ -4177,6 +4184,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
+    it('reading', '📖 Reading mode', ['Tap the open-book button in the top bar. The tab bar, side menu, wallet, cart, banners and festive decorations disappear, and you get only your reading: bite-size notes, nerve blocks, drugs, textbooks, PDFs, articles, ECG/ABG and OSCE cards.', 'It times your reading as a study session (Reading › Reading mode). Tap Done to stop: Pause keeps it as one session for when you come back; Done reading logs it with what you opened.', 'If you were already timing another topic, that timer keeps going and reading mode just hides the clutter.', 'Nerve blocks and drugs have a ✓ Mark as read button; they fill the Regional and Drugs rings in Academics › Progress › Exam map.']),
     it('drugs', '💊 Drugs', ['Academics › Library › Drugs. Filter by group with the chips; tap a drug for its class, an at-a-glance card (dose, onset, duration, half-life) and folds for how it works, doses, kinetics, effects on the body, uses, side effects, contraindications, kidney/liver/age/pregnancy, interactions, reversal and viva pearls. Groups with a ⚖️ table compare the drugs side by side.', 'Every card lists its sources (drug label/SmPC, BJA Education). Infusion rates are always given per minute and per hour. Dose for a weight opens OT calculators, which own the weight-based numbers.']),
     it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Got it brings the card back after 4, 10, 25 and then 60 days; Again brings it back in 2 days. ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
@@ -4305,7 +4313,7 @@ function pageBackup() {
 }
 
 /* ---------- render ---------- */
-const PAGES = { calc: pageCalc, advances: pageAdvances, reminders: pageReminders, today: pageToday, study: pageStudy, todos: pageTodos, calendar: pageCalendar, ot: pageOt, roster: pageRoster, cases: pageCases, nba: pageNba, dota: pageDota, music: pageMusic, backup: pageBackup, others: pageOthers, orders: pageOrders, money: pageMoney, thesis: pageThesis, fudge: pageFudge };
+const PAGES = { calc: pageCalc, advances: pageAdvances, reminders: pageReminders, today: pageToday, study: pageStudy, todos: pageTodos, calendar: pageCalendar, ot: pageOt, roster: pageRoster, cases: pageCases, nba: pageNba, dota: pageDota, music: pageMusic, backup: pageBackup, others: pageOthers, orders: pageOrders, money: pageMoney, thesis: pageThesis, fudge: pageFudge, read: pageRead };
 /* ---------- Off duty: things I love (daily fact) ---------- */
 const LOVES = () => D.loves || {};
 function loveTopics() { const mine = state.loveMine || {}; const pub = (LOVES().topics || []).filter(t => !(mine[t.id] && mine[t.id].hide));
@@ -4802,6 +4810,8 @@ function render() { try { fudgeCheck(); } catch (_) {} try { addParam(); } catch
   { const ae = document.activeElement; if (render.lastTab === tab && ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName) && $('page').contains(ae)) { render.pending = true; return; } render.pending = false; }
   document.body.classList.toggle('sketchy', sketchNow());
   document.body.classList.toggle('wide', isWide());
+  { const on = readingOn(); if (on && tab !== 'read') { tab = 'read'; history.replaceState(null, '', '#read'); } if (!on && tab === 'read') tab = 'study';
+    document.body.classList.toggle('reading', on); const rb = $('nb-read'); if (rb && rb.dataset.on !== String(on)) { if (!rb.dataset.ico) rb.dataset.ico = rb.innerHTML; rb.dataset.on = String(on); rb.innerHTML = on ? 'Done' : rb.dataset.ico; rb.setAttribute('aria-label', on ? 'Finish or pause reading' : 'Reading mode'); } }
   REG = [];
   document.body.dataset.sec = tab;
   { const nt = $('nb-title'), alt = tab === 'today' ? festTitle() : ''; const k = SECS[tab] + '|' + alt; if (nt.dataset.k !== k) { nt.dataset.k = k; nt.classList.remove('alt'); nt.innerHTML = alt ? `<span class="nbt-a">${esc(SECS[tab])}</span><span class="nbt-b" aria-hidden="true">${esc(alt)}</span>` : esc(SECS[tab]); } }
@@ -4908,7 +4918,7 @@ function renderDrawer() {
 function renderBanner() {
   let h = '';
   if (banners.save) h += `<div class="banner"><span>${esc(banners.save)}</span></div>`;
-  if (banners.info) h += `<div class="banner"><span>${esc(banners.info)}</span><button type="button" data-act="dismiss-info" aria-label="Dismiss">×</button></div>`;
+  if (banners.info && !readingOn()) h += `<div class="banner"><span>${esc(banners.info)}</span><button type="button" data-act="dismiss-info" aria-label="Dismiss">×</button></div>`;
   $('banner').innerHTML = h;
 }
 let toastTimer = null;
@@ -5368,6 +5378,8 @@ function examMap() { const B = BITES(); const out = DOMAINS.map(([name]) => ({ n
   const add = (name, done, isNote, when) => { const x = out.find(o => o.name === name); if (!x) return; x.n++; if (done) x.d++; if (isNote) x.notes++; else x.other++; const w = (when || '').slice(0, 10); if (/^\d{4}-/.test(w) && w > x.last) x.last = w; };
   B.forEach(b => { const r = brecOf(b.id); add(b.cat, !!r, true, [r && r.last, b.updated, b.created].filter(Boolean).sort().pop()); });
   state.topics.forEach(t => { const subj = byId(state.subjects || [], t.subjectId); const txt = t.name + ' ' + (subj ? subj.name : ''); const dm = DOMAINS.find(([, rx]) => rx.test(txt)); if (dm) { const L = state.log.filter(l => l.topicId === t.id).map(l => l.date).sort(); add(dm[0], L.length > 0, false, L.pop()); } });
+  { const R = state.readDone || {}; const add2 = (name, key, d) => { const x = out.find(o => o.name === name); if (!x) return; x.n++; x[key] = (x[key] || 0) + 1; if (d) { x.d++; x[key + 'D'] = (x[key + 'D'] || 0) + 1; if (d > x.last) x.last = d; } };
+    BLK().forEach(b => add2('Regional', 'blk', R['blk:' + b.id])); DRG().forEach(x => add2('Drugs', 'drg', R['drg:' + x.id])); }
   BOOKS().forEach(bk => bk.chapters.forEach(c => { const txt = (c.part || '') + ' ' + c.title + ' ' + bk.title; const dm = /physiolog/i.test(bk.title) ? DOMAINS.find(([n]) => n === 'Physiology') : DOMAINS.find(([, rx]) => rx.test((c.part || '') + ' ' + c.title)); const v = state.bookDone[bk.id + '|' + c.n]; if (dm) add(dm[0], !!v, false, typeof v === 'string' ? v : ''); }));
   return out; }
 /* v6.00: warmth = how recently she touched an area (≤14 days warm, ≤30 mild, older or never cool) */
@@ -5377,11 +5389,17 @@ function emCool(M) { const c = M.filter(x => emWarm(x) === 'cool').sort((a, b) =
 const emWarm = x => { if (!x.last) return 'cool'; const d = (new Date(today() + 'T12:00') - new Date(x.last + 'T12:00')) / 864e5; return d <= 14 ? 'warm' : d <= 30 ? 'mild' : 'cool'; };
 function examMapSection() { if (state.settings.examMapOn === false) return ''; const M = examMap(); const thin = M.filter(x => !x.n);
   return `<div class="sec"><h2 class="sh"><span>🗺️ Exam map</span><span>${thin.length ? thin.length + ' still empty' : 'every area started'}</span></h2><div class="emap">${M.map(x => `<button type="button" class="emap-t${x.n ? '' : ' thin'} em-${emWarm(x)}" data-act="emap" data-c="${esc(x.name)}">${x.n ? ring(x.d, x.n, 46, 'em-' + x.name) : `<span class="emap-0" aria-hidden="true">${BCAT_ICON[x.name] || '•'}</span>`}<b>${esc(x.name)}</b><span>${x.n ? x.d + '/' + x.n + ' done' : 'nothing yet'}</span></button>`).join('')}</div>${emCool(M)}${state.settings.histOn !== false && HIST().length ? `<button type="button" class="link hist-link" data-act="hist-open">📜 Anaesthesia history · next: ${esc(histNext().t)}</button>` : ''}</div>`; }
-function emapSheet(name) { const x = examMap().find(o => o.name === name); if (!x) return;
+function emapReadList(kind) { const L = kind === 'blk' ? BLK() : DRG(); if (!L.length) return ''; const R = state.readDone || {};
+  const sorted = [...L].sort((a, b) => (!!R[kind + ':' + a.id]) - (!!R[kind + ':' + b.id])); const nD = L.filter(x => R[kind + ':' + x.id]).length;
+  return `<h3 class="sh"><span>${kind === 'blk' ? 'Nerve blocks' : 'Drugs'}</span><span>${nD} of ${L.length} read</span></h3><div class="group">${moreCut('em-' + kind, sorted, 5).map(x => { const d = R[kind + ':' + x.id];
+    return `<button type="button" class="row" data-act="${kind}" data-id="${esc(x.id)}"><span class="r-main"><span class="r-t">${esc(x.name)}</span><span class="r-s">${d ? 'read ' + esc(dShort(d)) : 'not read yet'}</span></span>${d ? '<span class="rd-tick">✓</span>' : CHEV}</button>`; }).join('')}${moreBtn('em-' + kind, L.length, 5, kind === 'blk' ? 'block' : 'drug')}</div>`; }
+let emapCur = '';
+function emapSheet(name, keep) { emapCur = name; const x = examMap().find(o => o.name === name); if (!x) return;
   const B = BITES().filter(b => b.cat === name);
   openSheet(`<div class="sheet-in">${sheetHead((BCAT_ICON[name] || '') + ' ' + name)}
-    <div class="card"><span class="c-s">${x.n ? `${x.d} of ${x.n} done: ${plural(x.notes, 'bite-size note')} (revised at least once counts as done) and ${plural(x.other, 'study topic or chapter')} (studied or ticked counts as done).` : 'Nothing here yet. Ask Claude a question in this area and it becomes your first bite-size note.'}</span></div>
-    ${B.length ? `<h3 class="sh">Notes</h3><div class="group">${B.map(b => `<button type="button" class="row" data-act="bite" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.title)}</span><span class="r-s">${brecOf(b.id) ? 'revised ' + plural(brecOf(b.id).n || 1, 'time') : 'not revised yet'}</span></span>${CHEV}</button>`).join('')}</div>` : ''}</div>`); }
+    <div class="card"><span class="c-s">${x.n ? `${x.d} of ${x.n} done: ${plural(x.notes, 'bite-size note')} (revised at least once counts as done), ${plural(x.other, 'study topic or chapter')} (studied or ticked counts as done)${x.blk ? `, ${plural(x.blk, 'nerve block')} (${x.blkD || 0} marked read)` : ''}${x.drg ? `, ${plural(x.drg, 'drug')} (${x.drgD || 0} marked read)` : ''}.` : 'Nothing here yet. Ask Claude a question in this area and it becomes your first bite-size note.'}</span></div>
+    ${name === 'Regional' || name === 'Drugs' ? emapReadList(name === 'Regional' ? 'blk' : 'drg') : ''}
+    ${B.length ? `<h3 class="sh">Notes</h3><div class="group">${B.map(b => `<button type="button" class="row" data-act="bite" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.title)}</span><span class="r-s">${brecOf(b.id) ? 'revised ' + plural(brecOf(b.id).n || 1, 'time') : 'not revised yet'}</span></span>${CHEV}</button>`).join('')}</div>` : ''}</div>`, keep); }
 
 /* ---------- v5.67: after-duty quiet mode (from the duty roster) ---------- */
 function quietNow() { const S = state.settings; const hr = new Date().getHours(); const t = today();
@@ -5923,7 +5941,7 @@ const blkOpen = new Set();
 function blocksSection() { const all = BLK(); if (!all.length) return '';
   const cats = BLK_CATS().filter(c => all.some(b => b.cat === c.id)); const L = blkCat === 'all' ? all : all.filter(b => b.cat === blkCat);
   const chips = `<div class="pc-chips"><button type="button" aria-pressed="${blkCat === 'all'}" data-act="blk-cat" data-id="all">All ${all.length}</button>${cats.map(c => `<button type="button" aria-pressed="${blkCat === c.id}" data-act="blk-cat" data-id="${esc(c.id)}">${esc(c.icon || '')} ${esc(c.name)} ${all.filter(b => b.cat === c.id).length}</button>`).join('')}</div>`;
-  return `<div class="sec">${chips}<div class="group">${moreCut('blk|' + blkCat, L, 5).map(b => `<button type="button" class="row" data-act="blk" data-id="${esc(b.id)}"><span class="cat-tx"><b>${esc(b.name)}</b><span>${esc(b.tag)}</span></span>${CHEV}</button>`).join('')}${moreBtn('blk|' + blkCat, L.length, 5, 'block')}</div>
+  return `<div class="sec">${chips}<div class="group">${moreCut('blk|' + blkCat, L, 5).map(b => `<button type="button" class="row" data-act="blk" data-id="${esc(b.id)}"><span class="cat-tx"><b>${esc(b.name)}</b><span>${esc(b.tag)}</span></span>${rdDone('blk', b.id) ? '<span class="rd-tick" aria-label="read">✓</span>' : CHEV}</button>`).join('')}${moreBtn('blk|' + blkCat, L.length, 5, 'block')}</div>
     <p class="foot">Written from NYSORA, BJA Education and the original papers; every block lists its sources. Drawings are simplified schematics. <button type="button" class="link" data-act="blk-last">LAST: what to do</button></p></div>`; }
 
 /* Ultrasound schematic from a block's `us` spec. Shapes: m muscle, n nerve, g plexus cluster, a artery, v vein, b bone, p pleura, f fascia (points list), t text. */
@@ -5962,6 +5980,10 @@ function blkBodySVG(cov, cov2) { const C = new Set(cov || []), C2 = new Set(cov2
 
 function blkFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${blkOpen.has(k) ? ' open' : ''} data-blkf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
 const blkUl = a => a && a.length ? `<ul class="note-ul">${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+/* v6.28 Mark as read (29 Nov 2026): blocks count in the Regional ring, drugs in the Drugs ring (Exam map). state.readDone['blk:<id>' | 'drg:<id>'] = date */
+const rdDone = (kind, id) => (state.readDone || {})[kind + ':' + id];
+function rdBtn(kind, id) { const d = rdDone(kind, id);
+  return `<div class="rd-w">${d ? `<button type="button" class="btn ghost wide rd-on" data-act="rd-toggle" data-k="${kind}" data-id="${esc(id)}">✓ Read on ${esc(dShort(d))} · tap to undo</button>` : `<button type="button" class="btn wide" data-act="rd-toggle" data-k="${kind}" data-id="${esc(id)}">✓ Mark as read</button>`}</div>`; }
 function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === id), b = L[i]; if (!b) return; const cat = BLK_CATS().find(c => c.id === b.cat) || {};
   const ki = [['🧍', 'Position', b.pos], ['🔎', 'Probe', b.probe], ['💉', 'Needle', b.needle], ['🎯', 'Target', b.target], ['🧪', 'Volume', b.vol], ['🗺️', 'Covers', b.cover], ['➖', 'Spares', b.spares]].filter(x => x[2]);
   const tg = (k, t) => `<button type="button" data-act="blk-us" data-k="${k}" data-id="${esc(id)}" aria-pressed="${blkUS[k]}">${t}</button>`;
@@ -5976,6 +5998,7 @@ function blockSheet(id, keep) { const L = BLK(), i = L.findIndex(b => b.id === i
     <div class="btns"><button type="button" class="btn ghost" data-act="blk-dose">LA max dose</button><button type="button" class="btn ghost" data-act="blk-last">LAST</button></div>
     ${(b.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${b.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
     <p class="foot">A revision summary, not a protocol. Follow your department's practice; calculate the maximum dose and have lipid emulsion ready.</p>
+    ${rdBtn('blk', b.id)}
     <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="blk" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].short || L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="blk" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].short || L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); }
 document.addEventListener('toggle', e => { const d = e.target; if (d && d.dataset && d.dataset.blkf) d.open ? blkOpen.add(d.dataset.blkf) : blkOpen.delete(d.dataset.blkf); }, true);
 /* LAST: Association of Anaesthetists 2010 safety guideline (same numbers as the Drug doses table). */
@@ -5994,7 +6017,7 @@ function drugsSection() { const all = DRG(); if (!all.length) return '';
   const cats = DRG_CATS().filter(c => all.some(x => x.cat === c.id)); const L = drgCat === 'all' ? all : all.filter(x => x.cat === drgCat);
   const tbl = ((D.drugs || {}).tables || []).filter(t => drgCat === 'all' || t.cat === drgCat);
   const chips = `<div class="pc-chips"><button type="button" aria-pressed="${drgCat === 'all'}" data-act="drg-cat" data-id="all">All ${all.length}</button>${cats.map(c => `<button type="button" aria-pressed="${drgCat === c.id}" data-act="drg-cat" data-id="${esc(c.id)}">${esc(c.icon || '')} ${esc(c.name)} ${all.filter(x => x.cat === c.id).length}</button>`).join('')}</div>`;
-  return `<div class="sec">${chips}<div class="group">${moreCut('drg|' + drgCat, L, 5).map(x => `<button type="button" class="row" data-act="drg" data-id="${esc(x.id)}"><span class="cat-tx"><b>${esc(x.name)}</b><span>${esc(x.tag)}</span></span>${CHEV}</button>`).join('')}${moreBtn('drg|' + drgCat, L.length, 5, 'drug')}
+  return `<div class="sec">${chips}<div class="group">${moreCut('drg|' + drgCat, L, 5).map(x => `<button type="button" class="row" data-act="drg" data-id="${esc(x.id)}"><span class="cat-tx"><b>${esc(x.name)}</b><span>${esc(x.tag)}</span></span>${rdDone('drg', x.id) ? '<span class="rd-tick" aria-label="read">✓</span>' : CHEV}</button>`).join('')}${moreBtn('drg|' + drgCat, L.length, 5, 'drug')}
     ${tbl.map(t => `<button type="button" class="row" data-act="drg-tbl" data-id="${esc(t.cat)}"><span class="cat-tx"><b>⚖️ ${esc(t.title)}</b><span>Compare at a glance</span></span>${CHEV}</button>`).join('')}</div>
     <p class="foot">Written from the drug labels (SmPC) and BJA Education; every card lists its sources. Weight-based numbers live in OT calculators.</p></div>`; }
 function drgFold(id, key, title, html) { if (!html) return ''; const k = id + ':' + key; return `<details class="card blk-f"${drgOpen.has(k) ? ' open' : ''} data-drgf="${esc(k)}"><summary><b>${title}</b><span class="lv-chev" aria-hidden="true">›</span></summary><div class="blk-fb">${html}</div></details>`; }
@@ -6012,6 +6035,7 @@ function drugSheet(id, keep) { const L = DRG(), i = L.findIndex(x => x.id === id
     ${drgFold(id, 'ix', 'Interactions', blkUl(x.ix))}${drgFold(id, 'rev', 'Reversal and overdose', x.rev ? `<p>${esc(x.rev)}</p>` : '')}${drgFold(id, 'viva', '⭐ Viva pearls', blkUl(x.pearls))}
     ${(x.refs || []).length ? `<h3 class="sh">Sources</h3><ol class="note-refs">${x.refs.map(r => `<li><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></li>`).join('')}</ol>` : ''}
     <p class="foot">A revision summary, not a prescribing guide. Check the current label and your department's protocols.</p>
+    ${rdBtn('drg', x.id)}
     <div class="btns">${i > 0 ? `<button type="button" class="btn ghost" data-act="drg" data-id="${esc(L[i - 1].id)}">‹ ${esc(L[i - 1].name)}</button>` : ''}${i < L.length - 1 ? `<button type="button" class="btn" data-act="drg" data-id="${esc(L[i + 1].id)}">${esc(L[i + 1].name)} ›</button>` : ''}</div></div>`, keep); }
 function drugTableSheet(cat) { const t = ((D.drugs || {}).tables || []).find(x => x.cat === cat); if (!t) return;
   openSheet(`<div class="sheet-in note">${sheetHead(t.title)}<div class="tblwrap"><table class="drg-t"><thead><tr>${t.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((c, j) => j ? `<td>${esc(c)}</td>` : `<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>
@@ -6324,6 +6348,50 @@ function finishSheet() {
   focusFirst();
 }
 
+/* ---------- v6.28 Reading mode (Apoorva, 29 Nov 2026) ----------
+   The 📖 button in the top bar hides everything but reading material (tab 'read'; this device only, localStorage studydesk.reading).
+   It times the reading as a study session on topic "Reading mode" (subject "Reading"). Switching off asks: Pause (same session carries on
+   next time) or Done reading (logged as one session, with what she opened). A timer already running for another topic is left alone. */
+const readingOn = () => { try { return localStorage.getItem('studydesk.reading') === '1'; } catch (_) { return false; } };
+function readTopic() { let sb = state.subjects.find(x => x.name === 'Reading'); if (!sb) { sb = { id: uid(), name: 'Reading', created: nowISO() }; state.subjects.push(sb); }
+  let t = state.topics.find(x => x.subjectId === sb.id && x.name === 'Reading mode'); if (!t) { t = { id: uid(), subjectId: sb.id, name: 'Reading mode', pointer: 'Sessions from reading mode', link: '', pagesTotal: 0, created: nowISO() }; state.topics.push(t); }
+  return t; }
+const readSess = () => state.active && state.active.reading ? state.active : null;
+function rdNote(kind, id) { const a = readSess(); if (!a || !readingOn()) return; const L = kind === 'blk' ? BLK() : kind === 'drg' ? DRG() : BITES(); const x = L.find(o => o.id === id); if (!x) return;
+  const name = x.short || x.name || x.title; a.read = a.read || []; if (!a.read.includes(name)) { a.read.push(name); save(); } }
+function readStart() { let msg;
+  if (state.active && !state.active.reading) msg = 'Reading mode on. Your “' + ((byId(state.topics, state.active.topicId) || {}).name || 'other') + '” timer keeps running';
+  else if (readSess()) { const was = !!state.active.pausedAt; resumeActive(); msg = was ? 'Welcome back. Same reading session, timer running again' : 'Reading mode on'; }
+  else { state.active = { topicId: readTopic().id, start: nowISO(), reading: true, read: [] }; msg = 'Reading mode on. Timer started'; }
+  try { localStorage.setItem('studydesk.reading', '1'); } catch (_) {} closeDrawer(); closeSheet(); save(); syncSoon(); tab = 'read'; render(); window.scrollTo(0, 0); toast(msg); }
+function readStopSheet() { const a = readSess(); if (!a) { readExit(); return; } const m = activeMins(), r = a.read || [];
+  openSheet(`<div class="sheet-in"><div class="sheet-head"><button type="button" class="link" data-act="close">Keep reading</button><h2>Reading break</h2><span></span></div>
+    <div class="card"><span class="c-lab">This session</span><h3>${fmtMins(m)}</h3>${r.length ? `<span class="c-s">Read: ${esc(r.slice(0, 6).join(', '))}${r.length > 6 ? ' and ' + (r.length - 6) + ' more' : ''}</span>` : ''}</div>
+    <div class="rd-pick"><button type="button" class="btn wide ghost" data-act="read-pause">⏸ Pause, I’ll come back</button>
+    <button type="button" class="btn wide" data-act="read-done">✓ Done reading, log it</button></div>
+    <p class="foot">Pause keeps this as one session: turn reading mode on again and the timer carries on. Done logs it now under Reading › Reading mode.</p></div>`); }
+function readExit(how) { const a = readSess();
+  if (a && how === 'pause') pauseActive();
+  if (a && how === 'done') { const mins = activeMins(), r = a.read || []; const note = r.length ? ('Read: ' + r.join(', ')).slice(0, 140) : '';
+    state.log.push({ id: uid(), topicId: a.topicId, date: nowISO(), note, mins, page: 0, src: 'Reading mode' }); state.active = null; }
+  try { localStorage.removeItem('studydesk.reading'); } catch (_) {}
+  closeSheet(); save(); syncSoon(); tab = 'study'; render(); window.scrollTo(0, 0);
+  toast(how === 'done' ? 'Session logged ✓ ' + fmtMins((state.log[state.log.length - 1] || {}).mins || 0) : how === 'pause' ? 'Paused. Turn reading mode on to carry on' : 'Reading mode off'); }
+function pageRead() { const a = readSess(), r = (a && a.read) || [];
+  let h = head('Reading mode', a ? `<span class="rd-time" id="rd-time">⏱ ${fmtMins(activeMins())} so far${r.length ? ' · ' + plural(r.length, 'thing') + ' read' : ''}</span>` : 'Just your reading. Everything else is hidden until you tap Done.', 'Academics');
+  h += `<div class="sec"><button type="button" class="card af-search" data-act="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search notes, blocks, drugs, chapters…</span></button></div>`;
+  h += afold('bites', '🍪 Bite-size', bitesSection());
+  h += afold('blocks', '💉 Nerve blocks', blocksSection(), BLK().length ? plural(BLK().length, 'block') : '');
+  h += afold('drugs', '💊 Drugs', drugsSection(), DRG().length ? plural(DRG().length, 'drug') : '');
+  h += afold('books', '📖 Textbooks', booksSection(), BOOKS().length ? plural(BOOKS().length, 'book') : '');
+  h += afold('pdfs', '📄 Topics & PDFs', pdfSection(), pdfList && pdfList.length ? plural(pdfList.length, 'PDF') : '');
+  h += afold('arts', '📰 Articles', articlesSection());
+  h += afold('flash', '🫀 ECG & ABG', flashSection(), ECGS().length ? plural(ECGS().length, 'ECG') : '');
+  h += afold('osce', '📝 OSCE cards', osceSection(), OSCE().length ? plural(OSCE().reduce((x, o) => x + osceN(o), 0), 'card') : '');
+  h += `<div class="sec"><button type="button" class="btn ghost wide" data-act="read-toggle">I’m done for now</button></div>`;
+  return h; }
+setInterval(() => { const el = $('rd-time'), a = readSess(); if (el && a) { const r = a.read || []; el.textContent = '⏱ ' + fmtMins(activeMins()) + ' so far' + (r.length ? ' · ' + plural(r.length, 'thing') + ' read' : ''); } }, 30000);
+
 /* v6.27 search finds calculators (29 Nov 2026): [name, tab, fold key or element id, extra words people type] */
 const CALC_INDEX = [
  ['Body weight scalars (IBW, LBW, ABW)', 'ot', 'calc-body', 'ideal lean adjusted body weight obese dosing scalar bmi'],
@@ -6490,7 +6558,7 @@ document.addEventListener('click', e => {
     case 'hab-m': habitMonthSheet(b.dataset.ym); break;
     case 'hab-edit': habitEditSheet(); break;
     case 'bcat': biteCat = b.dataset.c; render(); break;
-    case 'bite': biteSheet(id); break;
+    case 'bite': rdNote('bite', id); biteSheet(id); break;
     case 'brev': biteSheet(id, true); break;
     case 'fc-ecg': if (!id) { toast('No ECG cards loaded yet. Pull down to refresh.'); break; } fc = { k: 'ecg', id, daily: !!b.dataset.daily, step: 0 }; fcShow(); break;
     case 'fc-abg': fc = { k: 'abg', id, daily: !!b.dataset.daily, step: 0, seed: fcDay().seed }; fcShow(); break;
@@ -6526,6 +6594,9 @@ document.addEventListener('click', e => {
     case 'rem-del': { const idx = state.reminders.findIndex(x => x.id === id); if (idx < 0) return; const [rm] = state.reminders.splice(idx, 1);
       closeSheet(); commit('Reminder deleted', () => { state.reminders.splice(idx, 0, rm); commit(); }); break; }
     case 'search': searchSheet(); break;
+    case 'read-toggle': if (readingOn()) readStopSheet(); else readStart(); break;
+    case 'read-pause': readExit('pause'); break;
+    case 'read-done': readExit('done'); break;
     case 'sres-topic': closeSheet(); goTab('study'); topicSheet(id); break;
     case 'sres-ot': otDay = b.dataset.d; closeSheet(); goTab('ot'); break;
     case 'sres-roster': { const d = b.dataset.d; searchHitName = (($('sheet').querySelector('input') || {}).value || '').trim().toLowerCase(); view = { y: +d.slice(0, 4), m: +d.slice(5, 7) - 1 }; rmode = 'all'; closeSheet(); goTab('roster'); setTimeout(() => { const el = document.querySelector('.dcard.hit'); if (el) el.scrollIntoView({ block: 'center' }); }, 50); searchHitDate = d; render(); break; }
@@ -6644,8 +6715,12 @@ document.addEventListener('click', e => {
     case 'pack-reset': { const x = (state.packs || {})[id]; if (!x) break; x.items = x.items.map(i => ({ ...i, on: 0 })); state.packs = { ...state.packs, [id]: { ...x } }; commit('Ready for the next trip'); packSheet(id, true); break; }
     case 'pack-rm': { const P = { ...(state.packs || {}) }; delete P[id]; state.packs = P; commit('List deleted'); closeSheet(); break; }
     case 'osce-set': osceSetSheet(b.dataset.id); break;
-    case 'blk': blockSheet(b.dataset.id); break;
-    case 'drg': drugSheet(b.dataset.id); break;
+    case 'rd-toggle': { const k = b.dataset.k + ':' + id; const R = { ...(state.readDone || {}) }; if (R[k]) delete R[k]; else R[k] = today(); state.readDone = R; save(); syncSoon();
+      const sc = $('sheet') && $('sheet').querySelector('.sheet-in'); const y = sc ? sc.scrollTop : 0;
+      if (b.dataset.k === 'blk') blockSheet(id, true); else drugSheet(id, true); toast(R[k] ? 'Marked as read ✓' : 'Unmarked');
+      if (!sheetOpen()) render(); break; }
+    case 'blk': rdNote('blk', b.dataset.id); blockSheet(b.dataset.id); break;
+    case 'drg': rdNote('drg', b.dataset.id); drugSheet(b.dataset.id); break;
     case 'drg-cat': drgCat = b.dataset.id; try { localStorage.setItem('studydesk.drgcat', drgCat); } catch (_) {} render(); break;
     case 'drg-tbl': drugTableSheet(b.dataset.id); break;
     case 'blk-cat': blkCat = b.dataset.id; try { localStorage.setItem('studydesk.blkcat', blkCat); } catch (_) {} render(); break;
@@ -6690,7 +6765,7 @@ document.addEventListener('click', e => {
       closeSheet(); commit('Entry deleted', () => { state.events.splice(idx, 0, rm); commit(); }); break; }
     case 'add-subject': subjectSheet(null); break;
     case 'edit-subject': subjectSheet(id); break;
-    case 'more': { const k = b.dataset.k; moreOpen.has(k) ? moreOpen.delete(k) : moreOpen.add(k); if (b.closest('#sheet') && k.startsWith('dump')) dumpRefresh(); else render(); break; }
+    case 'more': { const k = b.dataset.k; moreOpen.has(k) ? moreOpen.delete(k) : moreOpen.add(k); if (b.closest('#sheet') && k.startsWith('dump')) dumpRefresh(); else if (b.closest('#sheet') && k.startsWith('em-')) emapSheet(b.dataset.c || emapCur, true); else render(); break; }
     case 'caselog-more': caseLogAll = !caseLogAll; render(); break;
     case 'more-topics': moreTopics.has(id) ? moreTopics.delete(id) : moreTopics.add(id); render(); break;
     case 'toggle-subject': collapsed.has(id) ? collapsed.delete(id) : collapsed.add(id); render(); break;
@@ -6901,7 +6976,7 @@ document.addEventListener('change', e => {
    The access key is typed into this device only (never in code or chat) and is limited to the sync repository. */
 const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrepo';
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
-const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen'], SYNC_OBJ = ['settings', 'profile'];
+const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 function syncRecords() {
   const r = {};

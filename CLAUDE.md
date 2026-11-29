@@ -117,3 +117,8 @@ It is built only for her and will never be monetised.
 ## Search (v6.27, 29 Nov 2026)
 - App search (`renderSearch`) covers calculators through `CALC_INDEX` ([name, tab, fold key or element id, extra words]); tapping one opens the right tab, opens the fold and scrolls to it (`calcGo`). **Any new calculator must be added to `CALC_INDEX`.**
 - Matching ignores filler words and accents/subscripts; if nothing matches exactly it retries forgivingly (one-letter typos, different word endings) and says "Showing close matches".
+
+## Reading mode and Mark as read (v6.28, 29 Nov 2026)
+- **Reading mode:** open-book button `#nb-read` in the top bar (`readStart` / `readStopSheet` / `readExit`, page `pageRead`, tab 'read'). This device only (localStorage `studydesk.reading`). `body.reading` hides tab bar, dock, avatar/side menu, wallet, cart, +, banners and festive effects; only reading folds show (bite-size, blocks, drugs, textbooks, PDFs, articles, ECG/ABG, OSCE). New reading material goes in `pageRead` too.
+- It times reading as `state.active` with `reading: true` on topic Reading › Reading mode (`readTopic()`), and `read[]` collects what she opens (`rdNote`). Turning it off asks **Pause** (`pauseActive`, the same session resumes next time) or **Done reading** (logged with `src: 'Reading mode'` and a "Read: …" note). A timer already running for another topic is left alone.
+- **Mark as read:** `state.readDone['blk:<id>' | 'drg:<id>'] = date` (synced map). Button at the foot of every block and drug card (`rdBtn`); a ✓ shows in the lists. Exam map counts blocks in Regional and drugs in Drugs; tapping the ring lists them read / not read (`emapReadList`).
