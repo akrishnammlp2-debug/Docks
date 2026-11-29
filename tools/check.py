@@ -68,7 +68,7 @@ if not QUICK:
     for name, args in [('every button, phone size (390 px)', ['monkey.py', '390']), ('every button, laptop size (1440 px)', ['monkey.py', '1440']),
                        ('data loading and saved copies, study timer', ['data_test.py']), ('private and device sync (test key)', ['sync_test.py']),
                        ('offline opening (sw.js)', ['sw_test.py']),
-                       ('Off duty: inks, tattoo ideas, Dota hero', ['offduty_test.py'])]:
+                       ('Off duty: inks, weekend recipe, Dota hero', ['offduty_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)
         out = (r.stdout + r.stderr).strip().splitlines()
         step(name, r.returncode == 0, ' | '.join([l for l in out if 'FAIL' in l or '=>' in l or 'Error' in l][:6]) or (out[-1] if out else ''))

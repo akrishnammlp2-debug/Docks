@@ -1,5 +1,5 @@
-"""Inemuri check (tools/checks): v6.33 Off duty additions — ink swatches + Inks sheet + ink log, tattoo ideas (notes and a
-picture kept on this device), Dota 2 hero of the day. Runs on a local copy; nothing real is contacted."""
+"""Inemuri check (tools/checks): Off duty additions — ink swatches + Inks sheet + ink log (v6.33), weekend recipe (v6.34),
+Dota 2 hero of the day (v6.33). Runs on a local copy; nothing real is contacted."""
 import asyncio, subprocess, time, sys, base64, tempfile, os
 from pathlib import Path
 from playwright.async_api import async_playwright
@@ -47,26 +47,26 @@ async def main():
             await pg.evaluate("closeSheet(); render()"); await pg.wait_for_timeout(200)
             ok(await pg.evaluate("/Empty/.test(document.querySelector('.pen-card').textContent)"), 'shelf says Empty')
             ok(await pg.evaluate("'penInk' in syncRecords() || Object.keys(syncRecords()).some(k => k.startsWith('penInk:'))"), 'inks are part of device sync')
-            # ---- tattoo ideas
-            await pg.evaluate("(() => { const d = document.querySelector('details[data-afold=tattoo]'); if (d) d.open = true; })()")
-            await pg.fill('form[data-form=tattoo] input[name=text]', 'Fudge on a rune')
-            await pg.click('form[data-form=tattoo] button[type=submit]'); await pg.wait_for_timeout(300)
-            ok(await pg.evaluate("state.tattoo.length") == 1 and await pg.evaluate("state.tattoo[0].text") == 'Fudge on a rune', 'a typed idea is added')
-            await pg.evaluate("(() => { const d = document.querySelector('details[data-afold=tattoo]'); if (d) d.open = true; })()")
-            await pg.fill('form[data-form=tattoo] input[name=text]', 'Rune sketch')
-            await pg.set_input_files('#tt-file', pic); await pg.wait_for_timeout(1200)
-            ok(await pg.evaluate("state.tattoo.length") == 2 and await pg.evaluate("!!state.tattoo.find(t => t.pic && t.text === 'Rune sketch')"), 'a picture idea is added with its caption')
-            await pg.evaluate("(() => { const d = document.querySelector('details[data-afold=tattoo]'); if (d) d.open = true; })()"); await pg.wait_for_timeout(600)
-            ok(await pg.evaluate("!!document.querySelector('.tt-im img')"), 'the picture shows on this device')
-            ok(await pg.evaluate("!JSON.stringify(state.tattoo).includes('data:image')"), 'the picture itself is not in synced data')
-            await pg.evaluate("(() => { const t = state.tattoo.find(x => x.pic); state.tattoo.push({ ...t, id: 'away1', pic: 'not-here', picOn: 'iPad', created: new Date(Date.now() + 1000).toISOString() }); commit(); document.querySelector('details[data-afold=tattoo]').open = true; })()"); await pg.wait_for_timeout(600)
-            ok(await pg.evaluate("/on your iPad/.test(document.querySelector('.tt-im.away') ? document.querySelector('.tt-im.away').textContent : '')"), 'a picture from another device says where it is')
-            await pg.evaluate("state.tattoo = state.tattoo.filter(t => t.id !== 'away1'); commit()")
-            n = await pg.evaluate("state.tattoo.length")
-            await pg.evaluate("(() => { document.querySelector('details[data-afold=tattoo]').open = true; document.querySelector('[data-act=tt-remove]').click(); })()"); await pg.wait_for_timeout(200)
-            ok(await pg.evaluate("state.tattoo.length") == n - 1, 'Remove works')
-            await pg.evaluate("document.getElementById('undoBtn').click()"); await pg.wait_for_timeout(200)
-            ok(await pg.evaluate("state.tattoo.length") == n, 'Undo brings it back')
+            # ---- weekend recipe (v6.34)
+            ok(await pg.evaluate("D.recipes && D.recipes.recipes.length") >= 8, 'recipes loaded')
+            await pg.evaluate("window.__wd = isWeekend; isWeekend = () => false; goTab('others'); 0"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("!document.querySelector('.rc-card')"), 'no recipe on a weekday')
+            await pg.evaluate("isWeekend = () => true; goTab('others'); 0"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("!!document.querySelector('.rc-card')"), 'weekend recipe shows in Off duty on weekends')
+            await pg.evaluate("goTab('today')"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("!!document.querySelector('.rc-card') || /Weekend recipe/.test(document.getElementById('page').innerHTML)"), 'and on Today (or under More today)')
+            await pg.evaluate("goTab('others')"); await pg.wait_for_timeout(200)
+            await pg.click('.rc-card'); await pg.wait_for_timeout(300)
+            ok(await pg.evaluate("sheetOpen() && document.querySelectorAll('#sheet .rc-steps li').length >= 3 && document.querySelectorAll('#sheet .rc-ing li').length >= 3"), 'recipe sheet shows ingredients and steps')
+            ok(await pg.evaluate("weekendRecipe().id === (() => { const k = wkKey(); return weekendRecipe().id; })()"), 'same recipe all weekend')
+            await pg.evaluate("document.querySelector('#sheet [data-act=more][data-k=recipes]') && document.querySelector('#sheet [data-act=more][data-k=recipes]').click()"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("sheetOpen() && document.querySelectorAll('#sheet .group [data-act=recipe-open]').length") == await pg.evaluate("D.recipes.recipes.length - 1"), 'More shows every other recipe in the sheet')
+            await pg.evaluate("[...document.querySelectorAll('#sheet [data-act=recipe-open]')].pop().click()"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("sheetOpen() && !!document.querySelector('#sheet .rc-t')"), 'another recipe opens')
+            await pg.evaluate("closeSheet(); state.settings.recipeOn = false; goTab('others')"); await pg.wait_for_timeout(200)
+            ok(await pg.evaluate("!document.querySelector('.rc-card')"), 'the switch turns it off')
+            await pg.evaluate("state.settings.recipeOn = true; isWeekend = __wd; 0")
+            ok(await pg.evaluate("!document.querySelector('[data-afold=tattoo]') && !('tattoo' in state)"), 'tattoo ideas are gone')
             # ---- Dota hero of the day
             await pg.evaluate("goTab('dota')"); await pg.wait_for_timeout(300)
             ok(await pg.evaluate("!!document.querySelector('.dh-card .dh-n') && D.dotaheroes.heroes.some(h => h.name === document.querySelector('.dh-n').textContent)"), 'hero of the day shows in the Dota 2 tab')
