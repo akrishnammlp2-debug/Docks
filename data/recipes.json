@@ -1,56 +1,265 @@
 {
- "rule": "Weekend recipes (Off duty and Today, Saturdays and Sundays only; one recipe per weekend, rotating). Simple Indian home dishes written fresh; nutrition notes stay general (no calorie figures); keep food-safety steps (rajma soaked and fully cooked, chicken cooked through, eggs set). tag: veg | egg | nonveg. Add recipes the same way; never remove one she has saved.",
+ "rule": "Weekend recipes (Off duty and Today, Saturdays and Sundays only; one recipe per weekend, rotating). Mostly chicken (her choice, 30 Nov 2026), plus a few egg and veg; simple Indian home dishes written fresh; nutrition notes stay general (no calorie figures); keep food-safety steps (rajma soaked and fully cooked, chicken cooked through, eggs set). tag: veg | egg | nonveg. Add recipes the same way; never remove one she has saved.",
  "recipes": [
   {
-   "id": "moong-chilla",
-   "name": "Moong dal chilla",
-   "tag": "veg",
-   "mins": 25,
+   "id": "chicken-ghee-roast",
+   "name": "Chicken ghee roast (lighter, Mangalore style)",
+   "tag": "nonveg",
+   "mins": 45,
    "serves": 2,
-   "why": "Protein-rich savoury pancakes from soaked yellow moong; filling and light.",
+   "why": "The famous coastal Karnataka dish, made with less ghee for a weekend treat.",
    "ing": [
-    "1 cup yellow moong dal, soaked 3–4 hours",
-    "1 small onion, finely chopped",
-    "1 green chilli, chopped",
-    "1 small piece ginger",
-    "Handful of coriander leaves",
-    "¼ tsp turmeric, salt to taste",
-    "A little oil for the pan"
+    "500 g chicken, small pieces",
+    "½ cup curd, 1 tsp turmeric, salt, juice of ½ lemon (marinade)",
+    "6–8 dried Byadgi chillies",
+    "1 tbsp coriander seeds, 1 tsp cumin, ½ tsp pepper, ¼ tsp fenugreek seeds",
+    "6 garlic cloves",
+    "1 tsp tamarind paste, ½ tsp jaggery",
+    "2 tbsp ghee, curry leaves"
    ],
    "steps": [
-    "Drain the dal and grind it with ginger, green chilli and a few spoons of water into a smooth, pourable batter.",
-    "Stir in turmeric, salt, onion and coriander.",
-    "Heat a flat pan, wipe it with a few drops of oil and pour a ladle of batter, spreading it in a circle.",
-    "Cook on medium heat until the edges lift, flip, and cook the other side until golden.",
-    "Serve hot with green chutney or curd."
+    "Marinate the chicken in curd, turmeric, salt and lemon for 30 minutes in the fridge.",
+    "Dry-roast the chillies and whole spices on low heat until fragrant; grind with garlic, tamarind and a little water to a thick paste.",
+    "Heat 1 tbsp ghee, add the chicken and cook on medium-high until mostly done, about 12 minutes.",
+    "Add the paste with the rest of the ghee and roast on low, stirring often, until the masala clings to the chicken and the chicken is fully cooked (10–12 minutes).",
+    "Stir in jaggery and curry leaves. Serve with neer dosa or rice."
    ],
-   "tip": "Add grated paneer or spinach to the batter for a bigger meal."
+   "tip": "Byadgi chillies give the deep red colour without too much heat."
   },
   {
-   "id": "veg-poha",
-   "name": "Vegetable poha",
-   "tag": "veg",
-   "mins": 20,
-   "serves": 2,
-   "why": "Quick, gentle on the stomach, and peas and peanuts add a bit of protein.",
+   "id": "masala-omelette",
+   "name": "Masala omelette with veggies",
+   "tag": "egg",
+   "mins": 10,
+   "serves": 1,
+   "why": "Two eggs and a handful of vegetables make a quick, balanced breakfast.",
    "ing": [
-    "2 cups thick poha (flattened rice)",
-    "1 onion, chopped",
-    "½ cup peas",
-    "2 tbsp peanuts",
-    "1 tsp mustard seeds, a few curry leaves",
-    "1 green chilli",
-    "¼ tsp turmeric, salt, a pinch of sugar",
-    "Juice of ½ lemon, coriander to finish"
+    "2 eggs",
+    "2 tbsp each chopped onion, tomato and capsicum",
+    "1 green chilli, coriander",
+    "Pinch of turmeric, salt and pepper",
+    "A little oil or butter"
    ],
    "steps": [
-    "Rinse the poha in a strainer until just soft, then leave it to drain.",
-    "Heat oil, roast the peanuts until crunchy and set them aside.",
-    "In the same oil, splutter mustard seeds, add curry leaves, chilli and onion and cook until soft.",
-    "Add peas, turmeric, salt and sugar; cook 2 minutes.",
-    "Fold in the poha gently, cover for 2 minutes on low heat, then add lemon juice, peanuts and coriander."
+    "Beat the eggs with turmeric, salt, pepper and all the chopped vegetables.",
+    "Heat oil in a pan on medium heat and pour in the mixture.",
+    "Cook until the bottom is set, flip, and cook until no runny egg is left.",
+    "Serve with toast or roti."
    ],
-   "tip": "Don’t soak the poha in a bowl of water; a quick rinse keeps it from turning mushy."
+   "tip": "A lid over the pan helps the top set without burning the bottom."
+  },
+  {
+   "id": "chicken-soup",
+   "name": "Lemon coriander chicken soup",
+   "tag": "nonveg",
+   "mins": 30,
+   "serves": 2,
+   "why": "Light and warming; good after a long call or when you’re a bit under the weather.",
+   "ing": [
+    "200 g boneless chicken, thinly sliced",
+    "1 small carrot, a handful of cabbage and beans, finely chopped",
+    "4 garlic cloves, 1 tsp grated ginger, 1 green chilli",
+    "4 cups water or stock",
+    "1 tbsp cornflour in 3 tbsp water",
+    "Juice of 1 lemon, plenty of coriander, salt and pepper"
+   ],
+   "steps": [
+    "Heat a little oil, sauté garlic, ginger and chilli for a minute.",
+    "Add the chicken and stir until it turns white, then the vegetables.",
+    "Pour in the water or stock with salt and simmer 10–12 minutes, until the chicken is cooked through.",
+    "Stir in the cornflour mix and simmer 2 minutes until slightly thick.",
+    "Off the heat, add lemon juice, pepper and lots of coriander."
+   ],
+   "tip": "Add the lemon off the heat so it stays fresh, not bitter."
+  },
+  {
+   "id": "chicken-wrap",
+   "name": "Grilled chicken wrap",
+   "tag": "nonveg",
+   "mins": 25,
+   "serves": 2,
+   "why": "A quick, balanced lunch: lean chicken, crunchy vegetables and whole wheat roti.",
+   "ing": [
+    "250 g boneless chicken breast, sliced into strips",
+    "2 tbsp curd, ½ tsp chilli powder, ½ tsp cumin powder, salt, a squeeze of lemon",
+    "2 whole wheat rotis or tortillas",
+    "Sliced onion, cucumber, tomato and lettuce or cabbage",
+    "Mint chutney or hung curd with garlic"
+   ],
+   "steps": [
+    "Mix the chicken with curd, spices, salt and lemon (10 minutes in the fridge is enough).",
+    "Cook on a hot pan with a few drops of oil, turning, until cooked through with no pink inside (6–8 minutes).",
+    "Warm the rotis.",
+    "Spread chutney, add the vegetables and chicken, and roll up tightly."
+   ],
+   "tip": "Wrap it in foil to pack for a long OT day."
+  },
+  {
+   "id": "rajma",
+   "name": "Rajma (pressure cooker)",
+   "tag": "veg",
+   "mins": 50,
+   "serves": 3,
+   "why": "Kidney beans are rich in protein and fibre; a proper weekend comfort meal.",
+   "ing": [
+    "1 cup rajma, soaked 8–12 hours",
+    "2 onions, 2 tomatoes, puréed",
+    "1 tbsp ginger-garlic paste",
+    "1 tsp cumin seeds, 1 bay leaf",
+    "½ tsp turmeric, 1 tsp chilli powder, 1 tsp coriander powder, 1 tsp garam masala, salt"
+   ],
+   "steps": [
+    "Drain the soaking water, rinse the beans, and pressure cook them in fresh water until completely soft (about 6–8 whistles). Never eat them undercooked: raw kidney beans contain a toxin that only full cooking destroys.",
+    "Heat oil, add cumin and bay leaf, then the onion purée; cook until golden.",
+    "Add ginger-garlic paste, then tomato purée and the powdered spices; cook until the oil separates.",
+    "Add the beans with their cooking water and simmer 10–15 minutes, mashing a few beans to thicken.",
+    "Finish with garam masala. Serve with rice."
+   ],
+   "tip": "Soak the rajma on Friday night so it’s ready on Saturday."
+  },
+  {
+   "id": "chicken-stirfry",
+   "name": "Chicken and vegetable stir-fry",
+   "tag": "nonveg",
+   "mins": 30,
+   "serves": 2,
+   "why": "Lean chicken and lots of vegetables; a light, high-protein dinner.",
+   "ing": [
+    "250 g boneless chicken, cut into strips",
+    "1 capsicum, 1 onion, 1 carrot, a handful of beans, sliced",
+    "3 garlic cloves, 1 tsp grated ginger",
+    "1 tbsp soy sauce, 1 tsp vinegar, ½ tsp pepper, salt",
+    "1 tsp cornflour mixed in 3 tbsp water"
+   ],
+   "steps": [
+    "Toss the chicken with a pinch of salt, pepper and half the soy sauce.",
+    "Heat oil on high heat and stir-fry the chicken until it’s cooked through, with no pink inside; take it out.",
+    "In the same pan, stir-fry garlic, ginger and the vegetables for 3–4 minutes so they stay crunchy.",
+    "Return the chicken, add the rest of the soy sauce, vinegar and the cornflour mix, and toss until glossy.",
+    "Serve with rice or as it is."
+   ],
+   "tip": "Cut everything before you start; it cooks in minutes."
+  },
+  {
+   "id": "home-chicken-curry",
+   "name": "Simple home chicken curry",
+   "tag": "nonveg",
+   "mins": 45,
+   "serves": 3,
+   "why": "A lighter everyday curry: lots of onion and tomato, little oil, and plenty of protein.",
+   "ing": [
+    "500 g chicken, curry cut (skin removed)",
+    "2 onions, finely chopped",
+    "2 tomatoes, chopped",
+    "1 tbsp ginger-garlic paste",
+    "1 tsp cumin seeds, 1 bay leaf",
+    "½ tsp turmeric, 1 tsp chilli powder, 2 tsp coriander powder, 1 tsp garam masala, salt",
+    "2 tbsp curd, whisked",
+    "Coriander to finish"
+   ],
+   "steps": [
+    "Heat 1½ tbsp oil, add cumin seeds and bay leaf, then the onions; cook until deep golden.",
+    "Add ginger-garlic paste for a minute, then the tomatoes and powdered spices (not the garam masala); cook until the oil separates.",
+    "Add the chicken and stir on high heat for 5 minutes so it’s coated.",
+    "Lower the heat, stir in the curd, add about ¾ cup water, cover and simmer 20–25 minutes (or 2 whistles in a pressure cooker), until the chicken is cooked right through with no pink near the bone.",
+    "Add garam masala and coriander. Serve with rice or roti."
+   ],
+   "tip": "Don’t rinse raw chicken under the tap: it splashes germs around the sink. Cooking kills them; wash your hands and board instead."
+  },
+  {
+   "id": "tandoori-chicken",
+   "name": "Tandoori-style chicken (pan, oven or air fryer)",
+   "tag": "nonveg",
+   "mins": 40,
+   "serves": 2,
+   "why": "Grilled with a curd marinade instead of fried, so it’s high in protein and low in oil.",
+   "ing": [
+    "500 g chicken legs or thighs, skin removed, with 2–3 deep cuts",
+    "½ cup thick curd",
+    "1 tbsp ginger-garlic paste",
+    "1 tsp Kashmiri chilli powder, ½ tsp turmeric, 1 tsp garam masala, 1 tsp roasted cumin powder",
+    "1 tbsp lemon juice, 1 tbsp oil, salt",
+    "Onion rings and lemon to serve"
+   ],
+   "steps": [
+    "Mix everything except the chicken into a thick marinade.",
+    "Coat the chicken well, cover and leave it in the fridge for at least 1 hour (overnight is best).",
+    "Cook: oven at 220 °C for 25–30 minutes turning once; air fryer at 200 °C for 18–22 minutes; or a covered heavy pan on medium heat, turning every few minutes.",
+    "It’s done when the juices run clear and there’s no pink at the bone.",
+    "Serve with onion rings, lemon and mint chutney."
+   ],
+   "tip": "Marinate in the fridge, not on the counter, and throw away leftover marinade that touched raw chicken."
+  },
+  {
+   "id": "egg-bhurji",
+   "name": "Masala egg bhurji",
+   "tag": "egg",
+   "mins": 15,
+   "serves": 2,
+   "why": "Eggs are an easy, complete protein; good on a tired post-duty weekend.",
+   "ing": [
+    "4 eggs",
+    "1 onion, 1 tomato, chopped",
+    "1 green chilli",
+    "¼ tsp turmeric, ½ tsp chilli powder, salt",
+    "Coriander, a little butter or oil"
+   ],
+   "steps": [
+    "Beat the eggs with a pinch of salt.",
+    "Heat butter or oil, cook the onion and chilli until soft, then the tomato with turmeric, chilli powder and salt until mushy.",
+    "Pour in the eggs on low heat and keep stirring until softly set and no runny egg is left.",
+    "Add coriander and serve with pav or toast."
+   ],
+   "tip": "Take it off the heat just as it sets; it keeps cooking for a few seconds."
+  },
+  {
+   "id": "chicken-pepper-fry",
+   "name": "Chicken pepper fry",
+   "tag": "nonveg",
+   "mins": 35,
+   "serves": 2,
+   "why": "A dry, South Indian-style dish: big flavour from black pepper and curry leaves with very little oil.",
+   "ing": [
+    "400 g boneless chicken, small pieces",
+    "1 large onion, sliced",
+    "1 tbsp ginger-garlic paste",
+    "2 sprigs curry leaves",
+    "1½ tsp freshly crushed black pepper, 1 tsp fennel seeds (crushed)",
+    "½ tsp turmeric, 1 tsp coriander powder, salt",
+    "Juice of ½ lemon"
+   ],
+   "steps": [
+    "Rub the chicken with turmeric and salt.",
+    "Heat oil, add fennel and curry leaves, then the onion; cook until golden.",
+    "Add ginger-garlic paste, then the chicken and coriander powder; stir on high heat for 5 minutes.",
+    "Cover and cook on low for 12–15 minutes, stirring now and then, until the chicken is cooked through and dry.",
+    "Add the crushed pepper and toss for 2 minutes. Finish with lemon juice."
+   ],
+   "tip": "Crush the pepper just before adding it; that’s where all the flavour is."
+  },
+  {
+   "id": "chicken-keema-peas",
+   "name": "Chicken keema with peas",
+   "tag": "nonveg",
+   "mins": 30,
+   "serves": 2,
+   "why": "Minced chicken cooks fast and pairs well with peas for a protein- and fibre-rich meal.",
+   "ing": [
+    "300 g chicken mince",
+    "1 cup peas",
+    "1 onion, 1 tomato, chopped",
+    "1 tbsp ginger-garlic paste, 1 green chilli",
+    "½ tsp turmeric, 1 tsp chilli powder, 1 tsp coriander powder, ½ tsp garam masala, salt",
+    "Coriander and lemon to finish"
+   ],
+   "steps": [
+    "Heat oil, cook the onion and chilli until soft, then add ginger-garlic paste.",
+    "Add the tomato and powdered spices; cook until mushy.",
+    "Add the mince and break it up as it cooks, until no pink is left (about 8 minutes).",
+    "Add the peas and a splash of water, cover and cook 5–7 minutes.",
+    "Finish with garam masala, coriander and lemon. Great with roti or pav."
+   ],
+   "tip": "Leftovers make a quick filling for a wrap or toast the next day."
   },
   {
    "id": "dal-palak",
@@ -78,209 +287,30 @@
    "tip": "Masoor dal cooks fastest and doesn’t need soaking."
   },
   {
-   "id": "chana-chaat",
-   "name": "Kala chana chaat",
-   "tag": "veg",
-   "mins": 15,
-   "serves": 2,
-   "why": "Black chickpeas are high in protein and fibre; a no-cook bowl once the chana is boiled.",
-   "ing": [
-    "1½ cups boiled kala chana (soaked overnight, then pressure cooked)",
-    "1 onion, 1 tomato, ½ cucumber, chopped",
-    "1 green chilli",
-    "½ tsp chaat masala, ½ tsp roasted cumin powder, salt",
-    "Juice of 1 lemon",
-    "Coriander and a few pomegranate seeds"
-   ],
-   "steps": [
-    "Make sure the chana is fully soft; drain it well.",
-    "Toss it with the onion, tomato, cucumber and chilli.",
-    "Add chaat masala, cumin powder, salt and lemon juice and mix.",
-    "Top with coriander and pomegranate and eat straight away."
-   ],
-   "tip": "Boil a big batch of chana on Saturday and keep it in the fridge for 2–3 days of quick lunches."
-  },
-  {
-   "id": "paneer-bhurji",
-   "name": "Paneer bhurji",
-   "tag": "veg",
-   "mins": 20,
-   "serves": 2,
-   "why": "Paneer brings protein and calcium; ready in the time it takes to make rotis.",
-   "ing": [
-    "200 g paneer, crumbled",
-    "1 onion, 1 tomato, 1 capsicum, chopped",
-    "1 green chilli, 1 tsp grated ginger",
-    "¼ tsp turmeric, ½ tsp garam masala, salt",
-    "1 tsp cumin seeds",
-    "Coriander to finish"
-   ],
-   "steps": [
-    "Heat oil, add cumin seeds, then ginger, chilli and onion; cook until soft.",
-    "Add capsicum and tomato with turmeric and salt; cook until the tomato breaks down.",
-    "Add the paneer and garam masala and stir for 2–3 minutes. Don’t overcook or it turns rubbery.",
-    "Finish with coriander and serve with roti or toast."
-   ],
-   "tip": "A spoon of milk at the end keeps it soft."
-  },
-  {
-   "id": "egg-bhurji",
-   "name": "Masala egg bhurji",
-   "tag": "egg",
-   "mins": 15,
-   "serves": 2,
-   "why": "Eggs are an easy, complete protein; good on a tired post-duty weekend.",
-   "ing": [
-    "4 eggs",
-    "1 onion, 1 tomato, chopped",
-    "1 green chilli",
-    "¼ tsp turmeric, ½ tsp chilli powder, salt",
-    "Coriander, a little butter or oil"
-   ],
-   "steps": [
-    "Beat the eggs with a pinch of salt.",
-    "Heat butter or oil, cook the onion and chilli until soft, then the tomato with turmeric, chilli powder and salt until mushy.",
-    "Pour in the eggs on low heat and keep stirring until softly set and no runny egg is left.",
-    "Add coriander and serve with pav or toast."
-   ],
-   "tip": "Take it off the heat just as it sets; it keeps cooking for a few seconds."
-  },
-  {
-   "id": "veg-upma",
-   "name": "Vegetable upma",
-   "tag": "veg",
-   "mins": 25,
-   "serves": 2,
-   "why": "Warm, simple and full of vegetables; roasting the rava first keeps it fluffy.",
-   "ing": [
-    "1 cup rava (semolina)",
-    "1 onion, chopped",
-    "1 cup mixed vegetables (carrot, beans, peas)",
-    "1 tsp mustard seeds, 1 tsp urad dal, curry leaves",
-    "1 green chilli, 1 tsp grated ginger",
-    "2½ cups hot water, salt",
-    "Lemon and coriander to finish"
-   ],
-   "steps": [
-    "Dry-roast the rava on low heat until it smells nutty; set aside.",
-    "Heat oil, splutter mustard seeds and urad dal, add curry leaves, chilli, ginger and onion.",
-    "Add the vegetables and cook 3–4 minutes.",
-    "Pour in the hot water with salt and bring to a boil.",
-    "Lower the heat and add the rava slowly while stirring, so no lumps form. Cover for 2 minutes, then finish with lemon and coriander."
-   ],
-   "tip": "Keep the water boiling and add the rava in a thin stream."
-  },
-  {
-   "id": "curd-rice",
-   "name": "Curd rice with tempering",
-   "tag": "veg",
-   "mins": 15,
-   "serves": 2,
-   "why": "Cooling and easy to digest; curd adds protein and probiotics.",
-   "ing": [
-    "1½ cups cooked rice, slightly mashed",
-    "1 cup curd, ½ cup milk",
-    "1 tsp mustard seeds, 1 tsp urad dal, curry leaves",
-    "1 green chilli, 1 tsp grated ginger",
-    "Salt; grated carrot, cucumber or pomegranate (optional)"
-   ],
-   "steps": [
-    "Mix the cooled rice with curd, milk and salt.",
-    "Heat a little oil, splutter mustard seeds and urad dal, add curry leaves, chilli and ginger.",
-    "Pour the tempering over the rice and mix.",
-    "Stir in carrot, cucumber or pomegranate if you like. Serve at room temperature."
-   ],
-   "tip": "The milk keeps it from turning sour if you pack it for later."
-  },
-  {
-   "id": "rajma",
-   "name": "Rajma (pressure cooker)",
-   "tag": "veg",
-   "mins": 50,
-   "serves": 3,
-   "why": "Kidney beans are rich in protein and fibre; a proper weekend comfort meal.",
-   "ing": [
-    "1 cup rajma, soaked 8–12 hours",
-    "2 onions, 2 tomatoes, puréed",
-    "1 tbsp ginger-garlic paste",
-    "1 tsp cumin seeds, 1 bay leaf",
-    "½ tsp turmeric, 1 tsp chilli powder, 1 tsp coriander powder, 1 tsp garam masala, salt"
-   ],
-   "steps": [
-    "Drain the soaking water, rinse the beans, and pressure cook them in fresh water until completely soft (about 6–8 whistles). Never eat them undercooked: raw kidney beans contain a toxin that only full cooking destroys.",
-    "Heat oil, add cumin and bay leaf, then the onion purée; cook until golden.",
-    "Add ginger-garlic paste, then tomato purée and the powdered spices; cook until the oil separates.",
-    "Add the beans with their cooking water and simmer 10–15 minutes, mashing a few beans to thicken.",
-    "Finish with garam masala. Serve with rice."
-   ],
-   "tip": "Soak the rajma on Friday night so it’s ready on Saturday."
-  },
-  {
-   "id": "sprouts-salad",
-   "name": "Moong sprouts salad",
-   "tag": "veg",
-   "mins": 10,
-   "serves": 2,
-   "why": "Crunchy, fresh and protein-rich; no stove needed if you steam the sprouts in the microwave.",
-   "ing": [
-    "1½ cups moong sprouts",
-    "1 onion, 1 tomato, ½ cucumber, chopped",
-    "1 green chilli",
-    "Juice of 1 lemon, ½ tsp chaat masala, salt",
-    "Coriander, a handful of roasted peanuts"
-   ],
-   "steps": [
-    "Steam or blanch the sprouts for 3–4 minutes so they’re safe and easier to digest; cool them.",
-    "Toss with the vegetables and chilli.",
-    "Add lemon juice, chaat masala and salt.",
-    "Top with coriander and peanuts."
-   ],
-   "tip": "Rinse home-grown sprouts well and keep them in the fridge; use within 2 days."
-  },
-  {
-   "id": "masala-omelette",
-   "name": "Masala omelette with veggies",
-   "tag": "egg",
-   "mins": 10,
-   "serves": 1,
-   "why": "Two eggs and a handful of vegetables make a quick, balanced breakfast.",
-   "ing": [
-    "2 eggs",
-    "2 tbsp each chopped onion, tomato and capsicum",
-    "1 green chilli, coriander",
-    "Pinch of turmeric, salt and pepper",
-    "A little oil or butter"
-   ],
-   "steps": [
-    "Beat the eggs with turmeric, salt, pepper and all the chopped vegetables.",
-    "Heat oil in a pan on medium heat and pour in the mixture.",
-    "Cook until the bottom is set, flip, and cook until no runny egg is left.",
-    "Serve with toast or roti."
-   ],
-   "tip": "A lid over the pan helps the top set without burning the bottom."
-  },
-  {
-   "id": "chicken-stirfry",
-   "name": "Chicken and vegetable stir-fry",
+   "id": "chicken-pulao",
+   "name": "One-pot chicken pulao",
    "tag": "nonveg",
-   "mins": 30,
-   "serves": 2,
-   "why": "Lean chicken and lots of vegetables; a light, high-protein dinner.",
+   "mins": 45,
+   "serves": 3,
+   "why": "Rice, chicken and vegetables in one pot: a complete weekend meal with only one pan to wash.",
    "ing": [
-    "250 g boneless chicken, cut into strips",
-    "1 capsicum, 1 onion, 1 carrot, a handful of beans, sliced",
-    "3 garlic cloves, 1 tsp grated ginger",
-    "1 tbsp soy sauce, 1 tsp vinegar, ½ tsp pepper, salt",
-    "1 tsp cornflour mixed in 3 tbsp water"
+    "400 g chicken, small bone-in or boneless pieces",
+    "1½ cups basmati rice, soaked 20 minutes",
+    "1 onion, sliced",
+    "1 cup mixed vegetables (carrot, beans, peas)",
+    "1 tbsp ginger-garlic paste, 2 green chillies",
+    "1 bay leaf, 4 cloves, 4 cardamom, 1 small cinnamon stick",
+    "½ cup curd, 1 tsp garam masala, salt",
+    "2¾ cups water"
    ],
    "steps": [
-    "Toss the chicken with a pinch of salt, pepper and half the soy sauce.",
-    "Heat oil on high heat and stir-fry the chicken until it’s cooked through, with no pink inside; take it out.",
-    "In the same pan, stir-fry garlic, ginger and the vegetables for 3–4 minutes so they stay crunchy.",
-    "Return the chicken, add the rest of the soy sauce, vinegar and the cornflour mix, and toss until glossy.",
-    "Serve with rice or as it is."
+    "Mix the chicken with curd, ginger-garlic paste, garam masala and salt.",
+    "Heat oil in a pressure cooker, add the whole spices, then the onion and chillies; cook until golden.",
+    "Add the chicken and stir 5 minutes, then the vegetables.",
+    "Add the drained rice and water, check the salt, and close the lid.",
+    "Cook 2 whistles, then let the pressure drop by itself before opening. Check the chicken is cooked through and fluff with a fork."
    ],
-   "tip": "Cut everything before you start; it cooks in minutes."
+   "tip": "Letting the pressure release by itself finishes cooking the rice gently."
   }
  ]
 }
