@@ -54,7 +54,9 @@ async def main():
             await pg.evaluate("isWeekend = () => true; goTab('others'); 0"); await pg.wait_for_timeout(200)
             ok(await pg.evaluate("!!document.querySelector('.rc-card')"), 'weekend recipe shows in Off duty on weekends')
             await pg.evaluate("goTab('today')"); await pg.wait_for_timeout(200)
-            ok(await pg.evaluate("!!document.querySelector('.rc-card') || /Weekend recipe/.test(document.getElementById('page').innerHTML)"), 'and on Today (or under More today)')
+            await pg.evaluate("moreOpen.add('home'); render(); 0"); await pg.wait_for_timeout(200)  # v6.35: open More today; the old text match only passed because the version label said 'Weekend recipe'
+            ok(await pg.evaluate("!!document.querySelector('#page .rc-card')"), 'and on Today (or under More today)')
+            await pg.evaluate("moreOpen.delete('home'); 0")
             await pg.evaluate("goTab('others')"); await pg.wait_for_timeout(200)
             await pg.click('.rc-card'); await pg.wait_for_timeout(300)
             ok(await pg.evaluate("sheetOpen() && document.querySelectorAll('#sheet .rc-steps li').length >= 3 && document.querySelectorAll('#sheet .rc-ing li').length >= 3"), 'recipe sheet shows ingredients and steps')
