@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-12",
+ "updated": "2026-11-30",
  "note": "Short study notes written for Apoorva in plain words, with references.",
  "notes": [
   {
@@ -197,6 +197,289 @@
     {
      "title": "GE Aisys CS2 User's Reference Manual: ventilation modes, factory default settings (ManualsLib)",
      "url": "https://www.manualslib.com/manual/1210542/Ge-Auisys-Cs2.html?page=211"
+    }
+   ]
+  },
+  {
+   "id": "anaesthesia-machine-safety",
+   "title": "Safety features of the anaesthesia machine: Boyle's and modern workstation",
+   "topic": "Monitoring & equipment",
+   "updated": "2026-11-30",
+   "summary": "Boyle's machine (HEG Boyle, 1917, made by British Oxygen Company) is the continuous-flow machine every modern one grew from. Since the 1990s it has been replaced by the anaesthesia workstation, which adds electronics, a ventilator, monitoring and alarms. Safety features were added one by one after real accidents: wrong gas, empty oxygen, hypoxic mixtures, vaporiser overdose and barotrauma. The easiest way to learn (and answer) them is by the three pressure zones of the machine (high, intermediate, low), then breathing system, scavenging and monitoring.",
+   "sections": [
+    {
+     "h": "How to structure the answer",
+     "svg": "<svg viewBox=\"0 0 340 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"10\"><rect x=\"4\" y=\"20\" width=\"104\" height=\"110\" rx=\"10\" fill=\"#F8E4E6\" stroke=\"#93404B\"/><rect x=\"118\" y=\"20\" width=\"104\" height=\"110\" rx=\"10\" fill=\"#FBEFD9\" stroke=\"#9A6A1E\"/><rect x=\"232\" y=\"20\" width=\"104\" height=\"110\" rx=\"10\" fill=\"#E2F0E6\" stroke=\"#3F7A55\"/><text x=\"56\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#93404B\">HIGH</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#9A6A1E\">INTERMEDIATE</text><text x=\"284\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#3F7A55\">LOW</text><text x=\"56\" y=\"40\" text-anchor=\"middle\" fill=\"#333\">Cylinders</text><text x=\"56\" y=\"56\" text-anchor=\"middle\" fill=\"#333\">Pin index, Bodok</text><text x=\"56\" y=\"72\" text-anchor=\"middle\" fill=\"#333\">Bourdon gauge</text><text x=\"56\" y=\"88\" text-anchor=\"middle\" fill=\"#333\">1st-stage regulator</text><text x=\"56\" y=\"104\" text-anchor=\"middle\" fill=\"#333\">Check valve</text><text x=\"56\" y=\"122\" text-anchor=\"middle\" fill=\"#93404B\">up to ~137 bar</text><text x=\"170\" y=\"40\" text-anchor=\"middle\" fill=\"#333\">Pipeline (NIST,</text><text x=\"170\" y=\"54\" text-anchor=\"middle\" fill=\"#333\">Schrader, DISS)</text><text x=\"170\" y=\"70\" text-anchor=\"middle\" fill=\"#333\">O2 failure alarm</text><text x=\"170\" y=\"84\" text-anchor=\"middle\" fill=\"#333\">N2O cut-off</text><text x=\"170\" y=\"98\" text-anchor=\"middle\" fill=\"#333\">O2 flush</text><text x=\"170\" y=\"122\" text-anchor=\"middle\" fill=\"#9A6A1E\">~4 bar (400 kPa)</text><text x=\"284\" y=\"40\" text-anchor=\"middle\" fill=\"#333\">Flowmeters</text><text x=\"284\" y=\"54\" text-anchor=\"middle\" fill=\"#333\">Hypoxic guard</text><text x=\"284\" y=\"70\" text-anchor=\"middle\" fill=\"#333\">Vaporisers</text><text x=\"284\" y=\"84\" text-anchor=\"middle\" fill=\"#333\">Back-bar relief</text><text x=\"284\" y=\"98\" text-anchor=\"middle\" fill=\"#333\">Common gas outlet</text><text x=\"284\" y=\"122\" text-anchor=\"middle\" fill=\"#3F7A55\">just above atm</text><path d=\"M108 75h8M222 75h8\" stroke=\"#555\" stroke-width=\"2\"/></svg>",
+     "alt": "Three pressure zones of the anaesthesia machine",
+     "items": [
+      "High pressure: cylinders to the first-stage regulator (cylinder pressure, O2 full ~137 bar / 2000 psi)",
+      "Intermediate pressure: pipeline inlets, regulator outputs, O2 failure devices, flush, up to the flow-control valves (~4 bar / 400 kPa in India and UK; 45-55 psi in US texts)",
+      "Low pressure: after the flow-control valves: flowmeters, hypoxic guard, vaporisers, back bar, common gas outlet (just above atmospheric)",
+      "Then add: breathing system and ventilator, scavenging, monitoring, and the pre-use check",
+      "Each feature answers one danger: wrong gas, no O2, hypoxic mixture, too much vapour, too much pressure, disconnection"
+     ]
+    },
+    {
+     "h": "1. High-pressure system: cylinders (same on Boyle's and modern)",
+     "rows": [
+      [
+       "Pin Index Safety System",
+       "2 pins on the yoke, matching holes on the cylinder valve; pins 4 mm wide, 6 mm long, on an arc of 9/16 inch radius. O2 2,5 · N2O 3,5 · Air 1,5 · Entonox single central pin 7 · CO2 (>7%) 1,6. Check the pins are present: a missing or bent pin, or two washers, defeats it"
+      ],
+      [
+       "Bodok seal",
+       "Neoprene washer with a metal rim between cylinder valve and yoke: gas-tight, non-combustible. Never oil or grease (fire risk with O2)"
+      ],
+      [
+       "Colour coding",
+       "Cylinder body/shoulder colours, repeated on hoses, knobs, gauges. India: O2 black body + white shoulder; N2O blue; air grey + white/black shoulder; Entonox blue + blue/white shoulder (see differences section)"
+      ],
+      [
+       "Cylinder labels",
+       "Name and symbol of gas, grade, pressure; never rely on colour alone"
+      ],
+      [
+       "Cylinder pressure relief",
+       "Rupture (bursting) disc for over-pressure, fusible plug for heat (fire), or re-closing relief valve; vent contents rather than explode"
+      ],
+      [
+       "Bourdon pressure gauge",
+       "Colour coded per gas. O2 and air gauges show contents (pressure falls linearly); N2O gauge stays at its vapour pressure (~44-51 bar, varies with temperature) until the liquid is used up (about a quarter left), so weigh N2O cylinders"
+      ],
+      [
+       "First-stage pressure regulator",
+       "One per gas: reduces variable cylinder pressure to a steady ~4 bar. Often set a little below pipeline pressure so pipeline gas is used first and an open cylinder is not drained"
+      ],
+      [
+       "Regulator relief valve",
+       "Downstream of the regulator (about 700 kPa in UK texts) in case the regulator fails"
+      ],
+      [
+       "Check (non-return) valve in yoke",
+       "Stops gas flowing back out of an empty yoke and stops transfilling from a full cylinder into an empty one"
+      ]
+     ]
+    },
+    {
+     "h": "2. Intermediate-pressure system: pipelines and O2 failure",
+     "rows": [
+      [
+       "Schrader probe/socket (wall)",
+       "Each gas probe has an indexing collar of a unique diameter; it fits only that gas's wall socket"
+      ],
+      [
+       "DISS / quick connectors",
+       "Diameter Index Safety System: different shoulder diameters for each gas; quick couplers use different shapes and spacing"
+      ],
+      [
+       "Colour-coded hoses",
+       "Flexible, kink-proof, reinforced; colour coded and permanently fixed to the probe"
+      ],
+      [
+       "NIST at the machine",
+       "Non-interchangeable screw thread: the probe profile is gas specific (the nut thread is the same for all, so the name is a little misleading) with a one-way valve"
+      ],
+      [
+       "Pipeline pressure gauges",
+       "One per gas, colour coded; a green 'normal' zone on many gauges. Pipeline pressure 4 bar (400 kPa)"
+      ],
+      [
+       "O2 supply failure alarm",
+       "Driven by falling O2 pressure (~200 kPa / ~30 psi). Standard: must sound within 5 s and cannot be muted; powered by O2 itself or by battery"
+      ],
+      [
+       "O2 failure safety device (fail-safe)",
+       "Cuts off (or reduces in proportion) N2O and other gases when O2 pressure falls; some designs shut air too. Datex-Ohmeda pressure-sensor shut-off is on/off; Dräger's device is proportional"
+      ],
+      [
+       "Second-stage regulator",
+       "Some machines: drops pressure further (about 14 psi for O2, 26 psi for N2O) so flowmeter readings stay steady when pipeline pressure swings"
+      ],
+      [
+       "O2 flush",
+       "Unmetered 100% O2 at 35-75 L/min straight to the common gas outlet, bypassing flowmeters and vaporisers. Recessed button, self-closing. Risks: barotrauma (worse during ventilator inspiration) and awareness (dilutes agent)"
+      ],
+      [
+       "Master switch (workstations)",
+       "Turns on gas flow and electronics together; machine starts a mandatory minimum O2 flow"
+      ]
+     ]
+    },
+    {
+     "h": "3. Low-pressure system: flowmeters and hypoxic guard",
+     "rows": [
+      [
+       "O2 enters last (downstream)",
+       "O2 flowmeter feeds the manifold last, so a crack in an upstream tube leaks N2O or air, not O2. Left/right position differs by country; what matters is that O2 enters downstream"
+      ],
+      [
+       "O2 knob",
+       "Largest, most protruding, fluted (feel it in the dark), often guarded against knocks; one control per gas, next to its flowmeter"
+      ],
+      [
+       "Flowmeter tubes",
+       "Gas specific (calibrated for that gas's viscosity and density), different lengths/diameters, antistatic coating so the bobbin does not stick, bobbin visible along the whole tube, O-rings at both ends, stops at full on/off"
+      ],
+      [
+       "Mandatory minimum O2 flow",
+       "Starts when the machine is switched on: 50-250 mL/min depending on make (e.g. 200 mL/min on Ohmeda)"
+      ],
+      [
+       "Hypoxic guard: mechanical (Link-25, Datex-Ohmeda)",
+       "Chain links a 14-tooth sprocket on the N2O valve to a 29-tooth one on the O2 valve, plus second-stage regulators: O2:N2O never below 1:3, so fresh gas O2 at least ~25%"
+      ],
+      [
+       "Hypoxic guard: pneumatic (Dräger ORMC / S-ORC)",
+       "N2O flow slaved to O2 flow pressure; ORMC keeps 25% ± 3%; S-ORC keeps about 23% and stops N2O if O2 flow is below ~200 mL/min"
+      ],
+      [
+       "Electronic proportioning",
+       "Workstations: a computer calculates the most N2O allowed and the valve will not exceed it; alarm if you try"
+      ],
+      [
+       "Back-bar pressure relief valve",
+       "Downstream of vaporisers, opens at about 35 kPa: protects the machine (not the patient) from back pressure when the outlet is blocked"
+      ],
+      [
+       "Non-return valve at back bar",
+       "Some machines: stops the pumping effect of IPPV being transmitted back into vaporisers"
+      ],
+      [
+       "Common gas outlet",
+       "15 mm female / 22 mm male conical fitting; anti-disconnection; if more than one outlet, only one can be live at a time"
+      ]
+     ]
+    },
+    {
+     "h": "4. Vaporiser safety",
+     "items": [
+      "Interlock (Selectatec on Boyle's-type back bars; Dräger interlock): only one vaporiser can be turned on. On a 3-slot bar, two vaporisers at the two ends with an empty middle slot defeat it",
+      "Release button: dial will not turn unless the vaporiser is seated and locked on the back bar",
+      "Keyed (agent-specific) filling: Quik-fil (sevo), Easy-fil, Saf-T-fill (des); bottle collar matches the filler so the wrong agent cannot go in",
+      "Colour coding: halothane red, isoflurane purple, sevoflurane yellow, desflurane blue, enflurane orange",
+      "Dial turns anticlockwise to increase; clockwise-to-increase dials are a reason to discard the machine",
+      "Transport (T) setting / locked off: stops liquid spilling into the bypass and causing an overdose",
+      "Temperature compensation (bimetallic strip/bellows) and pressure compensation (against the pumping effect); desflurane vaporiser is heated and pressurised (Tec 6)",
+      "Vaporiser sits outside the breathing circuit (VOC) on modern machines; measured-flow vaporisers (Copper Kettle) are no longer acceptable",
+      "Small leak possible even when off: remove vaporisers for malignant hyperthermia-susceptible patients"
+     ]
+    },
+    {
+     "h": "5. Breathing system, scavenging and monitoring",
+     "items": [
+      "APL valve on the breathing system; workstations isolate the APL during mechanical ventilation",
+      "Ventilator: pressure limit (Pmax), high and low (disconnect) airway pressure alarms, apnoea alarm",
+      "Scavenging: 30 mm connectors (cannot be mixed up with 15/22 mm breathing connectors); positive and negative pressure relief valves; reservoir in active systems",
+      "O2 analyser in the inspiratory limb: the only device that catches a hypoxic mixture from a wrong pipeline, wrong cylinder content or a broken flowmeter. Low O2 alarm cannot be set below 21%",
+      "Capnography, spirometry (tidal/minute volume), agent analyser: detect disconnection, rebreathing, wrong agent",
+      "A self-inflating bag and an alternative O2 source must be immediately available wherever anaesthesia is given (AAGBI 2012)"
+     ]
+    },
+    {
+     "h": "Boyle's machine vs modern workstation",
+     "rows": [
+      [
+       "Gas supply",
+       "Same core: pin index, Bodok, colours, regulators, check valves, NIST/Schrader. Workstation adds electronic pressure sensors and on-screen pressures"
+      ],
+      [
+       "O2 failure warning",
+       "Boyle's: Bosun device (1950s-60s, N2O-driven whistle + battery light; could be switched off by mistake) then Ritchie whistle (mid-1960s, powered only by falling O2 pressure, with gas cut-off). Workstation: pneumatic + electronic alarm that cannot be muted, fail-safe valve"
+      ],
+      [
+       "Flow control",
+       "Boyle's: mechanical needle valves and glass rotameters; older Boyle's had no hypoxic guard, so 100% N2O was possible. Workstation: Link-25/S-ORC or electronic flow control with on-screen 'virtual' flowmeters and an electronic hypoxic guard"
+      ],
+      [
+       "Back-up if electronics fail",
+       "Boyle's: fully pneumatic, works without power. Workstation: battery (usually 30 min or more), alternate/auxiliary O2 flowmeter that bypasses the electronics, cylinder back-up"
+      ],
+      [
+       "Vaporisers",
+       "Boyle's: Selectatec back bar (Tec 5/7, Fluotec). Workstation: same, or electronic cassette vaporisers (e.g. Aladin) with automatic agent identification"
+      ],
+      [
+       "Breathing system and ventilation",
+       "Boyle's: Magill/Bain with APL, separate ventilator, mechanical pressure gauge. Workstation: integrated circle + ventilator with PEEP, pressure and volume modes, fresh gas decoupling, low-flow tools"
+      ],
+      [
+       "Monitoring and alarms",
+       "Boyle's: none built in (add an O2 analyser). Workstation: integrated O2, CO2, agent, volumes, pressures; prioritised (high/medium/low) alarms"
+      ],
+      [
+       "Checking",
+       "Boyle's: manual check (AAGBI list, two-bag test). Workstation: automated self-test with leak and compliance test; emergency bypass allowed, some limit how many times"
+      ],
+      [
+       "Weak points",
+       "Boyle's: no analyser, independent knobs, pressure-based alarms only. Workstation: complexity, software failure, more than one gas outlet, bypassing the self-test"
+      ]
+     ]
+    },
+    {
+     "h": "Where sources differ",
+     "rows": [
+      [
+       "Lowest O2 allowed by the hypoxic guard",
+       "Machine standard (ASTM, quoted in Indian J Anaesth 2013): not below 21%. Link-25: ~25% (1:3). Dräger ORMC: 25 ± 3%. S-ORC: ~23%. Viva: 'Standards demand at least 21%; Link-25 gives about 25% and Dräger S-ORC about 23%'"
+      ],
+      [
+       "Cylinder colours",
+       "India (Indian J Anaesth 2013, Indian practice): O2 black body + white shoulder. ISO 32 (UK, Europe, Australia): white shoulder on all medical cylinders, O2 fully white. USA: O2 green. Viva: 'Colours vary by country, so always read the label'"
+      ],
+      [
+       "Pressures",
+       "India/UK quote kPa or bar (pipeline 4 bar, back-bar relief ~35 kPa); US quotes psi (pipeline 50 psi, O2 alarm ~25-30 psi). 1 bar = 100 kPa ≈ 14.5 psi"
+      ],
+      [
+       "Where the O2 flowmeter sits",
+       "US/ISO machines: O2 on the right; older UK Boyle's: O2 on the left. Both are safe if O2 joins the manifold last"
+      ]
+     ]
+    },
+    {
+     "h": "Limits: what these features do NOT protect against",
+     "items": [
+      "O2 failure alarm and fail-safe sense pressure, not O2 concentration: a wrong gas in the O2 pipeline (crossed pipelines) or a mis-filled cylinder passes every check",
+      "Hypoxic guard links only O2 and N2O: O2 + air + a third gas (e.g. helium, CO2) can still be hypoxic",
+      "Leaks downstream of the flowmeters, and a leak in the O2 tube itself, are not prevented",
+      "Hence: an O2 analyser plus a vigilant anaesthetist is the minimum for safe anaesthesia"
+     ]
+    },
+    {
+     "h": "Obsolete machine: when to discard (ASA guidance, quoted in Indian J Anaesth 2013)",
+     "items": [
+      "Missing: minimum O2 ratio device (if it gives N2O), O2 failure safety device, O2 supply pressure alarm, vaporiser interlock, pin index and DISS",
+      "Unacceptable: measured-flow vaporisers, more than one flow knob for a gas, vaporiser dial that increases clockwise, scavenging connectors of 15/22 mm",
+      "Desirable but may be missing: fluted larger O2 knob, guarded flush, APL isolation during IPPV, anti-disconnect outlet, airway pressure alarms"
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Classify by high, intermediate and low pressure; that alone earns marks",
+      "Pin index: O2 2,5; N2O 3,5; air 1,5; Entonox 7",
+      "O2 joins last; O2 knob biggest and fluted",
+      "Link-25: 14 vs 29 teeth, at least ~25% O2",
+      "Flush 35-75 L/min; back-bar valve ~35 kPa protects the machine, not the patient",
+      "Ritchie whistle: no battery, works on O2 pressure alone",
+      "Single most important safety feature: the O2 analyser (only one that measures what the patient gets)",
+      "Last line of defence: pre-use check (AAGBI 2012: two-bag test, self-inflating bag ready)"
+     ]
+    }
+   ],
+   "refs": [
+    {
+     "title": "Subrahmanyam M, Mohan S. Safety features in anaesthesia machine. Indian J Anaesth 2013;57:472-80",
+     "url": "https://doi.org/10.4103/0019-5049.120143"
+    },
+    {
+     "title": "Gurudatt CL. The basic anaesthesia machine. Indian J Anaesth 2013;57:438-45",
+     "url": "https://doi.org/10.4103/0019-5049.120138"
+    },
+    {
+     "title": "AAGBI. Checking anaesthetic equipment 2012. Anaesthesia 2012;67:660-8",
+     "url": "https://doi.org/10.1111/j.1365-2044.2012.07163.x"
     }
    ]
   }

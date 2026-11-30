@@ -3,6 +3,19 @@
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
   {
+   "id": "24249880",
+   "added": "2026-11-30",
+   "topic": "machine safety features",
+   "title": "Safety features in anaesthesia machine",
+   "journal": "Indian J Anaesth",
+   "year": 2013,
+   "type": "Review",
+   "why": "Goes zone by zone through every machine safety feature, with Indian colour codes and obsolescence criteria",
+   "doi": "10.4103/0019-5049.120143",
+   "pmid": "24249880",
+   "url": "https://doi.org/10.4103/0019-5049.120143"
+  },
+  {
    "id": "28891203",
    "added": "2026-11-30",
    "topic": "epidural volume extension",
