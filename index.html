@@ -1196,12 +1196,13 @@ body.locked .tabbar{transform:translate(-50%,170%);opacity:0}
 .lib-h{margin:18px 4px 6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}.lib-t{display:inline-flex;align-items:center;gap:10px}.lib-t .ring{flex:none}
 .tb-side{min-width:0;overflow:hidden;border-radius:999px;align-self:stretch;display:flex;align-items:center}
 .tb-side:first-child{grid-column:1/3}.tb-side:nth-of-type(2){grid-column:4/6}
-.tb-tr{display:grid;grid-template-columns:repeat(4,1fr);width:200%;flex:none;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.tb-tr{display:grid;grid-template-columns:repeat(4,1fr);width:200%;flex:none;transition:transform .42s cubic-bezier(.22,1,.36,1);will-change:transform;backface-visibility:hidden}
 .tabbar[data-p="1"] .tb-tr{transform:translateX(-50%)}
+.tabbar.tb-drag .tb-tr{transition:none}.tabbar.tb-drag .tb-i:active{transform:none}
 .tb-dots{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);display:flex;gap:5px;pointer-events:none}
-.tb-dots i{width:5px;height:5px;border-radius:50%;background:rgba(228,239,231,.35)}.tb-dots i.on{background:#E4EFE7}
+.tb-dots i{width:5px;height:5px;border-radius:3px;background:rgba(228,239,231,.35);transition:width .42s cubic-bezier(.22,1,.36,1),background-color .3s}.tb-dots i.on{background:#E4EFE7;width:12px}
 .tb-sw{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:34px;height:14px;opacity:0}
-body.no-anim .tb-tr{transition:none}@media (prefers-reduced-motion:reduce){.tb-tr{transition:none}}
+body.no-anim .tb-tr,body.no-anim .tb-dots i{transition:none}@media (prefers-reduced-motion:reduce){.tb-tr,.tb-dots i{transition:none}}
 .tb-home[aria-current="page"]{background:#CFE3CF;color:#12241F!important}
 .tb-home:active{transform:scale(.93)}
 .page,#page{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important}
@@ -2467,7 +2468,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.35 · Card points';
+const APP_VERSION = '6.36 · Smoother tab bar swipe';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes'];
 
@@ -5050,10 +5051,17 @@ function iconSheet() {
 const TB_PAGES = [[['ot', 'OT list'], ['study', 'Academics'], ['calendar', 'Calendar'], ['others', 'Off duty']], [['thesis', 'Thesis'], ['calc', 'Calculators'], ['todos', 'To-do'], ['reminders', 'Reminders']]];
 let tbPage = (() => { try { return +localStorage.getItem('studydesk.tbpage') === 1 ? 1 : 0; } catch (_) { return 0; } })();
 const tbOn = (k, t) => k === t || (k === 'others' && isOff(t));
-function tbSet(pg) { tbPage = pg ? 1 : 0; try { localStorage.setItem('studydesk.tbpage', String(tbPage)); } catch (_) {} renderTabbar.t = ''; renderTabbar(); }
+/* v6.36 (30 Nov 2026): switching sets slides the existing bar in place (no rebuild, so it glides instead of jumping) */
+function tbSet(pg) { tbPage = pg ? 1 : 0; try { localStorage.setItem('studydesk.tbpage', String(tbPage)); } catch (_) {} const bar = $('tabbar');
+  if (!bar || !bar.querySelector('.tb-tr')) { renderTabbar.t = ''; renderTabbar(); return; }
+  bar.dataset.p = String(tbPage); bar.querySelectorAll('.tb-tr').forEach(tr => { tr.style.transform = ''; [...tr.children].forEach((el, i) => { const mine = (i >> 1) === tbPage; if (mine) { el.removeAttribute('tabindex'); el.removeAttribute('aria-hidden'); } else { el.setAttribute('tabindex', '-1'); el.setAttribute('aria-hidden', 'true'); } }); });
+  bar.querySelectorAll('.tb-dots i').forEach((d, i) => d.classList.toggle('on', i === tbPage));
+  const sw = bar.querySelector('.tb-sw'); if (sw) sw.setAttribute('aria-label', tbPage ? 'Show first set of tabs' : 'Show more tabs');
+  renderTabbar.t = tbKey(); }
+const tbKey = () => tab + '|' + iconPackId() + '|' + !!D.icons + '|' + delAsk().length + '|' + tbPage;
 function renderTabbar() {
   const nd = delAsk().length; { const own = TB_PAGES.findIndex(P => P.some(([k]) => tbOn(k, tab))); if (own >= 0 && own !== tbPage && renderTabbar.lastTab !== tab) tbPage = own; renderTabbar.lastTab = tab; }
-  const tk = tab + '|' + iconPackId() + '|' + !!D.icons + '|' + nd + '|' + tbPage;
+  const tk = tbKey();
   if (renderTabbar.t === tk) return; renderTabbar.t = tk;
   const b = (k, label, pg) => `<button type="button" class="tb-i" data-act="tab" data-tab="${k}"${pg !== tbPage ? ' tabindex="-1" aria-hidden="true"' : ''}${tbOn(k, tab) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco(k) || menuIco(k)}</svg>${k === 'calendar' && nd ? `<i class="tb-dot" role="img" aria-label="${plural(nd, 'parcel')} to check"></i>` : ''}<span>${label}</span></button>`;
   const side = (from) => `<div class="tb-side"><div class="tb-tr">${TB_PAGES.map((P, pg) => b(P[from][0], P[from][1], pg) + b(P[from + 1][0], P[from + 1][1], pg)).join('')}</div></div>`;
@@ -5061,10 +5069,22 @@ function renderTabbar() {
   bar.innerHTML = side(0) + `<button type="button" class="tb-home" data-act="tab" data-tab="today" aria-label="Home"${tab === 'today' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco('today')}</svg></button>` + side(2)
     + `<span class="tb-dots" aria-hidden="true"><i${tbPage === 0 ? ' class="on"' : ''}></i><i${tbPage === 1 ? ' class="on"' : ''}></i></span><button type="button" class="tb-sw" data-act="tb-swap" aria-label="${tbPage ? 'Show first set of tabs' : 'Show more tabs'}"></button>`;
 }
-(() => { let x0 = null, y0 = 0; const bar = () => $('tabbar');
-  document.addEventListener('touchstart', e => { x0 = bar() && bar().contains(e.target) ? e.touches[0].clientX : null; y0 = x0 === null ? 0 : e.touches[0].clientY; }, { passive: true });
-  document.addEventListener('touchend', e => { if (x0 === null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
-    if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.4) { tbSwiped = Date.now(); tbSet(dx < 0 ? 1 : 0); } }, { passive: true });
+/* v6.36 smooth swipe (30 Nov 2026): the tabs follow the finger 1:1, soft resistance past the ends, then glide to the nearer set (or the one flicked towards) */
+(() => { let x0 = null, y0 = 0, mode = 0, dx = 0, W = 0, lx = 0, lt = 0, v = 0; const bar = () => $('tabbar');
+  const trs = () => bar().querySelectorAll('.tb-tr');
+  document.addEventListener('touchstart', e => { const b = bar(); if (!b || e.touches.length !== 1 || !b.contains(e.target) || e.target.closest('.tb-home')) { x0 = null; return; }
+    const t = e.touches[0]; x0 = lx = t.clientX; y0 = t.clientY; lt = e.timeStamp; mode = 0; dx = 0; v = 0; const sd = b.querySelector('.tb-side'); W = sd ? sd.clientWidth : 0; }, { passive: true });
+  document.addEventListener('touchmove', e => { if (x0 === null || !W) return; const t = e.touches[0], mx = t.clientX - x0, my = t.clientY - y0;
+    if (!mode) { if (Math.abs(mx) < 6 && Math.abs(my) < 6) return; mode = Math.abs(mx) > Math.abs(my) ? 1 : 2; if (mode === 1) bar().classList.add('tb-drag'); }
+    if (mode !== 1) return; e.preventDefault();
+    const dt = e.timeStamp - lt; if (dt > 0) v = 0.7 * ((t.clientX - lx) / dt) + 0.3 * v; lx = t.clientX; lt = e.timeStamp;
+    let off = -tbPage * W + mx; if (off > 0) off = off * 0.3; else if (off < -W) off = -W + (off + W) * 0.3; dx = mx;
+    trs().forEach(tr => { tr.style.transform = `translate3d(${off}px,0,0)`; }); }, { passive: false });
+  const end = () => { if (x0 === null) return; const was = mode; x0 = null; mode = 0; const b = bar(); if (!b || was !== 1) { if (b) b.classList.remove('tb-drag'); return; }
+    tbSwiped = Date.now(); const fling = Math.abs(v) > 0.35 ? (v < 0 ? 1 : 0) : null;
+    const target = fling !== null && Math.abs(dx) > 12 ? fling : (Math.abs(dx) > W * 0.35 ? (dx < 0 ? 1 : 0) : tbPage);
+    b.classList.remove('tb-drag'); void b.offsetWidth; tbSet(target); };
+  document.addEventListener('touchend', end); document.addEventListener('touchcancel', end);
 })();
 let tbSwiped = 0;
 const MENU_LINE = {

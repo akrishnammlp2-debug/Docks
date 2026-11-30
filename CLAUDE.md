@@ -158,3 +158,6 @@ It is built only for her and will never be monetised.
 ## Card points (Money, v6.35, 30 Nov 2026)
 - She types each card's points herself (`state.cardPts[kind] = {n, d}`, synced). `PTS_RULES` in index.html holds the redemption routes per card kind (millennia / upi-rupay / coral) with ₹ per point, minimums, caps, fees and sources. `ptsBest()` = easiest route minus fees.
 - Values checked 30 Nov 2026: Millennia statement ₹1 (min 500, max 3,000/month), SmartBuy/air miles/catalogue ₹0.30; UPI RuPay ₹0.25 on every route; Coral ≈ ₹0.25 (review sites; ICICI shows exact value at checkout) and ₹99 + GST per redemption (ICICI T&C), points valid 3 years. Re-check the banks' pages before changing any value. Switch: `settings.ptsOn`. Test: `tools/checks/points_test.py`.
+
+## Smoother tab bar swipe (v6.36, 30 Nov 2026)
+- The two tab-bar sets follow her finger 1:1 (soft resistance past the ends), then glide to the nearer set, or the one she flicked towards (>35% of the width, or a quick flick). `tbSet` slides the existing bar in place (data-p, dots, aria) instead of rebuilding it, so it never jumps. Active dot is a short pill. Colours untouched. Test: `tools/checks/tabbar_swipe_test.py`.
