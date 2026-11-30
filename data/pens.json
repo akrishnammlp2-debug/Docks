@@ -35,6 +35,17 @@
         "The smiley face on the nib shows which way up to hold it.",
         "White-barrel Kakunos have a winking face; it’s hexagonal so it won’t roll."
       ]
+    },
+    {
+      "id": "jinhao-swan-blue",
+      "name": "Jinhao Swan",
+      "colour": "#1F4FC8",
+      "trim": "#2B5BD6",
+      "band": "#1A44B0",
+      "nib": "fine",
+      "ink": "Blue",
+      "inkHex": "#1E3A9E",
+      "note": "Clear sapphire-blue demonstrator with a swan-neck clip on the cap (30 Nov 2026)."
     }
   ]
 }
