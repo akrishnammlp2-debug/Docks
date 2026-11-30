@@ -161,3 +161,6 @@ It is built only for her and will never be monetised.
 
 ## Smoother tab bar swipe (v6.36, 30 Nov 2026)
 - The two tab-bar sets follow her finger 1:1 (soft resistance past the ends), then glide to the nearer set, or the one she flicked towards (>35% of the width, or a quick flick). `tbSet` slides the existing bar in place (data-p, dots, aria) instead of rebuilding it, so it never jumps. Active dot is a short pill. Colours untouched. Test: `tools/checks/tabbar_swipe_test.py`.
+
+## Even top bar (v6.37, 30 Nov 2026)
+- Top bar is three icons each side with the title (Today / season) dead centre: left = avatar, cart, wallet; right = reading mode, search, +. Columns are `minmax(0,1fr) auto minmax(0,1fr)` so the title stays centred. A new top-bar icon must keep both sides equal. Test: `tools/checks/topbar_even_test.py`.

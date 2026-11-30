@@ -70,7 +70,8 @@ if not QUICK:
                        ('offline opening (sw.js)', ['sw_test.py']),
                        ('Off duty: inks, weekend recipe, Dota hero', ['offduty_test.py']),
                        ('Money: card points', ['points_test.py']),
-                       ('Tab bar swipe', ['tabbar_swipe_test.py'])]:
+                       ('Tab bar swipe', ['tabbar_swipe_test.py']),
+                       ('Even top bar', ['topbar_even_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)
         out = (r.stdout + r.stderr).strip().splitlines()
         step(name, r.returncode == 0, ' | '.join([l for l in out if 'FAIL' in l or '=>' in l or 'Error' in l][:6]) or (out[-1] if out else ''))
