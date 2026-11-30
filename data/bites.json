@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -5239,6 +5239,92 @@
    ],
    "created": "2026-11-29",
    "updated": "2026-11-29",
+   "seen": 1
+  },
+  {
+   "id": "epidural-volume-extension",
+   "cat": "Regional",
+   "title": "Epidural volume extension (EVE)",
+   "aliases": [
+    "EVE",
+    "CSE with EVE",
+    "epidural saline top-up",
+    "volume extension"
+   ],
+   "summary": "EVE is a CSE trick: after the intrathecal dose, saline (or local anaesthetic) is injected into the epidural space through the Tuohy needle or catheter. The epidural fluid squeezes the dural sac, pushing CSF and the spinal drug upwards, so the block rises. The idea is to use a smaller spinal dose (faster motor recovery, less hypotension) and still get a high enough block, mainly for caesarean section and labour CSE.",
+   "sections": [
+    {
+     "h": "How it works",
+     "items": [
+      "Main theory: volume effect - epidural fluid compresses the thecal sac, so CSF and drug shift cephalad",
+      "Minor theory: some epidural fluid or drug passes through the dural hole (relevant if LA, not saline, is used)",
+      "If LA is used for the top-up, there is an added drug effect on top of the volume effect",
+      "Must be given soon after the spinal, before the drug is fixed (usually within about 5 min)"
+     ]
+    },
+    {
+     "h": "Technique",
+     "rows": [
+      [
+       "Sequence",
+       "Spinal dose through needle-through-needle, remove spinal needle, inject epidural fluid via Tuohy or catheter"
+      ],
+      [
+       "Fluid",
+       "0.9% saline usually; LA if you want a drug top-up too"
+      ],
+      [
+       "Volume",
+       "Commonly 5-10 mL; studies range roughly 3-20 mL"
+      ],
+      [
+       "Typical use",
+       "Low-dose hyperbaric bupivacaine for LSCS; 10 mL saline in labour CSE trials"
+      ],
+      [
+       "Position",
+       "Patient position and baricity still matter for final spread"
+      ]
+     ]
+    },
+    {
+     "h": "Evidence",
+     "items": [
+      "First described by Blumgart and colleagues (BJA, 1992)",
+      "Heesen 2017 meta-analysis (15 RCTs, 1177 patients): no significant change in maximum sensory height or hypotension vs no EVE; evidence low quality",
+      "Meta-regression: bigger volumes - more spread but more hypotension",
+      "Clear benefit only when low spinal dose + EVE is compared to a higher spinal dose: motor recovery about 67 min faster",
+      "Same spinal dose with or without EVE: motor recovery not different"
+     ]
+    },
+    {
+     "h": "Pros and cautions",
+     "items": [
+      "Pros: lets you cut the spinal dose, quicker motor recovery (day-care, early ambulation), catheter in place for top-ups",
+      "Cautions: more hypotension with big volumes; possible high block; all CSE risks (failed catheter, untested catheter)",
+      "Saline in epidural space may make later catheter testing harder to interpret",
+      "Not a rescue for a failed spinal - it only spreads drug that is already there"
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Define: epidural saline after intrathecal drug in CSE to raise block height",
+      "Mechanism: dural sac compression - CSF shifts cephalad",
+      "Timing: within minutes of the spinal, before fixation",
+      "Viva line: EVE's proven gain is faster motor recovery by allowing a lower spinal dose; its effect on block height itself is unproven (Heesen, Anaesthesia 2017)"
+     ]
+    }
+   ],
+   "pearl": "EVE lets you give less spinal drug, not get more block from the same dose.",
+   "refs": [
+    {
+     "title": "Heesen M et al. Effects of epidural volume extension... meta-analysis. Anaesthesia 2017;72:1398-1411",
+     "url": "https://doi.org/10.1111/anae.14033"
+    }
+   ],
+   "created": "2026-11-30",
+   "updated": "2026-11-30",
    "seen": 1
   }
  ]

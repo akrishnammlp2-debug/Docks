@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
+  {
+   "id": "28891203",
+   "added": "2026-11-30",
+   "topic": "epidural volume extension",
+   "title": "Effects of epidural volume extension by saline injection on the efficacy and safety of intrathecal local anaesthetics: systematic review with meta-analysis, meta-regression and trial sequential analysis.",
+   "journal": "Anaesthesia",
+   "year": 2017,
+   "type": "Meta-analysis",
+   "why": "Pooled RCTs on EVE: effect on block height, hypotension and motor recovery, and why the evidence is weak.",
+   "doi": "10.1111/anae.14033",
+   "pmid": "28891203",
+   "url": "https://doi.org/10.1111/anae.14033"
+  },
   {
    "id": "33332150",
    "added": "2026-11-29",
