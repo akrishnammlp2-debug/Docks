@@ -1,272 +1,268 @@
 {
-  "updated": "2026-11-29",
-  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
-  "topics": [
-    {
-      "id": "cats",
-      "name": "Cats",
-      "emoji": "🐈"
-    },
-    {
-      "id": "dota2",
-      "name": "Dota 2",
-      "emoji": "🎮"
-    },
-    {
-      "id": "houseplants",
-      "name": "Houseplants",
-      "emoji": "🪴"
-    },
-    {
-      "id": "cooking",
-      "name": "Cooking & nutrition",
-      "emoji": "🍳"
-    },
-    {
-      "id": "finance",
-      "name": "Personal finance",
-      "emoji": "💰"
-    },
-    {
-      "id": "nba",
-      "name": "NBA",
-      "emoji": "🏀"
-    },
-    {
-      "id": "fountain-pens",
-      "name": "Fountain pens",
-      "emoji": "🖋️"
-    },
-    {
-      "id": "history",
-      "name": "History",
-      "emoji": "📜"
-    },
-    {
-      "id": "superheroes",
-      "name": "Superheroes (DC & Marvel)",
-      "emoji": "🦸"
-    },
-    {
-      "id": "nature",
-      "name": "Nature",
-      "emoji": "🌿"
-    },
-    {
-      "id": "nasa",
-      "name": "NASA & space",
-      "emoji": "🚀"
-    },
-    {
-      "id": "mythology",
-      "name": "Mythology",
-      "emoji": "✨"
-    }
-  ],
-  "today": {
-    "date": "2026-11-29",
-    "topic": "houseplants",
-    "topicName": "Houseplants",
-    "kind": "fact",
-    "title": "Your pothos is a teenager that never grows up",
-    "text": "The pothos trailing off your shelf is stuck in a juvenile phase, still searching for a tree trunk to climb. In the wild it climbs into the canopy, and only then does it grow leaves that are enormous, close to 2 feet long. That climbing stage is also when it starts to flower. Indoors it never gets that far, so pothos plants in homes and offices almost never flower, and few of us ever see the grown-up version.",
-    "source": {
-      "title": "This Isn't Even My Final Form! A Pothos Story (In Defense of Plants)",
-      "url": "https://www.indefenseofplants.com/blog/tag/Pothos"
-    },
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
-      "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
-      "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
-    }
+ "updated": "2026-11-30",
+ "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
+ "topics": [
+  {
+   "id": "cats",
+   "name": "Cats",
+   "emoji": "🐈"
   },
-  "history": [
-    {
-      "date": "2026-11-28",
-      "topic": "nasa",
-      "topicName": "NASA & space",
-      "kind": "article",
-      "title": "Hera has found the crater NASA's DART left on an asteroid moon",
-      "text": "Four years after NASA's DART probe slammed into the little asteroid moon Dimorphos at about 13,600 mph, ESA's Hera spacecraft has arrived to look at the damage up close. Hera is now roughly 30 km away and sees a crater almost as big as the moon itself, one that has flattened a side that used to be rounded. The crash shortened Dimorphos's orbit around its parent asteroid by about 33 minutes, far more than predicted. Hera has also spotted hundreds of boulders nobody knew about, and two tiny CubeSats are due to be released in January.",
-      "source": {
-        "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN via KSL)",
-        "url": "https://www.ksl.com/article/51648123/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
-        "credit": "NASA/Johns Hopkins APL, public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "topic": "fountain-pens",
-      "topicName": "Fountain pens",
-      "kind": "fact",
-      "title": "Your pen's \"iridium\" tip probably has no iridium",
-      "text": "Early gold nibs were tipped with a natural ore of iridium and osmium. An analysis of a 1918 Waterman tip found 54% iridium and 44% osmium. Within a few years makers moved to engineered alloys: a Sheaffer tip from about 1919 held just 7.7% iridium, with tungsten and nickel making up most of it. Modern nib tips generally contain little or no iridium, and Pelikan has said its tips are a tungsten and ruthenium alloy. The word 'iridium' simply stuck, because the industry kept using it long after the metal left the recipe.",
-      "source": {
-        "title": "Nibs.com: Where's the Iridium?",
-        "url": "https://www.nibs.com/article4.html"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
-        "credit": "Plum, free licence (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "topic": "finance",
-      "topicName": "Personal finance",
-      "kind": "article",
-      "title": "Tulip mania may not have been the crash we think",
-      "text": "The famous tale of Dutch tulip mania in 1637, with sailors jailed for eating a bulb and fortunes lost overnight, mostly traces back to Charles Mackay's 1841 book. Historian Anne Goldgar searched the Dutch records and said she could not find anyone who went bankrupt. Not many people were involved, and the economic fallout was small. When buyers refused to honour their contracts, the courts would not step in, so trust in the market fell apart without a wider collapse. Some of the scary stories may even come from pamphlets written by worried Dutch moralists.",
-      "source": {
-        "title": "Smithsonian Magazine: There Never Was Real Tulip Fever",
-        "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
-        "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "topic": "superheroes",
-      "topicName": "Superheroes (DC & Marvel)",
-      "kind": "fact",
-      "title": "Wonder Woman's creator helped invent the lie detector",
-      "text": "William Moulton Marston, the psychologist who wrote Wonder Woman, finished a Harvard psychology PhD in 1921 on detecting deception through the body. His lab work centred on systolic blood pressure, which rises when people lie, and he is credited with one of the earliest lie detector tests. That science is often cited as the inspiration for her Lasso of Truth. When Wonder Woman debuted in All-Star Comics in 1941, Marston wrote every issue until his death in 1947.",
-      "source": {
-        "title": "Wonder Woman's Secret Roots in Psychological Science (APS Observer)",
-        "url": "https://www.psychologicalscience.org/publications/observer/obsonline/wonder-womans-secret-roots-in-psychological-science.html"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
-        "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "topic": "history",
-      "topicName": "History",
-      "kind": "fact",
-      "title": "In 897, Rome put a dead pope on trial",
-      "text": "In 897, Pope Stephen VI had the body of his predecessor Formosus dug up, about nine months after Formosus died. The corpse was propped on a throne for a trial known as the Cadaver Synod, with a deacon appointed to answer the charges on its behalf. Formosus was accused of breaking church law, including moving from one bishopric to another, and was declared guilty. The body was later thrown into the Tiber. Stephen did not last long: he was imprisoned and probably strangled, and the verdict was soon overturned by later popes.",
-      "source": {
-        "title": "Britannica: Cadaver Synod",
-        "url": "https://www.britannica.com/topic/Cadaver-Synod"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
-        "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "topic": "houseplants",
-      "topicName": "Houseplants",
-      "kind": "fact",
-      "title": "Why Swiss cheese plants have holes in their leaves",
-      "text": "Monstera, the \"Swiss cheese plant\", grows in the shady understory of tropical rainforests, where brief patches of sunlight called sunflecks supply a large share of a plant's daily energy. A 2013 model by biologist Christopher Muir in The American Naturalist suggests the holes may help here: leaves with gaps let some light fall through to lower leaves, which makes the plant's growth steadier from day to day. Steadier growth could mean better long-term fitness when light is patchy and unpredictable. It is still a testable hypothesis rather than a settled answer, which is part of the charm of a plant most of us keep on a windowsill.",
-      "source": {
-        "title": "Muir CD (2013), How did the swiss cheese plant get its holes? The American Naturalist 181(2):273-81 (PubMed)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/23348781/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
-        "credit": "See file page for author and licence (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "topic": "superheroes",
-      "topicName": "Superheroes (DC & Marvel)",
-      "kind": "fact",
-      "title": "Superman's creators sold him for $130",
-      "text": "In 1938, Jerry Siegel and Joe Shuster sold all rights to Superman to the company that became DC Comics for just $130, roughly $3,000 in today's money. They sued in 1946, but real change only came after the 1978 Superman film, when DC agreed to pay each of them $20,000 a year for life and to print a \"created by\" credit. Meanwhile, an unrestored copy of Action Comics No. 1, the issue where Superman debuted, sold for $6 million at Heritage Auctions in April 2024, making it the most valuable comic book ever sold at that time.",
-      "source": {
-        "title": "The Saturday Evening Post: 10 Wild Stories from Comic Book History",
-        "url": "https://www.saturdayeveningpost.com/2026/02/10-wild-stories-from-comic-book-history/"
-      }
-    },
-    {
-      "date": "2026-11-21",
-      "topic": "nature",
-      "topicName": "Nature",
-      "kind": "fact",
-      "title": "The first land animals could barely turn their heads",
-      "text": "Nearly 380 million years ago, fish-like animals such as Tiktaalik began crawling onto land, and it was long assumed that their newly separated necks let them look around. A team led by Dana Korneisel measured how stiff the notochord is in living sturgeon and used those numbers to model the necks of these fossil animals. Even with the head and shoulders anatomically separate, the backbone would have restricted movement so much that head lift was no better than in fish, and shaking the head was impossible. The study, published in Nature, suggests the neck first appeared alongside stronger front limbs for holding up the body, and real flexibility came later.",
-      "source": {
-        "title": "ScienceDaily: Scientists discover that necks didn't evolve for the reason we thought",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261108233101.htm"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiktaalik_roseae_life_restor.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
-        "credit": "Zina Deretsky, National Science Foundation, public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-18",
-      "topic": "dota2",
-      "topicName": "Dota 2",
-      "kind": "fact",
-      "title": "Dota's prize pool grew 25x, paid by fans",
-      "text": "The first International in 2011 had a $1.6 million prize pool, with Natus Vincere taking $1 million. In 2013 Valve began selling the Compendium, a digital book where each purchase added a flat $2.50 to the pool, and that year's total reached about $2.87 million. By 2014 fan buying had pushed it to roughly $10.9 million, and in 2021 the pool hit a record $40,018,195, with Team Spirit collecting $18.2 million, the biggest single prize in esports history. From 2016 the Battle Pass took over, putting 25 percent of its proceeds into the pot.",
-      "source": {
-        "title": "One Esports: How the prize pools for The International became the biggest in esports",
-        "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
-      }
-    },
-    {
-      "date": "2026-11-17",
-      "topic": "nature",
-      "topicName": "Nature",
-      "kind": "fact",
-      "title": "Crows decide about twice as fast as monkeys",
-      "text": "In a study in Science led by Andreas Nieder at the University of Tübingen, two carrion crows named Iggy and Lemmy watched dots on a screen and pecked toward the side where some of them drifted together, earning a mealworm for each correct choice. They answered in roughly 235 milliseconds on average, about twice as fast as primates on the same classic task, with similar accuracy of around 74 percent. Recordings from the nidopallium caudolaterale, the crow's counterpart of our prefrontal cortex, predicted their choices just 70 milliseconds after the dots appeared. Crows have no layered neocortex at all, and their packed-in neurons and short wiring may be part of the secret.",
-      "source": {
-        "title": "The Transmitter: Crows have brains in the fast lane",
-        "url": "https://www.thetransmitter.org/behavior/crows-have-brains-in-the-fast-lane/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion_crow_20090612.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_20090612.jpg"
-      }
-    },
-    {
-      "date": "2026-11-16",
-      "topic": "history",
-      "topicName": "History",
-      "kind": "fact",
-      "title": "The US capital that lasted exactly one day: Lancaster, 1777",
-      "text": "After the Battle of Brandywine in September 1777, Congress fled Philadelphia ahead of the British army and zigzagged through Trenton, Easton, Bethlehem and Reading. On 27 September, about fourteen delegates, John Hancock and Samuel Adams among them, met in Lancaster's courthouse on Centre Square for a single session. Every item of business that day was military. By evening they had voted to cross the Susquehanna River and meet in York, which then served as the capital until mid-1778.",
-      "source": {
-        "title": "Uncharted Lancaster: The day Lancaster was the nation's capital",
-        "url": "https://unchartedlancaster.com/2019/09/27/lancaster-was-the-nations-capital-for-one-day/"
-      }
-    },
-    {
-      "date": "2026-11-15",
-      "topic": "nba",
-      "topicName": "NBA",
-      "kind": "article",
-      "title": "The NBA turned 80, and its first game was in Canada",
-      "text": "On 1 November 1946 the New York Knicks beat the Toronto Huskies 68–66 at Maple Leaf Gardens, in what became the first game in NBA history (the league was then called the BAA). NBA.com marked the 80th anniversary with a profile of Ben Newman, the 26-year-old Canadian who lobbied league founders in New York for a Toronto team after his exhibition games sold out the Gardens. A steel executive by day, he had also coached the Merritton-Hayes Hellcats to national titles in 1944 and 1945 and built a feeder system for young players. The Huskies folded after that single season, but his grandson Jordon Williams is now pushing for Newman's induction into the Basketball Hall of Fame as a contributor.",
-      "source": {
-        "title": "NBA.com: On 80th anniversary of 1st game in NBA history, Canadian pioneer Ben Newman's legacy lives on",
-        "url": "https://www.nba.com/news/on-80th-anniversary-of-1st-game-in-nba-history-canadian-pioneer-ben-newmans-legacy-lives-on"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maple_Leaf_Gardens_Postcard_1931.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Maple_Leaf_Gardens_Postcard_1931.jpg"
-      }
-    }
-  ]
+  {
+   "id": "dota2",
+   "name": "Dota 2",
+   "emoji": "🎮"
+  },
+  {
+   "id": "houseplants",
+   "name": "Houseplants",
+   "emoji": "🪴"
+  },
+  {
+   "id": "cooking",
+   "name": "Cooking & nutrition",
+   "emoji": "🍳"
+  },
+  {
+   "id": "finance",
+   "name": "Personal finance",
+   "emoji": "💰"
+  },
+  {
+   "id": "nba",
+   "name": "NBA",
+   "emoji": "🏀"
+  },
+  {
+   "id": "fountain-pens",
+   "name": "Fountain pens",
+   "emoji": "🖋️"
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "emoji": "📜"
+  },
+  {
+   "id": "superheroes",
+   "name": "Superheroes (DC & Marvel)",
+   "emoji": "🦸"
+  },
+  {
+   "id": "nature",
+   "name": "Nature",
+   "emoji": "🌿"
+  },
+  {
+   "id": "nasa",
+   "name": "NASA & space",
+   "emoji": "🚀"
+  },
+  {
+   "id": "mythology",
+   "name": "Mythology",
+   "emoji": "✨"
+  }
+ ],
+ "today": {
+  "date": "2026-11-30",
+  "topic": "superheroes",
+  "topicName": "Superheroes (DC & Marvel)",
+  "kind": "fact",
+  "title": "Captain America punched Hitler a year before Pearl Harbor",
+  "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
+  "source": {
+   "title": "Captain America Comics (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+  }
+ },
+ "history": [
+  {
+   "date": "2026-11-29",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "Your pothos is a teenager that never grows up",
+   "text": "The pothos trailing off your shelf is stuck in a juvenile phase, still searching for a tree trunk to climb. In the wild it climbs into the canopy, and only then does it grow leaves that are enormous, close to 2 feet long. That climbing stage is also when it starts to flower. Indoors it never gets that far, so pothos plants in homes and offices almost never flower, and few of us ever see the grown-up version.",
+   "source": {
+    "title": "This Isn't Even My Final Form! A Pothos Story (In Defense of Plants)",
+    "url": "https://www.indefenseofplants.com/blog/tag/Pothos"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
+    "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "topic": "nasa",
+   "topicName": "NASA & space",
+   "kind": "article",
+   "title": "Hera has found the crater NASA's DART left on an asteroid moon",
+   "text": "Four years after NASA's DART probe slammed into the little asteroid moon Dimorphos at about 13,600 mph, ESA's Hera spacecraft has arrived to look at the damage up close. Hera is now roughly 30 km away and sees a crater almost as big as the moon itself, one that has flattened a side that used to be rounded. The crash shortened Dimorphos's orbit around its parent asteroid by about 33 minutes, far more than predicted. Hera has also spotted hundreds of boulders nobody knew about, and two tiny CubeSats are due to be released in January.",
+   "source": {
+    "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN via KSL)",
+    "url": "https://www.ksl.com/article/51648123/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
+    "credit": "NASA/Johns Hopkins APL, public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "fact",
+   "title": "Your pen's \"iridium\" tip probably has no iridium",
+   "text": "Early gold nibs were tipped with a natural ore of iridium and osmium. An analysis of a 1918 Waterman tip found 54% iridium and 44% osmium. Within a few years makers moved to engineered alloys: a Sheaffer tip from about 1919 held just 7.7% iridium, with tungsten and nickel making up most of it. Modern nib tips generally contain little or no iridium, and Pelikan has said its tips are a tungsten and ruthenium alloy. The word 'iridium' simply stuck, because the industry kept using it long after the metal left the recipe.",
+   "source": {
+    "title": "Nibs.com: Where's the Iridium?",
+    "url": "https://www.nibs.com/article4.html"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
+    "credit": "Plum, free licence (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "topic": "finance",
+   "topicName": "Personal finance",
+   "kind": "article",
+   "title": "Tulip mania may not have been the crash we think",
+   "text": "The famous tale of Dutch tulip mania in 1637, with sailors jailed for eating a bulb and fortunes lost overnight, mostly traces back to Charles Mackay's 1841 book. Historian Anne Goldgar searched the Dutch records and said she could not find anyone who went bankrupt. Not many people were involved, and the economic fallout was small. When buyers refused to honour their contracts, the courts would not step in, so trust in the market fell apart without a wider collapse. Some of the scary stories may even come from pamphlets written by worried Dutch moralists.",
+   "source": {
+    "title": "Smithsonian Magazine: There Never Was Real Tulip Fever",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
+    "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Wonder Woman's creator helped invent the lie detector",
+   "text": "William Moulton Marston, the psychologist who wrote Wonder Woman, finished a Harvard psychology PhD in 1921 on detecting deception through the body. His lab work centred on systolic blood pressure, which rises when people lie, and he is credited with one of the earliest lie detector tests. That science is often cited as the inspiration for her Lasso of Truth. When Wonder Woman debuted in All-Star Comics in 1941, Marston wrote every issue until his death in 1947.",
+   "source": {
+    "title": "Wonder Woman's Secret Roots in Psychological Science (APS Observer)",
+    "url": "https://www.psychologicalscience.org/publications/observer/obsonline/wonder-womans-secret-roots-in-psychological-science.html"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
+    "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "In 897, Rome put a dead pope on trial",
+   "text": "In 897, Pope Stephen VI had the body of his predecessor Formosus dug up, about nine months after Formosus died. The corpse was propped on a throne for a trial known as the Cadaver Synod, with a deacon appointed to answer the charges on its behalf. Formosus was accused of breaking church law, including moving from one bishopric to another, and was declared guilty. The body was later thrown into the Tiber. Stephen did not last long: he was imprisoned and probably strangled, and the verdict was soon overturned by later popes.",
+   "source": {
+    "title": "Britannica: Cadaver Synod",
+    "url": "https://www.britannica.com/topic/Cadaver-Synod"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
+    "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "Why Swiss cheese plants have holes in their leaves",
+   "text": "Monstera, the \"Swiss cheese plant\", grows in the shady understory of tropical rainforests, where brief patches of sunlight called sunflecks supply a large share of a plant's daily energy. A 2013 model by biologist Christopher Muir in The American Naturalist suggests the holes may help here: leaves with gaps let some light fall through to lower leaves, which makes the plant's growth steadier from day to day. Steadier growth could mean better long-term fitness when light is patchy and unpredictable. It is still a testable hypothesis rather than a settled answer, which is part of the charm of a plant most of us keep on a windowsill.",
+   "source": {
+    "title": "Muir CD (2013), How did the swiss cheese plant get its holes? The American Naturalist 181(2):273-81 (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23348781/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
+    "credit": "See file page for author and licence (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Superman's creators sold him for $130",
+   "text": "In 1938, Jerry Siegel and Joe Shuster sold all rights to Superman to the company that became DC Comics for just $130, roughly $3,000 in today's money. They sued in 1946, but real change only came after the 1978 Superman film, when DC agreed to pay each of them $20,000 a year for life and to print a \"created by\" credit. Meanwhile, an unrestored copy of Action Comics No. 1, the issue where Superman debuted, sold for $6 million at Heritage Auctions in April 2024, making it the most valuable comic book ever sold at that time.",
+   "source": {
+    "title": "The Saturday Evening Post: 10 Wild Stories from Comic Book History",
+    "url": "https://www.saturdayeveningpost.com/2026/02/10-wild-stories-from-comic-book-history/"
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "topic": "nature",
+   "topicName": "Nature",
+   "kind": "fact",
+   "title": "The first land animals could barely turn their heads",
+   "text": "Nearly 380 million years ago, fish-like animals such as Tiktaalik began crawling onto land, and it was long assumed that their newly separated necks let them look around. A team led by Dana Korneisel measured how stiff the notochord is in living sturgeon and used those numbers to model the necks of these fossil animals. Even with the head and shoulders anatomically separate, the backbone would have restricted movement so much that head lift was no better than in fish, and shaking the head was impossible. The study, published in Nature, suggests the neck first appeared alongside stronger front limbs for holding up the body, and real flexibility came later.",
+   "source": {
+    "title": "ScienceDaily: Scientists discover that necks didn't evolve for the reason we thought",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261108233101.htm"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiktaalik_roseae_life_restor.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
+    "credit": "Zina Deretsky, National Science Foundation, public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "topic": "dota2",
+   "topicName": "Dota 2",
+   "kind": "fact",
+   "title": "Dota's prize pool grew 25x, paid by fans",
+   "text": "The first International in 2011 had a $1.6 million prize pool, with Natus Vincere taking $1 million. In 2013 Valve began selling the Compendium, a digital book where each purchase added a flat $2.50 to the pool, and that year's total reached about $2.87 million. By 2014 fan buying had pushed it to roughly $10.9 million, and in 2021 the pool hit a record $40,018,195, with Team Spirit collecting $18.2 million, the biggest single prize in esports history. From 2016 the Battle Pass took over, putting 25 percent of its proceeds into the pot.",
+   "source": {
+    "title": "One Esports: How the prize pools for The International became the biggest in esports",
+    "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "topic": "nature",
+   "topicName": "Nature",
+   "kind": "fact",
+   "title": "Crows decide about twice as fast as monkeys",
+   "text": "In a study in Science led by Andreas Nieder at the University of Tübingen, two carrion crows named Iggy and Lemmy watched dots on a screen and pecked toward the side where some of them drifted together, earning a mealworm for each correct choice. They answered in roughly 235 milliseconds on average, about twice as fast as primates on the same classic task, with similar accuracy of around 74 percent. Recordings from the nidopallium caudolaterale, the crow's counterpart of our prefrontal cortex, predicted their choices just 70 milliseconds after the dots appeared. Crows have no layered neocortex at all, and their packed-in neurons and short wiring may be part of the secret.",
+   "source": {
+    "title": "The Transmitter: Crows have brains in the fast lane",
+    "url": "https://www.thetransmitter.org/behavior/crows-have-brains-in-the-fast-lane/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion_crow_20090612.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_20090612.jpg"
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "The US capital that lasted exactly one day: Lancaster, 1777",
+   "text": "After the Battle of Brandywine in September 1777, Congress fled Philadelphia ahead of the British army and zigzagged through Trenton, Easton, Bethlehem and Reading. On 27 September, about fourteen delegates, John Hancock and Samuel Adams among them, met in Lancaster's courthouse on Centre Square for a single session. Every item of business that day was military. By evening they had voted to cross the Susquehanna River and meet in York, which then served as the capital until mid-1778.",
+   "source": {
+    "title": "Uncharted Lancaster: The day Lancaster was the nation's capital",
+    "url": "https://unchartedlancaster.com/2019/09/27/lancaster-was-the-nations-capital-for-one-day/"
+   }
+  }
+ ]
 }
