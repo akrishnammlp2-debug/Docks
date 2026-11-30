@@ -164,3 +164,6 @@ It is built only for her and will never be monetised.
 
 ## Even top bar (v6.37, 30 Nov 2026)
 - Top bar is three icons each side with the title (Today / season) dead centre: left = avatar, cart, wallet; right = reading mode, search, +. Columns are `minmax(0,1fr) auto minmax(0,1fr)` so the title stays centred. A new top-bar icon must keep both sides equal. Test: `tools/checks/topbar_even_test.py`.
+
+## Pause habits (v6.38, 30 Nov 2026)
+- A habit can be paused (`h.paused` = date) from Edit habits (pause box) and resumed from This month (`hab-pause`) or by unticking. `HABITS()` = active habits only (Today, notifications, month ring, plant); `HABITS_ALL()` includes paused ones (edit sheet, paused list). She paused creatine (no plans to buy it). Test: `tools/checks/habit_pause_test.py`.

@@ -1022,7 +1022,8 @@ body,button,input,select,textarea,td,th,.r-t,.r-s,.c-t,.c-s,.c-big,.bk-t,.read-i
 .hm-days{display:grid;grid-template-columns:repeat(16,1fr);gap:3px}
 .hm-days i{aspect-ratio:1;border-radius:4px;background:#ECE8DF}.hm-days i.on{background:#3E7B5E}.hm-days i.fut{background:transparent;border:1px dashed #DDD7CC}
 .hab-ed{gap:6px!important;flex-wrap:wrap}.hab-ed input{min-width:0}.hab-ed input[name^=e]{width:44px;text-align:center}.hab-ed input[type=number]{width:52px}
-.hab-x{font-size:12px;color:#93404B;display:flex;align-items:center;gap:4px}
+.hab-x{font-size:12px;color:#93404B;display:flex;align-items:center;gap:4px}.hab-x.hab-p{color:#6B5A2E}
+.hm-paused{display:flex;flex-direction:column;gap:6px;margin-top:12px}.hm-pz{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:inherit;opacity:.85}.hm-pz small{display:block;font-size:12px;opacity:.75}
 
 /* blocks in soft green (v5.9.2): page background unchanged; cards/tiles take a gentle sage in light mode and deep green in dark mode */
 :root{--card-soft:#FBF8F1;--blk:#E3EDE1;--blk-2:#D6E4D3;--bg:#F6F3EC;--surface:#E3EDE1;--surface-2:#D6E4D3;--line:#CFDDCB;--bar:rgba(246,243,236,.86)}
@@ -2469,7 +2470,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.37 · Even top bar';
+const APP_VERSION = '6.38 · Pause habits';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes'];
 
@@ -3042,8 +3043,10 @@ const HABIT_DEFAULTS = [
   { id: 'm-living', name: 'Living room plants', emoji: '🌿', from: 6, to: 15, every: 5, verb: 'watered the living room plants' },
   { id: 'm-creatine', name: 'Creatine', emoji: '💪', from: 6, to: 15, late: 21 }];
 /* saved habits keep their order; new built-in ones (like the morning routine) are added once */
-const HABITS = () => { const saved = Array.isArray(state.habits) ? state.habits : []; const ids = new Set(saved.map(h => h.id));
+const HABITS_ALL = () => { const saved = Array.isArray(state.habits) ? state.habits : []; const ids = new Set(saved.map(h => h.id));
   return (saved.length ? saved.concat(HABIT_DEFAULTS.filter(h => !ids.has(h.id))) : HABIT_DEFAULTS).filter(h => !h.deleted); };
+/* v6.38 (30 Nov 2026): a paused habit (h.paused = date) is hidden from Today and reminders and counts nowhere (month ring, plant) until resumed */
+const HABITS = () => HABITS_ALL().filter(h => !h.paused);
 const lastDone = h => { let best = ''; for (const k in state.habitDone) if (state.habitDone[k] && k.endsWith('|' + h.id)) { const d = k.slice(0, 10); if (d > best) best = d; } return best; };
 const daysSince = d => d ? Math.round((new Date(today() + 'T12:00') - new Date(d + 'T12:00')) / 864e5) : null;
 /* an every-N-days habit is due once N days have passed since it was last done (or if never done) */
@@ -3079,21 +3082,22 @@ function monthStats(ym) {
   const per = H.map(h => { let c = 0; for (let d = first; d <= last; d++) if (state.habitDone[ym + '-' + String(d).padStart(2, '0') + '|' + h.id]) c++; return { h, c }; });
   const span = last - first + 1; per.forEach(x => { x.of = x.h.every > 1 ? Math.max(1, Math.ceil(span / x.h.every)) : span; }); const total = per.reduce((a, x) => a + Math.min(x.c, x.of), 0), possible = per.reduce((a, x) => a + x.of, 0); return { days, last, first, span, per, pct: possible ? Math.round(100 * total / possible) : 0 };
 }
-function habitMonthSheet(ym) {
+function habitMonthSheet(ym, keep) {
   ym = ym || today().slice(0, 7); const [y, m] = ym.split('-').map(Number); const st = monthStats(ym); const H = HABITS();
   const prev = new Date(y, m - 2, 1), next = new Date(y, m, 1); const fmt = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
   const grid = H.map(h => `<div class="hm-row"><span class="hm-n">${esc(h.emoji)} ${esc(h.name)}</span><div class="hm-days">${Array.from({ length: st.days }, (_, i) => { const k = ym + '-' + String(i + 1).padStart(2, '0') + '|' + h.id; const fut = i + 1 > st.last; return `<i class="${state.habitDone[k] ? 'on' : fut ? 'fut' : ''}"></i>`; }).join('')}</div></div>`).join('');
   openSheet(`<div class="sheet-in"><div class="sheet-head"><button type="button" class="link" data-act="hab-m" data-ym="${fmt(prev)}">‹ ${MONTHS[prev.getMonth()].slice(0, 3)}</button><h2>${MONTHS[m - 1]} ${y}</h2>${fmt(next) <= today().slice(0, 7) ? `<button type="button" class="link" data-act="hab-m" data-ym="${fmt(next)}">${MONTHS[next.getMonth()].slice(0, 3)} ›</button>` : '<span></span>'}</div>
     ${ym === today().slice(0, 7) ? plantBlock(false) : ''}<div class="hm-sum">${ring(st.pct, 100, 64, 'hm-' + ym)}<div><b>${st.pct}% of habits done</b><span>${st.first > 1 ? 'Since you started on ' + st.first + ' ' + MONTHS[m - 1].slice(0, 3) + ' (' + plural(st.span, 'day') + ')' : st.last < st.days ? 'So far this month (' + st.last + ' of ' + st.days + ' days)' : 'Whole month'}</span></div></div>
     <div class="hm-list">${st.per.map(x => `<div class="hm-bar"><span>${esc(x.h.emoji)} ${esc(x.h.name)}</span><b>${x.c}/${x.of}</b><div class="track"><div class="fill" style="width:${x.of ? Math.min(100, Math.round(100 * x.c / x.of)) : 0}%"></div></div></div>`).join('')}</div>
+    ${(() => { const P = HABITS_ALL().filter(h => h.paused); return P.length ? `<div class="hm-paused">${P.map(h => `<div class="hm-pz"><span>⏸ ${esc(h.emoji)} ${esc(h.name)} <small>paused${h.paused.length === 10 ? ' since ' + +h.paused.slice(8) + ' ' + MONTHS[+h.paused.slice(5, 7) - 1].slice(0, 3) : ''} · not counted</small></span><button type="button" class="link" data-act="hab-pause" data-id="${esc(h.id)}">Resume</button></div>`).join('')}</div>` : ''; })()}
     <h3 class="sh">Day by day</h3><div class="hm-grid">${grid}</div>
-    <button class="btn ghost" type="button" data-act="hab-edit">Edit habits</button></div>`);
+    <button class="btn ghost" type="button" data-act="hab-edit">Edit habits</button></div>`, !!keep);
 }
 function habitEditSheet() {
-  const H = HABITS();
+  const H = HABITS_ALL();
   openSheet(`<form data-form="habits" class="sheet-in" autocomplete="off"><div class="sheet-head"><button type="button" class="link" data-act="close">Cancel</button><h2>Habits</h2><button type="submit" class="link strong">Save</button></div>
-    <p class="foot" style="margin:0">Each habit shows on Today only between its hours: 6 to 15 is the morning routine (6 AM–3 PM), 21 to 3 is the night routine (9 PM–3 AM, counted for the evening's date). Living room plants come up every 5 days; balcony plants nudge you after 2 skipped days; creatine moves to the night routine if missed.</p>
-    <div class="group">${H.map((h, i) => `<div class="row field hab-ed"><input name="e${i}" value="${esc(h.emoji)}" maxlength="4" aria-label="Emoji"><input class="left" name="n${i}" value="${esc(h.name)}" aria-label="Name"><input name="f${i}" type="number" min="0" max="23" value="${h.from}" aria-label="From hour"><input name="t${i}" type="number" min="0" max="24" value="${h.to}" aria-label="To hour"><input type="hidden" name="id${i}" value="${esc(h.id)}"><label class="hab-x"><input type="checkbox" name="x${i}"> remove</label></div>`).join('')}
+    <p class="foot" style="margin:0">Each habit shows on Today only between its hours: 6 to 15 is the morning routine (6 AM–3 PM), 21 to 3 is the night routine (9 PM–3 AM, counted for the evening's date). Living room plants come up every 5 days; balcony plants nudge you after 2 skipped days; creatine moves to the night routine if missed. Pause hides a habit and stops it counting until you untick it.</p>
+    <div class="group">${H.map((h, i) => `<div class="row field hab-ed"><input name="e${i}" value="${esc(h.emoji)}" maxlength="4" aria-label="Emoji"><input class="left" name="n${i}" value="${esc(h.name)}" aria-label="Name"><input name="f${i}" type="number" min="0" max="23" value="${h.from}" aria-label="From hour"><input name="t${i}" type="number" min="0" max="24" value="${h.to}" aria-label="To hour"><input type="hidden" name="id${i}" value="${esc(h.id)}"><label class="hab-x hab-p"><input type="checkbox" name="p${i}"${h.paused ? ' checked' : ''}> pause</label><label class="hab-x"><input type="checkbox" name="x${i}"> remove</label></div>`).join('')}
       <div class="row field hab-ed"><input name="eN" placeholder="🙂" maxlength="4"><input class="left" name="nN" placeholder="New habit (e.g. Stretch)"><input name="fN" type="number" min="0" max="23" value="21"><input name="tN" type="number" min="0" max="24" value="3"></div></div>
     <input type="hidden" name="count" value="${H.length}"></form>`);
 }
@@ -4267,7 +4271,7 @@ function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const
 function howSection() { const P = state.private || {}; const it = (k, t, lines) => `<details class="in-how" data-how="${k}"><summary>${t}</summary><div class="in-how-b">${lines.map(x => `<p class="c-s">${x}</p>`).join('')}</div></details>`;
   const items = [battHow(),
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
-    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.']),
+    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
     it('reading', '📖 Reading mode', ['Tap the open-book button in the top bar. The tab bar, side menu, wallet, cart, banners and festive decorations disappear, and you get only your reading: bite-size notes, nerve blocks, drugs, textbooks, PDFs, articles, ECG/ABG and OSCE cards.', 'It times your reading as a study session (Reading › Reading mode). Tap Done to stop: Pause keeps it as one session for when you come back; Done reading logs it with what you opened.', 'If you were already timing another topic, that timer keeps going and reading mode just hides the clutter.', 'Nerve blocks and drugs have a ✓ Mark as read button; they fill the Regional and Drugs rings in Academics › Progress › Exam map.']),
@@ -6818,6 +6822,7 @@ document.addEventListener('click', e => {
     case 'hab-month': habitMonthSheet(); break;
     case 'hab-m': habitMonthSheet(b.dataset.ym); break;
     case 'hab-edit': habitEditSheet(); break;
+    case 'hab-pause': { const all = HABITS_ALL(); const base = Array.isArray(state.habits) && state.habits.length ? state.habits.slice() : HABIT_DEFAULTS.map(x => ({ ...x })); const h = all.find(x => x.id === id); if (h) { let i = base.findIndex(x => x.id === id); if (i < 0) { base.push({ ...h }); i = base.length - 1; } const nx = { ...base[i] }; const was = !!nx.paused; if (was) delete nx.paused; else nx.paused = today(); base[i] = nx; state.habits = base; commit(was ? h.name + ' is back 🐾' : h.name + ' paused'); habitMonthSheet(null, true); } break; }
     case 'bcat': biteCat = b.dataset.c; render(); break;
     case 'bite': rdNote('bite', id); biteSheet(id); break;
     case 'brev': biteSheet(id, true); break;
@@ -7154,9 +7159,10 @@ document.addEventListener('submit', e => {
     case 'th-why': { const tid = fd.get('id'), k = fd.get('k') === 'o' ? 'o' : 'r'; const w = (fd.get('why') || '').trim(), n = (fd.get('note') || '').trim();
       state.thesisWhy[tid + '~' + k] = [w || (n ? 'Other' : ''), n].filter(Boolean).join(' · '); closeSheet(); commit(w || n ? 'Reason saved' : null); break; }
     case 'habits': {
-      const n = +fd.get('count'); const out = []; const old = HABITS();
+      const n = +fd.get('count'); const out = []; const old = HABITS_ALL();
       for (let i = 0; i < n; i++) { const nm = (fd.get('n' + i) || '').trim(); const id = fd.get('id' + i); if (!nm || fd.get('x' + i)) { const o = old.find(x => x.id === id); if (o) out.push({ ...o, deleted: true }); continue; }
-        out.push({ ...(old.find(x => x.id === id) || {}), id, name: nm, emoji: (fd.get('e' + i) || '•').trim() || '•', from: Math.max(0, Math.min(23, +fd.get('f' + i) || 0)), to: Math.max(0, Math.min(24, +fd.get('t' + i) || 0)) }); }
+        const o0 = old.find(x => x.id === id) || {}; const pz = fd.get('p' + i) ? (o0.paused || today()) : null; const o1 = { ...o0 }; delete o1.paused;
+        out.push({ ...o1, ...(pz ? { paused: pz } : {}), id, name: nm, emoji: (fd.get('e' + i) || '•').trim() || '•', from: Math.max(0, Math.min(23, +fd.get('f' + i) || 0)), to: Math.max(0, Math.min(24, +fd.get('t' + i) || 0)) }); }
       const nn = (fd.get('nN') || '').trim(); if (nn) out.push({ id: 'h-' + uid(), name: nn, emoji: (fd.get('eN') || '🙂').trim() || '🙂', from: +fd.get('fN') || 21, to: +fd.get('tN') || 3 });
       HABIT_DEFAULTS.forEach(d => { if (!out.some(x => x.id === d.id)) out.push({ ...d, deleted: true }); }); state.habits = out; closeSheet(); commit('Habits saved'); break; }
     case 'profile': {
