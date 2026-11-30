@@ -1,649 +1,695 @@
 {
- "updated": "2026-11-29T01:22:19.425602Z",
- "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
- "today": {
-  "date": "2026-11-29",
-  "title": "Bharat Mata (Mother India)",
-  "artist": "Abanindranath Tagore",
-  "artistLife": "Indian (Bengali), 1871–1951",
-  "year": "1905",
-  "medium": "Watercolour / gouache wash on paper",
-  "size": "about 26.7 × 15.2 cm (10½ × 6 in), smaller than a sheet of notebook paper",
-  "where": "Victoria Memorial Hall, Kolkata, India",
-  "movement": "Bengal School of Art (Swadeshi era)",
-  "fame": "hidden gem",
-  "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
-   "credit": "Victoria Memorial Hall, public domain (image: Wikimedia Commons)"
-  },
-  "sections": [
-   {
-    "h": "The painting",
-    "p": "A young woman in a saffron robe stands barefoot against a soft, misty background, with a halo glowing behind her head. She has four arms, and each hand holds one simple thing: a book, sheaves of rice, a piece of white cloth and a string of prayer beads."
-   },
-   {
-    "h": "The artist",
-    "p": "Abanindranath Tagore was the nephew of the poet Rabindranath Tagore and grew up in the famous Tagore family home in Calcutta. He trained in European-style painting but turned toward Indian and Asian traditions, and he later taught art and trained many students who carried the new style across India."
-   },
-   {
-    "h": "The time",
-    "p": "1905 was the year Bengal was divided by the British, and people answered with the Swadeshi movement: boycotting foreign goods and choosing Indian-made ones. Abanindranath first thought of the figure as 'Banga Mata' (Mother Bengal). Sister Nivedita then renamed it Bharat Mata, so the idea grew from a province to the whole country."
-   },
-   {
-    "h": "What's special",
-    "p": "Instead of a queen or a warrior, the nation is shown as a calm, gentle woman, and her four gifts stand for learning, food, clothing and faith. The soft wash technique, with colours that blend like mist, drew on Japanese and Mughal painting, and it became the signature look of the Bengal School. Many art historians treat this small picture as the start of that movement."
-   },
-   {
-    "h": "Look for",
-    "p": "Count the four things in her hands and match each to what it means. Notice her bare feet and the gentle halo: she is a mother, not a ruler. Then look at how the background fades away, with almost no hard outlines."
-   }
-  ],
-  "source": {
-   "title": "Victoria Memorial Hall, Kolkata (via Museums of India)",
-   "url": "https://www.museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706"
-  }
- },
- "history": [
-  {
-   "date": "2026-11-28",
-   "title": "Arrangement in Grey and Black No. 1 (Whistler's Mother)",
-   "artist": "James McNeill Whistler",
-   "artistLife": "American, 1834–1903",
-   "year": "1871",
-   "medium": "Oil on canvas",
-   "size": "144.3 × 162.4 cm (a little taller than a typical adult, so she is almost life-size)",
-   "where": "Musée d'Orsay, Paris",
-   "movement": "Aestheticism (art for art's sake), American in London",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
-    "credit": "Musée d'Orsay, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "An elderly woman in black, with a white lace cap, sits very still in profile, her hands folded in her lap. She faces a plain grey wall that has one dark picture frame and a curtain beside her. The shapes are simple and balanced, and the colours are almost all greys and blacks. It feels calm, a little sad, and very quiet."
+  "updated": "2026-11-30",
+  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
+  "today": {
+    "date": "2026-11-30",
+    "title": "Girl with a Pearl Earring",
+    "artist": "Johannes Vermeer",
+    "artistLife": "Dutch, 1632–1675",
+    "year": "c. 1665",
+    "medium": "Oil on canvas",
+    "size": "about 44.5 × 39 cm (17½ × 15⅜ in), roughly the size of a small tray",
+    "where": "Mauritshuis, The Hague, Netherlands",
+    "movement": "Dutch Golden Age",
+    "fame": "famous",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=1200",
+      "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=300",
+      "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=2400",
+      "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
+      "credit": "Mauritshuis, public domain (image: Wikimedia Commons)",
+      "focus": "center 35%"
     },
-    {
-     "h": "The artist",
-     "p": "James McNeill Whistler was born in Lowell, Massachusetts, in 1834. He studied in Paris and moved to London in 1859. He was famous for his sharp wit as much as for his painting. The sitter is his mother, Anna, who was about 67 and had come to live with him in London. She wears black and her wedding ring, long after her husband's death."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1870s, many Victorian viewers expected paintings to tell a story or teach a moral. Whistler wanted to show that a picture could be about shapes, tones and harmony, as music is. That is why he called it an 'Arrangement', not a portrait. The Royal Academy in London showed it in 1872. Critics were puzzled by its pose, its bare design and its almost grey-only palette."
-    },
-    {
-     "h": "What's special",
-     "p": "Whistler used a tight range of muted tones and a strong grid of horizontals and verticals, so the figure feels part of the design. Reports differ on why she is seated: one says a model cancelled and Anna sat in, another that she grew too tired to stand. Whistler later said that, for the public, it should not matter who the sitter was. Yet it became an icon of motherhood. In 1891 the French state bought it, and Britannica calls it one of the most recognised paintings in the world."
-    },
-    {
-     "h": "Look for",
-     "p": "Notice how the dark frame on the wall and the curtain line up with her profile. Then spot the single butterfly-like monogram, Whistler's signature, at the top left. See how the white of her cap and hands is the brightest note in the whole picture."
+    "sections": [
+      {
+        "h": "The painting",
+        "p": "A young woman looks over her shoulder straight at us, lips slightly parted, as if she has just heard her name called. She wears a blue and yellow turban and a large, softly glowing pearl, and the background is plain dark."
+      },
+      {
+        "h": "The artist",
+        "p": "Johannes Vermeer lived almost all his life in Delft, a small Dutch town. He painted slowly, so only about three dozen paintings are firmly his, and he was not wealthy; when he died at 43 he left his wife and many children in debt."
+      },
+      {
+        "h": "The time",
+        "p": "The Netherlands in the 1660s was a rich trading republic, and merchants and townspeople, not kings or the Church, bought most paintings for their homes. This is why Dutch artists often painted quiet everyday scenes and faces instead of saints and rulers."
+      },
+      {
+        "h": "What's special",
+        "p": "This is a 'tronie': a character study of a face or an expression, not a portrait of a particular person, so nobody knows who the girl was. The blue of the turban was made from ground lapis lazuli, a very costly stone, and a few tiny touches of white paint make the pearl and the wet shine of her lips. Scientific study at the museum found the dark background was once a deep green glaze that has faded with time. The painting was sold for just a few guilders in 1881 and given to the museum in 1902, long before it became world-famous."
+      },
+      {
+        "h": "Look for",
+        "p": "The pearl: it is only a few brushstrokes, a bright spot and a soft reflection below, with no hook or string. Then the corners of her mouth and eyes, where the soft shading gives the face its life."
+      }
+    ],
+    "source": {
+      "title": "Mauritshuis, The Hague",
+      "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
     }
-   ],
-   "source": {
-    "title": "Musée d'Orsay",
-    "url": "https://www.musee-orsay.fr/en/artworks/974"
-   }
   },
-  {
-   "date": "2026-11-27",
-   "title": "Moonlit Night on the Dnieper",
-   "artist": "Arkhip Kuindzhi",
-   "artistLife": "Ukrainian-born Russian-Empire painter of Greek descent, 1841–1910",
-   "year": "1880",
-   "medium": "Oil on canvas",
-   "size": "105 × 144 cm (a little wider than a standard door is tall)",
-   "where": "State Russian Museum, Saint Petersburg",
-   "movement": "Russian realism / Luminism, Peredvizhniki (the Wanderers)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg",
-    "credit": "State Russian Museum, public domain (image: Wikimedia Commons)",
-    "focus": "center 55%"
-   },
-   "sections": [
+  "history": [
     {
-     "h": "The painting",
-     "p": "A full moon hangs in a deep blue-green sky over a wide river at night. Its light lays a bright, silvery path across the water, and a few small huts glow faintly on the bank. The horizon sits very low, so most of the picture is sky and the quiet feels enormous."
+      "date": "2026-11-29",
+      "title": "Bharat Mata (Mother India)",
+      "artist": "Abanindranath Tagore",
+      "artistLife": "Indian (Bengali), 1871–1951",
+      "year": "1905",
+      "medium": "Watercolour / gouache wash on paper",
+      "size": "about 26.7 × 15.2 cm (10½ × 6 in), smaller than a sheet of notebook paper",
+      "where": "Victoria Memorial Hall, Kolkata, India",
+      "movement": "Bengal School of Art (Swadeshi era)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
+        "credit": "Victoria Memorial Hall, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A young woman in a saffron robe stands barefoot against a soft, misty background, with a halo glowing behind her head. She has four arms, and each hand holds one simple thing: a book, sheaves of rice, a piece of white cloth and a string of prayer beads."
+        },
+        {
+          "h": "The artist",
+          "p": "Abanindranath Tagore was the nephew of the poet Rabindranath Tagore and grew up in the famous Tagore family home in Calcutta. He trained in European-style painting but turned toward Indian and Asian traditions, and he later taught art and trained many students who carried the new style across India."
+        },
+        {
+          "h": "The time",
+          "p": "1905 was the year Bengal was divided by the British, and people answered with the Swadeshi movement: boycotting foreign goods and choosing Indian-made ones. Abanindranath first thought of the figure as 'Banga Mata' (Mother Bengal). Sister Nivedita then renamed it Bharat Mata, so the idea grew from a province to the whole country."
+        },
+        {
+          "h": "What's special",
+          "p": "Instead of a queen or a warrior, the nation is shown as a calm, gentle woman, and her four gifts stand for learning, food, clothing and faith. The soft wash technique, with colours that blend like mist, drew on Japanese and Mughal painting, and it became the signature look of the Bengal School. Many art historians treat this small picture as the start of that movement."
+        },
+        {
+          "h": "Look for",
+          "p": "Count the four things in her hands and match each to what it means. Notice her bare feet and the gentle halo: she is a mother, not a ruler. Then look at how the background fades away, with almost no hard outlines."
+        }
+      ],
+      "source": {
+        "title": "Victoria Memorial Hall, Kolkata (via Museums of India)",
+        "url": "https://www.museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706"
+      }
     },
     {
-     "h": "The artist",
-     "p": "Arkhip Kuindzhi was born in 1841 near Mariupol, on the Sea of Azov, into a Greek family, and was orphaned as a small child. He worked odd jobs, went to Feodosia as a teenager to learn from the famous sea painter Aivazovsky, and later taught himself in Saint Petersburg. He became a leading figure among the Wanderers, and later a professor who taught Nicholas Roerich and Arkady Rylov among others."
+      "date": "2026-11-28",
+      "title": "Arrangement in Grey and Black No. 1 (Whistler's Mother)",
+      "artist": "James McNeill Whistler",
+      "artistLife": "American, 1834–1903",
+      "year": "1871",
+      "medium": "Oil on canvas",
+      "size": "144.3 × 162.4 cm (a little taller than a typical adult, so she is almost life-size)",
+      "where": "Musée d'Orsay, Paris",
+      "movement": "Aestheticism (art for art's sake), American in London",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+        "credit": "Musée d'Orsay, public domain (image: Wikimedia Commons)",
+        "focus": "center 30%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "An elderly woman in black, with a white lace cap, sits very still in profile, her hands folded in her lap. She faces a plain grey wall that has one dark picture frame and a curtain beside her. The shapes are simple and balanced, and the colours are almost all greys and blacks. It feels calm, a little sad, and very quiet."
+        },
+        {
+          "h": "The artist",
+          "p": "James McNeill Whistler was born in Lowell, Massachusetts, in 1834. He studied in Paris and moved to London in 1859. He was famous for his sharp wit as much as for his painting. The sitter is his mother, Anna, who was about 67 and had come to live with him in London. She wears black and her wedding ring, long after her husband's death."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1870s, many Victorian viewers expected paintings to tell a story or teach a moral. Whistler wanted to show that a picture could be about shapes, tones and harmony, as music is. That is why he called it an 'Arrangement', not a portrait. The Royal Academy in London showed it in 1872. Critics were puzzled by its pose, its bare design and its almost grey-only palette."
+        },
+        {
+          "h": "What's special",
+          "p": "Whistler used a tight range of muted tones and a strong grid of horizontals and verticals, so the figure feels part of the design. Reports differ on why she is seated: one says a model cancelled and Anna sat in, another that she grew too tired to stand. Whistler later said that, for the public, it should not matter who the sitter was. Yet it became an icon of motherhood. In 1891 the French state bought it, and Britannica calls it one of the most recognised paintings in the world."
+        },
+        {
+          "h": "Look for",
+          "p": "Notice how the dark frame on the wall and the curtain line up with her profile. Then spot the single butterfly-like monogram, Whistler's signature, at the top left. See how the white of her cap and hands is the brightest note in the whole picture."
+        }
+      ],
+      "source": {
+        "title": "Musée d'Orsay",
+        "url": "https://www.musee-orsay.fr/en/artworks/974"
+      }
     },
     {
-     "h": "The time",
-     "p": "Russia in 1880 had a lively public for art, and the Wanderers were taking exhibitions out of the academy and to ordinary audiences. Kuindzhi was curious about light and colour and was friends with the chemist Dmitri Mendeleev. He even opened his studio on Sundays so visitors could watch him work. The Grand Duke Konstantin Konstantinovich bought this painting before the public had seen it."
+      "date": "2026-11-27",
+      "title": "Moonlit Night on the Dnieper",
+      "artist": "Arkhip Kuindzhi",
+      "artistLife": "Ukrainian-born Russian-Empire painter of Greek descent, 1841–1910",
+      "year": "1880",
+      "medium": "Oil on canvas",
+      "size": "105 × 144 cm (a little wider than a standard door is tall)",
+      "where": "State Russian Museum, Saint Petersburg",
+      "movement": "Russian realism / Luminism, Peredvizhniki (the Wanderers)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg",
+        "credit": "State Russian Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 55%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A full moon hangs in a deep blue-green sky over a wide river at night. Its light lays a bright, silvery path across the water, and a few small huts glow faintly on the bank. The horizon sits very low, so most of the picture is sky and the quiet feels enormous."
+        },
+        {
+          "h": "The artist",
+          "p": "Arkhip Kuindzhi was born in 1841 near Mariupol, on the Sea of Azov, into a Greek family, and was orphaned as a small child. He worked odd jobs, went to Feodosia as a teenager to learn from the famous sea painter Aivazovsky, and later taught himself in Saint Petersburg. He became a leading figure among the Wanderers, and later a professor who taught Nicholas Roerich and Arkady Rylov among others."
+        },
+        {
+          "h": "The time",
+          "p": "Russia in 1880 had a lively public for art, and the Wanderers were taking exhibitions out of the academy and to ordinary audiences. Kuindzhi was curious about light and colour and was friends with the chemist Dmitri Mendeleev. He even opened his studio on Sundays so visitors could watch him work. The Grand Duke Konstantin Konstantinovich bought this painting before the public had seen it."
+        },
+        {
+          "h": "What's special",
+          "p": "Kuindzhi shows it alone in a one-picture exhibition in Saint Petersburg, which was unusual then. The windows were curtained and one lamp was aimed at the canvas, and crowds queued to go in. Some visitors suspected a hidden lamp behind the picture, because the moonlight seemed to glow. The effect comes from his skill with tone, the dark surroundings making the bright moon and water look lit from within."
+        },
+        {
+          "h": "Look for",
+          "p": "Follow the bright path on the water back to the moon, and notice how much sky there is compared with land. Then find the tiny glowing huts on the far bank and the dark, cool greens that make the light seem brighter."
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons file page (State Russian Museum collection)",
+        "url": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg"
+      }
     },
     {
-     "h": "What's special",
-     "p": "Kuindzhi shows it alone in a one-picture exhibition in Saint Petersburg, which was unusual then. The windows were curtained and one lamp was aimed at the canvas, and crowds queued to go in. Some visitors suspected a hidden lamp behind the picture, because the moonlight seemed to glow. The effect comes from his skill with tone, the dark surroundings making the bright moon and water look lit from within."
+      "date": "2026-11-26",
+      "title": "Under the Wave off Kanagawa (The Great Wave)",
+      "artist": "Katsushika Hokusai",
+      "artistLife": "Japanese, 1760–1849",
+      "year": "c. 1830–32",
+      "medium": "Woodblock print; ink and colour on paper",
+      "size": "25.7 × 37.9 cm (about the size of a sheet of landscape-format notepaper)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "Edo period, ukiyo-e",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A huge blue wave curls up like a claw over three small boats, with the tiny, calm shape of Mount Fuji sitting far away beneath it. The foam breaks into little white fingers that seem to reach for the boats. It is technically a print rather than a painting, made from carved wooden blocks."
+        },
+        {
+          "h": "The artist",
+          "p": "Hokusai worked for more than seventy years, making woodblock designs, illustrated books and paintings. He was around 70 when this print appeared, and he kept improving until the end of his long life. He is said to have hoped to get even better if he lived to be a hundred."
+        },
+        {
+          "h": "The time",
+          "p": "Japan in the early 1830s was in the Edo period, a long era of peace in which townspeople in cities like Edo (now Tokyo) had money to spend on art and travel. Prints were affordable, and views of famous places were popular. The Great Wave is one of the Thirty-six Views of Mount Fuji, a series made at this time."
+        },
+        {
+          "h": "What's special",
+          "p": "The series is known for its blues. Prussian blue, a new pigment then imported from Europe, was fashionable, and scientific tests found it was used together with traditional indigo to make the shades of the sea. Hokusai also plays with perspective: the giant wave dominates, and mighty Fuji looks small. The Met keeps rotating its impressions out of view to protect them from fading."
+        },
+        {
+          "h": "Look for",
+          "p": "Find tiny Fuji under the wave's arch. Then look at the boats and the foam's finger-like tips, and notice how the curve of the wave echoes Fuji's shape."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/45434"
+      }
     },
     {
-     "h": "Look for",
-     "p": "Follow the bright path on the water back to the moon, and notice how much sky there is compared with land. Then find the tiny glowing huts on the far bank and the dark, cool greens that make the light seem brighter."
+      "date": "2026-11-25",
+      "title": "Lemminkäinen's Mother",
+      "artist": "Akseli Gallen-Kallela",
+      "artistLife": "Finnish, 1865–1931",
+      "year": "1897",
+      "medium": "Tempera on canvas",
+      "size": "85.5 × 108.5 cm (a bit bigger than a cabin-bag suitcase laid flat)",
+      "where": "Ateneum Art Museum, Helsinki",
+      "movement": "Symbolism, with Finnish national romantic roots",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg",
+        "credit": "Ateneum Art Museum (Finnish National Gallery), public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A mother kneels in a dark, hushed place, holding her dead son across her lap, almost like a pietà. She has pulled him, piece by piece, out of a black river and put him back together. The scene is flat and stylised, with little sense of depth, so it feels like a moment outside ordinary time."
+        },
+        {
+          "h": "The artist",
+          "p": "Akseli Gallen-Kallela was born in Pori, Finland, in 1865 and was born with the name Axel Gallén, which he later changed to a Finnish form. He became the painter most closely linked with the Kalevala, Finland's national epic, and returned to its stories again and again. For this picture he is said to have used his own mother as the model."
+        },
+        {
+          "h": "The time",
+          "p": "In 1897 Finland was a Grand Duchy inside the Russian Empire, and artists and writers were busy building a sense of Finnish identity. The Kalevala, gathered from old folk poems by Elias Lönnrot in the 1800s, was a big part of that. Gallen-Kallela took its myths and gave them a fresh, modern look, in the new Symbolist spirit of the 1890s."
+        },
+        {
+          "h": "What's special",
+          "p": "The story comes from the Kalevala: the hero Lemminkäinen dies in the land of the dead, and his mother rakes the river of Tuonela to recover him. Gallen-Kallela used tempera, which dries matte and chalky rather than glossy like oil, and kept the forms simple. That helps the scene feel like something from the other side of death, while the mother herself is painted more naturally. Many people read it as a picture of a mother's love."
+        },
+        {
+          "h": "Look for",
+          "p": "Notice the mother's face and hands: they are the most lifelike part of the painting. Then look at the dark water and the stylised, matte surfaces around her, and see how different they feel."
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons (Ateneum Art Museum, inv. A I 640)",
+        "url": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "title": "The Gulf Stream",
+      "artist": "Winslow Homer",
+      "artistLife": "American, 1836–1910",
+      "year": "1899, reworked by 1906",
+      "medium": "Oil on canvas",
+      "size": "71.4 × 124.8 cm (about the size of a large window pane)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "American Realism, late 19th century",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
+        "focus": "center 55%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A man lies on the deck of a small fishing boat that has lost its mast and rudder, tossed on a deep blue-green sea. Sharks circle around the boat, a waterspout (a tornado over water) looms on one side, and a tiny ship sits far away on the horizon. It is a scene of danger, but also of a strange, held-breath stillness."
+        },
+        {
+          "h": "The artist",
+          "p": "Winslow Homer began as a magazine illustrator in Boston and New York, drawing scenes of the American Civil War. Later he became a painter and settled in a remote spot on the coast of Maine, where he spent years watching the sea. In the winter of 1898–99 he travelled to Nassau in the Bahamas and made watercolour studies, which he used for this oil painting."
+        },
+        {
+          "h": "The time",
+          "p": "Homer painted it at the very end of the 1800s, a time when many Americans were still struggling with the legacy of slavery and its racial injustice. The Met reads the painting in that light, noting how the Gulf Stream current links the Caribbean and the Atlantic world of trade and empire. When it was shown in Philadelphia, one reviewer mocked it as 'Smiling Sharks', and it did not sell quickly. After Homer kept reworking it, the Met bought it in 1906."
+        },
+        {
+          "h": "What's special",
+          "p": "Homer was a master of watercolour, and you can feel it in the clear, fluid way he paints the water, even though this is oil. He never told the story outright. When a viewer asked what happens to the sailor, he was annoyed that the picture needed explaining, and said the man would be rescued and returned home. Yet the painting itself leaves the question open, which is exactly why people keep looking at it."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the tiny ship at the far left; it is easy to miss, and it carries the hope of rescue. Notice the ropes and the broken mast lying across the deck, and the waterspout in the distance. Then look at how Homer paints the waves, with soft, thin patches of colour that look like watercolour."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/11122"
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "title": "The Tortoise Trainer",
+      "artist": "Osman Hamdi Bey",
+      "artistLife": "Ottoman Turkish, 1842–1910",
+      "year": "1906",
+      "medium": "Oil on canvas",
+      "size": "221.5 × 120 cm (a tall canvas, taller than most doorways are wide)",
+      "where": "Pera Museum, Istanbul",
+      "movement": "Orientalist academic realism (Ottoman)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+        "credit": "Pera Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "An old man in a long red robe stands in a shabby, empty room, a small drum on his back and a reed flute (a ney) in his hand. Around his feet are five tortoises. They are meant to be his pupils, but they are ignoring him and nibbling green leaves. The room is peeling and worn, yet the walls still carry beautiful tilework and a line of Arabic writing above the window."
+        },
+        {
+          "h": "The artist",
+          "p": "Osman Hamdi Bey was born in Istanbul in 1842 to a Grand Vizier's family. He went to Paris to study law, but turned to painting and trained under Jean-Léon Gérôme and Gustave Boulanger. Back home he became one of the Ottoman Empire's first archaeologists and the director of the Imperial Museum. He founded the Academy of Fine Arts in 1882 and pushed through a law that stopped ancient finds leaving the country. He led the dig at Sidon in Lebanon, where the famous carved sarcophagi were found."
+        },
+        {
+          "h": "The time",
+          "p": "In 1906 the Ottoman Empire was under Sultan Abdülhamid II. Reforms had been promised for decades, but many felt they were slow or going nowhere, and pressure was growing from nationalist movements and foreign powers. Two years later the Young Turk Revolution ended the Sultan's autocratic rule. Hamdi painted this at a time when Ottoman artists were learning European oil painting and using it to look at their own society."
+        },
+        {
+          "h": "What's special",
+          "p": "The painting is in the polished, detailed style Hamdi learned in Paris, and it was shown at the 1906 Paris Salon. Its charm is the puzzle. Many people read it as a gentle joke about how slowly things change, with the patient old man and his unteachable tortoises standing in for reform. Others see a comment on Turkey caught between old and new, and historians still disagree about what the tortoises mean. Hamdi's own view of the painting is not recorded, so the meaning is open. A second, smaller version followed in 1907."
+        },
+        {
+          "h": "Look for",
+          "p": "Count the five tortoises and notice how unbothered they are. Find the Arabic inscription above the pointed window, which speaks of the healing of hearts through meeting the beloved. Look at the man's drum and flute, and the worn floor and walls: a grand room that has seen better days."
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons: The Tortoise Trainer (Pera Museum)",
+        "url": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "title": "The Starry Night",
+      "artist": "Vincent van Gogh",
+      "artistLife": "Dutch, 1853–1890",
+      "year": "1889",
+      "medium": "Oil on canvas",
+      "size": "73.7 × 92.1 cm (about the size of a small window)",
+      "where": "The Museum of Modern Art (MoMA), New York",
+      "movement": "Post-Impressionism",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+        "credit": "The Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A huge night sky churns above a sleeping village, with swirling ribbons of blue, a glowing crescent moon and stars ringed in yellow halos. A dark, flame-shaped cypress tree rises on the left like a green-black torch. Down below, the little houses are quiet, with a church spire pointing up into all that motion."
+        },
+        {
+          "h": "The artist",
+          "p": "Van Gogh sold almost nothing in his lifetime and worked in intense bursts, writing long letters to his brother Theo about his ideas. In May 1889 he checked himself into the Saint-Paul-de-Mausole asylum at Saint-Rémy in the south of France, seeking care after a serious breakdown. He kept painting there, and this picture comes from that year."
+        },
+        {
+          "h": "The time",
+          "p": "In the late 1800s, painters were moving away from tidy, realistic scenes towards showing feelings and personal vision, and Van Gogh was part of that shift. He painted the sky he saw from his east-facing window just before sunrise, with the bright morning star (Venus) low in the sky. The village was not in that view; he invented it, and the church steeple is thought to echo the Dutch churches of his childhood."
+        },
+        {
+          "h": "What's special",
+          "p": "The paint is laid on thickly, in short, rhythmic strokes you can almost feel, so the whole sky seems to keep moving. Van Gogh used colour for mood rather than accuracy, pairing deep blues with bright yellows so each makes the other glow. He himself wrote that he thought it a failure, yet it became one of the most loved paintings in the world."
+        },
+        {
+          "h": "Look for",
+          "p": "Follow the spiral swirl in the middle of the sky and notice how the brushstrokes curl around like water. Spot the very bright morning star just right of the cypress. Then notice how calm and straight the village below is, compared with the sky."
+        }
+      ],
+      "source": {
+        "title": "MoMA, The Museum of Modern Art",
+        "url": "https://www.moma.org/collection/works/79802"
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "title": "The Lovers",
+      "artist": "Reza Abbasi (Riza-yi 'Abbasi)",
+      "artistLife": "Persian (Safavid Iran), c. 1565–1635",
+      "year": "1630",
+      "medium": "Opaque watercolour, ink and gold on paper",
+      "size": "17.5 × 11.1 cm (small enough to hold in one hand, like a book page)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "Safavid Persian painting (Isfahan school)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Reza_Abbasi_-_Two_Lovers_(1630).jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Two young people sit pressed close together, so close that their bodies seem to melt into a single shape. She leans back against him while he holds her; both look calm and a little distant rather than excited. Around them are drifting clouds, flowers and trees, and at their feet a wine carafe and a half-eaten plate of fruit."
+        },
+        {
+          "h": "The artist",
+          "p": "Reza Abbasi was one of the greatest painters of Safavid Iran, working at the royal court in Isfahan. He was famous for drawing with a lively, calligraphy-like line, the way a master penman writes, and for unusual colour choices. This picture is dated 1630, painted late in a long career."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1600s Isfahan was a splendid new capital, rich from silk trade and filled with court artists, poets and calligraphers. Persian painters of the day often made single pages for albums that collectors flipped through, rather than illustrations for long books. The Met notes that the relaxed attitude to pleasure and sensuality under Shah Safi, who ruled from 1629, helps explain a subject like this."
+        },
+        {
+          "h": "What's special",
+          "p": "The big idea here is the outline. Instead of two separate figures, Reza Abbasi wraps them in one flowing contour, so their shapes merge into a kind of swirl. Dark, rich clothing stands out against a brown ground touched with gold, a quiet colour scheme that feels modern even now. It is tiny, yet the confident curves make it feel monumental."
+        },
+        {
+          "h": "Look for",
+          "p": "Follow the single curving line that runs around both bodies and see where one person ends and the other begins. Then spot the small still life at their feet, the wine carafe and the fruit, and the gold highlights glinting on the clothes."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/works-of-art/50.164"
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "title": "The Birth of Venus",
+      "artist": "Sandro Botticelli",
+      "artistLife": "Italian (Florentine), 1445–1510",
+      "year": "c. 1485",
+      "medium": "Tempera on canvas",
+      "size": "172.5 × 278.5 cm (about 1.7 m by 2.8 m, wider than a double bed)",
+      "where": "Uffizi Gallery, Florence, Italy",
+      "movement": "Early Italian Renaissance",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+        "credit": "Uffizi Gallery, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "The Roman goddess of love, Venus, has just arrived on the shore of Cyprus, standing on a giant scallop shell. On the left, the wind god Zephyr, wrapped around a female figure, blows her gently ashore with a shower of roses. On the right, a young woman in a flowery dress hurries forward with a cloak to cover her."
+        },
+        {
+          "h": "The artist",
+          "p": "Botticelli was a Florentine painter who worked in the city's busy workshops and became one of the best-loved painters of his generation. He is known for graceful figures drawn with a flowing, elegant outline. This picture and his \"Primavera\" are his two most famous mythological works."
+        },
+        {
+          "h": "The time",
+          "p": "Florence in the late 1400s was a rich trading city where powerful families like the Medici paid for art and for scholars who were rediscovering ancient Greek and Roman stories. The Uffizi says a Medici commission is very likely, though nothing is written about the painting until 1550, when the biographer Vasari saw it at a Medici villa near Florence. The poet Agnolo Poliziano, who moved in those circles, may have suggested the subject. Painting a nearly life-size nude goddess from classical myth, not a saint, was a bold thing at the time."
+        },
+        {
+          "h": "What's special",
+          "p": "Most paintings of this period were on wooden panels, but this one is on canvas, a cheaper and lighter surface often used for decorative works in noble homes. Botticelli used tempera (pigment mixed with egg), which gives soft, matte colour, and added fine gold highlights in Venus's hair and in the trees. Her pose echoes ancient statues, and the embracing winds copy an ancient carved gem owned by Lorenzo de' Medici. The figures look almost weightless and the space is flat, more like a beautiful pattern than a window onto a real place."
+        },
+        {
+          "h": "Look for",
+          "p": "Trace Venus's long hair: it swirls down and the tips are touched with gold. Then look at the wind-blown roses and the shell edge, and notice how the sea is drawn as neat repeating little waves, like a decorative pattern."
+        }
+      ],
+      "source": {
+        "title": "Uffizi Galleries",
+        "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Early Autumn",
+      "artist": "Qian Xuan (attributed)",
+      "artistLife": "Chinese, born 1235 – died 1305",
+      "year": "late 13th–14th century",
+      "medium": "Handscroll, ink, watercolour and gold on paper",
+      "size": "Painting section 26.7 × 120.7 cm, about as tall as a school ruler is long and roughly a metre and a bit wide",
+      "where": "Detroit Institute of Arts, Detroit (not currently on view)",
+      "movement": "Song–Yuan transition, Chinese bird-and-flower / insect painting",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Qian_Xuan_-_Early_Autumn.jpg",
+        "credit": "Detroit Institute of Arts, public domain (image: Wikimedia Commons)",
+        "focus": "center 50%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A quiet patch of marsh at the turn of the season. Reeds and wilting leaves bend over the ground, and tiny creatures are scattered through them: a dragonfly, a grasshopper, a frog waiting in the grass. The scene is small and calm, but if you look closely there is a little drama too, since some of these insects are hunting each other."
+        },
+        {
+          "h": "The artist",
+          "p": "Qian Xuan lived from 1235 to 1305 in Huzhou, in what is now Zhejiang province, and he first trained to become a government official. When the Mongols took over southern China in 1276 and set up the Yuan dynasty, he gave up that path and turned to painting. His friend Zhao Mengfu took a post with the new rulers, but Qian declined to follow, so he is remembered as a loyalist to the fallen Song dynasty. The Detroit museum lists this scroll as 'attributed to' him, meaning experts are not completely certain it is his own hand."
+        },
+        {
+          "h": "The time",
+          "p": "China was going through one of the biggest shake-ups in its history, as foreign Mongol rulers replaced the Song court that educated people had served for generations. Many scholars chose to stay away from public life and expressed their feelings through art instead. Small, humble subjects like insects, flowers and grass could carry quiet hidden meanings that were safer to hint at than to say out loud."
+        },
+        {
+          "h": "What's special",
+          "p": "The delicate brushwork is wonderfully precise: every blade of grass, veined leaf and insect wing is drawn with a fine line and soft colour. Some viewers read the wilting leaves and the predators as a gentle sign that a season, and perhaps a whole age, is ending. The scroll is also much longer than the picture itself, because admirers added poems and seals over the centuries, so you read it like a book of reactions. The full roll is over ten metres long, mostly made up of these added writings."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the dragonfly eating a smaller fly, and the frog sitting very still nearby as if waiting its turn. Then look at the leaves, where some are fresh and some are browned and curling, as if autumn is just beginning."
+        }
+      ],
+      "source": {
+        "title": "Detroit Institute of Arts",
+        "url": "https://dia.org/collection/early-autumn/57885"
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Las Meninas (The Maids of Honour)",
+      "artist": "Diego Velázquez",
+      "artistLife": "Spanish, born 1599 – died 1660",
+      "year": "1656",
+      "medium": "Oil on canvas",
+      "size": "318 × 276 cm, taller than a doorway and nearly square, so the figures are about life-size",
+      "where": "Museo Nacional del Prado, Madrid",
+      "movement": "Spanish Baroque (Golden Age)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+        "credit": "Museo Nacional del Prado, public domain (image: Wikimedia Commons)",
+        "focus": "center 45%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "We are looking into a big room in the royal palace in Madrid. A little five-year-old princess, the Infanta Margarita Teresa, stands in the brightest light, with two young ladies-in-waiting fussing around her (they are the 'meninas' of the title). On the right, two court dwarfs and a sleepy mastiff share the corner, and on the left the painter himself stands at a giant canvas, brush in hand, looking straight out at us."
+        },
+        {
+          "h": "The artist",
+          "p": "Diego Velázquez was born in Seville and trained there under the painter Francisco Pacheco, whose daughter he later married. In 1623 he was called to Madrid and soon became the favourite painter of King Philip IV, eventually holding important court jobs beyond painting. He travelled to Italy twice to study art and buy works for the king. He wanted very much to be accepted into the Order of Santiago, a noble knighthood, and finally was in 1659."
+        },
+        {
+          "h": "The time",
+          "p": "Spain in the 1650s was still a vast empire, but it was tired and short of money after decades of war in Europe. King Philip IV was a serious art lover, and he gave his court painter a spacious room in the palace to use as a studio. The painting was made for the king's private rooms rather than for the public, and was hung in the palace for generations. It was damaged in the 1734 fire that destroyed that palace, was repaired, and joined the Prado when the museum opened in 1819."
+        },
+        {
+          "h": "What's special",
+          "p": "Velázquez paints with loose, quick strokes that look messy up close and snap into perfect fabric, light and air when you step back. The room feels so deep that visitors often feel the space continues into the gallery where they stand. The picture is also a clever puzzle: the king and queen appear only as tiny reflections in the back mirror, so we seem to be standing where they are. Many people read it as Velázquez arguing that painting is a noble art, not just a craft."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the small mirror on the back wall with the faint faces of King Philip IV and Queen Mariana. Then spot the man standing in the bright doorway behind, who looks like he is about to leave or has just walked in. Finally, look at the red cross on the painter's chest: it was added after he died, as a tribute to the honour he longed for."
+        }
+      ],
+      "source": {
+        "title": "Museo Nacional del Prado",
+        "url": "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f"
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Squirrels in a Plane Tree",
+      "artist": "Abu'l Hasan (attributed)",
+      "artistLife": "Mughal Indian, born c. 1589 – died c. 1630",
+      "year": "c. 1605–1610",
+      "medium": "Opaque watercolour (gouache) with gold on paper",
+      "size": "36 × 22 cm, about the size of a large paperback book",
+      "where": "British Library, London",
+      "movement": "Mughal painting, Jahangir period",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg",
+        "credit": "British Library, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A huge plane tree (the Indian name is chinar) fills the page, its leaves glowing red, orange and green against a sky of beaten gold. Squirrels leap, chatter and cling all through the branches, while birds swoop in the open gaps. At the bottom, a barefoot man in a woollen tunic and fur hat has just started to climb the trunk, and goats, deer and a heron rest nearby, mostly unbothered."
+        },
+        {
+          "h": "The artist",
+          "p": "Abu'l Hasan was born around 1589 into a family of painters; his father, Aqa Riza, had come from Herat in Iran to work for the Mughal court. Abu'l Hasan grew up alongside the future emperor Jahangir, who adored his work and gave him grand honorary titles, calling him one of the wonders of his age. The British Library notes that the attribution here is a little uncertain, and some scholars think the older painter Mansur may have helped."
+        },
+        {
+          "h": "The time",
+          "p": "India in the early 1600s was ruled by the Mughal dynasty, and Emperor Jahangir was famously curious about the natural world. He kept menageries, ordered paintings of unusual animals and plants, and wanted what artists drew to look exactly like what they saw. Court painters had also been studying European prints that reached India, which gave them new ideas about shading and depth."
+        },
+        {
+          "h": "What's special",
+          "p": "The artist painted with fine brushes in opaque watercolour, then added gold for the sky, so the whole scene glows like a jewel. The squirrels' tails repeat in curling rhythms that echo the branches, and each animal is shown with careful, lifelike detail. Nobody is sure what the picture means: it may be a gentle story about humans disturbing nature, a tree-of-life image, or simply a celebration of the wild."
+        },
+        {
+          "h": "Look for",
+          "p": "Spot the barefoot man at the base of the trunk and ask what he wants from those squirrels. Then see how many squirrels you can count, and notice the thin strip of blue at the very top of the golden sky."
+        }
+      ],
+      "source": {
+        "title": "British Library, Johnson Album 1,30",
+        "url": "https://searcharchives.bl.uk/catalog/041-003286485"
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "title": "The Heart of the Andes",
+      "artist": "Frederic Edwin Church",
+      "artistLife": "American, 1826–1900",
+      "year": "1859",
+      "medium": "Oil on canvas",
+      "size": "168 × 303 cm (about three metres wide, like a cinema screen for its day)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "Hudson River School, American landscape painting",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Church_Heart_of_the_Andes.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
+        "focus": "center 45%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A whole South American world squeezed into one huge canvas. Snowy volcanic peaks glow far away, a waterfall tumbles into a bright pool at the right, and in the foreground there are palms, flowers, birds and butterflies. Two tiny figures kneel by a wooden cross at the left, so small that you almost miss them."
+        },
+        {
+          "h": "The artist",
+          "p": "Frederic Church grew up in Connecticut and studied under Thomas Cole, the founder of the Hudson River School. He became the most famous American landscape painter of his generation. He travelled to Colombia and Ecuador in 1853 and 1857, filling sketchbooks with plants, rocks, clouds and mountains."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1850s, the German naturalist Alexander von Humboldt was a hero to many readers. He had described how one mountain could hold every climate, from steamy jungle at the bottom to ice at the top, and Church set out to follow his footsteps. The painting is not one real view but a made-up mix of places he had seen. When it was shown in New York in 1859, thousands of people paid 25 cents to see it, and it helped make Church the leading American landscape painter. He later sold it for $10,000, a record for a living American artist then."
+        },
+        {
+          "h": "What's special",
+          "p": "Church mixed scientific accuracy with theatre. Every plant and rock is painted with a botanist's care, yet the scene is arranged like a stage set, with warm light on the left and cool distance on the right. It was shown alone in a darkened room with a window-like frame, and visitors were given opera glasses to look at the details. It was meant to feel less like looking at a picture and more like looking out of a window."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the two small figures and the cross at the far left, then follow the stream into the middle of the picture and up the waterfall. Bring your eyes right up close to the leaves and flowers in the foreground: every one is painted individually."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/10481"
+      }
     }
-   ],
-   "source": {
-    "title": "Wikimedia Commons file page (State Russian Museum collection)",
-    "url": "https://commons.wikimedia.org/wiki/File:Kuindzhi_Moonlit_night_on_the_Dnieper_1880_grm_x2.jpg"
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Under the Wave off Kanagawa (The Great Wave)",
-   "artist": "Katsushika Hokusai",
-   "artistLife": "Japanese, 1760–1849",
-   "year": "c. 1830–32",
-   "medium": "Woodblock print; ink and colour on paper",
-   "size": "25.7 × 37.9 cm (about the size of a sheet of landscape-format notepaper)",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "Edo period, ukiyo-e",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A huge blue wave curls up like a claw over three small boats, with the tiny, calm shape of Mount Fuji sitting far away beneath it. The foam breaks into little white fingers that seem to reach for the boats. It is technically a print rather than a painting, made from carved wooden blocks."
-    },
-    {
-     "h": "The artist",
-     "p": "Hokusai worked for more than seventy years, making woodblock designs, illustrated books and paintings. He was around 70 when this print appeared, and he kept improving until the end of his long life. He is said to have hoped to get even better if he lived to be a hundred."
-    },
-    {
-     "h": "The time",
-     "p": "Japan in the early 1830s was in the Edo period, a long era of peace in which townspeople in cities like Edo (now Tokyo) had money to spend on art and travel. Prints were affordable, and views of famous places were popular. The Great Wave is one of the Thirty-six Views of Mount Fuji, a series made at this time."
-    },
-    {
-     "h": "What's special",
-     "p": "The series is known for its blues. Prussian blue, a new pigment then imported from Europe, was fashionable, and scientific tests found it was used together with traditional indigo to make the shades of the sea. Hokusai also plays with perspective: the giant wave dominates, and mighty Fuji looks small. The Met keeps rotating its impressions out of view to protect them from fading."
-    },
-    {
-     "h": "Look for",
-     "p": "Find tiny Fuji under the wave's arch. Then look at the boats and the foam's finger-like tips, and notice how the curve of the wave echoes Fuji's shape."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/art/collection/search/45434"
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Lemminkäinen's Mother",
-   "artist": "Akseli Gallen-Kallela",
-   "artistLife": "Finnish, 1865–1931",
-   "year": "1897",
-   "medium": "Tempera on canvas",
-   "size": "85.5 × 108.5 cm (a bit bigger than a cabin-bag suitcase laid flat)",
-   "where": "Ateneum Art Museum, Helsinki",
-   "movement": "Symbolism, with Finnish national romantic roots",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg",
-    "credit": "Ateneum Art Museum (Finnish National Gallery), public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A mother kneels in a dark, hushed place, holding her dead son across her lap, almost like a pietà. She has pulled him, piece by piece, out of a black river and put him back together. The scene is flat and stylised, with little sense of depth, so it feels like a moment outside ordinary time."
-    },
-    {
-     "h": "The artist",
-     "p": "Akseli Gallen-Kallela was born in Pori, Finland, in 1865 and was born with the name Axel Gallén, which he later changed to a Finnish form. He became the painter most closely linked with the Kalevala, Finland's national epic, and returned to its stories again and again. For this picture he is said to have used his own mother as the model."
-    },
-    {
-     "h": "The time",
-     "p": "In 1897 Finland was a Grand Duchy inside the Russian Empire, and artists and writers were busy building a sense of Finnish identity. The Kalevala, gathered from old folk poems by Elias Lönnrot in the 1800s, was a big part of that. Gallen-Kallela took its myths and gave them a fresh, modern look, in the new Symbolist spirit of the 1890s."
-    },
-    {
-     "h": "What's special",
-     "p": "The story comes from the Kalevala: the hero Lemminkäinen dies in the land of the dead, and his mother rakes the river of Tuonela to recover him. Gallen-Kallela used tempera, which dries matte and chalky rather than glossy like oil, and kept the forms simple. That helps the scene feel like something from the other side of death, while the mother herself is painted more naturally. Many people read it as a picture of a mother's love."
-    },
-    {
-     "h": "Look for",
-     "p": "Notice the mother's face and hands: they are the most lifelike part of the painting. Then look at the dark water and the stylised, matte surfaces around her, and see how different they feel."
-    }
-   ],
-   "source": {
-    "title": "Wikimedia Commons (Ateneum Art Museum, inv. A I 640)",
-    "url": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Lemmink%C3%A4isen_%C3%A4iti_-_A_I_640_-_Finnish_National_Gallery.jpg"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "title": "The Gulf Stream",
-   "artist": "Winslow Homer",
-   "artistLife": "American, 1836–1910",
-   "year": "1899, reworked by 1906",
-   "medium": "Oil on canvas",
-   "size": "71.4 × 124.8 cm (about the size of a large window pane)",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "American Realism, late 19th century",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
-    "focus": "center 55%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A man lies on the deck of a small fishing boat that has lost its mast and rudder, tossed on a deep blue-green sea. Sharks circle around the boat, a waterspout (a tornado over water) looms on one side, and a tiny ship sits far away on the horizon. It is a scene of danger, but also of a strange, held-breath stillness."
-    },
-    {
-     "h": "The artist",
-     "p": "Winslow Homer began as a magazine illustrator in Boston and New York, drawing scenes of the American Civil War. Later he became a painter and settled in a remote spot on the coast of Maine, where he spent years watching the sea. In the winter of 1898–99 he travelled to Nassau in the Bahamas and made watercolour studies, which he used for this oil painting."
-    },
-    {
-     "h": "The time",
-     "p": "Homer painted it at the very end of the 1800s, a time when many Americans were still struggling with the legacy of slavery and its racial injustice. The Met reads the painting in that light, noting how the Gulf Stream current links the Caribbean and the Atlantic world of trade and empire. When it was shown in Philadelphia, one reviewer mocked it as 'Smiling Sharks', and it did not sell quickly. After Homer kept reworking it, the Met bought it in 1906."
-    },
-    {
-     "h": "What's special",
-     "p": "Homer was a master of watercolour, and you can feel it in the clear, fluid way he paints the water, even though this is oil. He never told the story outright. When a viewer asked what happens to the sailor, he was annoyed that the picture needed explaining, and said the man would be rescued and returned home. Yet the painting itself leaves the question open, which is exactly why people keep looking at it."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the tiny ship at the far left; it is easy to miss, and it carries the hope of rescue. Notice the ropes and the broken mast lying across the deck, and the waterspout in the distance. Then look at how Homer paints the waves, with soft, thin patches of colour that look like watercolour."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/art/collection/search/11122"
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "title": "The Tortoise Trainer",
-   "artist": "Osman Hamdi Bey",
-   "artistLife": "Ottoman Turkish, 1842–1910",
-   "year": "1906",
-   "medium": "Oil on canvas",
-   "size": "221.5 × 120 cm (a tall canvas, taller than most doorways are wide)",
-   "where": "Pera Museum, Istanbul",
-   "movement": "Orientalist academic realism (Ottoman)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
-    "credit": "Pera Museum, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "An old man in a long red robe stands in a shabby, empty room, a small drum on his back and a reed flute (a ney) in his hand. Around his feet are five tortoises. They are meant to be his pupils, but they are ignoring him and nibbling green leaves. The room is peeling and worn, yet the walls still carry beautiful tilework and a line of Arabic writing above the window."
-    },
-    {
-     "h": "The artist",
-     "p": "Osman Hamdi Bey was born in Istanbul in 1842 to a Grand Vizier's family. He went to Paris to study law, but turned to painting and trained under Jean-Léon Gérôme and Gustave Boulanger. Back home he became one of the Ottoman Empire's first archaeologists and the director of the Imperial Museum. He founded the Academy of Fine Arts in 1882 and pushed through a law that stopped ancient finds leaving the country. He led the dig at Sidon in Lebanon, where the famous carved sarcophagi were found."
-    },
-    {
-     "h": "The time",
-     "p": "In 1906 the Ottoman Empire was under Sultan Abdülhamid II. Reforms had been promised for decades, but many felt they were slow or going nowhere, and pressure was growing from nationalist movements and foreign powers. Two years later the Young Turk Revolution ended the Sultan's autocratic rule. Hamdi painted this at a time when Ottoman artists were learning European oil painting and using it to look at their own society."
-    },
-    {
-     "h": "What's special",
-     "p": "The painting is in the polished, detailed style Hamdi learned in Paris, and it was shown at the 1906 Paris Salon. Its charm is the puzzle. Many people read it as a gentle joke about how slowly things change, with the patient old man and his unteachable tortoises standing in for reform. Others see a comment on Turkey caught between old and new, and historians still disagree about what the tortoises mean. Hamdi's own view of the painting is not recorded, so the meaning is open. A second, smaller version followed in 1907."
-    },
-    {
-     "h": "Look for",
-     "p": "Count the five tortoises and notice how unbothered they are. Find the Arabic inscription above the pointed window, which speaks of the healing of hearts through meeting the beloved. Look at the man's drum and flute, and the worn floor and walls: a grand room that has seen better days."
-    }
-   ],
-   "source": {
-    "title": "Wikimedia Commons: The Tortoise Trainer (Pera Museum)",
-    "url": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "title": "The Starry Night",
-   "artist": "Vincent van Gogh",
-   "artistLife": "Dutch, 1853–1890",
-   "year": "1889",
-   "medium": "Oil on canvas",
-   "size": "73.7 × 92.1 cm (about the size of a small window)",
-   "where": "The Museum of Modern Art (MoMA), New York",
-   "movement": "Post-Impressionism",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
-    "credit": "The Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A huge night sky churns above a sleeping village, with swirling ribbons of blue, a glowing crescent moon and stars ringed in yellow halos. A dark, flame-shaped cypress tree rises on the left like a green-black torch. Down below, the little houses are quiet, with a church spire pointing up into all that motion."
-    },
-    {
-     "h": "The artist",
-     "p": "Van Gogh sold almost nothing in his lifetime and worked in intense bursts, writing long letters to his brother Theo about his ideas. In May 1889 he checked himself into the Saint-Paul-de-Mausole asylum at Saint-Rémy in the south of France, seeking care after a serious breakdown. He kept painting there, and this picture comes from that year."
-    },
-    {
-     "h": "The time",
-     "p": "In the late 1800s, painters were moving away from tidy, realistic scenes towards showing feelings and personal vision, and Van Gogh was part of that shift. He painted the sky he saw from his east-facing window just before sunrise, with the bright morning star (Venus) low in the sky. The village was not in that view; he invented it, and the church steeple is thought to echo the Dutch churches of his childhood."
-    },
-    {
-     "h": "What's special",
-     "p": "The paint is laid on thickly, in short, rhythmic strokes you can almost feel, so the whole sky seems to keep moving. Van Gogh used colour for mood rather than accuracy, pairing deep blues with bright yellows so each makes the other glow. He himself wrote that he thought it a failure, yet it became one of the most loved paintings in the world."
-    },
-    {
-     "h": "Look for",
-     "p": "Follow the spiral swirl in the middle of the sky and notice how the brushstrokes curl around like water. Spot the very bright morning star just right of the cypress. Then notice how calm and straight the village below is, compared with the sky."
-    }
-   ],
-   "source": {
-    "title": "MoMA, The Museum of Modern Art",
-    "url": "https://www.moma.org/collection/works/79802"
-   }
-  },
-  {
-   "date": "2026-11-21",
-   "title": "The Lovers",
-   "artist": "Reza Abbasi (Riza-yi 'Abbasi)",
-   "artistLife": "Persian (Safavid Iran), c. 1565–1635",
-   "year": "1630",
-   "medium": "Opaque watercolour, ink and gold on paper",
-   "size": "17.5 × 11.1 cm (small enough to hold in one hand, like a book page)",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "Safavid Persian painting (Isfahan school)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Reza_Abbasi_-_Two_Lovers_(1630).jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Reza_Abbasi_-_Two_Lovers_(1630).jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "Two young people sit pressed close together, so close that their bodies seem to melt into a single shape. She leans back against him while he holds her; both look calm and a little distant rather than excited. Around them are drifting clouds, flowers and trees, and at their feet a wine carafe and a half-eaten plate of fruit."
-    },
-    {
-     "h": "The artist",
-     "p": "Reza Abbasi was one of the greatest painters of Safavid Iran, working at the royal court in Isfahan. He was famous for drawing with a lively, calligraphy-like line, the way a master penman writes, and for unusual colour choices. This picture is dated 1630, painted late in a long career."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1600s Isfahan was a splendid new capital, rich from silk trade and filled with court artists, poets and calligraphers. Persian painters of the day often made single pages for albums that collectors flipped through, rather than illustrations for long books. The Met notes that the relaxed attitude to pleasure and sensuality under Shah Safi, who ruled from 1629, helps explain a subject like this."
-    },
-    {
-     "h": "What's special",
-     "p": "The big idea here is the outline. Instead of two separate figures, Reza Abbasi wraps them in one flowing contour, so their shapes merge into a kind of swirl. Dark, rich clothing stands out against a brown ground touched with gold, a quiet colour scheme that feels modern even now. It is tiny, yet the confident curves make it feel monumental."
-    },
-    {
-     "h": "Look for",
-     "p": "Follow the single curving line that runs around both bodies and see where one person ends and the other begins. Then spot the small still life at their feet, the wine carafe and the fruit, and the gold highlights glinting on the clothes."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/toah/works-of-art/50.164"
-   }
-  },
-  {
-   "date": "2026-11-20",
-   "title": "The Birth of Venus",
-   "artist": "Sandro Botticelli",
-   "artistLife": "Italian (Florentine), 1445–1510",
-   "year": "c. 1485",
-   "medium": "Tempera on canvas",
-   "size": "172.5 × 278.5 cm (about 1.7 m by 2.8 m, wider than a double bed)",
-   "where": "Uffizi Gallery, Florence, Italy",
-   "movement": "Early Italian Renaissance",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
-    "credit": "Uffizi Gallery, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "The Roman goddess of love, Venus, has just arrived on the shore of Cyprus, standing on a giant scallop shell. On the left, the wind god Zephyr, wrapped around a female figure, blows her gently ashore with a shower of roses. On the right, a young woman in a flowery dress hurries forward with a cloak to cover her."
-    },
-    {
-     "h": "The artist",
-     "p": "Botticelli was a Florentine painter who worked in the city's busy workshops and became one of the best-loved painters of his generation. He is known for graceful figures drawn with a flowing, elegant outline. This picture and his \"Primavera\" are his two most famous mythological works."
-    },
-    {
-     "h": "The time",
-     "p": "Florence in the late 1400s was a rich trading city where powerful families like the Medici paid for art and for scholars who were rediscovering ancient Greek and Roman stories. The Uffizi says a Medici commission is very likely, though nothing is written about the painting until 1550, when the biographer Vasari saw it at a Medici villa near Florence. The poet Agnolo Poliziano, who moved in those circles, may have suggested the subject. Painting a nearly life-size nude goddess from classical myth, not a saint, was a bold thing at the time."
-    },
-    {
-     "h": "What's special",
-     "p": "Most paintings of this period were on wooden panels, but this one is on canvas, a cheaper and lighter surface often used for decorative works in noble homes. Botticelli used tempera (pigment mixed with egg), which gives soft, matte colour, and added fine gold highlights in Venus's hair and in the trees. Her pose echoes ancient statues, and the embracing winds copy an ancient carved gem owned by Lorenzo de' Medici. The figures look almost weightless and the space is flat, more like a beautiful pattern than a window onto a real place."
-    },
-    {
-     "h": "Look for",
-     "p": "Trace Venus's long hair: it swirls down and the tips are touched with gold. Then look at the wind-blown roses and the shell edge, and notice how the sea is drawn as neat repeating little waves, like a decorative pattern."
-    }
-   ],
-   "source": {
-    "title": "Uffizi Galleries",
-    "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
-   }
-  },
-  {
-   "date": "2026-11-19",
-   "title": "Early Autumn",
-   "artist": "Qian Xuan (attributed)",
-   "artistLife": "Chinese, born 1235 – died 1305",
-   "year": "late 13th–14th century",
-   "medium": "Handscroll, ink, watercolour and gold on paper",
-   "size": "Painting section 26.7 × 120.7 cm, about as tall as a school ruler is long and roughly a metre and a bit wide",
-   "where": "Detroit Institute of Arts, Detroit (not currently on view)",
-   "movement": "Song–Yuan transition, Chinese bird-and-flower / insect painting",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Qian_Xuan_-_Early_Autumn.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Qian_Xuan_-_Early_Autumn.jpg",
-    "credit": "Detroit Institute of Arts, public domain (image: Wikimedia Commons)",
-    "focus": "center 50%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A quiet patch of marsh at the turn of the season. Reeds and wilting leaves bend over the ground, and tiny creatures are scattered through them: a dragonfly, a grasshopper, a frog waiting in the grass. The scene is small and calm, but if you look closely there is a little drama too, since some of these insects are hunting each other."
-    },
-    {
-     "h": "The artist",
-     "p": "Qian Xuan lived from 1235 to 1305 in Huzhou, in what is now Zhejiang province, and he first trained to become a government official. When the Mongols took over southern China in 1276 and set up the Yuan dynasty, he gave up that path and turned to painting. His friend Zhao Mengfu took a post with the new rulers, but Qian declined to follow, so he is remembered as a loyalist to the fallen Song dynasty. The Detroit museum lists this scroll as 'attributed to' him, meaning experts are not completely certain it is his own hand."
-    },
-    {
-     "h": "The time",
-     "p": "China was going through one of the biggest shake-ups in its history, as foreign Mongol rulers replaced the Song court that educated people had served for generations. Many scholars chose to stay away from public life and expressed their feelings through art instead. Small, humble subjects like insects, flowers and grass could carry quiet hidden meanings that were safer to hint at than to say out loud."
-    },
-    {
-     "h": "What's special",
-     "p": "The delicate brushwork is wonderfully precise: every blade of grass, veined leaf and insect wing is drawn with a fine line and soft colour. Some viewers read the wilting leaves and the predators as a gentle sign that a season, and perhaps a whole age, is ending. The scroll is also much longer than the picture itself, because admirers added poems and seals over the centuries, so you read it like a book of reactions. The full roll is over ten metres long, mostly made up of these added writings."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the dragonfly eating a smaller fly, and the frog sitting very still nearby as if waiting its turn. Then look at the leaves, where some are fresh and some are browned and curling, as if autumn is just beginning."
-    }
-   ],
-   "source": {
-    "title": "Detroit Institute of Arts",
-    "url": "https://dia.org/collection/early-autumn/57885"
-   }
-  },
-  {
-   "date": "2026-11-18",
-   "title": "Las Meninas (The Maids of Honour)",
-   "artist": "Diego Velázquez",
-   "artistLife": "Spanish, born 1599 – died 1660",
-   "year": "1656",
-   "medium": "Oil on canvas",
-   "size": "318 × 276 cm, taller than a doorway and nearly square, so the figures are about life-size",
-   "where": "Museo Nacional del Prado, Madrid",
-   "movement": "Spanish Baroque (Golden Age)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
-    "credit": "Museo Nacional del Prado, public domain (image: Wikimedia Commons)",
-    "focus": "center 45%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "We are looking into a big room in the royal palace in Madrid. A little five-year-old princess, the Infanta Margarita Teresa, stands in the brightest light, with two young ladies-in-waiting fussing around her (they are the 'meninas' of the title). On the right, two court dwarfs and a sleepy mastiff share the corner, and on the left the painter himself stands at a giant canvas, brush in hand, looking straight out at us."
-    },
-    {
-     "h": "The artist",
-     "p": "Diego Velázquez was born in Seville and trained there under the painter Francisco Pacheco, whose daughter he later married. In 1623 he was called to Madrid and soon became the favourite painter of King Philip IV, eventually holding important court jobs beyond painting. He travelled to Italy twice to study art and buy works for the king. He wanted very much to be accepted into the Order of Santiago, a noble knighthood, and finally was in 1659."
-    },
-    {
-     "h": "The time",
-     "p": "Spain in the 1650s was still a vast empire, but it was tired and short of money after decades of war in Europe. King Philip IV was a serious art lover, and he gave his court painter a spacious room in the palace to use as a studio. The painting was made for the king's private rooms rather than for the public, and was hung in the palace for generations. It was damaged in the 1734 fire that destroyed that palace, was repaired, and joined the Prado when the museum opened in 1819."
-    },
-    {
-     "h": "What's special",
-     "p": "Velázquez paints with loose, quick strokes that look messy up close and snap into perfect fabric, light and air when you step back. The room feels so deep that visitors often feel the space continues into the gallery where they stand. The picture is also a clever puzzle: the king and queen appear only as tiny reflections in the back mirror, so we seem to be standing where they are. Many people read it as Velázquez arguing that painting is a noble art, not just a craft."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the small mirror on the back wall with the faint faces of King Philip IV and Queen Mariana. Then spot the man standing in the bright doorway behind, who looks like he is about to leave or has just walked in. Finally, look at the red cross on the painter's chest: it was added after he died, as a tribute to the honour he longed for."
-    }
-   ],
-   "source": {
-    "title": "Museo Nacional del Prado",
-    "url": "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f"
-   }
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Squirrels in a Plane Tree",
-   "artist": "Abu'l Hasan (attributed)",
-   "artistLife": "Mughal Indian, born c. 1589 – died c. 1630",
-   "year": "c. 1605–1610",
-   "medium": "Opaque watercolour (gouache) with gold on paper",
-   "size": "36 × 22 cm, about the size of a large paperback book",
-   "where": "British Library, London",
-   "movement": "Mughal painting, Jahangir period",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg",
-    "credit": "British Library, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A huge plane tree (the Indian name is chinar) fills the page, its leaves glowing red, orange and green against a sky of beaten gold. Squirrels leap, chatter and cling all through the branches, while birds swoop in the open gaps. At the bottom, a barefoot man in a woollen tunic and fur hat has just started to climb the trunk, and goats, deer and a heron rest nearby, mostly unbothered."
-    },
-    {
-     "h": "The artist",
-     "p": "Abu'l Hasan was born around 1589 into a family of painters; his father, Aqa Riza, had come from Herat in Iran to work for the Mughal court. Abu'l Hasan grew up alongside the future emperor Jahangir, who adored his work and gave him grand honorary titles, calling him one of the wonders of his age. The British Library notes that the attribution here is a little uncertain, and some scholars think the older painter Mansur may have helped."
-    },
-    {
-     "h": "The time",
-     "p": "India in the early 1600s was ruled by the Mughal dynasty, and Emperor Jahangir was famously curious about the natural world. He kept menageries, ordered paintings of unusual animals and plants, and wanted what artists drew to look exactly like what they saw. Court painters had also been studying European prints that reached India, which gave them new ideas about shading and depth."
-    },
-    {
-     "h": "What's special",
-     "p": "The artist painted with fine brushes in opaque watercolour, then added gold for the sky, so the whole scene glows like a jewel. The squirrels' tails repeat in curling rhythms that echo the branches, and each animal is shown with careful, lifelike detail. Nobody is sure what the picture means: it may be a gentle story about humans disturbing nature, a tree-of-life image, or simply a celebration of the wild."
-    },
-    {
-     "h": "Look for",
-     "p": "Spot the barefoot man at the base of the trunk and ask what he wants from those squirrels. Then see how many squirrels you can count, and notice the thin strip of blue at the very top of the golden sky."
-    }
-   ],
-   "source": {
-    "title": "British Library, Johnson Album 1,30",
-    "url": "https://searcharchives.bl.uk/catalog/041-003286485"
-   }
-  },
-  {
-   "date": "2026-11-16",
-   "title": "The Heart of the Andes",
-   "artist": "Frederic Edwin Church",
-   "artistLife": "American, 1826–1900",
-   "year": "1859",
-   "medium": "Oil on canvas",
-   "size": "168 × 303 cm (about three metres wide, like a cinema screen for its day)",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "Hudson River School, American landscape painting",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_Heart_of_the_Andes.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Church_Heart_of_the_Andes.jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
-    "focus": "center 45%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A whole South American world squeezed into one huge canvas. Snowy volcanic peaks glow far away, a waterfall tumbles into a bright pool at the right, and in the foreground there are palms, flowers, birds and butterflies. Two tiny figures kneel by a wooden cross at the left, so small that you almost miss them."
-    },
-    {
-     "h": "The artist",
-     "p": "Frederic Church grew up in Connecticut and studied under Thomas Cole, the founder of the Hudson River School. He became the most famous American landscape painter of his generation. He travelled to Colombia and Ecuador in 1853 and 1857, filling sketchbooks with plants, rocks, clouds and mountains."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1850s, the German naturalist Alexander von Humboldt was a hero to many readers. He had described how one mountain could hold every climate, from steamy jungle at the bottom to ice at the top, and Church set out to follow his footsteps. The painting is not one real view but a made-up mix of places he had seen. When it was shown in New York in 1859, thousands of people paid 25 cents to see it, and it helped make Church the leading American landscape painter. He later sold it for $10,000, a record for a living American artist then."
-    },
-    {
-     "h": "What's special",
-     "p": "Church mixed scientific accuracy with theatre. Every plant and rock is painted with a botanist's care, yet the scene is arranged like a stage set, with warm light on the left and cool distance on the right. It was shown alone in a darkened room with a window-like frame, and visitors were given opera glasses to look at the details. It was meant to feel less like looking at a picture and more like looking out of a window."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the two small figures and the cross at the far left, then follow the stream into the middle of the picture and up the waterfall. Bring your eyes right up close to the leaves and flowers in the foreground: every one is painted individually."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/art/collection/search/10481"
-   }
-  }
- ]
+  ]
 }
