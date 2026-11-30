@@ -1,7 +1,40 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43100056",
+   "doi": "10.1111/anae.70459",
+   "added": "2026-11-30",
+   "date": "2026-11-26",
+   "title": "Subarachnoid administration of hyperbaric prilocaine compared with hyperbaric bupivacaine for cervical cerclage (PRILOCC) in pregnant women: a multicentre, double-blind randomised controlled trial.",
+   "journal": "Anaesthesia",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Obstetric",
+    "Regional",
+    "Pharmacology"
+   ],
+   "summary": "134 pregnant women having a transvaginal cervical cerclage got a spinal with either 2 ml of 2% hyperbaric prilocaine or 2 ml of 0.5% hyperbaric bupivacaine, each with 15 micrograms of fentanyl. Legs moved fully about 40 minutes sooner with prilocaine (88 vs 129 min), and the sensory block, first passing of urine, walking and discharge readiness were all faster too, with similar anaesthetic efficacy.",
+   "why": "A short-acting spinal drug is a useful option for day-case obstetric procedures, and it is a good example for viva answers on choosing local anaesthetics by block duration, though prilocaine availability in India may be limited."
+  },
+  {
+   "pmid": "43101994",
+   "doi": "10.1002/pan.70353",
+   "added": "2026-11-30",
+   "date": "2026-11-27",
+   "title": "Buccal Esketamine Combined With Intranasal Dexmedetomidine for Venipuncture Sedation in Preschool Children Undergoing Day-Case Surgery: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+   "journal": "Paediatr Anaesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Paediatric",
+    "Sedation"
+   ],
+   "summary": "168 children aged 2 to 6 years booked for day-case surgery all received intranasal dexmedetomidine, plus either buccal esketamine 0.5 mg/kg or a placebo. Adequate sedation for a successful drip insertion was reached in 63% with the added esketamine versus 43% with dexmedetomidine alone (odds ratio 2.28, about 1 in 5 more children helped), with no important oversedation and no difference in onset time.",
+   "why": "Anxious children are a daily problem before induction, and this shows a low-cost way to strengthen premedication, although esketamine itself is not easily available in India and the study was from a single Chinese centre."
+  },
   {
    "pmid": "43078115",
    "doi": "10.1016/S2213-2600(26)00347-4",
