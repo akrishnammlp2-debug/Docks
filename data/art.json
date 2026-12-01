@@ -1,53 +1,99 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-11-30",
-  "title": "Girl with a Pearl Earring",
-  "artist": "Johannes Vermeer",
-  "artistLife": "Dutch, 1632–1675",
-  "year": "c. 1665",
+  "date": "2026-12-01",
+  "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
+  "artist": "José María Velasco",
+  "artistLife": "Mexican, 1840–1912",
+  "year": "1877",
   "medium": "Oil on canvas",
-  "size": "about 44.5 × 39 cm (17½ × 15⅜ in), roughly the size of a small tray",
-  "where": "Mauritshuis, The Hague, Netherlands",
-  "movement": "Dutch Golden Age",
-  "fame": "famous",
+  "size": "A wide, panoramic landscape, made to be looked into slowly",
+  "where": "Museo Nacional de Arte, Mexico City",
+  "movement": "19th-century landscape painting (Mexican academic realism)",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
-   "credit": "Mauritshuis, public domain (image: Wikimedia Commons)",
-   "focus": "center 35%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
+   "credit": "Museo Nacional de Arte, public domain (image: Wikimedia Commons)",
+   "focus": "center 45%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A young woman looks over her shoulder straight at us, lips slightly parted, as if she has just heard her name called. She wears a blue and yellow turban and a large, softly glowing pearl, and the background is plain dark."
+    "p": "Imagine standing on a hillside above Mexico City in the 1870s. Far below, the city sits on the valley floor, and beyond it two great snow-capped volcanoes, Popocatépetl and Iztaccíhuatl, rise against a huge sky. Velasco painted this view many times; in the 1877 version an eagle flies in the foreground with its prey, an old symbol of Mexico."
    },
    {
     "h": "The artist",
-    "p": "Johannes Vermeer lived almost all his life in Delft, a small Dutch town. He painted slowly, so only about three dozen paintings are firmly his, and he was not wealthy; when he died at 43 he left his wife and many children in debt."
+    "p": "José María Velasco was born in 1840 in Temascalcingo, in central Mexico. He studied painting at the Academy of San Carlos under the Italian landscape teacher Eugenio Landesio. He also studied zoology, botany, mathematics, geology and surveying. He was a serious scientist as well as a painter, and he even described a new salamander from a lake in the valley."
    },
    {
     "h": "The time",
-    "p": "The Netherlands in the 1660s was a rich trading republic, and merchants and townspeople, not kings or the Church, bought most paintings for their homes. This is why Dutch artists often painted quiet everyday scenes and faces instead of saints and rulers."
+    "p": "In the 1800s Mexico was building a sense of itself as a new nation, and landscape painting became a way to show people their own country. Velasco's teacher Landesio had painted the same valley in warmer, reddish tones. Velasco wanted something truer to what he saw, so he made studies of plants, animals and cloud shapes before painting."
    },
    {
     "h": "What's special",
-    "p": "This is a 'tronie': a character study of a face or an expression, not a portrait of a particular person, so nobody knows who the girl was. The blue of the turban was made from ground lapis lazuli, a very costly stone, and a few tiny touches of white paint make the pearl and the wet shine of her lips. Scientific study at the museum found the dark background was once a deep green glaze that has faded with time. The painting was sold for just a few guilders in 1881 and given to the museum in 1902, long before it became world-famous."
+    "p": "The painting uses realistic, naturalistic techniques to give an almost photographic feeling of air and distance, which was unusual then and caused some debate. Velasco's science shows in the accurate clouds and plants. He painted the Valley of Mexico in about seven versions, and it is considered his masterpiece."
    },
    {
     "h": "Look for",
-    "p": "The pearl: it is only a few brushstrokes, a bright spot and a soft reflection below, with no hook or string. Then the corners of her mouth and eyes, where the soft shading gives the face its life."
+    "p": "Find the two volcanoes on the horizon and see how soft and hazy they look compared with the sharp foreground. Then look for the eagle, and notice how much of the picture is sky."
    }
   ],
   "source": {
-   "title": "Mauritshuis, The Hague",
-   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
+   "title": "Museo Nacional de Arte (MUNAL), Mexico City",
+   "url": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-11-30",
+   "title": "Girl with a Pearl Earring",
+   "artist": "Johannes Vermeer",
+   "artistLife": "Dutch, 1632–1675",
+   "year": "c. 1665",
+   "medium": "Oil on canvas",
+   "size": "about 44.5 × 39 cm (17½ × 15⅜ in), roughly the size of a small tray",
+   "where": "Mauritshuis, The Hague, Netherlands",
+   "movement": "Dutch Golden Age",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
+    "credit": "Mauritshuis, public domain (image: Wikimedia Commons)",
+    "focus": "center 35%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A young woman looks over her shoulder straight at us, lips slightly parted, as if she has just heard her name called. She wears a blue and yellow turban and a large, softly glowing pearl, and the background is plain dark."
+    },
+    {
+     "h": "The artist",
+     "p": "Johannes Vermeer lived almost all his life in Delft, a small Dutch town. He painted slowly, so only about three dozen paintings are firmly his, and he was not wealthy; when he died at 43 he left his wife and many children in debt."
+    },
+    {
+     "h": "The time",
+     "p": "The Netherlands in the 1660s was a rich trading republic, and merchants and townspeople, not kings or the Church, bought most paintings for their homes. This is why Dutch artists often painted quiet everyday scenes and faces instead of saints and rulers."
+    },
+    {
+     "h": "What's special",
+     "p": "This is a 'tronie': a character study of a face or an expression, not a portrait of a particular person, so nobody knows who the girl was. The blue of the turban was made from ground lapis lazuli, a very costly stone, and a few tiny touches of white paint make the pearl and the wet shine of her lips. Scientific study at the museum found the dark background was once a deep green glaze that has faded with time. The painting was sold for just a few guilders in 1881 and given to the museum in 1902, long before it became world-famous."
+    },
+    {
+     "h": "Look for",
+     "p": "The pearl: it is only a few brushstrokes, a bright spot and a soft reflection below, with no hook or string. Then the corners of her mouth and eyes, where the soft shading gives the face its life."
+    }
+   ],
+   "source": {
+    "title": "Mauritshuis, The Hague",
+    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
+   }
+  },
   {
    "date": "2026-11-29",
    "title": "Bharat Mata (Mother India)",
