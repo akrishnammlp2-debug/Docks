@@ -6039,6 +6039,157 @@
    "created": "2026-12-01",
    "updated": "2026-12-01",
    "seen": 0
+  },
+  {
+   "id": "preoxygenation",
+   "cat": "Airway",
+   "title": "Preoxygenation",
+   "aliases": [
+    "pre-oxygenation",
+    "denitrogenation",
+    "safe apnoea time",
+    "EtO2 90%",
+    "eight vital capacity breaths",
+    "apnoeic oxygenation",
+    "THRIVE",
+    "HFNO preoxygenation"
+   ],
+   "summary": "Preoxygenation means breathing 100% oxygen before induction so that the nitrogen in the lungs is replaced by oxygen. The FRC is the body's biggest oxygen store during apnoea, so filling it with oxygen stretches the time a patient can stay apnoeic before desaturating (the safe apnoea time) from about 1 minute on room air to around 7–8 minutes in a healthy adult. It is advised for every general anaesthetic because a difficult airway is not always predictable.",
+   "sections": [
+    {
+     "h": "Physiology: why it works",
+     "rows": [
+      [
+       "FRC (= ERV + RV)",
+       "About 30 mL/kg, roughly 2.1 L in a 70 kg adult; the main O₂ reservoir during apnoea, much bigger than what blood and tissues hold"
+      ],
+      [
+       "Alveolar gas equation",
+       "PAO₂ = FiO₂ × (PB − PH₂O) − PaCO₂/RQ. Room air: 0.21 × 713 − 40/0.8 ≈ 100 mmHg. 100% O₂: 713 − 50 ≈ 663 mmHg"
+      ],
+      [
+       "O₂ in FRC",
+       "Room air ≈ 13% of 2.1 L ≈ 275 mL; after full preoxygenation ≈ 87% ≈ 1.8 L"
+      ],
+      [
+       "O₂ consumption (VO₂)",
+       "About 3.5 mL/kg/min, roughly 250 mL/min at 70 kg; so the store lasts about 1 min on air vs 7–8 min after preoxygenation before SpO₂ goes below 90%"
+      ],
+      [
+       "Two stages",
+       "First the circuit is flushed with O₂ (set by fresh gas flow and circuit volume), then the FRC is washed out (set by alveolar ventilation)"
+      ],
+      [
+       "Time constant τ = FRC / VA",
+       "Washout is exponential: 1τ ≈ 63%, 3τ ≈ 95%, 5τ ≈ 99%. Tidal breathing (VA ≈ 4.2 L/min): τ ≈ 30 s, so 3τ ≈ 90 s; big breaths cut τ to a few seconds"
+      ]
+     ],
+     "svg": "<svg viewBox=\"0 0 320 160\" xmlns=\"http://www.w3.org/2000/svg\" font-size=\"10\" fill=\"currentColor\"><line x1=\"30\" y1=\"130\" x2=\"305\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"30\" y1=\"125\" x2=\"305\" y2=\"125\" stroke=\"#c0574f\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><text x=\"232\" y=\"121\" fill=\"#c0574f\">95% washed out</text><polyline points=\"30,30.0 38,45.4 45,58.3 52,69.3 60,78.7 68,86.5 75,93.2 82,98.9 90,103.6 98,107.7 105,111.1 112,114.0 120,116.5 128,118.5 135,120.3 142,121.8 150,123.1 158,124.1 165,125.0 172,125.8 180,126.4 188,127.0 195,127.4 202,127.8 210,128.2 218,128.4 225,128.7 232,128.9 240,129.1 248,129.2 255,129.3 262,129.4 270,129.5 278,129.6 285,129.7 292,129.7 300,129.8\" fill=\"none\" stroke=\"#7b6fd6\" stroke-width=\"2\"/><polyline points=\"30,30.0 38,108.0 45,125.2 52,128.9 60,129.8 68,129.9 75,130.0 82,130.0 90,130.0 98,130.0 105,130.0 112,130.0 120,130.0 128,130.0 135,130.0 142,130.0 150,130.0 158,130.0 165,130.0 172,130.0 180,130.0 188,130.0 195,130.0 202,130.0 210,130.0 218,130.0 225,130.0 232,130.0 240,130.0 248,130.0 255,130.0 262,130.0 270,130.0 278,130.0 285,130.0 292,130.0 300,130.0\" fill=\"none\" stroke=\"#e07a5f\" stroke-width=\"2\"/><text x=\"120\" y=\"70\" fill=\"#7b6fd6\">Tidal breathing (τ ≈ 30 s)</text><text x=\"40\" y=\"40\" fill=\"#e07a5f\">8 VC breaths (τ ≈ 3 s)</text><text x=\"2\" y=\"25\">N₂</text><text x=\"2\" y=\"134\">0</text><text x=\"28\" y=\"145\">0</text><text x=\"113\" y=\"145\">60 s</text><text x=\"203\" y=\"145\">120 s</text><text x=\"285\" y=\"145\">180 s</text><text x=\"120\" y=\"158\">time (alveolar N₂ falls as O₂ rises)</text></svg>"
+    },
+    {
+     "h": "Standard techniques",
+     "items": [
+      "3 minutes of tidal breathing with FiO₂ 1.0 through a tight-fitting facemask",
+      "Or 8 deep (vital capacity) breaths within about 60 s at an O₂ flow of about 10 L/min (Baraka 1999: arterial PO₂ similar to the 3-min method, and slower desaturation)",
+      "4 deep breaths in 30 s is not as good: lower PaO₂ than 3 min tidal breathing (Baraka 1999)",
+      "Fresh gas flow: circle system at least 5 L/min, ideally 8–10 L/min or more; Mapleson circuits need 2–3 × minute ventilation; non-rebreathing mask 10–15 L/min",
+      "A seal matters more than anything: a leak lets room air (and nitrogen) back in"
+     ]
+    },
+    {
+     "h": "Is it adequate? Monitoring",
+     "rows": [
+      [
+       "EtO₂ ≥ 90%",
+       "Best end point of maximal preoxygenation (or end-tidal N₂ ≤ 5%)"
+      ],
+      [
+       "SpO₂",
+       "Poor and late marker: it reads 98–100% long before the FRC is full"
+      ],
+      [
+       "ORi (Oxygen Reserve Index)",
+       "0–1 index of moderate hyperoxia (PaO₂ about 100–200 mmHg); warns of a falling reserve before SpO₂ drops"
+      ],
+      [
+       "Capnography",
+       "A good EtCO₂ trace shows the mask is sealed and the patient is breathing through it"
+      ]
+     ]
+    },
+    {
+     "h": "Prolonging safe apnoea time (adjuncts)",
+     "items": [
+      "Head-up / ramped 20–30°: raises FRC, less atelectasis; key in obese and pregnant patients",
+      "CPAP / PEEP or NIV during preoxygenation: recruits lung and raises FRC; titrate, as too much can cut venous return",
+      "Apnoeic oxygenation: O₂ keeps moving into the alveoli during apnoea (mass flow) via nasal cannula or HFNO during laryngoscopy; needs a patent airway and full preoxygenation first",
+      "HFNO / THRIVE (30–70 L/min): humidified, small CPAP effect; Patel & Nouraei 2015 showed long apnoea times in difficult airways; benefit in routine patients is smaller and inconsistent",
+      "Network meta-analysis (BJA 2024, 52 RCTs, 3,914 patients): HFNO head-up gave the longest safe apnoea time (about 290 s longer than facemask supine); facemask with pressure support had the least desaturation"
+     ]
+    },
+    {
+     "h": "Special groups and pitfalls",
+     "rows": [
+      [
+       "Obese",
+       "Low FRC + high VO₂ = fast desaturation: ramp, CPAP/PEEP or HFNO, apnoeic O₂"
+      ],
+      [
+       "Pregnant",
+       "Lower FRC, higher VO₂: head-up, facemask with PEEP, add nasal O₂/HFNO"
+      ],
+      [
+       "Critically ill",
+       "Shunt and high VO₂ limit what facemask can do: NIV/CPAP or HFNO ± apnoeic O₂ (physiologically difficult airway)"
+      ],
+      [
+       "Children",
+       "Small FRC, high VO₂ per kg: tight mask, high flow, CPAP if high risk"
+      ],
+      [
+       "Risks",
+       "Absorption atelectasis (FiO₂ 0.8 reduces it but shortens safe apnoea), delayed detection of oesophageal intubation, reactive O₂ species, mild bradycardia and raised SVR: too brief to outweigh the benefit"
+      ],
+      [
+       "Use the lowest O₂ needed",
+       "Previous bleomycin (O₂ lung toxicity) and big left-to-right shunts such as VSD (O₂ drops PVR and increases the shunt)"
+      ],
+      [
+       "Common failures",
+       "Beard, edentulous face, mask held off the face or lifted so the patient can talk, low flows; fix the seal, raise flow to 10–15 L/min, add nasal O₂/NIV, sit them up"
+      ]
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Define it: replacing alveolar nitrogen with oxygen to increase O₂ stores in the FRC and prolong safe apnoea time",
+      "Do the maths: FRC 2.1 L × 0.87 ≈ 1.8 L O₂ ÷ 250 mL/min ≈ 7 min; room air ≈ 275 mL ≈ 1 min",
+      "End point: EtO₂ ≥ 90% (efficacy); efficiency = how slowly SpO₂ falls during apnoea",
+      "Two techniques: 3 min tidal or 8 deep breaths in 60 s at 10 L/min; explain both with τ = FRC/VA",
+      "Recommended by DAS 2015 and ASA 2022 difficult airway guidelines for all patients, with head-up and nasal O₂ in high-risk cases",
+      "Name the adjuncts in order: position, PEEP/CPAP/NIV, apnoeic oxygenation, HFNO"
+     ]
+    }
+   ],
+   "pearl": "SpO₂ 100% tells you the blood is full, not the lungs: aim for EtO₂ ≥ 90%, because the FRC is the reservoir that buys you time.",
+   "refs": [
+    {
+     "title": "Devarakonda BV, K V. Preoxygenation in anaesthesia. ATOTW 584 (WFSA), 2026",
+     "url": "https://doi.org/10.28923/atotw.584"
+    },
+    {
+     "title": "Nimmagadda U et al. Preoxygenation: physiologic basis, benefits, and potential risks. Anesth Analg 2017",
+     "url": "https://doi.org/10.1213/ANE.0000000000001589"
+    },
+    {
+     "title": "Crístian de Carvalho C et al. Effectiveness of preoxygenation strategies: systematic review and network meta-analysis. Br J Anaesth 2024",
+     "url": "https://doi.org/10.1016/j.bja.2024.02.028"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 1
   }
  ]
 }

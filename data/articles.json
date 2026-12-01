@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
+  {
+   "id": "38599916",
+   "added": "2026-12-01",
+   "topic": "preoxygenation",
+   "title": "Effectiveness of preoxygenation strategies: a systematic review and network meta-analysis",
+   "journal": "Br J Anaesth",
+   "year": 2024,
+   "type": "Meta-analysis",
+   "why": "Compares every preoxygenation method head to head; HFNO head-up gave the longest safe apnoea time",
+   "doi": "10.1016/j.bja.2024.02.028",
+   "pmid": "38599916",
+   "url": "https://doi.org/10.1016/j.bja.2024.02.028"
+  },
   {
    "id": "24249880",
    "added": "2026-11-30",
