@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -5403,6 +5403,642 @@
    "created": "2026-11-30",
    "updated": "2026-11-30",
    "seen": 1
+  },
+  {
+   "id": "spinal-for-caesarean",
+   "cat": "Obstetric",
+   "title": "Spinal anaesthesia for caesarean section & spinal hypotension",
+   "aliases": [
+    "spinal for LSCS",
+    "CS under spinal",
+    "spinal hypotension caesarean",
+    "phenylephrine infusion caesarean",
+    "intrathecal morphine caesarean",
+    "SAMH"
+   ],
+   "summary": "Spinal is the default for elective and most urgent caesareans: fast, dense and avoids the obstetric airway. Its main problem is hypotension from sympathetic block, which hits most women unless you prevent it. The 2018 international consensus says: prevent rather than chase — left uterine displacement, crystalloid co-load and a prophylactic phenylephrine infusion, aiming to keep systolic BP at ≥90% of baseline. Add intrathecal morphine for 24 h of analgesia.",
+   "sections": [
+    {
+     "h": "Setting up",
+     "items": [
+      "Hyperbaric bupivacaine 0.5% with a short-acting opioid (e.g. fentanyl) and a long-acting one (morphine), sitting or lateral, below L3 where possible.",
+      "Left uterine displacement / tilt once supine; measure a good baseline BP before the block.",
+      "Check the block before knife-to-skin and document it (test touch and cold; aim for a block to around T4–T5 so peritoneal handling isn't felt)."
+     ]
+    },
+    {
+     "h": "Hypotension – 2018 international consensus",
+     "rows": [
+      [
+       "Target",
+       "Keep SBP ≥90% of baseline; treat SBP <80% of baseline promptly"
+      ],
+      [
+       "First choice",
+       "α-agonist: phenylephrine (best fetal acid–base when compared with ephedrine)"
+      ],
+      [
+       "Prophylactic infusion",
+       "Phenylephrine 25–50 µg/min (= 1.5–3 mg/h), started right after the intrathecal injection, titrated to BP and HR"
+      ],
+      [
+       "Rescue",
+       "Phenylephrine 100 µg boluses if SBP <80%"
+      ],
+      [
+       "Low HR",
+       "Bradycardia with low BP → ephedrine or glycopyrrolate/atropine; bradycardia with normal BP → reduce the phenylephrine"
+      ],
+      [
+       "Fluids",
+       "Crystalloid co-load (~1 L) at the time of the block beats preload"
+      ],
+      [
+       "Low resource",
+       "Boluses of phenylephrine 50–100 µg, ephedrine 10 mg, metaraminol 0.5 mg or adrenaline 10 µg to keep SBP ≥90%"
+      ]
+     ]
+    },
+    {
+     "h": "Analgesia after the CS (PROSPECT 2021)",
+     "items": [
+      "Intrathecal morphine 50–100 µg (or diamorphine 300 µg in the UK); above 100 µg adds side effects without better pain scores.",
+      "Plus regular paracetamol, an NSAID and IV dexamethasone.",
+      "No intrathecal morphine (e.g. GA)? TAP / quadratus lumborum blocks or wound infiltration."
+     ]
+    },
+    {
+     "h": "Special situations",
+     "items": [
+      "Labouring women get less hypotension.",
+      "Category 1 CS: don't delay the spinal to set up an infusion; give boluses.",
+      "Pre-eclampsia: less hypotension than healthy women; titrate carefully, avoid big fluid loads."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Why phenylephrine over ephedrine? Ephedrine crosses the placenta, raises fetal metabolism and causes more fetal acidosis.",
+      "Noradrenaline is being used and studied as an alternative with less bradycardia (e.g. the 2022 Southeast Asian consensus allows it).",
+      "Phenylephrine 100 µg/mL running at 15–30 mL/h = 25–50 µg/min."
+     ]
+    }
+   ],
+   "pearl": "Prevent, don't chase: co-load + phenylephrine 25–50 µg/min from the moment the spinal goes in, SBP ≥90% of baseline.",
+   "refs": [
+    {
+     "title": "Kinsella SM et al. International consensus statement on the management of hypotension with vasopressors during caesarean section under spinal anaesthesia. Anaesthesia 2018;73:71–92 (PMID 29090733)",
+     "url": "https://doi.org/10.1111/anae.14080"
+    },
+    {
+     "title": "Bower JR, Kinsella SM. Preventing and treating hypotension during spinal anaesthesia for caesarean section. BJA Educ 2020;20:360–1 (PMID 33456918)",
+     "url": "https://doi.org/10.1016/j.bjae.2020.08.001"
+    },
+    {
+     "title": "Roofthooft E et al. PROSPECT guideline for elective caesarean section. Anaesthesia 2021;76:665–80 (PMID 33370462)",
+     "url": "https://doi.org/10.1111/anae.15339"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "obstetric-ga-failed-intubation",
+   "cat": "Obstetric",
+   "title": "General anaesthesia for CS & failed intubation (OAA/DAS 2015)",
+   "aliases": [
+    "obstetric failed intubation",
+    "OAA DAS obstetric airway",
+    "GA for caesarean",
+    "obstetric difficult airway",
+    "wake or proceed",
+    "table 1 proceed with surgery"
+   ],
+   "summary": "Obstetric GA is a rapid sequence induction in a woman who desaturates fast and is harder to intubate. The OAA/DAS 2015 guidelines (the first national obstetric failed-intubation guidelines) give four algorithms and two tables: plan and brief the team, maximise oxygen reserve, limit attempts, put in a second-generation supraglottic airway early, and decide in advance whether to wake or proceed.",
+   "sections": [
+    {
+     "h": "Safe obstetric GA (Algorithm 1)",
+     "items": [
+      "WHO checklist and team brief, including the plan if intubation fails and the wake/proceed decision.",
+      "Ramp (head-elevated), left tilt, preoxygenate (aim EtO₂ ≥0.9); nasal oxygen during apnoea.",
+      "RSI with cricoid pressure; gentle facemask ventilation (Pmax 20 cmH₂O) after induction is allowed to slow desaturation.",
+      "Laryngoscopy: maximum 2 attempts; a 3rd only by an experienced colleague."
+     ]
+    },
+    {
+     "h": "Failed intubation (Algorithm 2)",
+     "items": [
+      "Declare failed intubation, call for help, maintain oxygenation.",
+      "Second-generation supraglottic airway preferred; remove cricoid pressure during insertion; maximum 2 attempts.",
+      "If SAD fails: facemask ± oropharyngeal airway, 2-person technique, reduce/remove cricoid pressure.",
+      "Can't intubate, can't oxygenate → front-of-neck access (Algorithm 3), and consider perimortem CS if the mother arrests."
+     ]
+    },
+    {
+     "h": "Table 1: wake or proceed?",
+     "items": [
+      "Weighed up before induction: maternal condition, fetal condition, anaesthetist's skill, obesity, surgical complexity, aspiration risk, alternatives (e.g. regional), airway device and ease of ventilation.",
+      "Life-threatening maternal haemorrhage or maternal arrest usually means proceed; elective case with no fetal compromise usually means wake.",
+      "Table 2 lists how to manage proceeding on a SAD or facemask."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Why harder? Airway oedema, breasts, weight gain, full stomach, less time (low FRC, high O₂ use).",
+      "Smaller tube (6.0–7.0) and short laryngoscope handle.",
+      "Aspiration prophylaxis: H₂ antagonist ± antacid (sodium citrate) before GA."
+     ]
+    }
+   ],
+   "pearl": "Two attempts, then a second-generation SAD — and the wake-or-proceed decision is made at the team brief, not in the crisis.",
+   "refs": [
+    {
+     "title": "Mushambi MC et al. OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics. Anaesthesia 2015;70:1286–306 (PMID 26449292)",
+     "url": "https://doi.org/10.1111/anae.13260"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "pre-eclampsia-magnesium",
+   "cat": "Obstetric",
+   "title": "Pre-eclampsia, eclampsia & magnesium sulfate",
+   "aliases": [
+    "pre-eclampsia anaesthesia",
+    "PET",
+    "eclampsia",
+    "MgSO4",
+    "magnesium toxicity",
+    "Zuspan regimen",
+    "HELLP neuraxial"
+   ],
+   "summary": "Pre-eclampsia is a multisystem disorder of pregnancy: hypertension plus organ involvement (proteinuria, kidney, liver, platelets, brain, placenta). For the anaesthetist the jobs are BP control, seizure prophylaxis with magnesium, careful fluids, checking platelets before neuraxial, and avoiding the pressor response if GA is needed.",
+   "sections": [
+    {
+     "h": "Blood pressure (NICE NG133)",
+     "items": [
+      "Aim for BP 135/85 mmHg or less once treated.",
+      "Severe hypertension (≥160/110) needs urgent treatment: labetalol, nifedipine or IV hydralazine (consider ≤500 mL crystalloid with the first hydralazine dose antenatally)."
+     ]
+    },
+    {
+     "h": "Magnesium sulfate",
+     "rows": [
+      [
+       "When (NICE)",
+       "Eclamptic fit → give; severe pre-eclampsia with birth planned within 24 h → consider"
+      ],
+      [
+       "Loading",
+       "4 g IV over 5–15 min"
+      ],
+      [
+       "Maintenance",
+       "1 g/h for 24 h (Collaborative Eclampsia Trial regimen)"
+      ],
+      [
+       "Recurrent fit",
+       "Further 2–4 g over 5–15 min"
+      ],
+      [
+       "Never instead",
+       "Diazepam or phenytoin are not alternatives in eclampsia"
+      ]
+     ]
+    },
+    {
+     "h": "Magnesium levels and toxicity (Lu & Nightingale 2000)",
+     "rows": [
+      [
+       "Therapeutic",
+       "~1.8–3.0 mmol/L"
+      ],
+      [
+       "Loss of patellar reflex",
+       "> 3.5 mmol/L — the first warning sign"
+      ],
+      [
+       "Respiratory paralysis",
+       "> 5.0 mmol/L"
+      ],
+      [
+       "Cardiac conduction changes",
+       "> 7.5 mmol/L"
+      ],
+      [
+       "Cardiac arrest",
+       "> 12.5 mmol/L"
+      ],
+      [
+       "Antidote",
+       "Stop the infusion and give calcium (OAA QRH: calcium chloride 10% 10 mL IV)"
+      ]
+     ]
+    },
+    {
+     "h": "Anaesthetic points",
+     "items": [
+      "Neuraxial is preferred (labour epidural early helps BP and avoids GA). Check the platelet count; SOAP 2021: risk of spinal epidural haematoma likely very low with platelets ≥70 × 10⁹/L if the cause is pre-eclampsia without other coagulopathy.",
+      "Magnesium potentiates non-depolarising relaxants and can cause uterine atony; monitor neuromuscular function.",
+      "GA: blunt the pressor response to laryngoscopy (e.g. short-acting opioid such as remifentanil or alfentanil) — intracranial haemorrhage is a key cause of death.",
+      "Fluids: restrict (pulmonary oedema risk); keep strict input/output."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Magpie trial (2002): magnesium halved the risk of eclampsia versus placebo.",
+      "Monitor reflexes, respiratory rate, urine output; levels if oliguric or toxicity suspected (magnesium is renally cleared)."
+     ]
+    }
+   ],
+   "pearl": "4 g over 5–15 min, 1 g/h for 24 h; reflexes go before breathing does (3.5 → 5 mmol/L), and calcium is the antidote.",
+   "refs": [
+    {
+     "title": "NICE NG133. Hypertension in pregnancy: diagnosis and management (2019, updated 2023)",
+     "url": "https://www.nice.org.uk/guidance/ng133"
+    },
+    {
+     "title": "Lu JF, Nightingale CH. Magnesium sulfate in eclampsia and pre-eclampsia: pharmacokinetic principles. Clin Pharmacokinet 2000;38:305–14 (PMID 10803454)",
+     "url": "https://doi.org/10.2165/00003088-200038040-00002"
+    },
+    {
+     "title": "Bauer ME et al. SOAP consensus statement on neuraxial procedures in obstetric patients with thrombocytopenia. Anesth Analg 2021;132:1531–44 (PMID 33861047)",
+     "url": "https://doi.org/10.1213/ANE.0000000000005355"
+    },
+    {
+     "title": "OAA Quick Reference Handbook (2024): Obstetric cardiac arrest",
+     "url": "https://www.oaa-anaes.ac.uk/qrh"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "postpartum-haemorrhage",
+   "cat": "Obstetric",
+   "title": "Postpartum haemorrhage (PPH) for the anaesthetist",
+   "aliases": [
+    "PPH",
+    "major obstetric haemorrhage",
+    "MOH",
+    "4 Ts",
+    "tranexamic acid PPH",
+    "WOMAN trial",
+    "uterine atony"
+   ],
+   "summary": "PPH is the commonest major obstetric haemorrhage. Think 4 Ts (tone, trauma, tissue, thrombin), escalate early, give uterotonics and tranexamic acid, and replace blood and fibrinogen guided by labs or viscoelastic tests. Pregnant women compensate well, so falling BP is a late sign.",
+   "sections": [
+    {
+     "h": "Definitions (RCOG GTG 52, 2016)",
+     "rows": [
+      [
+       "Primary PPH",
+       "≥500 mL from the genital tract within 24 h of birth"
+      ],
+      [
+       "Minor",
+       "500–1000 mL"
+      ],
+      [
+       "Major",
+       "> 1000 mL — moderate 1000–2000 mL, severe > 2000 mL"
+      ],
+      [
+       "Secondary",
+       "Excessive bleeding from 24 h to 12 weeks after birth"
+      ]
+     ]
+    },
+    {
+     "h": "Causes – the 4 Ts",
+     "items": [
+      "Tone (atony) — by far the commonest.",
+      "Trauma (tears, uterine rupture, inversion).",
+      "Tissue (retained placenta, abnormally invasive placenta).",
+      "Thrombin (coagulopathy: abruption, AFE, dilution, pre-eclampsia/HELLP)."
+     ]
+    },
+    {
+     "h": "Management",
+     "items": [
+      "Call for help early (senior obstetrician, anaesthetist, haematology, theatre); two large-bore cannulae; bloods incl. crossmatch, FBC, coagulation, fibrinogen.",
+      "Uterotonics: oxytocin, ergometrine (avoid in hypertension), carboprost (avoid in asthma), misoprostol; bimanual compression.",
+      "Tranexamic acid (WHO 2017, from WOMAN): 1 g IV over 10 min within 3 h of birth; second 1 g if bleeding continues after 30 min or restarts within 24 h. Not recommended after 3 h.",
+      "Warm everything; keep calcium and fibrinogen up (fibrinogen <2 g/L predicts severe PPH).",
+      "Surgical/radiological: balloon tamponade, compression sutures, uterine artery embolisation, hysterectomy."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "WOMAN trial (Lancet 2017, ~20,000 women): TXA reduced death from bleeding (RR 0.81), most when given within 3 h; it did not reduce hysterectomy.",
+      "Estimated blood loss is usually underestimated: weigh swabs and measure.",
+      "If prothrombin or APTT >1.5× normal with ongoing bleeding, FFP >15 mL/kg is likely needed (RCOG)."
+     ]
+    }
+   ],
+   "pearl": "Tone, trauma, tissue, thrombin — and TXA 1 g within 3 hours of birth, repeated once if still bleeding at 30 min.",
+   "refs": [
+    {
+     "title": "Mavrides E et al. Prevention and management of postpartum haemorrhage. RCOG Green-top Guideline No. 52. BJOG 2017;124:e106–49 (PMID 27981719)",
+     "url": "https://doi.org/10.1111/1471-0528.14178"
+    },
+    {
+     "title": "WOMAN Trial Collaborators. Effect of early tranexamic acid on mortality, hysterectomy and other morbidities in women with post-partum haemorrhage. Lancet 2017;389:2105–16 (PMID 28456509)",
+     "url": "https://doi.org/10.1016/S0140-6736(17)30638-4"
+    },
+    {
+     "title": "WHO recommendation on tranexamic acid for the treatment of postpartum haemorrhage (2017)",
+     "url": "https://www.who.int/publications/i/item/9789241550154"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "labour-epidural-techniques",
+   "cat": "Obstetric",
+   "title": "Labour epidural: techniques, drugs & maintenance",
+   "aliases": [
+    "labour analgesia",
+    "epidural in labour",
+    "CSE",
+    "dural puncture epidural",
+    "DPE",
+    "PIEB",
+    "programmed intermittent epidural bolus",
+    "PCEA",
+    "low dose epidural"
+   ],
+   "summary": "Modern labour analgesia uses low concentrations of local anaesthetic with a low-dose opioid, so women keep leg strength. Choose epidural, CSE or dural puncture epidural (DPE); maintain with programmed intermittent boluses (PIEB) plus patient-controlled boluses rather than a continuous infusion. Low-dose techniques reduced instrumental births in the COMET trial.",
+   "sections": [
+    {
+     "h": "Techniques",
+     "rows": [
+      [
+       "Epidural",
+       "Slower onset; catheter tested from the start"
+      ],
+      [
+       "CSE",
+       "Fastest onset (intrathecal LA + opioid), but the catheter is untested at first"
+      ],
+      [
+       "DPE",
+       "Dura punctured with a spinal needle, nothing injected intrathecally: better sacral spread and quality than plain epidural, with fewer side effects than CSE"
+      ]
+     ]
+    },
+    {
+     "h": "Typical drugs (BJA Educ 2020)",
+     "rows": [
+      [
+       "Spinal part of CSE",
+       "Bupivacaine 2.5 mg + fentanyl 10–15 µg"
+      ],
+      [
+       "Epidural/DPE loading",
+       "10–15 mL bupivacaine 0.125% (or ropivacaine 0.2%) + fentanyl 50–100 µg"
+      ],
+      [
+       "Maintenance",
+       "Bupivacaine 0.0625–0.125% (or ropivacaine 0.1–0.2%) with fentanyl 2 µg/mL; common UK mix 0.1% + 2 µg/mL"
+      ]
+     ]
+    },
+    {
+     "h": "Maintenance",
+     "items": [
+      "PIEB (scheduled boluses) spreads drug better than continuous infusion and gives less motor block.",
+      "Add PCEA for breakthrough pain.",
+      "Check block height, motor block (Bromage), BP and FHR regularly."
+     ]
+    },
+    {
+     "h": "Effect on labour (see your epidural & labour note)",
+     "items": [
+      "COMET (Lancet 2001): low-dose CSE or low-dose infusion vs traditional high-dose bolus → fewer instrumental deliveries; caesarean rate unchanged.",
+      "Epidural doesn't increase caesarean rate; it can prolong the 2nd stage."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Contraindications: refusal, infection at site, coagulopathy/low platelets (see SOAP 2021), raised ICP with mass effect, uncorrected hypovolaemia.",
+      "Complications: hypotension, failed/patchy block, accidental dural puncture, high block, intravascular injection, pruritus, maternal fever."
+     ]
+    }
+   ],
+   "pearl": "Low concentration, high volume, scheduled boluses: 0.1% bupivacaine + fentanyl 2 µg/mL by PIEB with PCEA top-ups.",
+   "refs": [
+    {
+     "title": "Shatil B, Smiley R. Neuraxial analgesia for labour. BJA Educ 2020;20:96–102 (PMID 33456936)",
+     "url": "https://doi.org/10.1016/j.bjae.2019.11.006"
+    },
+    {
+     "title": "COMET Study Group UK. Effect of low-dose mobile versus traditional epidural techniques on mode of delivery: a randomised controlled trial. Lancet 2001;358:19–23 (PMID 11454372)",
+     "url": "https://doi.org/10.1016/S0140-6736(00)05251-X"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "obstetric-pdph",
+   "cat": "Obstetric",
+   "title": "Accidental dural puncture & post-dural puncture headache (obstetric)",
+   "aliases": [
+    "PDPH",
+    "ADP",
+    "wet tap",
+    "epidural blood patch",
+    "postpartum headache",
+    "spinal headache"
+   ],
+   "summary": "Accidental dural puncture with a 16–18 G Tuohy needle happens in roughly 1 in 50 to 1 in 250 obstetric epidurals in most units, and most of these women get a headache. Typical PDPH is positional: worse sitting or standing, better lying flat. Rule out the dangerous causes of postpartum headache first; the epidural blood patch is the most effective treatment.",
+   "sections": [
+    {
+     "h": "Recognise",
+     "items": [
+      "Fronto-occipital headache that worsens within minutes of sitting up and eases lying down; neck stiffness, tinnitus, photophobia, nausea.",
+      "Cranial nerve palsy (commonly VI → diplopia) and subdural haematoma are rare but serious.",
+      "Differentials: pre-eclampsia, posterior reversible encephalopathy, cerebral venous sinus thrombosis, subarachnoid haemorrhage, meningitis, migraine/tension headache."
+     ]
+    },
+    {
+     "h": "At the time of ADP",
+     "items": [
+      "Either re-site the epidural at another space or thread an intrathecal catheter (managed as a spinal, clearly labelled).",
+      "Tell the woman, document, arrange daily anaesthetic follow-up."
+     ]
+    },
+    {
+     "h": "Treatment",
+     "items": [
+      "Conservative: simple analgesia, fluids, caffeine — often not enough.",
+      "Epidural blood patch: aseptic autologous blood injected into the epidural space at or below the puncture level until back pressure/discomfort (commonly up to ~20 mL; reported optimum 12–20 mL); lie flat for a while afterwards.",
+      "About 1 in 5 need a second patch.",
+      "Avoid if febrile/infected or coagulopathic; time it ≥12 h after prophylactic LMWH."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "After a 16–18 G dural puncture, PDPH develops in about 50–85% (often quoted ~80%).",
+      "Every woman with ADP or headache should be seen by an anaesthetist (BJA Educ 2022).",
+      "Mechanism: CSF leak → low pressure, traction on pain-sensitive structures and compensatory cerebral vasodilatation."
+     ]
+    }
+   ],
+   "pearl": "Positional headache after a wet tap is PDPH until proven otherwise — but exclude pre-eclampsia, CVST and SAH before you patch.",
+   "refs": [
+    {
+     "title": "Janvier AS, Russell R. Postpartum headache – diagnosis and treatment. BJA Educ 2022;22:176–81 (PMID 35496646)",
+     "url": "https://doi.org/10.1016/j.bjae.2021.12.004"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "maternal-cardiac-arrest",
+   "cat": "Obstetric",
+   "title": "Maternal cardiac arrest & resuscitative hysterotomy",
+   "aliases": [
+    "cardiac arrest in pregnancy",
+    "perimortem caesarean",
+    "resuscitative hysterotomy",
+    "obstetric cardiac arrest",
+    "4 Ps",
+    "manual uterine displacement"
+   ],
+   "summary": "Resuscitate the mother using normal ALS with pregnancy changes: relieve aortocaval compression, call obstetric and neonatal teams, and prepare early for resuscitative hysterotomy. From about 20 weeks (uterus at or above the umbilicus), if ROSC isn't achieved within 4 minutes, deliver the baby aiming for delivery within 5 minutes of collapse — this is done to help the mother.",
+   "sections": [
+    {
+     "h": "Changes to ALS (RCUK 2021, OAA QRH 2024)",
+     "items": [
+      "Declare 'obstetric cardiac arrest'; maternal team for any gestation, neonatal team if ≥22 weeks.",
+      "Manual uterine displacement to the left if ≥20 weeks or uterus palpable at/above the umbilicus; left lateral tilt (15–30°) only on a firm surface.",
+      "Standard hand position on the lower half of the sternum; defibrillation is safe and pads go on as usual.",
+      "Early airway: SAD with drainage port or tracheal tube by a skilled person; 100% oxygen.",
+      "IV/IO access above the diaphragm if possible.",
+      "Resuscitative hysterotomy by 5 min if no ROSC and ≥20 weeks; immediately if the injuries are not survivable or arrest was prolonged before hospital. Consider ECPR."
+     ]
+    },
+    {
+     "h": "Causes: 4 Hs, 4 Ts and obstetric extras",
+     "items": [
+      "Haemorrhage (PPH, abruption, uterine rupture, abnormal placentation).",
+      "Thromboembolism and amniotic fluid embolism.",
+      "Cardiac disease (cardiomyopathy, dissection, MI).",
+      "Pre-eclampsia/eclampsia, magnesium toxicity (give calcium), local anaesthetic toxicity (lipid), high block, sepsis, anaphylaxis."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Why hysterotomy? Emptying the uterus removes aortocaval compression, improves venous return and makes CPR more effective.",
+      "Survival in the UK is about 58% for pregnant women receiving BLS (UKOSS 2011–14, quoted in BJA Educ).",
+      "Don't move the woman to theatre for the hysterotomy; do it where she arrested."
+     ]
+    }
+   ],
+   "pearl": "Left uterine displacement from the first compression; no ROSC by 4 minutes at ≥20 weeks → baby out by 5 minutes, for the mother's sake.",
+   "refs": [
+    {
+     "title": "Resuscitation Council UK. Adult advanced life support guidelines 2021 – special circumstances: pregnancy",
+     "url": "https://www.resus.org.uk/library/2021-resuscitation-guidelines/special-circumstances-guidelines"
+    },
+    {
+     "title": "OAA Quick Reference Handbook (2024): Obstetric cardiac arrest",
+     "url": "https://www.oaa-anaes.ac.uk/qrh"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
+  },
+  {
+   "id": "neuraxial-anticoagulation-pregnancy",
+   "cat": "Obstetric",
+   "title": "Neuraxial block with low platelets or anticoagulants in pregnancy",
+   "aliases": [
+    "platelets for epidural",
+    "thrombocytopenia neuraxial",
+    "LMWH and spinal",
+    "SOAP anticoagulation",
+    "heparin timing epidural",
+    "gestational thrombocytopenia"
+   ],
+   "summary": "Two questions come up daily on the labour ward: are the platelets high enough, and how long since the last heparin? SOAP gives pregnancy-specific consensus statements for both (2021 for platelets, 2018 for anticoagulants). Always weigh the tiny risk of spinal epidural haematoma against the real risk of an emergency GA.",
+   "sections": [
+    {
+     "h": "Platelets (SOAP 2021)",
+     "items": [
+      "Up to 12% of obstetric patients have thrombocytopenia; about 1% have <100 × 10⁹/L.",
+      "Risk of spinal epidural haematoma likely very low with platelets ≥70 × 10⁹/L in gestational thrombocytopenia, ITP or hypertensive disease, with no other coagulopathy, no antiplatelet/anticoagulant and a stable count.",
+      "Below 70: individual risk–benefit decision; a falling count (e.g. HELLP) needs a recent value."
+     ]
+    },
+    {
+     "h": "Heparin timings before a block (SOAP 2018 and national guidelines)",
+     "rows": [
+      [
+       "Prophylactic LMWH",
+       "Wait 12 h after the last dose"
+      ],
+      [
+       "Therapeutic LMWH",
+       "Wait 24 h"
+      ],
+      [
+       "Prophylactic UFH (e.g. 5000 IU SC)",
+       "Wait 4–6 h (or check coagulation)"
+      ],
+      [
+       "Higher-dose UFH",
+       "Wait longer and check aPTT"
+      ]
+     ]
+    },
+    {
+     "h": "After the block / catheter removal",
+     "items": [
+      "LMWH prophylaxis usually restarted ≥4 h after catheter removal (local protocols vary; check the guideline you follow).",
+      "Neurological checks after a block in anticoagulated women: new back pain, numbness or weakness → urgent MRI and neurosurgical review."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "Why SOAP made a 2021 statement: US anaesthesia societies had no platelet threshold, while haematology and obstetric bodies did.",
+      "The background risk of spinal epidural haematoma in obstetrics is very low (around 1 in 200,000)."
+     ]
+    }
+   ],
+   "pearl": "≥70 × 10⁹/L and stable is generally OK (SOAP 2021); prophylactic LMWH 12 h, therapeutic 24 h.",
+   "refs": [
+    {
+     "title": "Bauer ME et al. SOAP consensus statement on neuraxial procedures in obstetric patients with thrombocytopenia. Anesth Analg 2021;132:1531–44 (PMID 33861047)",
+     "url": "https://doi.org/10.1213/ANE.0000000000005355"
+    },
+    {
+     "title": "Leffert L et al. SOAP consensus statement on anesthetic management of pregnant and postpartum women receiving thromboprophylaxis or higher dose anticoagulants. Anesth Analg 2018;126:928–44 (PMID 29099429)",
+     "url": "https://doi.org/10.1213/ANE.0000000000002530"
+    }
+   ],
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "seen": 0
   }
  ]
 }

@@ -173,6 +173,9 @@ button.row:active{background:var(--surface-2)}
 .legend i{width:8px;height:8px;border-radius:50%;background:var(--c)}
 
 /* roster */
+.pd-top{flex-direction:row;align-items:center;gap:14px}.pd-top .cat-tx small{opacity:.75;font-size:12px}
+.pd-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.pd-chips .chip{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line,rgba(0,0,0,.12));color:inherit}
+.row.pd-today .r-t{font-weight:700}.pd-text textarea{width:100%;min-height:120px;border:0;background:transparent;font:inherit;color:inherit;resize:vertical}
 .rlist{display:flex;flex-direction:column;gap:10px}
 .dcard{background:var(--surface);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
 .dcard.past{opacity:.55}
@@ -2470,9 +2473,9 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.38 · Pause habits';
+const APP_VERSION = '6.39 · OBG posting';
 const KEY = 'studydesk.v1';
-const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes'];
+const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
 /* ---------- icons ---------- */
 const IC = {
@@ -2527,7 +2530,7 @@ const byId = (arr, id) => arr.find(x => x.id === id);
 /* ---------- personal data (on this phone) ---------- */
 const banners = { save: null, info: null };
 function blank() {
-  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {}, readDone: {}, penInk: {}, inkLog: {},
+  return { version: 2, subjects: [], topics: [], log: [], todos: [], events: [], otDone: {}, private: null, reminders: [], remDone: {}, remSeeded: {}, profile: {}, loc: null, weather: null, advSeen: '', advSaved: {}, bookDone: {}, myCases: {}, habits: null, habitDone: {}, dumps: [], groceries: null, loveMine: {}, catOrdered: {}, attDone: {}, media: [], upWatch: {}, biteRev: {}, flash: {}, fcPicks: {}, fcDay: null, thesisRec: {}, thesisDone: {}, thesisNo: {}, thesisWhy: {}, thesisRead: {}, thesisSteps: {}, catCare: {}, pcDone: {}, crSeen: {}, artFav: {}, vstory: {}, presenting: {}, presPrep: {}, portfolio: {}, penDone: {}, packs: {}, delSt: {}, readDone: {}, penInk: {}, inkLog: {}, postDiary: [],
     settings: { weatherOn: true, backupLine: true, myName: '', countdownOn: true, attOn: true, readOn: true, examLabel: 'MD final exams', examDate: '2027-12-20', igOn: true, igSince: '2026-11-06', revisionsOn: true, intervals: [1, 3, 7, 14, 30] },
     meta: { lastExport: null, created: nowISO() } };
 }
@@ -2536,7 +2539,7 @@ function normalise(s) {
   const n = { version: 2, subjects: s.subjects || [], topics: s.topics || [], log: s.log || [], todos: s.todos || [],
     events: s.events || [], otDone: s.otDone || {}, private: s.private || null,
     reminders: s.reminders || [], remDone: s.remDone || {}, remSeeded: s.remSeeded || {}, profile: s.profile || {}, loc: s.loc || null, weather: s.weather || null, advSeen: s.advSeen || '', advSaved: s.advSaved || {}, bookDone: s.bookDone || {}, myCases: s.myCases || {}, habits: Array.isArray(s.habits) ? s.habits : null, habitDone: s.habitDone || {}, sync: s.sync || null, active: s.active || null,
-    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, cardPts: s.cardPts || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, penInk: s.penInk || {}, inkLog: s.inkLog || {}, thesisSteps: s.thesisSteps || {},
+    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, cardPts: s.cardPts || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, penInk: s.penInk || {}, inkLog: s.inkLog || {}, postDiary: Array.isArray(s.postDiary) ? s.postDiary : [], thesisSteps: s.thesisSteps || {},
     settings: { ...b.settings, ...(s.settings || {}) }, meta: { ...b.meta, ...(s.meta || {}) } };
   /* v5.50: she has been off Instagram since 6 Nov, not 13 Nov. Corrected once; a date she picks herself afterwards is left alone. */
   /* v5.97: Fudge's care dates as she told Claude on 26 Nov 2026 (vaccine a year ago, deworming 6 months ago; grooming counted from that day). Seeded once. */
@@ -2684,11 +2687,52 @@ const caseUhid = n => (state.private && state.private.cases && state.private.cas
 /* ---------- roster helpers ---------- */
 const cellHas = (cell, n) => cell.split('/').some(t => t.trim().toLowerCase() === n);
 function dutiesFor(k) {
+  const out = postDuty(k) ? [D.posting.dutyLabel || 'Posting duty'] : [];
   const n = state.settings.myName.trim().toLowerCase();
-  if (!n) return [];
+  if (!n) return out;
   const r = ROSTER().find(x => x.date === k);
-  return r ? r.p.map((c, i) => cellHas(c, n) ? RCOLS()[i] : null).filter(Boolean) : [];
+  return out.concat(r ? r.p.map((c, i) => cellHas(c, n) ? RCOLS()[i] : null).filter(Boolean) : []);
 }
+/* ---------- v6.39 away posting (1 Dec 2026): data/posting.json (dates only). While today is inside from → to the OT list and SLCM
+   (pause[]) step aside and come back by themselves after 'to'; her duty days show on Today, the calendar and the Posting page
+   (the roster tab); Academics leans to the posting's focus category (OBG of the day). Switch: settings.postingOn. ---------- */
+const POST_ON = () => state.settings.postingOn !== false && !!(D.posting && D.posting.from && D.posting.to);
+const POSTING = () => { if (!POST_ON()) return null; const t = today(); return t >= D.posting.from && t <= D.posting.to ? D.posting : null; };
+const postPaused = k => { const p = POSTING(); return !!(p && (p.pause || []).includes(k)); };
+const postDuty = k => POST_ON() && (D.posting.duties || []).includes(k);
+const postDuties = () => POST_ON() ? [...(D.posting.duties || [])].sort() : [];
+const postNext = () => { const t = today(); return postDuties().find(d => d >= t) || ''; };
+const isSlcmRem = r => /slcm/i.test((r && r.title) || '');
+const REMS = () => state.reminders.filter(r => !(postPaused('slcm') && isSlcmRem(r)));
+function postDutyCard() { const p = POSTING(); if (!p) return ''; const t = today(), nx = postNext(); if (!nx) return '';
+  const after = postDuties().filter(d => d > nx).slice(0, 4);
+  const chips = after.length ? `<span class="pd-chips">${after.map(d => `<span class="chip">${dDow(d)} ${dShort(d)}</span>`).join('')}</span>` : '';
+  if (nx === t) return `<button class="card hero" type="button" data-act="goto" data-tab="roster"><div class="c-top"><span class="c-lab">🩺 On duty today</span><span class="c-m">${esc(p.name)}</span></div><span class="c-big">Duty day</span><span class="c-s">${after.length ? 'Next after this: ' + dDow(after[0]) + ' ' + dShort(after[0]) : 'Last duty of this posting'}</span></button>`;
+  const n = daysUntil(nx);
+  return `<button class="card" type="button" data-act="goto" data-tab="roster"><div class="c-top"><span class="c-lab">🩺 Next duty</span><span class="c-m">${esc(p.name)}</span></div><span class="c-t">${dDow(nx)} ${dShort(nx)} · ${n === 1 ? 'tomorrow' : 'in ' + n + ' days'}</span>${chips}</button>`; }
+/* OBG of the day: one bite from the posting's focus category, the same all day; tap opens the note */
+const obgBites = () => { const p = POSTING(); return p && p.focus ? BITES().filter(b => b.cat === p.focus) : []; };
+function obgCard() { if (state.settings.obgDayOn === false) return ''; const L = obgBites(); if (!L.length) return '';
+  const n = Math.floor(new Date(today() + 'T12:00').getTime() / 864e5); const b = L[n % L.length]; const r = brecOf(b.id);
+  return `<button class="card" type="button" data-act="bite" data-id="${esc(b.id)}"><div class="c-top"><span class="c-lab">🤰 OBG of the day</span><span class="c-m">${L.length} OBG notes</span></div><span class="c-t">${esc(b.title)}</span><span class="c-s">${esc((b.pearl || b.summary || '').slice(0, 140))}${(b.pearl || b.summary || '').length > 140 ? '…' : ''}</span><span class="c-m">${r ? 'revised ' + plural(r.n || 1, 'time') : 'not revised yet'}</span></button>`; }
+let rosterDept = false;
+const pDuty = n => n + (n === 1 ? ' duty' : ' duties');
+function pagePosting() { const p = POSTING(); const t = today();
+  let h = head(p.name, esc(p.place || ''), 'Hospital');
+  const D2 = postDuties().filter(d => d >= p.from && d <= p.to); const up = D2.filter(d => d >= t), past = D2.filter(d => d < t);
+  const span = Math.round((dt(p.to) - dt(p.from)) / 864e5) + 1, gone = Math.min(span, Math.round((dt(t) - dt(p.from)) / 864e5) + 1), left = span - gone;
+  h += `<div class="card pd-top">${ring(gone, span, 64, 'posting-' + p.id)}<span class="cat-tx"><b>${left ? plural(left, 'day') + ' left' : 'Last day of the posting'}</b><span>${dShort(p.from)} → ${dShort(p.to)} · ${pDuty(D2.length)} in all, ${past.length} done</span>${p.pattern ? `<small>${esc(p.pattern)}</small>` : ''}</span></div>`;
+  h += `<div class="sec"><h2 class="sh">Duty days</h2><div class="group">${up.length ? moreCut('pduty', up, 5).map(d => `<div class="row${d === t ? ' pd-today' : ''}"><span class="r-when"><b>${+d.slice(8)}</b><small>${dDow(d)}</small></span><span class="r-main"><span class="r-t">${d === t ? 'On duty today' : 'Duty'}</span><span class="r-s">${relDay(d)}</span></span></div>`).join('') + moreBtn('pduty', up.length, 5, 'duty day') : '<div class="row empty">No more duty days in this posting.</div>'}</div>${past.length ? `<p class="foot">${pDuty(past.length)} done so far.</p>` : ''}</div>`;
+  const L = obgBites();
+  if (L.length) h += `<div class="sec"><h2 class="sh">OBG for this month</h2>${obgCard()}<button class="btn ghost wide" type="button" data-act="goto" data-tab="study" data-at="library:bites">All ${plural(L.length, 'OBG note')} in Bite-size</button></div>`;
+  const PD = (state.postDiary || []).filter(x => x.post === p.id).sort((a, b) => b.date.localeCompare(a.date) || (b.at || '').localeCompare(a.at || ''));
+  h += `<div class="sec"><h2 class="sh"><span>📓 Posting diary</span><span><button type="button" class="link" data-act="pd-add" style="font:inherit;text-transform:none;letter-spacing:0">+ Add</button></span></h2><div class="group">${PD.length ? moreCut('pdiary', PD, 4).map(x => `<button type="button" class="row" data-act="pd-open" data-id="${esc(x.id)}"><span class="r-when"><b>${+x.date.slice(8)}</b><small>${dDow(x.date)}</small></span><span class="r-main"><span class="r-t">${esc(x.text.split('\n')[0].slice(0, 80))}</span>${x.text.length > 80 || x.text.includes('\n') ? '<span class="r-s">more…</span>' : ''}</span>${CHEV}</button>`).join('') + moreBtn('pdiary', PD.length, 4, 'note') : `<button type="button" class="row empty" data-act="pd-add">Interesting cases, procedures or things to read up. No patient names.</button>`}</div></div>`;
+  if (ROSTER().length) h += `<button class="btn ghost wide" type="button" data-act="roster-dept">Department duty roster (Manipal)</button>`;
+  return h; }
+function pdSheet(id) { const x = id ? (state.postDiary || []).find(e => e.id === id) : null;
+  openSheet(`<form data-form="pdiary" data-id="${x ? esc(x.id) : ''}" class="sheet-in" autocomplete="off"><div class="sheet-head"><button type="button" class="link" data-act="close">Cancel</button><h2>Posting diary</h2><button type="submit" class="link strong">${x ? 'Save' : 'Add'}</button></div>
+    <div class="group"><label class="row field"><span class="f-l">Date</span><input type="date" name="date" value="${x ? x.date : today()}"></label><label class="row field pd-text"><textarea name="text" rows="6" maxlength="1500" placeholder="e.g. Eclampsia, MgSO₄ loading in labour room · read: MgSO₄ toxicity">${x ? esc(x.text) : ''}</textarea></label></div>
+    <p class="foot">Keep it to the case and what you learnt: no names or hospital numbers.</p>${x ? `<button class="btn danger wide" type="button" data-act="pd-del" data-id="${esc(x.id)}">Delete note</button>` : ''}</form>`); }
 
 /* ---------- study / revision ---------- */
 function topicDays(id) { return [...new Set(state.log.filter(l => l.topicId === id).map(l => dayOf(l.date)))].sort(); }
@@ -2719,7 +2763,7 @@ const reg = it => (REG.push(it), REG.length - 1);
 function itemsFor(k) {
   const out = [];
   SCHED().filter(x => x.date === k).forEach(x => out.push({ date: k, kind: x.kind in KINDS ? x.kind : 'acad', title: x.session, sub: x.topic || presenters(k), topic: x.topic, who: presenters(k), time: (SESSION_TIME().split(' ')[0] || '') + ' AM', src: 'Department program' }));
-  dutiesFor(k).forEach(l => out.push({ date: k, kind: 'duty', title: 'Emergency duty', sub: l, time: 'Duty', src: 'Duty roster', role: l }));
+  dutiesFor(k).forEach(l => out.push({ date: k, kind: 'duty', title: D.posting && l === D.posting.dutyLabel ? (D.posting.name || 'Posting') + ' duty' : 'Emergency duty', sub: D.posting && l === D.posting.dutyLabel ? (D.posting.place || '') : l, time: 'Duty', src: 'Duty roster', role: l }));
   CASES().filter(c => c.date === k).forEach(c => out.push({ date: k, kind: 'case', title: c.procedure, sub: c.specialty + (c.or ? ' · ' + c.or : ''), time: 'Case', caseN: c.n }));
   state.events.filter(e => e.date === k).forEach(e => out.push({ date: k, kind: e.kind, title: e.text, sub: '', time: 'All day', evId: e.id }));
   return out;
@@ -2879,7 +2923,7 @@ function notifSchedule() { const out = []; const t = today(); const nowMs = Date
     if (nOn('nClasses')) { const S = SCHED().filter(x => x.date === tm); if (S.length) push('class|' + tm, day, 20, '📚 Tomorrow' + (SESSION_TIME() ? ' · ' + SESSION_TIME() : ''), S.map(x => x.session + (x.topic ? ': ' + x.topic : '')).join(' · '), 'calendar'); }
     if (nOn('nDuty')) { const roles = dutiesFor(tm); if (roles.length) push('duty|' + tm, day, 20, '🩺 Emergency duty tomorrow', roles.join(', ') + ' · ' + dDow(tm) + ' ' + dShort(tm), 'roster', 5); }
     // my reminders, 9 AM on the due day
-    if (nOn('nReminders')) state.reminders.forEach(r => { try { const st = remStatus(r); const p = st.p; if (!p) return; if ((p.due === day) || (i === 0 && st.s === 'late')) push('rem|' + r.id + '|' + p.key, day, 9, '🔔 Reminder', r.title + (st.s === 'late' && i === 0 ? ' (overdue)' : ''), 'reminders'); } catch (_) {} });
+    if (nOn('nReminders')) REMS().forEach(r => { try { const st = remStatus(r); const p = st.p; if (!p) return; if ((p.due === day) || (i === 0 && st.s === 'late')) push('rem|' + r.id + '|' + p.key, day, 9, '🔔 Reminder', r.title + (st.s === 'late' && i === 0 ? ' (overdue)' : ''), 'reminders'); } catch (_) {} });
     // hospital attendance, 9 AM and 10 AM until ticked
     if (nOn('nAttend') && state.settings.attOn !== false && !(state.attDone || {})[day]) { push('att|' + day, day, 9, '🏥 Hospital attendance', 'Log in your attendance for today', 'today'); push('att2|' + day, day, 10, '🏥 Attendance still to do', 'Quick reminder to log in your hospital attendance', 'today'); }
     // releases she asked to be reminded about
@@ -3197,6 +3241,8 @@ function pageToday() {
   add(weekCard(), by({ evening: 90, night: 76, morning: 80, all: 72 }));
   add(catTodayCard(), 56, 1);
   add(delAskCard('today'), by({ evening: 91, night: 85, all: 76 }), 1);
+  add(postDutyCard(), postNext() === t ? by({ morning: 96, day: 90, all: 80 }) : postNext() === addDays(t, 1) ? by({ evening: 90, night: 86, all: 70 }) : 54, postNext() !== t);
+  add(obgCard(), by({ evening: 84, night: 66, day: 64, morning: 50 }));
   add(thesisTodayCard(), by({ morning: 86, day: 80, evening: 78, night: 60, all: 70 }));
   add(battCard(), battLow() || state.settings.battAlways ? 78 : -1, 1); /* full levels only when something is low; otherwise under More today */
   add(bkNudge(), 30, 1);
@@ -3206,12 +3252,12 @@ function pageToday() {
   BOOKS().forEach(b => { const x = bookStats(b); T.push(gTile('study', 'peach', '', x.d + '/' + x.n, esc(b.title), ring(x.d, x.n, 40, 'gt-' + b.id))); });
   if (S.revisionsOn && state.topics.length) { const due = dueTopics().length; if (due) T.push(gTile('study', 'peach', '🔁', due, due === 1 ? 'topic to revise' : 'topics to revise')); }
   const od = otDefaultDay();
-  if (od && daysUntil(od) >= 0 && daysUntil(od) <= 1) { const rows = otRows(od); const n = rows.filter(r => state.otDone[r.id]).length; T.push(gTile('ot', 'sky', '', n + '/' + rows.length, 'OT · ' + relDay(od), ring(n, rows.length, 40, 'today-' + od))); }
-  const items = itemsFor(t).filter(i => !(upSoon === 0 && i.src === 'Department program')); /* Up next already shows today's session */
-  if (ROSTER().length && S.myName.trim()) { const nx = ROSTER().find(r => r.date >= t && dutiesFor(r.date).length); if (nx && nx.date !== t) T.push(gTile('roster', 'rose', '🩺', dShort(nx.date), 'next duty · ' + relDay(nx.date))); }
+  if (od && !postPaused('ot') && daysUntil(od) >= 0 && daysUntil(od) <= 1) { const rows = otRows(od); const n = rows.filter(r => state.otDone[r.id]).length; T.push(gTile('ot', 'sky', '', n + '/' + rows.length, 'OT · ' + relDay(od), ring(n, rows.length, 40, 'today-' + od))); }
+  const items = itemsFor(t).filter(i => !(upSoon === 0 && i.src === 'Department program') && !(POSTING() && i.kind === 'duty' && i.role === D.posting.dutyLabel)); /* the duty card already says it */ /* Up next already shows today's session */
+  if (!POSTING() && ROSTER().length && S.myName.trim()) { const nx = ROSTER().find(r => r.date >= t && dutiesFor(r.date).length); if (nx && nx.date !== t) T.push(gTile('roster', 'rose', '🩺', dShort(nx.date), 'next duty · ' + relDay(nx.date))); }
   const att = remAttention().length; if (att) T.push(gTile('reminders', 'butter', '🔔', att, att === 1 ? 'reminder due' : 'reminders due'));
   const open = state.todos.filter(x => !x.done).length; if (open && !siren) T.push(gTile('todos', 'butter', '✓', open, open === 1 ? 'open task' : 'open tasks'));
-  const unsynced = toSyncCount(); if (unsynced) T.push(gTile('cases', 'butter', '📋', unsynced, '<span class="tosync">cases to sync</span>'));
+  const unsynced = postPaused('slcm') ? 0 : toSyncCount(); if (unsynced) T.push(gTile('cases', 'butter', '📋', unsynced, '<span class="tosync">cases to sync</span>'));
   { const half = T.filter(x => !x.includes('gt-wide')); if (half.length % 2) { const i = T.lastIndexOf(half[half.length - 1]); T[i] = T[i].replace('class="gt"', 'class="gt gt-wide"'); } } /* tidy 2-column grid: a lone last chip spans the row */
   if (T.length) add(`<div class="gtiles">${T.join('')}</div>`, by({ day: 70, all: 58 }), 1);
   if (items.length) add(`<div class="sec"><h2 class="sh">On today</h2><div class="group">${moreCut('ontoday', items, 4).map(i => rowHTML(i)).join('')}${moreBtn('ontoday', items.length, 4, 'item')}</div></div>`, by({ morning: 93, night: 40, all: 68 }));
@@ -3325,7 +3371,7 @@ function pageStudy() {
     }).join('')}${moreBtn('revise', due.length, 3, 'topic')}</div></div>`;
   }
   if (T === 'today') {
-    const body = osceTodayCard() + timerCard() + r + flashCard() + stationCard();
+    const body = osceTodayCard() + timerCard() + obgCard() + r + flashCard() + stationCard();
     h += body || `<div class="card"><div class="nap">${AWAKE_CAT}<span class="c-s">Nothing waiting right now. Pick something from the Library when you feel like it.</span></div></div>`;
     h += `<div class="sec"><button class="btn ghost wide" type="button" data-act="log-any">+ Log a session</button></div>`;
     return h;
@@ -3428,7 +3474,7 @@ function remRow(r, size, compact) {
   const st = remStatus(r); const open = st.s !== 'soon' || (!st.doneFor && st.days <= 3);
   return `<div class="rowwrap rem"${open && !st.doneFor ? ' data-swipe="Done"' : ''}>${remRing(st, size)}<button type="button" class="r-main" style="text-align:left" data-act="rem-edit" data-id="${r.id}"><span class="r-t" style="font-weight:600">${esc(r.title)}</span>${compact ? '' : `<span class="r-s">${esc(remRule(r))}</span>`}${remLine(r, st)}</button>${open && !st.doneFor ? `<button class="btn small ghost" type="button" data-swipe-act data-act="rem-done" data-id="${r.id}" data-k="${st.p.key}">Done</button>` : ''}</div>`;
 }
-const remAttention = () => state.reminders.map(r => ({ r, st: remStatus(r) })).filter(x => x.st.s !== 'soon' || (!x.st.doneFor && x.st.days <= 3));
+const remAttention = () => REMS().map(r => ({ r, st: remStatus(r) })).filter(x => x.st.s !== 'soon' || (!x.st.doneFor && x.st.days <= 3));
 /* ---------- Personal calendar: travel, deliveries, festivals & holidays ---------- */
 const FESTS = () => ((D.festivals && D.festivals.items) || []);
 const PERS = () => ((state.private && state.private.personal) || {});
@@ -3601,8 +3647,9 @@ function pageReminders() {
   let h = head('Reminders', state.reminders.length ? (att ? plural(att, 'reminder') + ' need attention' : 'All on track') : '', 'Daily');
   h += catRemSection();
   if (!state.reminders.length) return h + `<div class="card" style="align-items:center;text-align:center;padding:28px 16px"><span class="c-t">No reminders yet</span><span class="c-s">Add monthly or weekly reminders. Each one shows a countdown and comes back by itself.</span><button class="btn" type="button" data-act="rem-add" style="margin-top:8px">Add a reminder</button></div>`;
-  const sorted = state.reminders.map(r => ({ r, st: remStatus(r) })).sort((a, b) => (a.st.s === 'late' ? -1e3 - a.st.days : a.st.s === 'today' ? -500 : a.st.days) - (b.st.s === 'late' ? -1e3 - b.st.days : b.st.s === 'today' ? -500 : b.st.days));
+  const sorted = REMS().map(r => ({ r, st: remStatus(r) })).sort((a, b) => (a.st.s === 'late' ? -1e3 - a.st.days : a.st.s === 'today' ? -500 : a.st.days) - (b.st.s === 'late' ? -1e3 - b.st.days : b.st.s === 'today' ? -500 : b.st.days));
   h += `<div class="group">${moreCut('rems', sorted, 5).map(x => remRow(x.r, 60)).join('')}${moreBtn('rems', sorted.length, 5, 'reminder')}</div>`;
+  { const pz = state.reminders.filter(r => !REMS().includes(r)); if (pz.length) h += `<p class="foot">Paused during your ${esc(POSTING().name)} (back on ${dShort(addDays(POSTING().to, 1))}): ${pz.map(r => esc(r.title)).join(', ')}.</p>`; }
   h += `<button class="btn ghost wide" type="button" data-act="rem-add">+ Add reminder</button>`;
   return h;
 }
@@ -4011,7 +4058,8 @@ function rolCard(a) {
 }
 
 function pageRoster() {
-  let h = head('Duty roster', 'Emergency duty, Department of Anaesthesiology');
+  if (POSTING() && !rosterDept) return pagePosting();
+  let h = (rosterDept && POSTING() ? `<button class="link" type="button" data-act="roster-dept" style="margin:4px 0 0">‹ Back to ${esc(POSTING().name)}</button>` : '') + head('Duty roster', 'Emergency duty, Department of Anaesthesiology');
   if (!ROSTER().length) return h + `<div class="card"><span class="c-lab">Kept private</span><span class="c-s">The roster lists your colleagues, so it isn't on the website. Load your private file (Backup & settings → Private file) and it appears here, on this phone only.</span><button class="btn ghost" type="button" data-act="goto" data-tab="backup" style="align-self:flex-start;margin-top:6px">Open Backup & settings</button></div>`;
   const names = [...new Set(ROSTER().flatMap(r => r.p.flatMap(c => c.split('/').map(x => x.trim()))))].sort((a, b) => a.localeCompare(b));
   const my = state.settings.myName.trim(); const n = my.toLowerCase();
@@ -4262,7 +4310,7 @@ function syncCard() {
 }
 /* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
 const HOW_GROUPS = [['📅 Daily', ['home', 'dump', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'brev', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
-  ['🏥 Hospital', ['ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'recipe', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
+  ['🏥 Hospital', ['posting', 'ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'recipe', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
 function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
   const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
   const left = Object.keys(by).filter(k => !used.has(k)).map(k => by[k]); if (left.length) out += `<details class="how-g"><summary>✨ Other<span class="af-m">${left.length}</span></summary><div class="how-gb">${left.join('')}</div></details>`;
@@ -4279,6 +4327,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Got it brings the card back after 4, 10, 25 and then 60 days; Again brings it back in 2 days. ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
+    it('posting', '🩺 Away posting', ['During a posting away from the OT (now: OBG posting, 1–31 Dec), the OT list and SLCM step aside: their tab becomes Posting, they leave the side menu, and the weekend SLCM reminder pauses. All of it comes back by itself the day after the posting ends; your SLCM records stay safe.', 'Posting (tab bar or side menu › Duty roster) shows your duty days, days left, OBG of the day and a posting diary for interesting cases (no names). Your next duty also shows on Today and in the calendar. Tell Claude if a duty date changes.', 'OBG of the day picks one obstetric bite-size note a day for Today and Academics › Today. Switch either off below.']),
     it('quiet', '🌙 Quiet morning', ['If the roster shows you on duty yesterday, Today stays quiet until 2 PM: only reminders that are due, cat food if due, and a running study timer. Everything else waits under More today. Turn it off for the day from the moon line, or switch it off in Settings.']),
     it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. ICU & labs: bedside vitals feed NEWS2, MEWS, qSOFA, CURB-65, the Revised Trauma Score and PESI; also a step-by-step blood gas (same reasoning as the daily ABG card), GCS, Wells and sPESI for PE, burns fluid (ABA 2 and Parkland 4 mL/kg/%TBSA), FLACC and CHEOPS, and lab corrections: Cockcroft–Gault, calcium for albumin and sodium for glucose. Patient details are shared by all three tabs. Each shows its formula and source. Always check against your department’s chart.']),
     it('home', '🏠 Today', ['Today shows only the few cards that matter right now (5 by default, change it in Settings). Mornings put the OT, Up next, attendance and your routine first; evenings put bite revision first.', 'Everything else waits under “More today” at the bottom. Cards with nothing to say don’t appear at all: cat food only near reorder time, batteries only when one is low, the backup card only when one is due.']),
@@ -4355,6 +4404,8 @@ function pageBackup() {
     <label class="row toggle"><span>Inemuri Wrapped (24 Dec – 7 Jan)</span><input type="checkbox" data-setting="wrapOn" ${S.wrapOn !== false ? 'checked' : ''}></label>
     <button type="button" class="row" data-act="wrap-preview"><span>Preview this year's Wrapped</span>${CHEV}</button>
     <label class="row toggle"><span>Pen shelf in Off duty</span><input type="checkbox" data-setting="pensOn" ${S.pensOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Away posting (pause OT list and SLCM, show posting duties)</span><input type="checkbox" data-setting="postingOn" ${S.postingOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>OBG of the day during the posting</span><input type="checkbox" data-setting="obgDayOn" ${S.obgDayOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Weekend recipe (Off duty and Today, Saturdays and Sundays)</span><input type="checkbox" data-setting="recipeOn" ${S.recipeOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Dota 2 hero of the day (Dota 2 tab)</span><input type="checkbox" data-setting="dotaHeroOn" ${S.dotaHeroOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Money: card points (what your points are worth)</span><input type="checkbox" data-setting="ptsOn" ${S.ptsOn !== false ? 'checked' : ''}></label>
@@ -5053,7 +5104,9 @@ function iconSheet() {
   return h + '</div>';
 }
 /* v6.30 two tab-bar pages (29 Nov 2026): swipe the bar sideways for a second set; Home stays in the middle. Page remembered (studydesk.tbpage). */
-const TB_PAGES = [[['ot', 'OT list'], ['study', 'Academics'], ['calendar', 'Calendar'], ['others', 'Off duty']], [['thesis', 'Thesis'], ['calc', 'Calculators'], ['todos', 'To-do'], ['reminders', 'Reminders']]];
+const TB_BASE = [[['ot', 'OT list'], ['study', 'Academics'], ['calendar', 'Calendar'], ['others', 'Off duty']], [['thesis', 'Thesis'], ['calc', 'Calculators'], ['todos', 'To-do'], ['reminders', 'Reminders']]];
+/* v6.39: during an away posting the OT list's place goes to the Posting page (roster tab) */
+const TBP = () => postPaused('ot') ? TB_BASE.map(P => P.map(x => x[0] === 'ot' ? ['roster', 'Posting'] : x)) : TB_BASE;
 let tbPage = (() => { try { return +localStorage.getItem('studydesk.tbpage') === 1 ? 1 : 0; } catch (_) { return 0; } })();
 const tbOn = (k, t) => k === t || (k === 'others' && isOff(t));
 /* v6.36 (30 Nov 2026): switching sets slides the existing bar in place (no rebuild, so it glides instead of jumping) */
@@ -5063,13 +5116,13 @@ function tbSet(pg) { tbPage = pg ? 1 : 0; try { localStorage.setItem('studydesk.
   bar.querySelectorAll('.tb-dots i').forEach((d, i) => d.classList.toggle('on', i === tbPage));
   const sw = bar.querySelector('.tb-sw'); if (sw) sw.setAttribute('aria-label', tbPage ? 'Show first set of tabs' : 'Show more tabs');
   renderTabbar.t = tbKey(); }
-const tbKey = () => tab + '|' + iconPackId() + '|' + !!D.icons + '|' + delAsk().length + '|' + tbPage;
+const tbKey = () => (postPaused('ot') ? 'P|' : '') + tab + '|' + iconPackId() + '|' + !!D.icons + '|' + delAsk().length + '|' + tbPage;
 function renderTabbar() {
-  const nd = delAsk().length; { const own = TB_PAGES.findIndex(P => P.some(([k]) => tbOn(k, tab))); if (own >= 0 && own !== tbPage && renderTabbar.lastTab !== tab) tbPage = own; renderTabbar.lastTab = tab; }
+  const nd = delAsk().length; { const own = TBP().findIndex(P => P.some(([k]) => tbOn(k, tab))); if (own >= 0 && own !== tbPage && renderTabbar.lastTab !== tab) tbPage = own; renderTabbar.lastTab = tab; }
   const tk = tbKey();
   if (renderTabbar.t === tk) return; renderTabbar.t = tk;
   const b = (k, label, pg) => `<button type="button" class="tb-i" data-act="tab" data-tab="${k}"${pg !== tbPage ? ' tabindex="-1" aria-hidden="true"' : ''}${tbOn(k, tab) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco(k) || menuIco(k)}</svg>${k === 'calendar' && nd ? `<i class="tb-dot" role="img" aria-label="${plural(nd, 'parcel')} to check"></i>` : ''}<span>${label}</span></button>`;
-  const side = (from) => `<div class="tb-side"><div class="tb-tr">${TB_PAGES.map((P, pg) => b(P[from][0], P[from][1], pg) + b(P[from + 1][0], P[from + 1][1], pg)).join('')}</div></div>`;
+  const side = (from) => `<div class="tb-side"><div class="tb-tr">${TBP().map((P, pg) => b(P[from][0], P[from][1], pg) + b(P[from + 1][0], P[from + 1][1], pg)).join('')}</div></div>`;
   const bar = $('tabbar'); bar.dataset.p = String(tbPage);
   bar.innerHTML = side(0) + `<button type="button" class="tb-home" data-act="tab" data-tab="today" aria-label="Home"${tab === 'today' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${tbIco('today')}</svg></button>` + side(2)
     + `<span class="tb-dots" aria-hidden="true"><i${tbPage === 0 ? ' class="on"' : ''}></i><i${tbPage === 1 ? ' class="on"' : ''}></i></span><button type="button" class="tb-sw" data-act="tb-swap" aria-label="${tbPage ? 'Show first set of tabs' : 'Show more tabs'}"></button>`;
@@ -5133,7 +5186,7 @@ function renderDrawer() {
     <button class="btn ghost" type="button" data-act="prof-edit">Edit profile</button></div>
     <nav class="dnav"><p class="sh">Daily</p>${item('today')}${item('todos', open ? open + ' open' : '')}
     <p class="sh">Learning</p>${item('study', due ? due + ' due' : '')}${item('thesis', thToDo() ? thToDo() + ' to do' : '')}${item('calendar', delAsk().length ? '📦 ' + delAsk().length : '')}${item('advances', advNew() ? advNew() + ' new' : '')}
-    <p class="sh">Hospital</p>${item('ot', OTL().length ? String(otRows(otDefaultDay() || '').length) : '')}${item('cases', toSyncCount() ? toSyncCount() + ' to sync' : '')}${item('roster')}${item('calc')}
+    <p class="sh">Hospital</p>${postPaused('ot') ? '' : item('ot', OTL().length ? String(otRows(otDefaultDay() || '').length) : '')}${postPaused('slcm') ? '' : item('cases', toSyncCount() ? toSyncCount() + ' to sync' : '')}${item('roster', POSTING() ? (postNext() === today() ? 'duty today' : postNext() ? 'next ' + dShort(postNext()) : '') : '')}${item('calc')}
     <p class="sh">Life</p>${item('others', dotaLive().length ? 'live' : '')}${item('reminders', remAttention().length ? remAttention().length + ' due' : '')}${item('fudge', fudgeDueN() ? fudgeDueN() + ' due' : '')}${item('orders')}${item('money', (() => { const M = MONEY(); if (!M) return ''; const n = [...(M.cards || []), ...(M.bills || [])].filter(b => { const st = mnStatus(b); return !st.paid && st.d <= 3; }).length; return n ? n + ' due' : ''; })())}
     <p class="sh">App</p>${item('backup', state.settings.backupLine ? { dot: le && Date.now() - new Date(le) < 7 * 864e5 ? 'ok' : 'warn', label: le ? 'Last backup ' + ago(le) : 'No backup yet' } : '')}</nav><div class="d-foot"><svg class="d-moon" viewBox="0 0 60 26" aria-hidden="true"><path d="M33 3a10 10 0 1 0 9 14 8 8 0 1 1-9-14z"/><circle cx="12" cy="9" r="1.2"/><circle cx="50" cy="6" r="1"/><circle cx="21" cy="20" r=".9"/><circle cx="55" cy="19" r="1.3"/></svg>${fudgeFoot()}<p class="appver">Inemuri · version ${esc(APP_VERSION)}</p></div>`;
 }
@@ -6825,6 +6878,10 @@ document.addEventListener('click', e => {
     case 'hab-pause': { const all = HABITS_ALL(); const base = Array.isArray(state.habits) && state.habits.length ? state.habits.slice() : HABIT_DEFAULTS.map(x => ({ ...x })); const h = all.find(x => x.id === id); if (h) { let i = base.findIndex(x => x.id === id); if (i < 0) { base.push({ ...h }); i = base.length - 1; } const nx = { ...base[i] }; const was = !!nx.paused; if (was) delete nx.paused; else nx.paused = today(); base[i] = nx; state.habits = base; commit(was ? h.name + ' is back 🐾' : h.name + ' paused'); habitMonthSheet(null, true); } break; }
     case 'bcat': biteCat = b.dataset.c; render(); break;
     case 'bite': rdNote('bite', id); biteSheet(id); break;
+    case 'pd-add': pdSheet(); break;
+    case 'pd-open': pdSheet(id); break;
+    case 'pd-del': { const ix = (state.postDiary || []).findIndex(x => x.id === id); if (ix < 0) return; const [rm] = state.postDiary.splice(ix, 1); closeSheet(); commit('Note deleted', () => { state.postDiary.splice(ix, 0, rm); commit(); }); break; }
+    case 'roster-dept': rosterDept = !rosterDept; render(); window.scrollTo(0, 0); break;
     case 'brev': biteSheet(id, true); break;
     case 'fc-ecg': if (!id) { toast('No ECG cards loaded yet. Pull down to refresh.'); break; } fc = { k: 'ecg', id, daily: !!b.dataset.daily, step: 0 }; fcShow(); break;
     case 'fc-abg': fc = { k: 'abg', id, daily: !!b.dataset.daily, step: 0, seed: fcDay().seed }; fcShow(); break;
@@ -7165,6 +7222,12 @@ document.addEventListener('submit', e => {
         out.push({ ...o1, ...(pz ? { paused: pz } : {}), id, name: nm, emoji: (fd.get('e' + i) || '•').trim() || '•', from: Math.max(0, Math.min(23, +fd.get('f' + i) || 0)), to: Math.max(0, Math.min(24, +fd.get('t' + i) || 0)) }); }
       const nn = (fd.get('nN') || '').trim(); if (nn) out.push({ id: 'h-' + uid(), name: nn, emoji: (fd.get('eN') || '🙂').trim() || '🙂', from: +fd.get('fN') || 21, to: +fd.get('tN') || 3 });
       HABIT_DEFAULTS.forEach(d => { if (!out.some(x => x.id === d.id)) out.push({ ...d, deleted: true }); }); state.habits = out; closeSheet(); commit('Habits saved'); break; }
+    case 'pdiary': {
+      const text = (fd.get('text') || '').trim(), date = fd.get('date') || today(); if (!text) return; const P0 = POSTING() || D.posting || {};
+      const pid = f.dataset.id; state.postDiary = state.postDiary || [];
+      if (pid) { const x = state.postDiary.find(e => e.id === pid); if (x) { x.text = text; x.date = date; } }
+      else state.postDiary.push({ id: 'pd-' + uid(), post: P0.id || 'posting', date, text, at: nowISO() });
+      closeSheet(); commit(pid ? 'Saved' : 'Added to your posting diary'); break; }
     case 'profile': {
       state.profile = { ...state.profile }; ['name', 'job', 'place', 'email'].forEach(k => { state.profile[k] = (fd.get(k) || '').trim(); });
       closeSheet(); commit('Profile saved'); break; }
@@ -7250,7 +7313,7 @@ document.addEventListener('change', e => {
    The access key is typed into this device only (never in code or chat) and is limited to the sync repository. */
 const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrepo';
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
-const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone', 'penInk', 'inkLog', 'cardPts'], SYNC_OBJ = ['settings', 'profile'];
+const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries', 'postDiary'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone', 'penInk', 'inkLog', 'cardPts'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 function syncRecords() {
   const r = {};

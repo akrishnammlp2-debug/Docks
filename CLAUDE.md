@@ -167,3 +167,10 @@ It is built only for her and will never be monetised.
 
 ## Pause habits (v6.38, 30 Nov 2026)
 - A habit can be paused (`h.paused` = date) from Edit habits (pause box) and resumed from This month (`hab-pause`) or by unticking. `HABITS()` = active habits only (Today, notifications, month ring, plant); `HABITS_ALL()` includes paused ones (edit sheet, paused list). She paused creatine (no plans to buy it). Test: `tools/checks/habit_pause_test.py`.
+
+## Away posting (v6.39, 1 Dec 2026)
+- She is on a **district OBG posting 1–31 Dec 2026** (`data/posting.json`: dates only, no colleagues). While today is inside from → to and `settings.postingOn` is on: OT list and SLCM step aside (`postPaused('ot'|'slcm')`): tab bar shows **Posting** (roster tab) instead of OT list (`TBP()`), side menu hides OT list and SLCM cases, reminders whose title has "SLCM" pause (`REMS()`; never deleted), OT/cases tiles hide on Today. Everything returns by itself after `to`. Never remove SLCM records.
+- Duties: `duties[]` (her own days: 1, 4, 7, 10, 13 Dec, then alternate days 16–30 Dec). `dutiesFor()` includes them, so they reach the calendar and notifications; Today shows `postDutyCard()`. If she says a duty date changed, edit `duties` only.
+- Posting page (`pagePosting`, via the roster tab): days-left ring, duty days (5 + More), OBG of the day, Posting diary (`state.postDiary`, synced; no patient names), link to the department roster.
+- OBG of the day (`obgCard`, switch `settings.obgDayOn`): one bite a day from `focus` ('Obstetric') on Today and Academics › Today. 10 Obstetric bites as of v6.39; add more verified ones when she asks. Test: `tools/checks/posting_test.py`.
+- For a future away posting: write a new posting.json (new `id`, dates, pause list, focus) — the code needs no change.

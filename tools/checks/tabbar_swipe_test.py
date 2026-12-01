@@ -65,7 +65,7 @@ async def main():
             ok(await pg.evaluate("tbPage") == 0 and await pg.evaluate("document.querySelector('.tb-tr').style.transform") == '', 'settles back cleanly')
             await pg.evaluate("document.querySelector('.tb-sw').click(); 0"); await pg.wait_for_timeout(500)
             ok(await pg.evaluate("tbPage") == 1, 'tapping the dots still switches')
-            await pg.evaluate("goTab('ot'); 0"); await pg.wait_for_timeout(400)
+            await pg.evaluate("goTab('study'); 0"); await pg.wait_for_timeout(400)
             ok(await pg.evaluate("tbPage") == 0, 'opening a tab from the other set jumps to its set')
             await pg.screenshot(path='/tmp/tb.png', clip={'x': 0, 'y': 744, 'width': 390, 'height': 100})
             await b.close()

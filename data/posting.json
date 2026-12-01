@@ -1,0 +1,13 @@
+{
+  "rule": "Away postings (dates only, no colleagues' names). While today is between from and to: the tabs/menus listed in pause are hidden (OT list and SLCM come back by themselves after 'to'), duties show on Today, the calendar and the Posting page, and Academics leans to 'focus' (a bite-size category). Duties are her own duty days, added by Claude from what she says.",
+  "id": "obg-dec-2026",
+  "name": "OBG posting",
+  "place": "District posting · OBG hospital",
+  "from": "2026-12-01",
+  "to": "2026-12-31",
+  "pattern": "Every third day 1–13 Dec, then alternate days from 16 Dec",
+  "duties": ["2026-12-01", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-26", "2026-12-28", "2026-12-30"],
+  "dutyLabel": "OBG posting duty",
+  "pause": ["ot", "slcm"],
+  "focus": "Obstetric"
+}
