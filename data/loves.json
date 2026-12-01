@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,18 +64,35 @@
   }
  ],
  "today": {
-  "date": "2026-11-30",
-  "topic": "superheroes",
-  "topicName": "Superheroes (DC & Marvel)",
-  "kind": "fact",
-  "title": "Captain America punched Hitler a year before Pearl Harbor",
-  "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
+  "date": "2026-12-01",
+  "topic": "nature",
+  "topicName": "Nature",
+  "kind": "article",
+  "title": "Europe's 'ancient forests' may have been open meadows",
+  "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
   "source": {
-   "title": "Captain America Comics (Wikipedia)",
-   "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+   "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
+  },
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
+   "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-11-30",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Captain America punched Hitler a year before Pearl Harbor",
+   "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
+   "source": {
+    "title": "Captain America Comics (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+   }
+  },
   {
    "date": "2026-11-29",
    "topic": "houseplants",
@@ -250,18 +267,6 @@
    "image": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion_crow_20090612.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_20090612.jpg"
-   }
-  },
-  {
-   "date": "2026-11-16",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "The US capital that lasted exactly one day: Lancaster, 1777",
-   "text": "After the Battle of Brandywine in September 1777, Congress fled Philadelphia ahead of the British army and zigzagged through Trenton, Easton, Bethlehem and Reading. On 27 September, about fourteen delegates, John Hancock and Samuel Adams among them, met in Lancaster's courthouse on Centre Square for a single session. Every item of business that day was military. By evening they had voted to cross the Susquehanna River and meet in York, which then served as the capital until mid-1778.",
-   "source": {
-    "title": "Uncharted Lancaster: The day Lancaster was the nation's capital",
-    "url": "https://unchartedlancaster.com/2019/09/27/lancaster-was-the-nations-capital-for-one-day/"
    }
   }
  ]
