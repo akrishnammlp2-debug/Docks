@@ -174,3 +174,6 @@ It is built only for her and will never be monetised.
 - Posting page (`pagePosting`, via the roster tab): days-left ring, duty days (5 + More), OBG of the day, Posting diary (`state.postDiary`, synced; no patient names), link to the department roster.
 - OBG of the day (`obgCard`, switch `settings.obgDayOn`): one bite a day from `focus` ('Obstetric') on Today and Academics › Today. 10 Obstetric bites as of v6.39; add more verified ones when she asks. Test: `tools/checks/posting_test.py`.
 - For a future away posting: write a new posting.json (new `id`, dates, pause list, focus) — the code needs no change.
+
+## Duty nights (v6.40, 1 Dec 2026)
+- On her duty days (`dutiesFor(day)`: posting duties + roster) the night routine is skipped: night habits (`isNightHab`: from > to) and the evening creatine catch-up leave Today and the 9 PM note; Today shows a small "Duty tonight · night routine skipped" line. That night doesn't count for night habits in the month ring (`monthStats`) or the sunflower (`dayScore`); done anyway = bonus. Striped squares in This month. Helpers `dutyNight(day)`, `habSkip(h, day)`. Switch `settings.dutySkipOn`. Test: `tools/checks/duty_night_test.py`.

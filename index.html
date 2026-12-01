@@ -1023,7 +1023,8 @@ body,button,input,select,textarea,td,th,.r-t,.r-s,.c-t,.c-s,.c-big,.bk-t,.read-i
 .hm-grid{display:flex;flex-direction:column;gap:8px}
 .hm-row{display:flex;flex-direction:column;gap:4px}.hm-n{font-size:13px;color:#4A5650}
 .hm-days{display:grid;grid-template-columns:repeat(16,1fr);gap:3px}
-.hm-days i{aspect-ratio:1;border-radius:4px;background:#ECE8DF}.hm-days i.on{background:#3E7B5E}.hm-days i.fut{background:transparent;border:1px dashed #DDD7CC}
+.hm-days i{aspect-ratio:1;border-radius:4px;background:#ECE8DF}.hm-days i.on{background:#3E7B5E}.hm-days i.fut{background:transparent;border:1px dashed #DDD7CC}.hm-days i.skip{background:repeating-linear-gradient(135deg,transparent 0 3px,#B9C3D6 3px 4.5px)!important;border:0}
+.hab-skip{font-size:13px;color:inherit;opacity:.85;padding:10px 14px}
 .hab-ed{gap:6px!important;flex-wrap:wrap}.hab-ed input{min-width:0}.hab-ed input[name^=e]{width:44px;text-align:center}.hab-ed input[type=number]{width:52px}
 .hab-x{font-size:12px;color:#93404B;display:flex;align-items:center;gap:4px}.hab-x.hab-p{color:#6B5A2E}
 .hm-paused{display:flex;flex-direction:column;gap:6px;margin-top:12px}.hm-pz{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:inherit;opacity:.85}.hm-pz small{display:block;font-size:12px;opacity:.75}
@@ -2473,7 +2474,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.39 · OBG posting';
+const APP_VERSION = '6.40 · Duty nights';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -2908,8 +2909,8 @@ function notifSchedule() { const out = []; const t = today(); const nowMs = Date
       if (morn.length) push('morning|' + day, day, 8, '☀️ Morning routine', morn.map(h => h.name).join(' · ') + extra, 'today');
     }
     // night 9 PM (+ creatine if missed)
-    const night = nOn('nRoutines') ? H.filter(h => h.from === 21).filter(h => !(i === 0 && done(h))) : [];
-    const cre = nOn('nCreatine') ? H.find(h => h.late) : null; const creMissed = cre && !done(cre);
+    const night = nOn('nRoutines') && !dutyNight(day) ? H.filter(h => h.from === 21).filter(h => !(i === 0 && done(h))) : [];
+    const cre = nOn('nCreatine') && !dutyNight(day) ? H.find(h => h.late) : null; const creMissed = cre && !done(cre);
     if (night.length || creMissed) push('night|' + day, day, 21, '🌙 Night routine', (creMissed ? '💪 Creatine (missed this morning)' + (night.length ? ' · ' : '') : '') + night.map(h => h.name).join(' · '), 'today');
     // cat food 10 AM
     if (nOn('nCat')) { const due = catFoods().map(f => [f, catInfo(f)]).filter(([f, x]) => x && Math.round((new Date(x.next + 'T12:00') - new Date(day + 'T12:00')) / 864e5) < CAT_WARN && !((state.catOrdered || {})[f.id] >= addDays(day, -1)));
@@ -3091,6 +3092,12 @@ const HABITS_ALL = () => { const saved = Array.isArray(state.habits) ? state.hab
   return (saved.length ? saved.concat(HABIT_DEFAULTS.filter(h => !ids.has(h.id))) : HABIT_DEFAULTS).filter(h => !h.deleted); };
 /* v6.38 (30 Nov 2026): a paused habit (h.paused = date) is hidden from Today and reminders and counts nowhere (month ring, plant) until resumed */
 const HABITS = () => HABITS_ALL().filter(h => !h.paused);
+/* v6.40 (1 Dec 2026): on her duty days the night routine is skipped. Night habits (9 PM–3 AM, from > to) and the evening creatine catch-up
+   leave Today and the 9 PM note, and the day doesn't count for them in the month ring or the sunflower. Done anyway = a bonus, never a penalty.
+   Duty days come from dutiesFor() (posting duties + her roster). Switch: settings.dutySkipOn. */
+const isNightHab = h => h.from > h.to;
+const dutyNight = day => state.settings.dutySkipOn !== false && dutiesFor(day).length > 0;
+const habSkip = (h, day) => isNightHab(h) && dutyNight(day);
 const lastDone = h => { let best = ''; for (const k in state.habitDone) if (state.habitDone[k] && k.endsWith('|' + h.id)) { const d = k.slice(0, 10); if (d > best) best = d; } return best; };
 const daysSince = d => d ? Math.round((new Date(today() + 'T12:00') - new Date(d + 'T12:00')) / 864e5) : null;
 /* an every-N-days habit is due once N days have passed since it was last done (or if never done) */
@@ -3102,8 +3109,10 @@ const habitKey = (h, day) => day + '|' + h.id;
 function habitCard() {
   if (state.settings.habitsOn === false) return '';
   const hr = new Date().getHours(); const lateDay = hr < 3 ? addDays(today(), -1) : today();
-  const late = HABITS().filter(h => lateNow(h, hr) && !state.habitDone[habitKey(h, lateDay)] && habitDue(h)).map(h => ({ ...h, _late: true, _day: lateDay }));
-  const now = HABITS().filter(h => inWin(h, hr) && habitDue(h)).concat(late); if (!now.length) return habitNudges();
+  const late = dutyNight(lateDay) ? [] : HABITS().filter(h => lateNow(h, hr) && !state.habitDone[habitKey(h, lateDay)] && habitDue(h)).map(h => ({ ...h, _late: true, _day: lateDay }));
+  const win = HABITS().filter(h => inWin(h, hr) && habitDue(h)); const skipped = win.filter(h => habSkip(h, habitDay(h)) && !state.habitDone[habitKey(h, habitDay(h))]);
+  const now = win.filter(h => !skipped.includes(h)).concat(late);
+  if (!now.length) return (skipped.length ? `<div class="card hab-skip" role="status"><span>🌙 Duty tonight · night routine skipped. It won\u2019t count against your month ring or sunflower.</span></div>` : '') + habitNudges();
   const dayOf = h => h._day || habitDay(h);
   const done = now.filter(h => state.habitDone[habitKey(h, dayOf(h))]).length;
   const label = hr >= 17 || hr < 4 ? 'Night routine' : hr >= 6 && hr < 15 ? 'Morning routine' : 'Today';
@@ -3123,13 +3132,13 @@ function habitNudges() {
 function monthStats(ym) {
   const [y, m] = ym.split('-').map(Number); const days = new Date(y, m, 0).getDate(); const last = ym === today().slice(0, 7) ? +today().slice(8) : days;
   const H = HABITS(); let first = 1; for (let d = 1; d <= last; d++) { const pre = ym + '-' + String(d).padStart(2, '0') + '|'; if (Object.keys(state.habitDone).some(k => k.startsWith(pre))) { first = d; break; } if (d === last) first = last; }
-  const per = H.map(h => { let c = 0; for (let d = first; d <= last; d++) if (state.habitDone[ym + '-' + String(d).padStart(2, '0') + '|' + h.id]) c++; return { h, c }; });
-  const span = last - first + 1; per.forEach(x => { x.of = x.h.every > 1 ? Math.max(1, Math.ceil(span / x.h.every)) : span; }); const total = per.reduce((a, x) => a + Math.min(x.c, x.of), 0), possible = per.reduce((a, x) => a + x.of, 0); return { days, last, first, span, per, pct: possible ? Math.round(100 * total / possible) : 0 };
+  const per = H.map(h => { let c = 0, sk = 0; for (let d = first; d <= last; d++) { const day = ym + '-' + String(d).padStart(2, '0'); const on = !!state.habitDone[day + '|' + h.id]; if (on) c++; else if (habSkip(h, day)) sk++; } return { h, c, sk }; });
+  const span = last - first + 1; per.forEach(x => { x.of = x.h.every > 1 ? Math.max(1, Math.ceil(span / x.h.every)) : Math.max(0, span - x.sk); }); const total = per.reduce((a, x) => a + Math.min(x.c, x.of), 0), possible = per.reduce((a, x) => a + x.of, 0); return { days, last, first, span, per, pct: possible ? Math.round(100 * total / possible) : 0 };
 }
 function habitMonthSheet(ym, keep) {
   ym = ym || today().slice(0, 7); const [y, m] = ym.split('-').map(Number); const st = monthStats(ym); const H = HABITS();
   const prev = new Date(y, m - 2, 1), next = new Date(y, m, 1); const fmt = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
-  const grid = H.map(h => `<div class="hm-row"><span class="hm-n">${esc(h.emoji)} ${esc(h.name)}</span><div class="hm-days">${Array.from({ length: st.days }, (_, i) => { const k = ym + '-' + String(i + 1).padStart(2, '0') + '|' + h.id; const fut = i + 1 > st.last; return `<i class="${state.habitDone[k] ? 'on' : fut ? 'fut' : ''}"></i>`; }).join('')}</div></div>`).join('');
+  const grid = H.map(h => `<div class="hm-row"><span class="hm-n">${esc(h.emoji)} ${esc(h.name)}</span><div class="hm-days">${Array.from({ length: st.days }, (_, i) => { const k = ym + '-' + String(i + 1).padStart(2, '0') + '|' + h.id; const fut = i + 1 > st.last; return `<i class="${state.habitDone[k] ? 'on' : fut ? 'fut' : habSkip(h, k.slice(0, 10)) ? 'skip' : ''}"${!state.habitDone[k] && !fut && habSkip(h, k.slice(0, 10)) ? ' title="Duty night · skipped"' : ''}></i>`; }).join('')}</div></div>`).join('');
   openSheet(`<div class="sheet-in"><div class="sheet-head"><button type="button" class="link" data-act="hab-m" data-ym="${fmt(prev)}">‹ ${MONTHS[prev.getMonth()].slice(0, 3)}</button><h2>${MONTHS[m - 1]} ${y}</h2>${fmt(next) <= today().slice(0, 7) ? `<button type="button" class="link" data-act="hab-m" data-ym="${fmt(next)}">${MONTHS[next.getMonth()].slice(0, 3)} ›</button>` : '<span></span>'}</div>
     ${ym === today().slice(0, 7) ? plantBlock(false) : ''}<div class="hm-sum">${ring(st.pct, 100, 64, 'hm-' + ym)}<div><b>${st.pct}% of habits done</b><span>${st.first > 1 ? 'Since you started on ' + st.first + ' ' + MONTHS[m - 1].slice(0, 3) + ' (' + plural(st.span, 'day') + ')' : st.last < st.days ? 'So far this month (' + st.last + ' of ' + st.days + ' days)' : 'Whole month'}</span></div></div>
     <div class="hm-list">${st.per.map(x => `<div class="hm-bar"><span>${esc(x.h.emoji)} ${esc(x.h.name)}</span><b>${x.c}/${x.of}</b><div class="track"><div class="fill" style="width:${x.of ? Math.min(100, Math.round(100 * x.c / x.of)) : 0}%"></div></div></div>`).join('')}</div>
@@ -4319,7 +4328,7 @@ function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const
 function howSection() { const P = state.private || {}; const it = (k, t, lines) => `<details class="in-how" data-how="${k}"><summary>${t}</summary><div class="in-how-b">${lines.map(x => `<p class="c-s">${x}</p>`).join('')}</div></details>`;
   const items = [battHow(),
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
-    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause.']),
+    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause.', 'On your duty days (posting duties and the roster) the night routine is skipped by itself: it leaves Today and the 9 PM note, and that night doesn\u2019t count in the month ring or the sunflower. Striped squares in This month are duty nights. Did it anyway? It still counts as a bonus. Switch it off in Settings.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
     it('reading', '📖 Reading mode', ['Tap the open-book button in the top bar. The tab bar, side menu, wallet, cart, banners and festive decorations disappear, and you get only your reading: bite-size notes, nerve blocks, drugs, textbooks, PDFs, articles, ECG/ABG and OSCE cards.', 'It times your reading as a study session (Reading › Reading mode). Tap Done to stop: Pause keeps it as one session for when you come back; Done reading logs it with what you opened.', 'If you were already timing another topic, that timer keeps going and reading mode just hides the clutter.', 'Nerve blocks and drugs have a ✓ Mark as read button; they fill the Regional and Drugs rings in Academics › Progress › Exam map.']),
@@ -4343,7 +4352,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('fest', '🎉 Festive and season look', ['The tab bar and the Today title at the top (it takes turns with the festival or season name) change 10 days before a festival and go back the day after.', 'On ordinary days they show the season: winter (Dec–Jan), spring (Feb–Mar), summer (Apr–May), monsoon (Jun–Sep) and autumn (Oct–Nov).', 'Turn both off with the Festive look switch in More settings.']),
     it('icon', '🐈‍⬛ Festive app icon', ['Around a festival the cat on the app icon dresses up. The iPhone only reads an icon at the moment you add Inemuri to the Home Screen, so the icon already on your phone stays as it is until you add Inemuri again.', 'Removing the old icon also removes the data saved on that device, so export a backup first and restore it in the new one.']),
     it('dota', '⚔️ Dota 2', ['Hero of the day sits at the top of the Dota 2 tab: one hero’s story in a line, its attribute, attack type and roles. Tap it for how it plays and its complexity. Everything comes from the official Dota 2 hero data.', 'Only tier 1 tournaments are followed, using Liquipedia’s tiers. Tier 2 and 3 events are left out.', 'Matches shows series that are live, coming up (in your time) and results from the last 7 days. Events keeps a finished tournament and its winner for 30 days.', 'Patch & news has the live gameplay patch and Dota updates from the last 30 days. Pull down on Matches to get the latest results.']),
-    it('brev', '🧠 Daily bite revision', ['Today shows up to 3 Bite-size notes a day to revise, starting the day after a note is added. Open one, read it, then tap Got it or Again tomorrow.', 'Got it spaces it out: back in 3 days, then 7, 21, 60 and 120 days. Again tomorrow starts it over. Oldest due notes come first.', 'Your revision progress syncs between iPhone and iPad and is in your backup. Switch it off in More settings.']),
+    it('brev', '🧠 Daily bite revision', ['Today shows up to 3 Bite-size notes a day to revise, starting the day after a note is added. Open one, read it, then tap Got it or Again tomorrow.', 'Got it spaces it out: back in 3 days, then 7, 21, 60 and 120 days. Again tomorrow starts it over. Oldest due notes come first.', 'Your revision progress syncs between iPhone and iPad and is in your backup. Switch it off in Settings.']),
     it('week', '🗓️ Sunday round-up', ['From 5 PM on Sunday (and through Monday), Today shows what you got done in the last 7 days: notes added and revised, cases logged, thesis patients done in OT, topics studied, to-dos done, academic sessions, articles added, days off Instagram, and anything Fudge needs. Facts only. Tap Got it to hide it until next Sunday.']),
     it('pc', '🌙 Post-call mode', ['After a call night, tap the 🌙 Post-call chip under the Today banner (it shows between 5 AM and 6 PM). Today then shows only rest: sleep, eat, hydrate, and one tiny optional thing. Everything else waits under More today.', 'It ends by itself at midnight, or tap Turn off. The automatic quiet morning after a rostered duty is off; you can turn it back on with the switch above.']),
     it('fudge', '🐈 Fudge corner', ['Food reorders come from the scanned Amazon orders. Care reminders: deworming every 3 months, a yearly vet check (the vet decides which vaccines are due), and grooming every week or every 2 weeks (your choice).', 'Tap Done today on any of them and its countdown starts again. Today shows Fudge only when something is due within 3 days.']),
@@ -4418,6 +4427,7 @@ function pageBackup() {
     <label class="row toggle"><span>Warmer, dimmer screen after 10 PM and on quiet mornings</span><input type="checkbox" data-setting="nightTintOn" ${S.nightTintOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Always show device batteries on Today (off: only when one is low)</span><input type="checkbox" data-setting="battAlways" ${S.battAlways ? 'checked' : ''}></label>
     <label class="row toggle"><span>Gentle habit reminders on Today</span><input type="checkbox" data-setting="habitsOn" ${S.habitsOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Skip the night routine on duty days (not counted in the month ring or sunflower)</span><input type="checkbox" data-setting="dutySkipOn" ${S.dutySkipOn !== false ? 'checked' : ''}></label>
     <button type="button" class="row" data-act="icon-sheet"><span>Icon style</span><span class="r-v">${iconPackId() === 'classic' ? 'Original' : (D.icons && D.icons[iconPackId()] ? D.icons[iconPackId()].name : '')}</span>${CHEV}</button>
     <label class="row toggle"><span>Hospital attendance reminder on Today (from 9 AM)</span><input type="checkbox" data-setting="attOn" ${S.attOn !== false ? 'checked' : ''}></label>
     ${fold('settings', 'More settings', `<label class="row toggle"><span>Send books, films, series & games from Brain dump to Off duty</span><input type="checkbox" data-setting="mediaOn" ${S.mediaOn !== false ? 'checked' : ''}></label>
@@ -6426,7 +6436,7 @@ function popApply() { if (!popWant || Date.now() - popWant.t > 900) return; cons
    Every-few-days habits count only when done (a bonus, never a penalty). The plant never wilts: a missed day just doesn't grow it. ---------- */
 const PLANT_AT = [0, 1, 3, 6, 10, 15, 21]; /* good days needed for: seed, sprout, leaves, more leaves, bushy, bud, flower */
 const PLANT_NAMES = ['a seed', 'a sprout', 'first leaves', 'a young plant', 'a bushy plant', 'a sunflower bud', 'a sunflower'];
-function dayScore(day) { let due = 0, done = 0; HABITS().forEach(h => { const d = !!state.habitDone[habitKey(h, day)]; if (h.every > 1) { if (d) { due++; done++; } } else { due++; if (d) done++; } }); return { due, done, ok: due > 0 && done / due >= 0.75 }; }
+function dayScore(day) { let due = 0, done = 0; HABITS().forEach(h => { const d = !!state.habitDone[habitKey(h, day)]; if (h.every > 1 || habSkip(h, day)) { if (d) { due++; done++; } } else { due++; if (d) done++; } }); return { due, done, ok: due > 0 && done / due >= 0.75 }; }
 function plantInfo() { const S = state.settings; if (!S.plantStart) { S.plantStart = today(); if (save()) syncSoon(); }
   let g = 0; for (let d = S.plantStart; d <= today(); d = addDays(d, 1)) if (dayScore(d).ok) g++;
   const T = dayScore(today()); const full = PLANT_AT[PLANT_AT.length - 1];
@@ -6871,7 +6881,7 @@ document.addEventListener('click', e => {
     case 'hero-add': $('heroFile').click(); break;
     case 'hero-del': heroRemove(+b.dataset.i); break;
     case 'pdf-read': pdfRead(id); break;
-    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x)); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.length ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); } break; }
+    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x) && !habSkip(x, habitDay(x))); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.length ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); } break; }
     case 'hab-month': habitMonthSheet(); break;
     case 'hab-m': habitMonthSheet(b.dataset.ym); break;
     case 'hab-edit': habitEditSheet(); break;
