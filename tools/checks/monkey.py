@@ -32,13 +32,13 @@ async def main():
                 for i in range(min(n, 120)):
                     cur['where'] = f'{t} #{i}'
                     try:
-                        info = await pg.evaluate(f"""(() => {{ if (typeof tab!=='undefined' && tab !== '{t}') goTab('{t}'); if (sheetOpen()) closeSheet && closeSheet(); const els=[...document.querySelectorAll('#page [data-act]')]; const el=els[{i}]; if(!el) return null; const a=el.dataset.act; if (/del|remove|reset|wipe|off-sync|turn-off|restore|import|clear|logout|unpair/i.test(a)) return 'skip '+a; el.click(); return a; }})()""")
+                        info = await pg.evaluate(f"""(() => {{ if (typeof tab!=='undefined' && tab !== '{t}') goTab('{t}'); if (sheetOpen()) closeSheet && closeSheet(); const els=[...document.querySelectorAll('#page [data-act]')]; const el=els[{i}]; if(!el) return null; const a=el.dataset.act; if (/del|remove|reset|wipe|off-sync|turn-off|restore|import|clear|logout|unpair/i.test(a)) return 'skip '+a; (el.click ? el.click() : el.dispatchEvent(new MouseEvent('click', {{bubbles: true}}))); return a; }})()""")
                         CL[0] += 1; cur['where'] = f'{t} #{i} {info}'
                         await pg.wait_for_timeout(40)
                         # inside a sheet, tap its buttons too
                         m = await pg.evaluate("sheetOpen() ? document.querySelectorAll('#sheet [data-act]').length : 0")
                         for j in range(min(m, 25)):
-                            a2 = await pg.evaluate(f"""(() => {{ if (!sheetOpen()) return null; const el=[...document.querySelectorAll('#sheet [data-act]')][{j}]; if(!el) return null; const a=el.dataset.act; if (/del|remove|reset|wipe|restore|import|clear|close|save|add|done|finish/i.test(a)) return 'skip'; el.click(); return a; }})()""")
+                            a2 = await pg.evaluate(f"""(() => {{ if (!sheetOpen()) return null; const el=[...document.querySelectorAll('#sheet [data-act]')][{j}]; if(!el) return null; const a=el.dataset.act; if (/del|remove|reset|wipe|restore|import|clear|close|save|add|done|finish/i.test(a)) return 'skip'; (el.click ? el.click() : el.dispatchEvent(new MouseEvent('click', {{bubbles: true}}))); return a; }})()""")
                             cur['where'] = f'{t} #{i} {info} > sheet {a2}'
                             await pg.wait_for_timeout(20)
                         await pg.evaluate("sheetOpen() && closeSheet && closeSheet()")

@@ -177,3 +177,7 @@ It is built only for her and will never be monetised.
 
 ## Duty nights (v6.40, 1 Dec 2026)
 - On her duty days (`dutiesFor(day)`: posting duties + roster) the night routine is skipped: night habits (`isNightHab`: from > to) and the evening creatine catch-up leave Today and the 9 PM note; Today shows a small "Duty tonight · night routine skipped" line. That night doesn't count for night habits in the month ring (`monthStats`) or the sunflower (`dayScore`); done anyway = bonus. Striped squares in This month. Helpers `dutyNight(day)`, `habSkip(h, day)`. Switch `settings.dutySkipOn`. Test: `tools/checks/duty_night_test.py`.
+
+## Plant dial (v6.41, 1 Dec 2026)
+- From her own picture: the habit plant now grows out of a glass cup (cream, brown and dark soil layers) with coffee-bean leaves in copper tones; still a golden sunflower at 21 good days (`plantSVG`, same stages).
+- `plantDial(P, size)` (used by `plantBlock(false)`: Today habit card and This month): plant in the middle, inner ring = morning habits, outer ring = night habits (one piece each, filled when ticked today; striped on duty nights; faint when an every-N habit isn't due), dots round the edge = days of this month (green = good day, today bigger). Tapping a piece ticks the habit (`hab-tick`; the month sheet redraws in place). At 100% of today's habits the cup smiles. She found Apple-style one-ring-per-habit overwhelming, so keep it to two rings. Switch `settings.plantDialOn` (off = plant only). Test: `tools/checks/plant_dial_test.py`.

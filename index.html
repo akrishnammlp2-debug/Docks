@@ -2121,6 +2121,9 @@ body[data-fest="holi"]{--season:#E86FB5}body[data-fest="eid"],body[data-fest="ug
 .pl-c .pl-t{display:none}
 .hab-done{display:inline-flex;align-items:center;gap:6px}
 .hab-done .pl-c{margin:-6px 0}
+.pl-dial{gap:10px;padding:2px 0}.pdial{flex:none;overflow:visible;touch-action:manipulation}.pd-seg{cursor:pointer;transition:stroke-opacity .25s}
+@keyframes pdSmile{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:none}}
+#page.pg-in .pd-smile{animation:pdSmile .6s ease-out .3s both}
 @keyframes plGrow{from{transform:scale(0);opacity:0}70%{transform:scale(1.12);opacity:1}to{transform:scale(1)}}
 @keyframes plStem{from{stroke-dasharray:60;stroke-dashoffset:60}to{stroke-dasharray:60;stroke-dashoffset:0}}
 .plant .pl-new{transform-box:fill-box;transform-origin:50% 100%;animation:plGrow .8s cubic-bezier(.2,.9,.25,1.1) both;animation-delay:calc(.35s + var(--d,0s))}
@@ -2474,7 +2477,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.40 · Duty nights';
+const APP_VERSION = '6.41 · Plant dial';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -4328,7 +4331,7 @@ function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const
 function howSection() { const P = state.private || {}; const it = (k, t, lines) => `<details class="in-how" data-how="${k}"><summary>${t}</summary><div class="in-how-b">${lines.map(x => `<p class="c-s">${x}</p>`).join('')}</div></details>`;
   const items = [battHow(),
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
-    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause.', 'On your duty days (posting duties and the roster) the night routine is skipped by itself: it leaves Today and the 9 PM note, and that night doesn\u2019t count in the month ring or the sunflower. Striped squares in This month are duty nights. Did it anyway? It still counts as a bonus. Switch it off in Settings.']),
+    it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'The plant grows in a glass cup. Around it, the inner ring is your morning routine and the outer ring your night routine: one piece per habit, filled when you tick it today (tap a piece to tick it). Striped means a duty night, faint means not due yet. The dots around the edge are the days of this month; green ones were good days. When you finish every habit for the day, the cup smiles. Switch the rings off in Settings to see just the plant.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause.', 'On your duty days (posting duties and the roster) the night routine is skipped by itself: it leaves Today and the 9 PM note, and that night doesn\u2019t count in the month ring or the sunflower. Striped squares in This month are duty nights. Did it anyway? It still counts as a bonus. Switch it off in Settings.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
     it('reading', '📖 Reading mode', ['Tap the open-book button in the top bar. The tab bar, side menu, wallet, cart, banners and festive decorations disappear, and you get only your reading: bite-size notes, nerve blocks, drugs, textbooks, PDFs, articles, ECG/ABG and OSCE cards.', 'It times your reading as a study session (Reading › Reading mode). Tap Done to stop: Pause keeps it as one session for when you come back; Done reading logs it with what you opened.', 'If you were already timing another topic, that timer keeps going and reading mode just hides the clutter.', 'Nerve blocks and drugs have a ✓ Mark as read button; they fill the Regional and Drugs rings in Academics › Progress › Exam map.']),
@@ -4424,6 +4427,7 @@ function pageBackup() {
     <label class="row toggle"><span>Wide layout on big screens (laptop: two columns, no bottom tab bar)</span><input type="checkbox" data-setting="wideOn" ${S.wideOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Animations (off also when iPhone Reduce Motion is on)</span><input type="checkbox" data-setting="animOn" ${S.animOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Habit plant (grows on days you do 75% of your habits)</span><input type="checkbox" data-setting="plantOn" ${S.plantOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Plant dial (morning and night rings around the plant)</span><input type="checkbox" data-setting="plantDialOn" ${S.plantDialOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Warmer, dimmer screen after 10 PM and on quiet mornings</span><input type="checkbox" data-setting="nightTintOn" ${S.nightTintOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Always show device batteries on Today (off: only when one is low)</span><input type="checkbox" data-setting="battAlways" ${S.battAlways ? 'checked' : ''}></label>
     <label class="row toggle"><span>Gentle habit reminders on Today</span><input type="checkbox" data-setting="habitsOn" ${S.habitsOn !== false ? 'checked' : ''}></label>
@@ -6444,25 +6448,51 @@ function plantInfo() { const S = state.settings; if (!S.plantStart) { S.plantSta
   const stage = PLANT_AT.filter(n => inCyc >= n).length - 1; const next = PLANT_AT.find(n => n > inCyc);
   const need = T.ok ? 0 : Math.max(0, Math.ceil(0.75 * T.due - T.done - 1e-9));
   return { g, grown, inCyc, stage, toNext: next ? next - inCyc : 0, today: T, need }; }
-function plantSVG(stage, size, seen) { const top = [56, 49, 42, 35, 28, 22, 20][stage];
+/* v6.41 (1 Dec 2026, Apoorva's picture): the plant grows out of a glass cup with cream, brown and dark soil layers; leaves are
+   coffee-bean shaped in copper tones; it still ends as the golden sunflower after 21 good days. */
+function plantSVG(stage, size, seen, xy) { const top = [50, 44, 38, 33, 28, 24, 22][stage];
   const part = (n, inner) => n <= stage ? `<g class="pl-p${seen != null && n > seen ? ' pl-new' : ''}" style="--d:${seen != null && n > seen ? (n - seen - 1) * .25 : 0}s">${inner}</g>` : '';
-  const leaf = (cx, cy, rx, ry, a) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" transform="rotate(${a} ${cx} ${cy})"/>`;
-  return `<svg class="plant" viewBox="0 0 60 80" width="${size}" height="${Math.round(size * 4 / 3)}" aria-hidden="true">
-    ${stage === 0 ? `<ellipse cx="30" cy="55.5" rx="3.2" ry="2.1" fill="#8A5A35"/><path d="M28.6 55.3q1.4 -1 2.8 0" stroke="#C9A27A" stroke-width=".7" fill="none"/>` : `<path class="pl-stem${seen != null && stage > seen ? ' pl-new' : ''}" d="M30 57 Q28.6 ${(57 + top) / 2} 30 ${top}" stroke="#4E8F63" stroke-width="2.2" fill="none" stroke-linecap="round"/>`}
-    <g fill="#8CCB97">${part(1, leaf(26, 48.5, 4, 2.2, -25) + leaf(34, 48.5, 4, 2.2, 25))}</g>
-    <g fill="#6FAF7F">${part(2, leaf(23, 42, 7, 3, -25) + leaf(37, 42, 7, 3, 25))}${part(3, leaf(22, 35.5, 8, 3.4, -20) + leaf(38, 35.5, 8, 3.4, 20))}</g>
-    <g fill="#5A9C6C">${part(4, leaf(23.5, 29, 7, 3, -30) + leaf(36.5, 29, 7, 3, 30))}</g>
-    ${part(5, stage === 5 ? '<circle cx="30" cy="20" r="4.6" fill="#5A9C6C"/>' + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<ellipse cx="30" cy="14.6" rx="1.3" ry="2.4" fill="#F2C230" transform="rotate(${a} 30 20)"/>`).join('') + '<circle cx="30" cy="20" r="3.4" fill="#6FAF7F"/>' : '')}
-    ${part(6, /* sunflower (Apoorva, 25 Nov 2026): two rings of pointed golden petals, brown seed head */
-      Array.from({ length: 14 }, (_, i) => `<path d="M30 13.4Q32.6 9.6 30 5.2Q27.4 9.6 30 13.4Z" fill="#E39A12" transform="rotate(${i * 360 / 14 + 360 / 28} 30 18)"/>`).join('') +
-      Array.from({ length: 14 }, (_, i) => `<path d="M30 13.6Q32.4 10 30 6Q27.6 10 30 13.6Z" fill="#FBC92E" transform="rotate(${i * 360 / 14} 30 18)"/>`).join('') +
-      '<circle cx="30" cy="18" r="5.6" fill="#7A4B22"/><circle cx="30" cy="18" r="4" fill="#53311A"/>' +
-      [[28.3, 16.5], [31.7, 16.5], [30, 20.1], [27.6, 18.9], [32.4, 18.9], [30, 15.4], [30, 18]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".5" fill="#B07D45"/>`).join(''))}
-    <rect x="14" y="56" width="32" height="6" rx="2" fill="#B5653C"/><path d="M16 62h28l-3 16H19z" fill="#C9774B"/><ellipse cx="30" cy="57.4" rx="13" ry="1.6" fill="#5A3E2B" opacity=".55"/></svg>`; }
+  const bean = (cx, cy, rx, ry, a, f) => `<g transform="rotate(${a} ${cx} ${cy})"><ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${f}"/><path d="M${cx - rx * .7} ${cy}q${rx * .7} ${-ry * .5} ${rx * 1.4} 0" stroke="#5A3A22" stroke-width=".6" fill="none" opacity=".55"/></g>`;
+  return `<svg class="plant" viewBox="0 0 60 80" width="${size}" height="${Math.round(size * 4 / 3)}"${xy || ''} aria-hidden="true">
+    ${stage === 0 ? `<ellipse cx="30" cy="49.6" rx="3" ry="2" fill="#6B4226"/><path d="M28.7 49.4q1.3 -.9 2.6 0" stroke="#C9A27A" stroke-width=".6" fill="none"/>` : `<path class="pl-stem${seen != null && stage > seen ? ' pl-new' : ''}" d="M30 51 Q27.5 ${(51 + top) / 2} 30 ${top}" stroke="#8A5A35" stroke-width="1.6" fill="none" stroke-linecap="round"/>`}
+    ${part(1, bean(26.5, 45, 3.6, 2, -30, '#D4A27A') + bean(33.5, 45, 3.6, 2, 30, '#D4A27A'))}
+    ${part(2, bean(24, 39.5, 5, 2.5, -28, '#C08457') + bean(36, 39.5, 5, 2.5, 28, '#C08457'))}
+    ${part(3, bean(23.5, 34, 5.6, 2.7, -22, '#A86B42') + bean(36.5, 34, 5.6, 2.7, 22, '#A86B42'))}
+    ${part(4, bean(25, 28.5, 5, 2.4, -35, '#C08457') + bean(35, 28.5, 5, 2.4, 35, '#B8794C'))}
+    ${part(5, stage === 5 ? '<ellipse cx="30" cy="22" rx="3.4" ry="4.4" fill="#8A5A35"/><path d="M28 20q2 -3 4 0" stroke="#EF9F27" stroke-width="1.4" fill="none"/>' : '')}
+    ${part(6, Array.from({ length: 14 }, (_, i) => `<path d="M30 17.4Q32.2 13.8 30 10Q27.8 13.8 30 17.4Z" fill="${i % 2 ? '#E39A12' : '#FBC92E'}" transform="rotate(${i * 360 / 14} 30 22)"/>`).join('') +
+      '<circle cx="30" cy="22" r="4.6" fill="#7A4B22"/><circle cx="30" cy="22" r="3.2" fill="#53311A"/>' + [[28.8, 21], [31.2, 21], [30, 23.4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r=".45" fill="#B07D45"/>`).join(''))}
+    <path d="M9 51h42q0 19 -21 21q-21 -2 -21 -21z" fill="#E8DCCB" opacity=".4"/>
+    <path d="M11.5 59h37q-2 11 -18.5 12q-16.5 -1 -18.5 -12z" fill="#3D2314"/><path d="M10.2 55h39.6l-1.3 4h-37z" fill="#8A5A35"/><path d="M9.4 51.6h41.2l-.8 3.4h-39.6z" fill="#E8D3B5"/>
+    <path d="M9 51h42q0 19 -21 21q-21 -2 -21 -21z" fill="none" stroke="#B4B2A9" stroke-width=".7"/><path d="M13 53q1 9 6 14" stroke="#fff" stroke-width=".9" fill="none" opacity=".5" stroke-linecap="round"/>
+    <ellipse cx="30" cy="75" rx="15" ry="1.6" fill="#888780" opacity=".25"/></svg>`; }
+/* v6.41: the plant dial. Plant in the middle; inner ring = morning habits, outer ring = night habits (one segment each, filled when
+   ticked today; striped on duty nights; every-few-days habits faint when not due); outer dots = days of this month (green = good day).
+   Tapping a segment ticks that habit. At 100% today the cup smiles. */
+function plantDial(P, size) { const C = 100, D = today(), ym = D.slice(0, 7), [y, m] = ym.split('-').map(Number), days = new Date(y, m, 0).getDate(), tn = +D.slice(8);
+  const pt = (r, a) => { a = (a - 90) * Math.PI / 180; return [+(C + r * Math.cos(a)).toFixed(2), +(C + r * Math.sin(a)).toFixed(2)]; };
+  const arc = (r, a0, a1) => { const [x0, y0] = pt(r, a0), [x1, y1] = pt(r, a1); return `M${x0} ${y0}A${r} ${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1} ${y1}`; };
+  const H = HABITS(), morn = H.filter(h => !isNightHab(h)), night = H.filter(isNightHab);
+  const seg = (list, r, col) => { const n = list.length; if (!n) return ''; const gap = n > 1 ? Math.min(16, 360 / n * .45) : 0, span = 360 / n;
+    return list.map((h, i) => { const day = habitDay(h), on = !!state.habitDone[habitKey(h, day)], skip = !on && habSkip(h, day), notDue = !on && !habitDue(h);
+      const a0 = i * span + gap / 2, a1 = n > 1 ? (i + 1) * span - gap / 2 : 359.9;
+      return `<path class="pd-seg${on ? ' on' : ''}" d="${arc(r, a0, a1)}" stroke="${on ? col : skip ? 'url(#pd-stripe)' : '#B4B2A9'}" stroke-opacity="${on ? 1 : skip ? .8 : notDue ? .18 : .4}" stroke-width="9" fill="none" stroke-linecap="round" data-act="hab-tick" data-id="${esc(h.id)}" role="button" aria-label="${esc(h.name)}${on ? ', done' : ''}"><title>${esc(h.name)}${skip ? ' · duty night' : notDue ? ' · not due yet' : ''}</title></path>`; }).join(''); };
+  let dots = ''; for (let d = 1; d <= days; d++) { const day = ym + '-' + String(d).padStart(2, '0'), [cx, cy] = pt(92, (d - 1) * 360 / days), isT = d === tn;
+    if (d > tn) { dots += `<circle cx="${cx}" cy="${cy}" r="2.2" fill="none" stroke="#B4B2A9" stroke-width=".8"/>`; continue; }
+    const ok = day >= (state.settings.plantStart || '') && dayScore(day).ok; dots += `<circle class="pd-dot${ok ? ' ok' : ''}" cx="${cx}" cy="${cy}" r="${isT ? 3.8 : 2.7}" fill="${ok ? '#5FA04E' : '#B4B2A9'}" fill-opacity="${ok ? 1 : .45}"${isT ? ' stroke="#5FA04E" stroke-width="1"' : ''}/>`; }
+  const all = P.today.due > 0 && P.today.done >= P.today.due, seen = state.settings.plantSeen;
+  return `<svg class="pdial${all ? ' pd-all' : ''}" viewBox="0 0 200 200" width="${size}" height="${size}" role="group" aria-label="Habit plant: morning ring, night ring and the days of this month">
+    <defs><pattern id="pd-stripe" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="4" fill="#8E7CC3"/></pattern></defs>
+    <circle cx="${C}" cy="${C}" r="50" fill="rgba(232,211,181,.22)"/><circle cx="${C}" cy="${C}" r="47" fill="none" stroke="#C9B79C" stroke-width=".8" stroke-dasharray="1.2 2.8"/>
+    ${seg(night, 78, '#8E7CC3')}${seg(morn, 64, '#F0997B')}${dots}
+    ${plantSVG(P.stage, 78, seen == null || seen === P.stage ? null : Math.min(seen, P.stage), ' x="61" y="38"')}
+    ${all ? '<g class="pd-smile"><path d="M94 124q6 4.5 12 0" stroke="#E8D3B5" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="95.5" cy="120" r="1.1" fill="#E8D3B5"/><circle cx="104.5" cy="120" r="1.1" fill="#E8D3B5"/></g>' : ''}</svg>`; }
 function plantLine(P, compact) { const t = P.today.ok ? '<b class="pl-ok">Today counts ✓</b>' : P.need ? `${P.need} more ${P.need === 1 ? 'habit' : 'habits'} today to grow it` : 'Tick your habits to grow it';
   return compact ? `<span class="pl-t">${t}</span>` : `<span class="pl-t"><b>${P.stage === 6 ? 'Your sunflower is in bloom 🌻' : 'Your sunflower: ' + PLANT_NAMES[P.stage]}</b><span>${t}</span><span>${P.stage === 6 ? 'A new seed starts tomorrow' : plural(P.toNext, 'more good day') + ' to the next stage'}${P.grown ? ' · ' + plural(P.grown, 'sunflower') + ' grown' : ''}</span></span>`; }
 function plantBlock(compact) { if (state.settings.plantOn === false || !HABITS().length) return ''; const P = plantInfo(); const seen = state.settings.plantSeen;
-  const html = `<div class="pl-w${compact ? ' pl-c' : ''}">${plantSVG(P.stage, compact ? 30 : 54, seen == null || seen === P.stage ? null : Math.min(seen, P.stage))}${plantLine(P, compact)}</div>`;
+  const html = compact ? `<div class="pl-w pl-c">${plantSVG(P.stage, 30, seen == null || seen === P.stage ? null : Math.min(seen, P.stage))}${plantLine(P, true)}</div>`
+    : state.settings.plantDialOn === false ? `<div class="pl-w">${plantSVG(P.stage, 54, seen == null || seen === P.stage ? null : Math.min(seen, P.stage))}${plantLine(P, false)}</div>`
+    : `<div class="pl-w pl-dial">${plantDial(P, 132)}${plantLine(P, false)}</div>`;
   if (seen !== P.stage) { const grew = seen != null && P.stage > seen; state.settings.plantSeen = P.stage; if (save()) syncSoon(); if (grew) setTimeout(() => toast(P.stage === 6 ? 'Your sunflower bloomed 🌻' : 'Your sunflower grew 🌱'), 300); }
   return html; }
 
@@ -6881,7 +6911,7 @@ document.addEventListener('click', e => {
     case 'hero-add': $('heroFile').click(); break;
     case 'hero-del': heroRemove(+b.dataset.i); break;
     case 'pdf-read': pdfRead(id); break;
-    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x) && !habSkip(x, habitDay(x))); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.length ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); } break; }
+    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x) && !habSkip(x, habitDay(x))); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.length ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); if (b.closest('#sheet') && b.closest('.pdial')) habitMonthSheet(null, true); } break; }
     case 'hab-month': habitMonthSheet(); break;
     case 'hab-m': habitMonthSheet(b.dataset.ym); break;
     case 'hab-edit': habitEditSheet(); break;
