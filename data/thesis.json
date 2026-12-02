@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "note": "Thesis: TURP cases picked from urology lists (not TURBT). No patient names, ages, sex or hospital numbers here; those live in data/private/thesis-YYYY-MM-DD.enc.json. Never pruned.",
  "rule": "Only cases whose procedure says TURP (or transurethral resection of prostate). Exclude TURBT / bladder tumour and combined procedures (e.g. TURP + hemorrhoidectomy) and KHSB ward cases.",
  "card": {
@@ -47,6 +47,25 @@
    "unit": "URO 3",
    "surgeon": "Dr. Shwetha / Sujith",
    "notes": "BPE (90 cc) · Ward MM4 · Case 4"
+  },
+  {
+   "id": "th-2026-12-03-01",
+   "date": "2026-12-03",
+   "order": 1,
+   "ot": "Uro OT A",
+   "procedure": "TURP (SA)",
+   "unit": "URO 2",
+   "surgeon": "AK",
+   "notes": "BPE (35 cc) · Ward MM4 · Case 1"
+  },
+  {
+   "id": "th-2026-12-03-02",
+   "date": "2026-12-03",
+   "order": 2,
+   "ot": "Uro OT B",
+   "procedure": "TURP (SAB)",
+   "unit": "URO 3",
+   "notes": "BPE (50 cc) · Ward MM4 · Case 3"
   }
  ]
 }
