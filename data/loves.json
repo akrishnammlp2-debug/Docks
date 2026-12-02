@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-01",
-  "topic": "nature",
-  "topicName": "Nature",
-  "kind": "article",
-  "title": "Europe's 'ancient forests' may have been open meadows",
-  "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
+  "date": "2026-12-02",
+  "topic": "cats",
+  "topicName": "Cats",
+  "kind": "fact",
+  "title": "A cat's purr may not need a brain signal",
+  "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
   "source": {
-   "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
+   "title": "Cats purr differently than previously thought (University of Vienna)",
+   "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
-   "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
+   "credit": "George Chernilevsky (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-01",
+   "topic": "nature",
+   "topicName": "Nature",
+   "kind": "article",
+   "title": "Europe's 'ancient forests' may have been open meadows",
+   "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
+   "source": {
+    "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
+    "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-11-30",
    "topic": "superheroes",
@@ -251,22 +268,6 @@
    "source": {
     "title": "One Esports: How the prize pools for The International became the biggest in esports",
     "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
-   }
-  },
-  {
-   "date": "2026-11-17",
-   "topic": "nature",
-   "topicName": "Nature",
-   "kind": "fact",
-   "title": "Crows decide about twice as fast as monkeys",
-   "text": "In a study in Science led by Andreas Nieder at the University of Tübingen, two carrion crows named Iggy and Lemmy watched dots on a screen and pecked toward the side where some of them drifted together, earning a mealworm for each correct choice. They answered in roughly 235 milliseconds on average, about twice as fast as primates on the same classic task, with similar accuracy of around 74 percent. Recordings from the nidopallium caudolaterale, the crow's counterpart of our prefrontal cortex, predicted their choices just 70 milliseconds after the dots appeared. Crows have no layered neocortex at all, and their packed-in neurons and short wiring may be part of the secret.",
-   "source": {
-    "title": "The Transmitter: Crows have brains in the fast lane",
-    "url": "https://www.thetransmitter.org/behavior/crows-have-brains-in-the-fast-lane/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrion_crow_20090612.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Carrion_crow_20090612.jpg"
    }
   }
  ]
