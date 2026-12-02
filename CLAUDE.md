@@ -130,7 +130,7 @@ It is built only for her and will never be monetised.
 - No pictures in the book for: intercostobrachial, TFP, saphenous at ankle, scalp, neuraxial, penile, caudal. A newly paired device needs the pic files locked again.
 
 ## Declutter (v6.30, 29 Nov 2026)
-- **Tab bar has two sets** (`TB_PAGES`): OT list · Academics · [Home] · Calendar · Off duty, and Thesis · Calculators · [Home] · To-do · Reminders. Swipe the bar sideways (or tap the dots) to switch; Home stays fixed; the set is remembered (`studydesk.tbpage`) and jumps to the set holding the current tab. Colours untouched (never restyle them).
+- **Tab bar has two sets** (`TB_PAGES`): OT list · Academics · [Home] · Calendar · Off duty, and Thesis · Calculators · [Home] · To-do · Reminders. Swipe the bar sideways to switch (no dots since v6.42, 2 Dec 2026: she asked to remove them; an invisible `.tb-sw` button stays for VoiceOver); Home stays fixed; the set is remembered (`studydesk.tbpage`) and jumps to the set holding the current tab. Colours untouched (never restyle them).
 - **Library** (`libFolds`, shared with reading mode) is grouped under Read / Clinical / Exams; folds that track reading show a small ring: Bite-size (revised), Textbooks (chapters done), Nerve blocks and Drugs (marked read), OSCE (cards seen). New Library folds go into `libFolds` under the right heading.
 - **Settings › How things work** is grouped into folds by `HOW_GROUPS` (Daily, Academics, Hospital, Life, App); a new `it('<key>', …)` entry must be added to a group there (otherwise it lands in "Other").
 
@@ -160,7 +160,7 @@ It is built only for her and will never be monetised.
 - Values checked 30 Nov 2026: Millennia statement ₹1 (min 500, max 3,000/month), SmartBuy/air miles/catalogue ₹0.30; UPI RuPay ₹0.25 on every route; Coral ≈ ₹0.25 (review sites; ICICI shows exact value at checkout) and ₹99 + GST per redemption (ICICI T&C), points valid 3 years. Re-check the banks' pages before changing any value. Switch: `settings.ptsOn`. Test: `tools/checks/points_test.py`.
 
 ## Smoother tab bar swipe (v6.36, 30 Nov 2026)
-- The two tab-bar sets follow her finger 1:1 (soft resistance past the ends), then glide to the nearer set, or the one she flicked towards (>35% of the width, or a quick flick). `tbSet` slides the existing bar in place (data-p, dots, aria) instead of rebuilding it, so it never jumps. Active dot is a short pill. Colours untouched. Test: `tools/checks/tabbar_swipe_test.py`.
+- The two tab-bar sets follow her finger 1:1 (soft resistance past the ends), then glide to the nearer set, or the one she flicked towards (>35% of the width, or a quick flick). `tbSet` slides the existing bar in place (data-p, dots, aria) instead of rebuilding it, so it never jumps. Colours untouched. Test: `tools/checks/tabbar_swipe_test.py`.
 
 ## Even top bar (v6.37, 30 Nov 2026)
 - Top bar is three icons each side with the title (Today / season) dead centre: left = avatar, cart, wallet; right = reading mode, search, +. Columns are `minmax(0,1fr) auto minmax(0,1fr)` so the title stays centred. A new top-bar icon must keep both sides equal. Test: `tools/checks/topbar_even_test.py`.

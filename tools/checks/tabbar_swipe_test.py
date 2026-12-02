@@ -47,7 +47,7 @@ async def main():
             await touch('touchEnd', 0); await pg.wait_for_timeout(600)
             ok(await pg.evaluate("tbPage") == 1, 'a long drag moves to the second set')
             ok(await pg.evaluate("window.__tr === document.querySelector('.tb-tr')"), 'bar is slid in place, not rebuilt (so it glides)')
-            ok(await pg.evaluate("document.querySelectorAll('.tb-dots i')[1].classList.contains('on')"), 'dot follows the set')
+            ok(await pg.evaluate("document.querySelectorAll('.tb-dots').length") == 0, 'no dots under the tab bar')
             ok(await pg.evaluate("[...document.querySelector('.tb-tr').children].slice(2).every(e => !e.hasAttribute('aria-hidden'))"), 'second set is reachable')
             # quick flick back
             await touch('touchStart', x - W * 0.5)
