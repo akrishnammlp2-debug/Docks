@@ -161,7 +161,8 @@ It is built only for her and will never be monetised.
 
 ## Smoother tab bar swipe (v6.36, 30 Nov 2026)
 - The two tab-bar sets follow her finger 1:1 (soft resistance past the ends), then glide to the nearer set, or the one she flicked towards (>35% of the width, or a quick flick). `tbSet` slides the existing bar in place (data-p, dots, aria) instead of rebuilding it, so it never jumps. Colours untouched. Test: `tools/checks/tabbar_swipe_test.py`.
-- **Slimmer tab bar (v6.43, 2 Dec 2026):** she found it bulky, so tabs are 46 px (icons 21 px, labels 10.5 px), bar padding 4 px, Home 52 px; the bar is 54 px tall. The invisible `.tb-sw` button is `position:absolute!important` (the festive `.tabbar > button` rule made it relative, which added an empty 14 px row). Keep it slim.
+- **Slimmer tab bar (v6.43, 2 Dec 2026):** she found it bulky, so tabs are 50 px (icons 22 px, labels 11 px; she asked for a little more height after 46 px), bar padding 4 px, Home 54 px; the bar is 58 px tall. The invisible `.tb-sw` button is `position:absolute!important` (the festive `.tabbar > button` rule made it relative, which added an empty 14 px row). Keep it slim.
+- **Full-screen overlays reach past the screen edges (v6.44):** the night tint (`body.night-tint::after`) and `#fest-fx` use `inset:-120px 0`, because on her iPhone a fixed `inset:0` layer stopped short of the bottom and left a dark seam line above the tab bar (2 Dec 2026, seen on a quiet morning).
 
 ## Even top bar (v6.37, 30 Nov 2026)
 - Top bar is three icons each side with the title (Today / season) dead centre: left = avatar, cart, wallet; right = reading mode, search, +. Columns are `minmax(0,1fr) auto minmax(0,1fr)` so the title stays centred. A new top-bar icon must keep both sides equal. Test: `tools/checks/topbar_even_test.py`.
