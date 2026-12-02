@@ -1,7 +1,106 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43113442",
+   "doi": "10.1016/j.bja.2026.10.018",
+   "added": "2026-12-02",
+   "date": "2026-11-30",
+   "title": "Real-time continuous glucose monitoring added to arterial blood gas-guided glycaemic management during pancreatoduodenectomy: a randomised controlled trial.",
+   "journal": "Br J Anaesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Hepatobiliary",
+    "Perioperative medicine"
+   ],
+   "summary": "246 adults having pancreatoduodenectomy were randomised to have a continuous glucose sensor with trend display and alarms, or to routine blood-gas glucose checks alone; both groups used the same insulin protocol. Time spent in the target glucose range was already very high and nearly the same (96.7% with the sensor vs 94.9% without), and insulin use, recovery quality and complications did not differ.",
+   "why": "It shows that a careful protocol using intermittent arterial blood gas glucose is enough in major surgery, so costly continuous sensors are not needed to keep glucose in range."
+  },
+  {
+   "pmid": "43112164",
+   "doi": "10.1213/ANE.0000000000008425",
+   "added": "2026-12-02",
+   "date": "2026-11-30",
+   "title": "Benzodiazepine Premedication Before General Anesthesia or Deep Sedation: A Systematic Review and Meta-analysis of Randomized Trials.",
+   "journal": "Anesth Analg",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Sedation",
+    "Pharmacology"
+   ],
+   "summary": "This review pooled 40 randomised trials of benzodiazepine premedication in adults having elective surgery under general anaesthesia or deep sedation. Satisfaction appeared slightly better in binary analyses, but the evidence was very uncertain and varied widely between trials, and scores on continuous scales did not differ. Benzodiazepines roughly tripled the chance of postoperative amnesia and lengthened recovery by about 2 minutes.",
+   "why": "Midazolam premedication is routine in many Indian theatres, and this supports using it selectively (for anxious patients or when amnesia is wanted) rather than for everyone, a good viva talking point."
+  },
+  {
+   "pmid": "43110473",
+   "doi": "10.1016/j.jclinane.2026.112383",
+   "added": "2026-12-02",
+   "date": "2026-11-30",
+   "title": "Perioperative dexmedetomidine for preventing study-defined early postoperative cognitive decline or impairment after cardiac surgery: A systematic review, meta-analysis, and trial sequential analysis of randomised controlled trials.",
+   "journal": "J Clin Anesth",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Cardiac",
+    "Neuro",
+    "Delirium"
+   ],
+   "summary": "74 randomised trials of dexmedetomidine in adults having cardiac surgery were combined. Cognitive decline or impairment was less common in the dexmedetomidine groups on days 1, 3 and 7, and day-7 cognitive test scores were higher, with a shorter hospital stay. The trials differed a lot in how they defined and measured cognition, and risks such as slow heart rate or low blood pressure could not be ruled out.",
+   "why": "Dexmedetomidine is affordable and widely stocked, so this is useful background for cardiac anaesthesia and delirium-prevention questions, but the evidence is still low quality."
+  },
+  {
+   "pmid": "43110470",
+   "doi": "10.1016/j.jclinane.2026.112378",
+   "added": "2026-12-02",
+   "date": "2026-11-30",
+   "title": "Comparative efficacy of anesthetics, ICU sedatives, and anesthetic adjuvants in preventing perioperative neurocognitive disorders following adult cardiac surgery: a systematic review and network meta-analysis.",
+   "journal": "J Clin Anesth",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Cardiac",
+    "Neuro",
+    "Delirium"
+   ],
+   "summary": "A network meta-analysis of 66 trials (22,532 adults) ranked anaesthetic drugs, ICU sedatives and adjuvants for preventing cognitive problems after cardiac surgery. No anaesthetic or sedative was clearly better than propofol or dexmedetomidine respectively, and only the herbal adjuvant gastrodin beat placebo. Most of the evidence was low or very low certainty, so the authors treat the results as hints only.",
+   "why": "A reminder that no single agent is proven to prevent postoperative cognitive disorder, which helps in answering exam questions on drug choice for cardiac surgery."
+  },
+  {
+   "pmid": "43110471",
+   "doi": "10.1016/j.jclinane.2026.112381",
+   "added": "2026-12-02",
+   "date": "2026-11-30",
+   "title": "Safety and efficacy of 6% hydroxyethyl starch in trauma patients: The randomized TETHYS non-inferiority study.",
+   "journal": "J Clin Anesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Trauma",
+    "Fluids",
+    "Renal"
+   ],
+   "summary": "159 treated adults with major trauma needing surgery received either 6% HES 130/0.4 or crystalloid to replace blood loss, using a pressure-guided protocol. The combined outcome of kidney failure or death at 90 days occurred in 4% with HES and 8% with crystalloid, meeting the study's wide non-inferiority margin. The trial was small with few events, so it cannot settle kidney safety.",
+   "why": "Starches are restricted in many countries because of kidney harm, so this small trial is useful for fluid-choice discussions but should not change practice."
+  },
+  {
+   "pmid": "43110727",
+   "doi": "10.1016/j.ijoa.2026.105332",
+   "added": "2026-12-02",
+   "date": "2026-11-24",
+   "title": "Effect of video-based preoperative information on anxiety and serum cortisol response in women undergoing elective cesarean delivery: a randomized controlled trial.",
+   "journal": "Int J Obstet Anesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Obstetric",
+    "Education"
+   ],
+   "summary": "140 women booked for elective caesarean section under spinal anaesthesia were given the same information either verbally or by video on the day of surgery. Anxiety scores fell by about 4 points more with video, and serum cortisol fell by about 1.7 µg/dL more. The authors note the clinical importance of these differences is uncertain.",
+   "why": "A low-cost way to calm pre-caesarean anxiety that any unit with a phone or tablet could try, relevant to pre-anaesthetic counselling."
+  },
   {
    "pmid": "43100056",
    "doi": "10.1111/anae.70459",
