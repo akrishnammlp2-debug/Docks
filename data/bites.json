@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -3544,6 +3544,55 @@
      ]
     },
     {
+     "h": "Albumin and the anion gap, step by step",
+     "rows": [
+      [
+       "Why albumin matters",
+       "Albumin is the main unmeasured anion: most of the normal gap (about 12) is albumin's negative charge. If albumin falls, the gap falls with it, and chloride rises to keep the blood neutral"
+      ],
+      [
+       "The trap",
+       "An acid added to a low-albumin patient pushes the gap back up only to a 'normal-looking' number. So a normal AG in a low-albumin patient can hide a real HAGMA"
+      ],
+      [
+       "Rule",
+       "Each 1 g/dL fall in albumin lowers the AG by about 2.5 (Figge 1998; 0.25 per g/L)"
+      ],
+      [
+       "Step 1",
+       "Calculate the plain AG = Na − (Cl + HCO₃⁻). Note whether K⁺ is included"
+      ],
+      [
+       "Step 2",
+       "Corrected AG = AG + 2.5 × (4.0 − albumin in g/dL)"
+      ],
+      [
+       "Step 3",
+       "Compare the corrected AG with 12 (not the lab's printed range)"
+      ],
+      [
+       "Step 4",
+       "Use the corrected AG in the delta ratio too: (corrected AG − 12) ÷ (24 − HCO₃⁻)"
+      ],
+      [
+       "Other way, same answer",
+       "Expected normal AG ≈ albumin (g/dL) × 2.5–3. Albumin 2 → expected normal gap about 5–6, so a measured 14 is clearly high"
+      ],
+      [
+       "Worked",
+       "AG 14, HCO₃⁻ 18.3, albumin 2.5 → corrected 14 + 2.5 × 1.5 = 17.75 → delta ratio 5.75 ÷ 5.7 ≈ 1.0 → pure HAGMA (with albumin 4 the same gas reads as NAGMA, ratio 0.35)"
+      ],
+      [
+       "Reference albumin differs",
+       "Most textbooks and calculators use 4.0 g/dL; Figge's formula uses the lab's normal albumin, and a CAP survey quotes 4.5. Viva line: \"I correct from 4 g/dL at 2.5 per g/dL; some use 4.4–4.5, which changes the answer only slightly\""
+      ],
+      [
+       "High albumin",
+       "The correction works both ways: high albumin (dehydration) raises the AG, so subtract"
+      ]
+     ]
+    },
+    {
      "h": "Delta ratio meaning",
      "rows": [
       [
@@ -3607,6 +3656,10 @@
    "pearl": "AG = Na − Cl − HCO₃; +2.5 per g/dL albumin below 4; delta ratio 0.4 / 0.8 / 2.",
    "refs": [
     {
+     "title": "Figge J et al. Anion gap and hypoalbuminemia. Crit Care Med 1998",
+     "url": "https://doi.org/10.1097/00003246-199811000-00019"
+    },
+    {
      "title": "LITFL: Delta ratio",
      "url": "https://litfl.com/delta-ratio"
     },
@@ -3620,8 +3673,8 @@
     }
    ],
    "created": "2026-11-23",
-   "updated": "2026-11-23",
-   "seen": 1
+   "updated": "2026-12-02",
+   "seen": 2
   },
   {
    "id": "abg-nagma-osmolar-gap",
@@ -4278,6 +4331,197 @@
    ],
    "created": "2026-11-23",
    "updated": "2026-11-23",
+   "seen": 1
+  },
+  {
+   "id": "abg-case-mixed-resp-acidosis-nagma",
+   "cat": "ABG",
+   "title": "ABG case: mixed acute respiratory acidosis + NAGMA (full step-by-step read)",
+   "aliases": [
+    "ABG worked case",
+    "mixed respiratory and metabolic acidosis",
+    "respiratory acidosis with NAGMA",
+    "ABG 2 Dec case",
+    "hyperchloraemic acidosis with hypoventilation",
+    "PaO2 impossible on room air"
+   ],
+   "summary": "A real ward gas (details removed) read the full way, step by step. pH 7.168, PaCO₂ 51.4, HCO₃⁻ 18.3: both the lungs and the metabolism are pushing towards acid, so this is a mixed acute respiratory acidosis plus a metabolic acidosis. The metabolic part is mainly normal-gap (hyperchloraemic) with normal lactate, unless albumin is low. The PaO₂ of 165 cannot happen on FiO₂ 0.21, so the FiO₂ typed into the analyser is almost certainly wrong.",
+   "sections": [
+    {
+     "h": "The gas",
+     "rows": [
+      [
+       "Settings",
+       "Arterial, FiO₂ entered as 0.21"
+      ],
+      [
+       "Blood gas",
+       "pH 7.168 · PaCO₂ 51.4 mmHg · PaO₂ 165 mmHg"
+      ],
+      [
+       "Bicarbonate / BE",
+       "HCO₃⁻ 18.3 · standard HCO₃⁻ 16.5 · BE −10.1"
+      ],
+      [
+       "Electrolytes",
+       "Na⁺ 140.1 · K⁺ 5.36 · Cl⁻ 107.8 · iCa²⁺ 1.235 mmol/L"
+      ],
+      [
+       "Metabolites",
+       "Lactate 6.4 mg/dL (≈0.7 mmol/L) · glucose 126 mg/dL"
+      ],
+      [
+       "Co-oximetry",
+       "tHb 8.97 g/dL · Hct 29.8% · SO₂ 98.9% · O₂Hb 97.4% · MetHb 0.6% · COHb 0.9% · CaO₂ 12.7 mL/dL"
+      ]
+     ]
+    },
+    {
+     "h": "Steps 1–4: consistency, pH, primary, compensation",
+     "rows": [
+      [
+       "1. Is it a real gas?",
+       "[H⁺] = 24 × PaCO₂ ÷ HCO₃⁻ = 24 × 51.4 ÷ 18.3 ≈ 67 nmol/L → pH ≈ 7.17. Matches 7.168, so the numbers hang together"
+      ],
+      [
+       "2. pH",
+       "7.168 = acidaemia (well below 7.35)"
+      ],
+      [
+       "3. Which side?",
+       "PaCO₂ high (respiratory acidosis) AND HCO₃⁻ / BE low (metabolic acidosis). Both point the same way, which is why the pH is so low"
+      ],
+      [
+       "4. Winter's",
+       "Expected PaCO₂ = 1.5 × 18.3 + 8 ± 2 = 33.5–37.5. Actual 51.4 is far higher → a second, primary respiratory acidosis (the lungs are not compensating at all)"
+      ],
+      [
+       "Acute or chronic?",
+       "HCO₃⁻ is low, not raised, so this is not chronic CO₂ retention: acute hypoventilation on top of a metabolic acidosis"
+      ]
+     ]
+    },
+    {
+     "h": "Steps 5–6: anion gap, albumin, delta ratio",
+     "rows": [
+      [
+       "5. Anion gap",
+       "Na − (Cl + HCO₃) = 140.1 − (107.8 + 18.3) = 14.0. The analyser's 19.4 adds K⁺ (5.36), so its normal is about 4 higher"
+      ],
+      [
+       "Albumin",
+       "Not sent. With Hb 9 in a sick patient it may well be low. See 'Albumin correction for this case' below: it changes the answer"
+      ],
+      [
+       "6. Delta ratio",
+       "(14 − 12) ÷ (24 − 18.3) = 2 ÷ 5.7 = 0.35 → < 0.4 = mainly normal-gap (hyperchloraemic) acidosis"
+      ],
+      [
+       "Chloride check",
+       "Na − Cl = 32.3 (usual about 36). A small Na–Cl difference also points to too much chloride"
+      ],
+      [
+       "Lactate",
+       "6.4 mg/dL ÷ 9 ≈ 0.7 mmol/L = normal. The analyser's 'low' flag is a units / reference-range setting, not a real problem"
+      ]
+     ]
+    },
+    {
+     "h": "Albumin correction for this case (why it matters)",
+     "rows": [
+      [
+       "Albumin 4.0",
+       "Corrected AG 14.0 → delta ratio 0.35 → NAGMA only"
+      ],
+      [
+       "Albumin 3.5",
+       "AG 14 + 1.25 = 15.25 → (15.25 − 12) ÷ 5.7 = 0.57 → mixed HAGMA + NAGMA"
+      ],
+      [
+       "Albumin 3.0",
+       "AG 16.5 → 0.79 → mixed (top of the range)"
+      ],
+      [
+       "Albumin 2.5",
+       "AG 17.75 → 1.01 → pure HAGMA (look for the hidden acid: renal failure, ketones, toxins)"
+      ],
+      [
+       "Albumin 2.0",
+       "AG 19.0 → 1.23 → pure HAGMA"
+      ],
+      [
+       "Lesson",
+       "Same gas, three different answers depending on albumin. Always send albumin before naming the type of metabolic acidosis"
+      ]
+     ]
+    },
+    {
+     "h": "Step 7: oxygenation, haemoglobin, electrolytes",
+     "items": [
+      "Alveolar gas equation on FiO₂ 0.21 near sea level: PAO₂ = 0.21 × 713 − 51.4 ÷ 0.8 ≈ 86 mmHg",
+      "PaO₂ 165 is higher than the alveolar PO₂, which is impossible → the patient was on oxygen and the analyser kept its default 0.21",
+      "An air bubble cannot explain it: a bubble pulls PaO₂ towards about 150 and PaCO₂ down, but here PaCO₂ is high",
+      "Enter the real FiO₂ before working out P/F or the A–a gradient",
+      "Hypoventilating on oxygen: SpO₂ looks reassuring while CO₂ keeps rising",
+      "tHb 8.97 = anaemia; CaO₂ 12.7 mL/dL (normal about 18–20) even with SO₂ 99%. Check: 1.39 × 8.97 × 0.974 + 0.003 × 165 ≈ 12.6",
+      "MetHb 0.6% and COHb 0.9% normal; HHb 1.1%",
+      "K⁺ 5.36 mildly high: partly acidaemia shifting K⁺ out of cells (more with mineral acid such as NAGMA); also think renal impairment, type 4 RTA",
+      "iCa 1.235 normal (acidosis frees more Ca²⁺ from albumin); glucose 126 = mild stress hyperglycaemia, not DKA"
+     ]
+    },
+    {
+     "h": "Causes and next steps",
+     "rows": [
+      [
+       "Respiratory acidosis",
+       "Opioids / sedation, residual neuromuscular block, fatigue or weakness, airway obstruction, COPD / obesity hypoventilation, oxygen in a CO₂ retainer"
+      ],
+      [
+       "NAGMA",
+       "Large-volume normal saline (commonest in theatre / ICU), diarrhoea, ileostomy or fistula losses, RTA, early CKD, acetazolamide, ureteric diversion"
+      ],
+      [
+       "Hidden HAGMA (if albumin low)",
+       "Renal failure, ketones (including euglycaemic DKA on SGLT2 inhibitors), toxins"
+      ],
+      [
+       "Send / check",
+       "Real FiO₂, RR, GCS, TOF if post-op, albumin, urea / creatinine, phosphate, Mg, fluid chart (saline?), urine anion gap if cause unclear, ketones if suspected; repeat gas after treatment"
+      ],
+      [
+       "Treat",
+       "Fix ventilation first (reverse drugs, NIV or ventilate). Bicarbonate with poor ventilation makes more CO₂ and can worsen intracellular acidosis"
+      ]
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "One-line answer: acidaemia from a mixed acute respiratory acidosis (PaCO₂ 51 vs expected ~35) and a mainly hyperchloraemic NAGMA (AG 14, delta ratio 0.35, lactate normal), with anaemia lowering CaO₂, mild hyperkalaemia, and a PaO₂ impossible for the recorded FiO₂",
+      "Low HCO₃⁻ with high PaCO₂ = two acidoses until proven otherwise",
+      "Say whether your anion gap includes K⁺; analysers often add it",
+      "Never name the type of metabolic acidosis without albumin",
+      "PaO₂ higher than the calculated PAO₂ = wrong FiO₂ entry (or wrong sample), not a 'great' oxygenation"
+     ]
+    }
+   ],
+   "pearl": "Both PaCO₂ up and HCO₃⁻ down = mixed acidosis; Winter's proves it, albumin decides HAGMA vs NAGMA, and PaO₂ > PAO₂ means the FiO₂ is wrong.",
+   "refs": [
+    {
+     "title": "Figge J et al. Anion gap and hypoalbuminemia. Crit Care Med 1998",
+     "url": "https://doi.org/10.1097/00003246-199811000-00019"
+    },
+    {
+     "title": "LITFL: Delta ratio",
+     "url": "https://litfl.com/delta-ratio"
+    },
+    {
+     "title": "Deranged Physiology: Delta gap and delta ratio",
+     "url": "https://derangedphysiology.com/main/cicm-primary-exam/acid-base-physiology/Chapter-705/delta-gap-and-delta-ratio"
+    }
+   ],
+   "created": "2026-12-02",
+   "updated": "2026-12-02",
    "seen": 1
   },
   {
