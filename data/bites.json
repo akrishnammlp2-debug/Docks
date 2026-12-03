@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -3518,9 +3518,14 @@
     "HAGMA",
     "GOLDMARK",
     "MUDPILES",
-    "high anion gap metabolic acidosis"
+    "high anion gap metabolic acidosis",
+    "delta delta",
+    "Δ ratio",
+    "ΔAG/ΔHCO3",
+    "bicarbonate gap",
+    "mixed metabolic acidosis"
    ],
-   "summary": "In a metabolic acidosis the anion gap tells you whether an unmeasured acid has been added (high gap) or bicarbonate lost / chloride gained (normal gap). Correct it for albumin, then use the delta ratio to find a hidden second disorder.",
+   "summary": "In a metabolic acidosis the anion gap tells you whether an unmeasured acid has been added (high gap) or bicarbonate lost / chloride gained (normal gap). Correct it for albumin first. Then the delta ratio compares how much the gap went up with how much bicarbonate came down: if the two changes don't match, a second metabolic disorder (a normal-gap acidosis or a metabolic alkalosis) is hiding underneath.",
    "sections": [
     {
      "h": "Formulas",
@@ -3593,23 +3598,91 @@
      ]
     },
     {
-     "h": "Delta ratio meaning",
+     "h": "Delta ratio: the idea",
+     "items": [
+      "Formula: ΔAG ÷ ΔHCO₃⁻ = (AG − 12) ÷ (24 − HCO₃⁻). Use the albumin-corrected AG",
+      "Logic: every H⁺ from an organic acid (lactic, keto) eats one HCO₃⁻ and leaves its anion behind as an unmeasured anion. So AG should rise by about as much as HCO₃⁻ falls → ratio ≈ 1",
+      "Only worth calculating when there is a HAGMA; it asks 'is this high-gap acidosis alone, or is something else mixed in?'",
+      "Ratio too LOW → HCO₃⁻ has fallen more than the gap explains → extra bicarbonate loss / chloride gain = co-existing NAGMA",
+      "Ratio too HIGH → HCO₃⁻ is higher than it should be for that gap → it started high = co-existing metabolic alkalosis (vomiting, NG drainage, diuretics) or compensation for chronic respiratory acidosis (COPD)"
+     ]
+    },
+    {
+     "h": "Why a pure HAGMA usually reads 1–2, not exactly 1",
+     "rows": [
+      [
+       "Intracellular buffering",
+       "About half the added acid is buffered inside cells and by bone, not by ECF bicarbonate, so HCO₃⁻ falls less than expected while the anion stays in the ECF → ratio drifts above 1"
+      ],
+      [
+       "Lactic acidosis",
+       "Typically about 1.6"
+      ],
+      [
+       "DKA",
+       "Usually close to 1 (can dip below), because ketone anions are lost in urine, especially if the patient is well hydrated – the gap 'closes' early and DKA recovery often passes through a hyperchloraemic NAGMA phase"
+      ],
+      [
+       "Renal failure",
+       "Often below 1, so 0.4–0.8 here doesn't always mean a second disorder"
+      ]
+     ]
+    },
+    {
+     "h": "Delta ratio meaning (cut-offs differ by source)",
      "rows": [
       [
        "< 0.4",
-       "Pure normal anion gap acidosis"
+       "Pure normal anion gap (hyperchloraemic) acidosis – gap barely rises, HCO₃⁻ falls"
       ],
       [
        "0.4–0.8",
-       "High + normal anion gap acidosis together (e.g. renal failure)"
+       "High + normal anion gap acidosis together (e.g. DKA with saline, diarrhoea + lactate, renal failure)"
       ],
       [
-       "0.8–2",
-       "Pure high anion gap acidosis (DKA often about 1; lactic about 1.6)"
+       "0.8–1",
+       "Grey zone: LITFL/Brandis leave it as 'possible'; many treat it as pure HAGMA, especially DKA"
+      ],
+      [
+       "1–2",
+       "Pure (uncomplicated) high anion gap acidosis"
       ],
       [
        "> 2",
-       "High gap acidosis + metabolic alkalosis (or pre-existing chronic respiratory acidosis)"
+       "High gap acidosis + metabolic alkalosis, or pre-existing compensated chronic respiratory acidosis"
+      ],
+      [
+       "Why sources differ",
+       "Brandis' Acid-Base Physiology text and LITFL use <0.4 / 0.4–0.8 / 1–2 / >2 with 0.8–1 undecided; US resources (AMBOSS, many calculators) simplify to <1 = extra NAGMA, 1–2 = pure, >2 = extra alkalosis; Wikipedia merges it into 0.8–2. It's an empirical rule of thumb, not a guideline, and Rastegar (JASN 2007) showed the ratio spreads widely even in pure HAGMA"
+      ],
+      [
+       "Viva answer",
+       "\"Below 0.4 pure NAGMA, 0.4–0.8 mixed HAGMA + NAGMA, 1–2 pure HAGMA, above 2 HAGMA plus metabolic alkalosis; 0.8–1 is a grey zone, DKA often sits there, and I'd interpret it with the clinical picture\""
+      ]
+     ]
+    },
+    {
+     "h": "Delta gap (same idea, subtraction)",
+     "rows": [
+      [
+       "Delta gap",
+       "ΔAG − ΔHCO₃⁻ = (AG − 12) − (24 − HCO₃⁻). Normal about 0 (±6)"
+      ],
+      [
+       "< −6",
+       "Extra NAGMA"
+      ],
+      [
+       "> +6",
+       "Extra metabolic alkalosis"
+      ],
+      [
+       "Corrected / 'starting' HCO₃⁻",
+       "HCO₃⁻ + (AG − 12): what HCO₃⁻ would be without the added acid. >26–30 = alkalosis underneath; <22 = NAGMA underneath"
+      ],
+      [
+       "Shortcut",
+       "Na⁺ − Cl⁻ − 36 (normal 0 ± 6) gives the same answer without needing HCO₃⁻"
       ]
      ]
     },
@@ -3641,6 +3714,14 @@
       [
        "Low albumin ICU patient",
        "Na 138, Cl 106, HCO₃⁻ 18, albumin 2.0 → AG 14 looks normal; corrected 14 + 5 = 19: hidden HAGMA"
+      ],
+      [
+       "DKA after lots of saline",
+       "Na 140, Cl 115, HCO₃⁻ 8 → AG 17. Delta ratio 5 ÷ 16 ≈ 0.3–0.4: mostly hyperchloraemic NAGMA now, ketones being cleared"
+      ],
+      [
+       "Septic shock + diarrhoea",
+       "Na 136, Cl 110, HCO₃⁻ 10 → AG 16. Delta ratio 4 ÷ 14 ≈ 0.3 with lactate up → mixed lactic HAGMA + NAGMA (ratio <0.4 because the lactate rise is small vs the stool bicarbonate loss)"
       ]
      ]
     },
@@ -3649,15 +3730,23 @@
      "items": [
       "Always correct the AG for albumin in ICU patients; low albumin hides a high gap",
       "Some labs include K⁺ in the AG; then normal is about 4 higher",
-      "A low anion gap: think low albumin, lab error, myeloma (cationic paraprotein), lithium or bromide"
+      "A low anion gap: think low albumin, lab error, myeloma (cationic paraprotein), lithium or bromide",
+      "Only calculate the delta ratio once you've confirmed a HAGMA; always on the albumin-corrected gap",
+      "Low ratio = extra NAGMA; high ratio = HCO₃⁻ started high (metabolic alkalosis or chronic CO₂ retention)",
+      "Ratio > 1 in pure HAGMA because ~50% of buffering is intracellular",
+      "Limitation: four measured electrolytes each with error, and 'normal' AG and HCO₃⁻ vary by lab and patient – use it as a clue, never alone"
      ]
     }
    ],
-   "pearl": "AG = Na − Cl − HCO₃; +2.5 per g/dL albumin below 4; delta ratio 0.4 / 0.8 / 2.",
+   "pearl": "Delta ratio = (AG − 12) ÷ (24 − HCO₃⁻): <0.4 NAGMA · 0.4–0.8 mixed · 1–2 pure HAGMA · >2 + alkalosis. Low = extra acid loss, high = bicarb started high.",
    "refs": [
     {
      "title": "Figge J et al. Anion gap and hypoalbuminemia. Crit Care Med 1998",
      "url": "https://doi.org/10.1097/00003246-199811000-00019"
+    },
+    {
+     "title": "Rastegar A. Use of the ΔAG/ΔHCO₃⁻ ratio in the diagnosis of mixed acid-base disorders. J Am Soc Nephrol 2007",
+     "url": "https://doi.org/10.1681/ASN.2006121408"
     },
     {
      "title": "LITFL: Delta ratio",
@@ -3673,8 +3762,8 @@
     }
    ],
    "created": "2026-11-23",
-   "updated": "2026-12-02",
-   "seen": 2
+   "updated": "2026-12-03",
+   "seen": 3
   },
   {
    "id": "abg-nagma-osmolar-gap",
