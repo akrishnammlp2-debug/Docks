@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-02",
-  "topic": "cats",
-  "topicName": "Cats",
+  "date": "2026-12-03",
+  "topic": "finance",
+  "topicName": "Personal finance",
   "kind": "fact",
-  "title": "A cat's purr may not need a brain signal",
-  "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
+  "title": "The \"Rule of 72\" is over 500 years old",
+  "text": "To guess how long money takes to double, people divide 72 by the yearly interest rate, and this shortcut appears in a book printed in Venice in 1494. The friar and mathematician Luca Pacioli wrote it in his Summa de Arithmetica: at 6 per cent a year, 72 divided by 6 gives 12 years. The exact answer is about 11.9 years, so the shortcut is remarkably close. Oddly, 70 is closer to the true maths (100 times the natural log of 2 is about 69.3), but 72 often gives better answers at everyday rates, and later mathematicians such as Tartaglia found Pacioli's reason for choosing it puzzling.",
   "source": {
-   "title": "Cats purr differently than previously thought (University of Vienna)",
-   "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
+   "title": "A Napierian logarithm before Napier (MacTutor, University of St Andrews)",
+   "url": "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
-   "credit": "George Chernilevsky (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacioli.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
+   "credit": "Jacopo de' Barbari (c. 1500), public domain (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-02",
+   "topic": "cats",
+   "topicName": "Cats",
+   "kind": "fact",
+   "title": "A cat's purr may not need a brain signal",
+   "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
+   "source": {
+    "title": "Cats purr differently than previously thought (University of Vienna)",
+    "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
+    "credit": "George Chernilevsky (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-01",
    "topic": "nature",
@@ -256,18 +273,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiktaalik_roseae_life_restor.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
     "credit": "Zina Deretsky, National Science Foundation, public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-18",
-   "topic": "dota2",
-   "topicName": "Dota 2",
-   "kind": "fact",
-   "title": "Dota's prize pool grew 25x, paid by fans",
-   "text": "The first International in 2011 had a $1.6 million prize pool, with Natus Vincere taking $1 million. In 2013 Valve began selling the Compendium, a digital book where each purchase added a flat $2.50 to the pool, and that year's total reached about $2.87 million. By 2014 fan buying had pushed it to roughly $10.9 million, and in 2021 the pool hit a record $40,018,195, with Team Spirit collecting $18.2 million, the biggest single prize in esports history. From 2016 the Battle Pass took over, putting 25 percent of its proceeds into the pot.",
-   "source": {
-    "title": "One Esports: How the prize pools for The International became the biggest in esports",
-    "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
    }
   }
  ]
