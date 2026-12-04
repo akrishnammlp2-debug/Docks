@@ -3,6 +3,19 @@
   "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
   "items": [
     {
+      "id": "3676657",
+      "added": "2026-12-04",
+      "topic": "CXR AP vs PA",
+      "title": "The measurement of heart size in the antero-posterior chest radiograph",
+      "journal": "Br J Radiol",
+      "year": 1987,
+      "type": "Other",
+      "why": "CT model plus patient films showing how much the heart grows on AP vs PA, and the cut-offs (CTR about 55%) for judging heart size on an AP film",
+      "doi": "10.1259/0007-1285-60-718-981",
+      "pmid": "3676657",
+      "url": "https://doi.org/10.1259/0007-1285-60-718-981"
+    },
+    {
       "id": "3415106",
       "added": "2026-12-04",
       "topic": "hepatojugular reflux",

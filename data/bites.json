@@ -6635,6 +6635,114 @@
       "created": "2026-12-01",
       "updated": "2026-12-01",
       "seen": 1
+    },
+    {
+      "id": "cxr-ap-vs-pa",
+      "cat": "Other",
+      "title": "Chest X-ray: AP vs PA view",
+      "aliases": [
+        "AP vs PA",
+        "PA view",
+        "AP view",
+        "portable CXR",
+        "CXR projection",
+        "chest radiograph projection",
+        "supine film"
+      ],
+      "summary": "The view is named after the direction the beam travels. PA (back to front, patient standing facing the detector) is the standard film; AP (front to back, detector behind the patient) is used when the patient is too sick to stand, so most portable ICU and ward films are AP. The main reason it matters: the heart sits in front, so on an AP film it is further from the detector and looks bigger, and you cannot call cardiomegaly on an AP film the usual way.",
+      "sections": [
+        {
+          "h": "How each is taken",
+          "rows": [
+            [
+              "PA",
+              "Erect, chest against the detector, tube behind at about 180 cm (6 ft), shoulders rolled forward, full inspiration"
+            ],
+            [
+              "AP",
+              "Tube in front, detector behind; erect in bed, semi-erect or supine; usually a portable machine at a shorter, variable distance (about 100 cm)"
+            ],
+            [
+              "Why PA is preferred",
+              "Less heart magnification, sharper image, scapulae out of the way, lower breast dose"
+            ]
+          ]
+        },
+        {
+          "h": "How to tell them apart (best signs first)",
+          "rows": [
+            [
+              "Label",
+              "AP films are normally marked AP / supine / portable by the radiographer; PA usually carries no label because it is the default"
+            ],
+            [
+              "Scapulae",
+              "PA: rolled forward off the lung fields. AP: medial borders overlap the upper lateral lung fields"
+            ],
+            [
+              "Heart size",
+              "AP magnifies the heart, so it looks larger than on a PA of the same patient"
+            ],
+            [
+              "Clavicles",
+              "AP: tend to look more horizontal and project higher, above the apices. PA: slope down medially and cross the apices"
+            ],
+            [
+              "Gastric bubble / fluid levels",
+              "An air-fluid level in the stomach means erect; no level and gas spread over the front suggests supine (separate question from AP/PA, but supine films are always AP)"
+            ],
+            [
+              "Monitoring and lines",
+              "ECG leads, ETT, central lines, drains point to a portable AP film"
+            ]
+          ]
+        },
+        {
+          "h": "Heart size: the practical rule",
+          "items": [
+            "CTR above 0.5 on a good PA film = cardiomegaly",
+            "On an AP film a normal heart can look enlarged, so do not label cardiomegaly from a CTR just over 0.5",
+            "A normal-sized heart on an AP film is useful: if it is not big on AP, it is not big",
+            "Kabala and Wilde (1987) suggested a CTR cut-off of about 55% for erect AP films",
+            "Supine AP films also make the mediastinum look wider and blood flow look more even between upper and lower zones"
+          ]
+        },
+        {
+          "h": "Why it matters to the anaesthetist",
+          "items": [
+            "Pre-op and ICU films are often AP: avoid over-calling cardiomegaly or a widened mediastinum",
+            "Supine films hide effusions (diffuse haze, no meniscus) and pneumothorax (anterior air, deep sulcus sign)",
+            "Always check the projection before comparing two films; an AP and a PA of the same chest are not directly comparable"
+          ]
+        },
+        {
+          "h": "Points for the exam / viva",
+          "items": [
+            "First line of any CXR: name, date, projection (AP/PA), erect or supine, then quality (RIPE: rotation, inspiration, picture/penetration, exposure)",
+            "Quickest bedside check when unlabelled: look at the scapulae",
+            "One-liner: 'This is likely a PA film, since there is no AP label and the scapulae are clear of the lung fields; heart size can therefore be judged by the CTR'",
+            "Do not call cardiomegaly on an AP film unless the heart is clearly big"
+          ]
+        }
+      ],
+      "pearl": "Scapulae on the lungs = AP. And a heart that is normal on AP is truly normal.",
+      "refs": [
+        {
+          "title": "Radiology Masterclass: Chest X-ray quality, projection",
+          "url": "https://radiologymasterclass.co.uk/tutorials/chest/chest_quality/chest_xray_quality_projection"
+        },
+        {
+          "title": "Radiopaedia: AP chest x-ray",
+          "url": "https://radiopaedia.org/articles/ap-chest-x-ray"
+        },
+        {
+          "title": "Kabala JE, Wilde P. The measurement of heart size in the antero-posterior chest radiograph. Br J Radiol 1987",
+          "url": "https://doi.org/10.1259/0007-1285-60-718-981"
+        }
+      ],
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "seen": 1
     }
   ]
 }
