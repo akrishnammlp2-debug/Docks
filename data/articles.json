@@ -118,45 +118,6 @@
    "doi": "10.1016/j.bjae.2026.01.004",
    "pmid": "42003958",
    "url": "https://doi.org/10.1016/j.bjae.2026.01.004"
-  },
-  {
-   "id": "29090733",
-   "added": "2026-11-27",
-   "topic": "phenylephrine",
-   "title": "International consensus statement on the management of hypotension with vasopressors during caesarean section under spinal anaesthesia",
-   "journal": "Anaesthesia",
-   "year": 2018,
-   "type": "Guideline",
-   "why": "The standard reference for phenylephrine at caesarean: infusion rates, bolus doses, BP targets and handling bradycardia.",
-   "doi": "10.1111/anae.14080",
-   "pmid": "29090733",
-   "url": "https://doi.org/10.1111/anae.14080"
-  },
-  {
-   "id": "31080666",
-   "added": "2026-11-27",
-   "topic": "AF after oesophagectomy",
-   "title": "New-onset atrial fibrillation after esophagectomy for cancer.",
-   "journal": "J Thorac Dis",
-   "year": 2019,
-   "type": "Review",
-   "why": "Short free review on why AF happens after oesophagectomy, its link with leak and pneumonia, and how to work it up.",
-   "doi": "10.21037/jtd.2019.02.03",
-   "pmid": "31080666",
-   "url": "https://doi.org/10.21037/jtd.2019.02.03"
-  },
-  {
-   "id": "34795950",
-   "added": "2026-11-27",
-   "topic": "oesophagectomy",
-   "title": "Peri-operative approach to esophagectomy: a narrative review from the anesthesiological standpoint.",
-   "journal": "J Thorac Dis",
-   "year": 2021,
-   "type": "Review",
-   "why": "Free review covering pre-op risk, OLV and protective ventilation, fluids, monitoring and analgesia for open and minimally invasive oesophagectomy.",
-   "doi": "10.21037/jtd-21-940",
-   "pmid": "34795950",
-   "url": "https://doi.org/10.21037/jtd-21-940"
   }
  ]
 }
