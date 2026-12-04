@@ -644,52 +644,6 @@
     "title": "The Metropolitan Museum of Art",
     "url": "https://www.metmuseum.org/toah/works-of-art/50.164"
    }
-  },
-  {
-   "date": "2026-11-20",
-   "title": "The Birth of Venus",
-   "artist": "Sandro Botticelli",
-   "artistLife": "Italian (Florentine), 1445–1510",
-   "year": "c. 1485",
-   "medium": "Tempera on canvas",
-   "size": "172.5 × 278.5 cm (about 1.7 m by 2.8 m, wider than a double bed)",
-   "where": "Uffizi Gallery, Florence, Italy",
-   "movement": "Early Italian Renaissance",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
-    "credit": "Uffizi Gallery, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "The Roman goddess of love, Venus, has just arrived on the shore of Cyprus, standing on a giant scallop shell. On the left, the wind god Zephyr, wrapped around a female figure, blows her gently ashore with a shower of roses. On the right, a young woman in a flowery dress hurries forward with a cloak to cover her."
-    },
-    {
-     "h": "The artist",
-     "p": "Botticelli was a Florentine painter who worked in the city's busy workshops and became one of the best-loved painters of his generation. He is known for graceful figures drawn with a flowing, elegant outline. This picture and his \"Primavera\" are his two most famous mythological works."
-    },
-    {
-     "h": "The time",
-     "p": "Florence in the late 1400s was a rich trading city where powerful families like the Medici paid for art and for scholars who were rediscovering ancient Greek and Roman stories. The Uffizi says a Medici commission is very likely, though nothing is written about the painting until 1550, when the biographer Vasari saw it at a Medici villa near Florence. The poet Agnolo Poliziano, who moved in those circles, may have suggested the subject. Painting a nearly life-size nude goddess from classical myth, not a saint, was a bold thing at the time."
-    },
-    {
-     "h": "What's special",
-     "p": "Most paintings of this period were on wooden panels, but this one is on canvas, a cheaper and lighter surface often used for decorative works in noble homes. Botticelli used tempera (pigment mixed with egg), which gives soft, matte colour, and added fine gold highlights in Venus's hair and in the trees. Her pose echoes ancient statues, and the embracing winds copy an ancient carved gem owned by Lorenzo de' Medici. The figures look almost weightless and the space is flat, more like a beautiful pattern than a window onto a real place."
-    },
-    {
-     "h": "Look for",
-     "p": "Trace Venus's long hair: it swirls down and the tips are touched with gold. Then look at the wind-blown roses and the shell edge, and notice how the sea is drawn as neat repeating little waves, like a decorative pattern."
-    }
-   ],
-   "source": {
-    "title": "Uffizi Galleries",
-    "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
-   }
   }
  ]
 }
