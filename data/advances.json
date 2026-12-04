@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43121061",
+   "doi": "10.1002/pan.70365",
+   "added": "2026-12-04",
+   "date": "2026-12-01",
+   "title": "Compression of Distal External Iliac Vein to Facilitate Ultrasound-Guided Femoral Central Venous Catheter Insertion in Infants: A Randomized Controlled Trial.",
+   "journal": "Paediatr Anaesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Paediatric",
+    "Haemodynamics"
+   ],
+   "summary": "103 infants under 1 year in a paediatric ICU had ultrasound-guided femoral central lines, with or without an assistant pressing on the external iliac vein just above the inguinal ligament. First-attempt success was 88% with compression against 57% without, and the median procedure time was shorter (195 vs 309 seconds).",
+   "why": "It is a free trick needing only an assistant's finger, worth trying for difficult femoral lines in infants."
+  },
+  {
+   "pmid": "43119719",
+   "doi": "10.1111/anae.70458",
+   "added": "2026-12-04",
+   "date": "2026-12-01",
+   "title": "Analgesic benefit of perineural catheters for interscalene brachial plexus block when used in conjunction with multimodal analgesia: a systematic review and meta-analysis with trial sequential analysis.",
+   "journal": "Anaesthesia",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "16 trials (1191 shoulder surgery patients) compared a continuous catheter with a single injection for interscalene block. Rest pain at 24 hours was only 0.8 points lower with a catheter, too small to matter clinically, and there was no clear difference when patients also had multimodal analgesia or at 48 and 72 hours. The evidence was rated very low quality.",
+   "why": "A single-shot block with good multimodal analgesia may be enough for many shoulder cases, avoiding catheter cost and care, and it makes a good viva discussion."
+  },
+  {
+   "pmid": "43118672",
+   "doi": "10.1016/j.jclinane.2026.112382",
+   "added": "2026-12-04",
+   "date": "2026-12-01",
+   "title": "Intertransverse process block versus thoracic paravertebral block for postoperative analgesia after laparoscopic radical gastrectomy: A randomized non-inferiority trial.",
+   "journal": "J Clin Anesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "138 patients having laparoscopic radical gastrectomy were randomised to bilateral intertransverse process block or thoracic paravertebral block at T7-8, each with 20 mL of 0.375% ropivacaine per side. Movement pain over the first 24 hours with the intertransverse block stayed within the preset non-inferiority margin, the block was quicker to perform, and neither group had serious adverse events.",
+   "why": "The intertransverse process block is a newer, more superficial alternative to paravertebral block that is useful to know for regional anaesthesia vivas, though this is a single-centre trial."
+  },
+  {
+   "pmid": "43120611",
+   "doi": "10.1186/s13054-026-06296-z",
+   "added": "2026-12-04",
+   "date": "2026-09-11",
+   "title": "Artificial intelligence-assisted point-of-care ultrasound training in novice learners: a systematic review and quality appraisal of controlled trials.",
+   "journal": "Crit Care",
+   "type": "Systematic review",
+   "area": "Critical care",
+   "tags": [
+    "Education"
+   ],
+   "summary": "Six controlled studies (293 novices), all on cardiac ultrasound, compared AI-assisted training with usual teaching. AI help matched or improved image acquisition, mainly for harder apical views, but in one non-inferiority trial fewer AI-trained learners produced images good enough to interpret (50% vs 82%). Certainty of evidence was low to very low.",
+   "why": "While learning POCUS, AI guidance can help with probe handling but does not replace supervised teaching in image interpretation."
+  },
   {
    "pmid": "43113442",
    "doi": "10.1016/j.bja.2026.10.018",
