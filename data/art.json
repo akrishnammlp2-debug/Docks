@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-03",
-  "title": "Interior with a Young Woman Seen from the Back",
-  "artist": "Vilhelm Hammershøi",
-  "artistLife": "Danish, 1864–1916",
-  "year": "1903–04",
-  "medium": "Oil on canvas",
-  "size": "60.5 × 50.5 cm (about the size of a small tray, a painting you could hold in your arms)",
-  "where": "Randers Kunstmuseum (Randers Museum of Art), Randers, Denmark",
-  "movement": "Danish Symbolist-leaning interior painting, c. 1900",
-  "fame": "hidden gem",
+  "date": "2026-12-04",
+  "title": "The Arnolfini Portrait",
+  "artist": "Jan van Eyck",
+  "artistLife": "Netherlandish, c. 1390–1441",
+  "year": "1434",
+  "medium": "Oil on oak panel",
+  "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
+  "where": "The National Gallery, London",
+  "movement": "Early Netherlandish painting (Northern Renaissance)",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg",
-   "credit": "Randers Kunstmuseum, public domain (image: Wikimedia Commons)",
-   "focus": "center 40%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+   "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
+   "focus": "center 30%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A young woman stands with her back to us in a plain, quiet room. Everything is soft grey, with just touches of blue, yellow and brown. The room is built from straight up-and-down and side-to-side lines, and the only gentle curves are her body and a white-and-blue porcelain tureen on a cabinet."
+    "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
    },
    {
     "h": "The artist",
-    "p": "Vilhelm Hammershøi was a Danish painter, remembered as the painter of quiet rooms. He lived from 1864 to 1916 and became one of Denmark's most important artists around 1900. The woman here is his wife, Ida, whom he painted again and again with her face turned away."
+    "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
    },
    {
     "h": "The time",
-    "p": "The room is the couple's own home at Strandgade 30 in Copenhagen, where they lived from about 1899 to 1909. Around 1900 many homes were crammed with heavy furniture and busy decoration. Hammershøi's calm, nearly empty rooms went the other way, and the look is now seen as an early taste of Scandinavian design."
+    "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
    },
    {
     "h": "What's special",
-    "p": "Nothing dramatic happens, and that is the point. He builds the whole mood from grey tones and sunlight. A window we cannot see lights her neck and the walls, and the light even shows dust floating in the air that would otherwise stay hidden. Because we cannot see her face, we are free to imagine what she is thinking."
+    "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
    },
    {
     "h": "Look for",
-    "p": "Notice the patch of sunlight on her neck and on the wall. Then find the white-and-blue tureen on the cabinet, the one bright, curvy object in a room of straight lines."
+    "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
    }
   ],
   "source": {
-   "title": "Randers Kunstmuseum",
-   "url": "https://randerskunstmuseum.dk/hammershoi-interior-med-ung-kvinde-det-fra-ryggen/"
+   "title": "The National Gallery, London",
+   "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
   }
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "title": "Interior with a Young Woman Seen from the Back",
+   "artist": "Vilhelm Hammershøi",
+   "artistLife": "Danish, 1864–1916",
+   "year": "1903–04",
+   "medium": "Oil on canvas",
+   "size": "60.5 × 50.5 cm (about the size of a small tray, a painting you could hold in your arms)",
+   "where": "Randers Kunstmuseum (Randers Museum of Art), Randers, Denmark",
+   "movement": "Danish Symbolist-leaning interior painting, c. 1900",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg",
+    "credit": "Randers Kunstmuseum, public domain (image: Wikimedia Commons)",
+    "focus": "center 40%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A young woman stands with her back to us in a plain, quiet room. Everything is soft grey, with just touches of blue, yellow and brown. The room is built from straight up-and-down and side-to-side lines, and the only gentle curves are her body and a white-and-blue porcelain tureen on a cabinet."
+    },
+    {
+     "h": "The artist",
+     "p": "Vilhelm Hammershøi was a Danish painter, remembered as the painter of quiet rooms. He lived from 1864 to 1916 and became one of Denmark's most important artists around 1900. The woman here is his wife, Ida, whom he painted again and again with her face turned away."
+    },
+    {
+     "h": "The time",
+     "p": "The room is the couple's own home at Strandgade 30 in Copenhagen, where they lived from about 1899 to 1909. Around 1900 many homes were crammed with heavy furniture and busy decoration. Hammershøi's calm, nearly empty rooms went the other way, and the look is now seen as an early taste of Scandinavian design."
+    },
+    {
+     "h": "What's special",
+     "p": "Nothing dramatic happens, and that is the point. He builds the whole mood from grey tones and sunlight. A window we cannot see lights her neck and the walls, and the light even shows dust floating in the air that would otherwise stay hidden. Because we cannot see her face, we are free to imagine what she is thinking."
+    },
+    {
+     "h": "Look for",
+     "p": "Notice the patch of sunlight on her neck and on the wall. Then find the white-and-blue tureen on the cabinet, the one bright, curvy object in a room of straight lines."
+    }
+   ],
+   "source": {
+    "title": "Randers Kunstmuseum",
+    "url": "https://randerskunstmuseum.dk/hammershoi-interior-med-ung-kvinde-det-fra-ryggen/"
+   }
+  },
   {
    "date": "2026-12-02",
    "title": "Along the River During the Qingming Festival",
