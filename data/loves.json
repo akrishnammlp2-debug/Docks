@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
   "topics": [
     {
@@ -64,23 +64,40 @@
     }
   ],
   "today": {
-    "date": "2026-12-04",
-    "topic": "nba",
-    "topicName": "NBA",
+    "date": "2026-12-05",
+    "topic": "cooking",
+    "topicName": "Cooking & nutrition",
     "kind": "fact",
-    "title": "The 'no hot hand' proof had a hidden maths trap",
-    "text": "In 1985, psychologists studied shooting data, including the Philadelphia 76ers' 1980-81 field goals, and concluded that the basketball \"hot hand\" is an illusion. About three decades later, economists Joshua Miller and Adam Sanjurjo found a sneaky bias in how streaks had been counted. Flip a fair coin just three times, work out the share of heads that follow a head, and the average across all possible runs is 5 in 12, not one half. Correcting for this in the original study's controlled shooting test turned a tiny edge after three hits into roughly 13 percentage points, though statisticians still argue about how hot a hand really gets.",
+    "title": "Onion tears start with a pressure burst",
+    "text": "Cornell engineers filmed onions being cut with high-speed cameras and found that the knife first squeezes the onion, building up pressure until the skin gives way and a fine mist shoots out. The droplets leave at an estimated 5 to 40 metres per second, while the professional chefs they filmed sliced at only about 1 metre per second. The spray can reach about two-thirds of a metre into the air, carrying the irritant towards your eyes. Their kitchen tip: use a sharp knife and cut slowly.",
     "source": {
-      "title": "Miller & Sanjurjo, Surprised by the Hot Hand Fallacy? (Econometrica 2018, open copy)",
-      "url": "https://ar5iv.labs.arxiv.org/html/1902.01265"
+      "title": "Cornell Chronicle: 'Mist opportunity' reveals how onions make cooks cry (2025)",
+      "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
     },
     "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
-      "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
-      "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
+      "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
+      "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
     }
   },
   "history": [
+    {
+      "date": "2026-12-04",
+      "topic": "nba",
+      "topicName": "NBA",
+      "kind": "fact",
+      "title": "The 'no hot hand' proof had a hidden maths trap",
+      "text": "In 1985, psychologists studied shooting data, including the Philadelphia 76ers' 1980-81 field goals, and concluded that the basketball \"hot hand\" is an illusion. About three decades later, economists Joshua Miller and Adam Sanjurjo found a sneaky bias in how streaks had been counted. Flip a fair coin just three times, work out the share of heads that follow a head, and the average across all possible runs is 5 in 12, not one half. Correcting for this in the original study's controlled shooting test turned a tiny edge after three hits into roughly 13 percentage points, though statisticians still argue about how hot a hand really gets.",
+      "source": {
+        "title": "Miller & Sanjurjo, Surprised by the Hot Hand Fallacy? (Econometrica 2018, open copy)",
+        "url": "https://ar5iv.labs.arxiv.org/html/1902.01265"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
+        "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
+      }
+    },
     {
       "date": "2026-12-03",
       "topic": "finance",
