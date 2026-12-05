@@ -2477,7 +2477,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <div class="reader" id="reader" hidden></div>
 <script>
 'use strict';
-const APP_VERSION = '6.46 · ARISCAT';
+const APP_VERSION = '6.47 · Attendance 8 AM';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -2867,7 +2867,7 @@ function tbanArt(ph) {
    This device writes push/<device>.json to the private sync repository: its push subscription plus the next 3 days
    of reminders. A GitHub job there sends each one when it's due (checked every 30 minutes). */
 const VAPID_PUB = 'BPJZfLn1uUvBEClxeSbI1x_ZL4Yf9EvL6DkDfPEP2Qepc43Ny8nmmCix5VKTx2FqnkBI1FH4cB6PrTKTdD0RIkQ';
-const NOTIF_TYPES = [['nRoutines', 'Morning & night routines (8 AM, 9 PM)', true], ['nCreatine', 'Creatine if missed (with the 9 PM routine)', true], ['nPlants', 'Plant watering (in the 8 AM note)', true], ['nCat', 'Cat food running low (10 AM)', true], ['nGroc', 'Groceries due (Saturday 9 AM, or any day 3+ staples are due, 6 PM)', true], ['nClasses', 'Class or presentation tomorrow (8 PM)', true], ['nDuty', 'Emergency duty tomorrow (8 PM)', true], ['nReminders', 'My reminders, on the day (9 AM)', true], ['nDelivery', 'Parcel arriving today (9 AM)', true], ['nAttend', 'Hospital attendance (9 AM, again at 10 if not done)', true], ['nReleases', 'Release day for things you asked to be reminded about (9:30 AM)', true], ['nStreak', 'Off-Instagram badge unlocked (9 AM on the day)', true], ['nDaily', 'Fact & painting of the day (7 AM)', false]];
+const NOTIF_TYPES = [['nRoutines', 'Morning & night routines (8 AM, 9 PM)', true], ['nCreatine', 'Creatine if missed (with the 9 PM routine)', true], ['nPlants', 'Plant watering (in the 8 AM note)', true], ['nCat', 'Cat food running low (10 AM)', true], ['nGroc', 'Groceries due (Saturday 9 AM, or any day 3+ staples are due, 6 PM)', true], ['nClasses', 'Class or presentation tomorrow (8 PM)', true], ['nDuty', 'Emergency duty tomorrow (8 PM)', true], ['nReminders', 'My reminders, on the day (9 AM)', true], ['nDelivery', 'Parcel arriving today (9 AM)', true], ['nAttend', 'Hospital attendance (8 AM, again at 9 if not done)', true], ['nReleases', 'Release day for things you asked to be reminded about (9:30 AM)', true], ['nStreak', 'Off-Instagram badge unlocked (9 AM on the day)', true], ['nDaily', 'Fact & painting of the day (7 AM)', false]];
 const nOn = k => { const S = state.settings, d = NOTIF_TYPES.find(x => x[0] === k); return S[k] === undefined ? d[2] : !!S[k]; };
 const pushSub = () => { try { return JSON.parse(localStorage.getItem('studydesk.pushSub') || 'null'); } catch (_) { return null; } };
 const isStandalone = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
@@ -2928,8 +2928,8 @@ function notifSchedule() { const out = []; const t = today(); const nowMs = Date
     if (nOn('nDuty')) { const roles = dutiesFor(tm); if (roles.length) push('duty|' + tm, day, 20, '🩺 Emergency duty tomorrow', roles.join(', ') + ' · ' + dDow(tm) + ' ' + dShort(tm), 'roster', 5); }
     // my reminders, 9 AM on the due day
     if (nOn('nReminders')) REMS().forEach(r => { try { const st = remStatus(r); const p = st.p; if (!p) return; if ((p.due === day) || (i === 0 && st.s === 'late')) push('rem|' + r.id + '|' + p.key, day, 9, '🔔 Reminder', r.title + (st.s === 'late' && i === 0 ? ' (overdue)' : ''), 'reminders'); } catch (_) {} });
-    // hospital attendance, 9 AM and 10 AM until ticked
-    if (nOn('nAttend') && state.settings.attOn !== false && !(state.attDone || {})[day]) { push('att|' + day, day, 9, '🏥 Hospital attendance', 'Log in your attendance for today', 'today'); push('att2|' + day, day, 10, '🏥 Attendance still to do', 'Quick reminder to log in your hospital attendance', 'today'); }
+    // hospital attendance, 8 AM and 9 AM until ticked (v6.47: moved up from 9/10 at her request, 5 Dec 2026)
+    if (nOn('nAttend') && state.settings.attOn !== false && !(state.attDone || {})[day]) { push('att|' + day, day, 8, '🏥 Log in your attendance', 'Hospital attendance for today, before anything else', 'today'); push('att2|' + day, day, 9, '🏥 Attendance still to do', 'Quick reminder to log in your hospital attendance', 'today'); }
     // releases she asked to be reminded about
     if (nOn('nReleases')) ((D.upcoming && D.upcoming.items) || []).filter(u => (state.upWatch || {})[u.id] && u.date === day).forEach(u => push('up|' + u.id, day, 9, MT(u.type)[1] + ' Out today', u.title + (u.where ? ' · ' + u.where : ''), 'others', 30));
     // off-Instagram badge days
@@ -3235,7 +3235,7 @@ function pageToday() {
   const S = state.settings;
   add(timerCard(), 100);
   add(upHTML, upSoon === 0 ? by({ morning: 97, night: 60, all: 75 }) : upSoon === 1 ? by({ evening: 88, night: 80, all: 62 }) : 45);
-  add(attCard(), by({ morning: 94, day: 90, all: 70 }));
+  add(attCard(), 99); /* v6.47: top of Today from 8 AM until ticked, just under a running study timer */
   add(habitCard(), by({ morning: 92, evening: 86, night: 84, day: 40 }));
   add(biteRevCard(), by({ evening: 89, night: 70, day: 66, morning: 46 }));
   add(flashCard(), by({ evening: 82, night: 64, day: 63, morning: 48 }), 1);
@@ -3599,7 +3599,7 @@ function careInfo(c) { const last = (state.catCare || {})[c.id]; if (!last) retu
   const days = Math.round((new Date(next + 'T12:00') - new Date(today() + 'T12:00')) / 864e5); return { last, next, days, every, soon: days <= 3 }; }
 const careWhen = i => i.days < 0 ? 'due now' : i.days === 0 ? 'due today' : `in ${plural(i.days, 'day')}`;
 const careDue = () => state.settings.careOn === false ? [] : CAT_CARE.map(c => [c, careInfo(c)]).filter(([, i]) => i && i.soon);
-const ATT_FROM = 9;
+const ATT_FROM = 8;
 function attCard() { if (state.settings.attOn === false || (state.attDone || {})[today()] || new Date().getHours() < ATT_FROM) return '';
   return `<div class="sec"><div class="card cat-due att-due"><span class="cat-due-i" aria-hidden="true">🏥</span><span class="cat-tx"><b>Log in your hospital attendance</b><span>Tick it off once it's done</span></span><button type="button" class="btn small" data-act="att-done">Done</button></div></div>`; }
 function catTodayCard() { const due = catFoods().map(f => [f, catInfo(f)]).filter(([, i]) => i && i.soon); const care = careDue(); if (!due.length && !care.length) return '';
@@ -4437,7 +4437,7 @@ function pageBackup() {
     <label class="row toggle"><span>Gentle habit reminders on Today</span><input type="checkbox" data-setting="habitsOn" ${S.habitsOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Skip the night routine on duty days (not counted in the month ring or sunflower)</span><input type="checkbox" data-setting="dutySkipOn" ${S.dutySkipOn !== false ? 'checked' : ''}></label>
     <button type="button" class="row" data-act="icon-sheet"><span>Icon style</span><span class="r-v">${iconPackId() === 'classic' ? 'Original' : (D.icons && D.icons[iconPackId()] ? D.icons[iconPackId()].name : '')}</span>${CHEV}</button>
-    <label class="row toggle"><span>Hospital attendance reminder on Today (from 9 AM)</span><input type="checkbox" data-setting="attOn" ${S.attOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Hospital attendance reminder on Today (from 8 AM)</span><input type="checkbox" data-setting="attOn" ${S.attOn !== false ? 'checked' : ''}></label>
     ${fold('settings', 'More settings', `<label class="row toggle"><span>Send books, films, series & games from Brain dump to Off duty</span><input type="checkbox" data-setting="mediaOn" ${S.mediaOn !== false ? 'checked' : ''}></label>
     
     <label class="row toggle"><span>Festive look (10 days before a festival) and season look</span><input type="checkbox" data-setting="festOn" ${S.festOn !== false ? 'checked' : ''}></label>

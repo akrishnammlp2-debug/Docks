@@ -183,3 +183,6 @@ It is built only for her and will never be monetised.
 ## Plant dial (v6.41, 1 Dec 2026)
 - From her own picture: the habit plant now grows out of a glass cup (cream, brown and dark soil layers) with coffee-bean leaves in copper tones; still a golden sunflower at 21 good days (`plantSVG`, same stages).
 - `plantDial(P, size)` (used by `plantBlock(false)`: Today habit card and This month): plant in the middle, inner ring = morning habits, outer ring = night habits (one piece each, filled when ticked today; striped on duty nights; faint when an every-N habit isn't due), dots round the edge = days of this month (green = good day, today bigger). Tapping a piece ticks the habit (`hab-tick`; the month sheet redraws in place). At 100% of today's habits the cup smiles. She found Apple-style one-ring-per-habit overwhelming, so keep it to two rings. Switch `settings.plantDialOn` (off = plant only). Test: `tools/checks/plant_dial_test.py`.
+
+## Attendance first (v6.47, 5 Dec 2026)
+- Hospital attendance is a priority: phone note at **8 AM** ("🏥 Log in your attendance"), a follow-up at 9 AM if not ticked; the Today card shows from 8 AM (`ATT_FROM`) with score 99, so it sits at the top (only a running study timer is above it). Switches unchanged (`nAttend`, `settings.attOn`). Test: `tools/checks/attendance_test.py`.

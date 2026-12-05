@@ -1,6 +1,6 @@
 // Inemuri (formerly Study Desk / Docks) offline support. Bump CACHE whenever index.html, icons or manifest change.
 // The data folder is NOT cached here: the app keeps its own saved copy of each data file.
-const CACHE = 'study-desk-v224';
+const CACHE = 'study-desk-v225';
 const FONTS = 'inemuri-fonts'; // Google fonts, kept so the app looks right offline and doesn't wait for them (v6.31)
 const PICS = 'study-desk-pics'; // Off duty pictures (Wikimedia), kept a few days so they open instantly
 const PIC_DAYS = 3, PIC_MAX = 80;

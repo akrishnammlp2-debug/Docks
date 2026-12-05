@@ -77,7 +77,8 @@ if not QUICK:
                        ('Duty nights skip the night routine', ['duty_night_test.py']),
                        ('Plant dial', ['plant_dial_test.py']),
                        ('Thesis groups', ['thesis_group_test.py']),
-                       ('ARISCAT', ['ariscat_test.py'])]:
+                       ('ARISCAT', ['ariscat_test.py']),
+                      ('Attendance at 8 AM', ['attendance_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)
         out = (r.stdout + r.stderr).strip().splitlines()
         step(name, r.returncode == 0, ' | '.join([l for l in out if 'FAIL' in l or '=>' in l or 'Error' in l][:6]) or (out[-1] if out else ''))
