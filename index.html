@@ -1921,6 +1921,9 @@ a.dota-n .r-main{gap:3px}
 .wk-l{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}.wk-l li{display:flex;gap:10px;align-items:baseline;font-size:15px;color:var(--fg)}
 .bk-btns{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}.bk-btns .link{font-size:13px;color:var(--fg-2);background:none;border:0;padding:2px}
 .brev-b{flex-direction:row!important;gap:10px;margin:14px 0 4px}.brev-b .btn{flex:1}
+/* v6.48 FSRS answer buttons: four in a row, each with when it comes back */
+.srs-b{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 2px}.srs-g{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px!important;min-height:52px;line-height:1.15}.srs-g b{font-size:14px;font-weight:600}.srs-g small{font-size:11.5px;font-weight:600}.srs-1{background:rgba(214,83,83,.16)!important;color:inherit!important}.srs-2{background:rgba(224,165,38,.22)!important;color:inherit!important}.srs-3{background:rgba(47,140,95,.18)!important;color:inherit!important}.srs-4{background:rgba(47,110,170,.16)!important;color:inherit!important}.hm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 2px 0}.hm{min-height:120px;display:inline-block}.hm svg{display:block}.hm-f{margin:6px 0 0}.hm .ch-domain-text,.hm text{font:600 11px var(--font,system-ui)!important}
+.srs-f{margin:2px 0 0;text-align:center;font-size:11.5px}.srs-done{display:block;margin-top:8px}
 /* v5.65: Now home, swipe, freshness, settings search, Off duty tabs */
 .home-more{margin-top:2px}
 .home-rest{display:flex;flex-direction:column;gap:inherit}
@@ -2475,9 +2478,13 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <input type="file" id="coverFile" accept="image/*" hidden>
 <input type="file" id="otFile" accept="image/*" multiple hidden>
 <div class="reader" id="reader" hidden></div>
+<!-- v6.48 libraries kept in vendor/ so they work offline (see vendor/LICENSES.md); heat maps load d3 + cal-heatmap only when needed -->
+<script src="vendor/ts-fsrs.min.js"></script>
+<script src="vendor/chrono.min.js"></script>
+<script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.47 · Attendance 8 AM';
+const APP_VERSION = '6.51 · Smart revision, dates, heat maps';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -2543,7 +2550,7 @@ function normalise(s) {
   const n = { version: 2, subjects: s.subjects || [], topics: s.topics || [], log: s.log || [], todos: s.todos || [],
     events: s.events || [], otDone: s.otDone || {}, private: s.private || null,
     reminders: s.reminders || [], remDone: s.remDone || {}, remSeeded: s.remSeeded || {}, profile: s.profile || {}, loc: s.loc || null, weather: s.weather || null, advSeen: s.advSeen || '', advSaved: s.advSaved || {}, bookDone: s.bookDone || {}, myCases: s.myCases || {}, habits: Array.isArray(s.habits) ? s.habits : null, habitDone: s.habitDone || {}, sync: s.sync || null, active: s.active || null,
-    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, cardPts: s.cardPts || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, penInk: s.penInk || {}, inkLog: s.inkLog || {}, postDiary: Array.isArray(s.postDiary) ? s.postDiary : [], thesisSteps: s.thesisSteps || {},
+    dumps: Array.isArray(s.dumps) ? s.dumps : [], groceries: Array.isArray(s.groceries) ? s.groceries : null, loveMine: s.loveMine || {}, catOrdered: s.catOrdered || {}, attDone: s.attDone || {}, media: Array.isArray(s.media) ? s.media : [], upWatch: s.upWatch || {}, biteRev: s.biteRev || {}, osceSeen: s.osceSeen || {}, osceRev: s.osceRev && typeof s.osceRev === 'object' ? s.osceRev : {}, revDays: s.revDays && typeof s.revDays === 'object' ? s.revDays : {}, cardPts: s.cardPts || {}, flash: s.flash && typeof s.flash === 'object' ? s.flash : {}, fcPicks: s.fcPicks && typeof s.fcPicks === 'object' ? s.fcPicks : {}, fcDay: s.fcDay || null, thesisRec: s.thesisRec || {}, thesisDone: s.thesisDone || {}, thesisNo: s.thesisNo || {}, thesisWhy: s.thesisWhy || {}, thesisRead: s.thesisRead || {}, catCare: s.catCare || {}, pcDone: s.pcDone || {}, crSeen: s.crSeen || {}, artFav: s.artFav || {}, vstory: s.vstory || {}, presenting: s.presenting || {}, presPrep: s.presPrep || {}, portfolio: s.portfolio || {}, penDone: s.penDone || {}, packs: s.packs || {}, delSt: s.delSt || {}, readDone: s.readDone || {}, penInk: s.penInk || {}, inkLog: s.inkLog || {}, postDiary: Array.isArray(s.postDiary) ? s.postDiary : [], thesisSteps: s.thesisSteps || {},
     settings: { ...b.settings, ...(s.settings || {}) }, meta: { ...b.meta, ...(s.meta || {}) } };
   /* v5.50: she has been off Instagram since 6 Nov, not 13 Nov. Corrected once; a date she picks herself afterwards is left alone. */
   /* v5.97: Fudge's care dates as she told Claude on 26 Nov 2026 (vaccine a year ago, deworming 6 months ago; grooming counted from that day). Seeded once. */
@@ -2553,26 +2560,50 @@ function normalise(s) {
   if (!n.settings.igFix6) { if (n.settings.igSince === '2026-11-13') n.settings.igSince = '2026-11-06'; n.settings.igFix6 = 1; }
   return n;
 }
+var bootSlim = false; /* v6.51: localStorage held only the slim copy (see save) */
 function load() {
   let raw = null;
   try { raw = localStorage.getItem(KEY); } catch (e) { banners.info = "This phone isn't letting the app store data right now, so changes won't be kept. Try opening the app from the home screen."; return blank(); }
   if (!raw) return normalise(blank());
-  try { return normalise(JSON.parse(raw)); } catch (e) {
+  try { const j = JSON.parse(raw); bootSlim = !!(j && j.slimCopy); return normalise(j); } catch (e) {
     try { localStorage.setItem(KEY + '.unreadable-' + Date.now(), raw); } catch (_) {}
     banners.info = "Your saved data couldn't be read, so the app started empty. A copy was kept aside. Use Backup → Restore to bring back your last backup.";
     return blank();
   }
 }
 let state = load();
+/* v6.51 room to grow, part 2 (Apoorva, 5 Dec 2026): her own data (logs, cases, SLCM, revision, private files) is now also kept in
+   IndexedDB through Dexie (dfahlander, Apache-2.0, vendor/dexie.min.js): database 'inemuri-state', table kv, key 'state', value
+   { at, json }. localStorage stays as the fast first copy, so the app opens exactly as before. If localStorage is ever full, a slim
+   copy without the unlocked private files goes there (they unlock again from sync) and the full copy lives in IndexedDB, so a
+   save no longer fails. On start, the newer of the two copies wins (state.meta.savedAt), which also brings data back if iPhone
+   ever clears localStorage. Without IndexedDB everything works as before. */
+const sdb = (() => { try { if (!window.Dexie || !window.indexedDB) return null; const d = new window.Dexie('inemuri-state'); d.version(1).stores({ kv: '' }); return d; } catch (_) { return null; } })();
+let sdbOk = !!sdb, sdbT = 0, sdbJson = null;
+function sdbPut(json) { if (!sdb || !sdbOk) return; sdbJson = json; clearTimeout(sdbT);
+  sdbT = setTimeout(() => { const j = sdbJson; sdbJson = null; sdb.kv.put({ at: state.meta.savedAt || nowISO(), json: j }, 'state').catch(() => { sdbOk = false;
+    if (banners.slim) { banners.save = "Couldn't save. Your last change is only on screen and will be lost when the app closes. Try again, or export a backup from Backup & settings."; renderBanner(); } }); }, 250); }
+window.addEventListener('pagehide', () => { if (sdbJson && sdb && sdbOk) { clearTimeout(sdbT); sdb.kv.put({ at: state.meta.savedAt || nowISO(), json: sdbJson }, 'state').catch(() => {}); sdbJson = null; } });
+const stateReady = (async () => { if (!sdb) return;
+  try { const row = await sdb.kv.get('state'); const mine = state.meta.savedAt || '';
+    if (row && row.json && ((row.at || '') > mine || (bootSlim && (row.at || '') >= mine))) { const st = normalise(JSON.parse(row.json)); state = st; try { localStorage.setItem(KEY, row.json); } catch (_) {} render.stateFix = 1; }
+    else if (!row || (row.at || '') < mine) sdb.kv.put({ at: mine || nowISO(), json: JSON.stringify(state) }, 'state').catch(() => { sdbOk = false; });
+  } catch (_) { sdbOk = false; } })();
+stateReady.then(() => { if (render.stateFix && render.lastTab) { render.stateFix = 0; render(); } });
 function save() {
   try { stampAll(); } catch (_) {}
+  try { state.meta.savedAt = nowISO(); } catch (_) {}
+  let s = '';
   try {
-    const s = JSON.stringify(state);
+    s = JSON.stringify(state);
+    sdbPut(s);
     localStorage.setItem(KEY, s);
     if (localStorage.getItem(KEY) !== s) throw new Error('check failed');
-    if (banners.save) { banners.save = null; renderBanner(); }
+    if (banners.save || banners.slim) { banners.save = null; banners.slim = null; renderBanner(); }
     return true;
   } catch (e) {
+    /* localStorage full: keep a slim copy there (no unlocked private files) and the whole thing in IndexedDB */
+    if (s && sdb && sdbOk) { try { const slim = JSON.stringify({ ...state, private: null, slimCopy: 1 }); localStorage.setItem(KEY, slim); banners.slim = 1; if (banners.save) { banners.save = null; renderBanner(); } return true; } catch (_) {} }
     banners.save = "Couldn't save. Your last change is only on screen and will be lost when the app closes. Try again, or export a backup from Backup & settings.";
     renderBanner(); return false;
   }
@@ -2628,7 +2659,7 @@ const dataReady = (async () => {
   DATA_FILES.forEach(f => { if (!D[f]) delete DATA_H[f]; });
 })();
 /* the first screen waits for the saved copies, but never more than 1.5 s */
-const bootReady = Promise.race([dataReady.catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
+const bootReady = Promise.race([Promise.all([dataReady.catch(() => {}), stateReady.catch(() => {})]), new Promise(r => setTimeout(r, 1500))]);
 let dataTrimDay = today();
 async function loadData(manual) {
   let failed = 0, changed = 0; const newDay = dataTrimDay !== today(); dataTrimDay = today();
@@ -2760,7 +2791,8 @@ const dueTopics = () => state.settings.revisionsOn ? state.topics.map(t => ({ t,
 /* ---------- calendar items ---------- */
 const KINDS = {
   acad: { label: 'Academic', color: 'var(--k-acad)' }, posting: { label: 'Posting', color: 'var(--k-posting)' },
-  exam: { label: 'Exam', color: 'var(--k-exam)' }, duty: { label: 'Duty', color: 'var(--k-duty)' }, case: { label: 'Case', color: 'var(--k-case)' }
+  exam: { label: 'Exam', color: 'var(--k-exam)' }, duty: { label: 'Duty', color: 'var(--k-duty)' }, case: { label: 'Case', color: 'var(--k-case)' },
+  mine: { label: 'My plans', color: 'var(--st-info)' } /* v6.49: dated notes from Brain dump */
 };
 let REG = [];
 const reg = it => (REG.push(it), REG.length - 1);
@@ -2769,7 +2801,7 @@ function itemsFor(k) {
   SCHED().filter(x => x.date === k).forEach(x => out.push({ date: k, kind: x.kind in KINDS ? x.kind : 'acad', title: x.session, sub: x.topic || presenters(k), topic: x.topic, who: presenters(k), time: (SESSION_TIME().split(' ')[0] || '') + ' AM', src: 'Department program' }));
   dutiesFor(k).forEach(l => out.push({ date: k, kind: 'duty', title: D.posting && l === D.posting.dutyLabel ? (D.posting.name || 'Posting') + ' duty' : 'Emergency duty', sub: D.posting && l === D.posting.dutyLabel ? (D.posting.place || '') : l, time: 'Duty', src: 'Duty roster', role: l }));
   CASES().filter(c => c.date === k).forEach(c => out.push({ date: k, kind: 'case', title: c.procedure, sub: c.specialty + (c.or ? ' · ' + c.or : ''), time: 'Case', caseN: c.n }));
-  state.events.filter(e => e.date === k).forEach(e => out.push({ date: k, kind: e.kind, title: e.text, sub: '', time: 'All day', evId: e.id }));
+  state.events.filter(e => e.date === k).forEach(e => out.push({ date: k, kind: e.kind in KINDS ? e.kind : 'acad', title: e.text, sub: e.kind === 'mine' ? 'My plans' : '', time: e.time || 'All day', evId: e.id }));
   return out;
 }
 function rowHTML(it, withDate) {
@@ -3195,6 +3227,7 @@ function igSheet(partyDay) { const d = igDays(); if (d < 0) return; const M = ig
   openSheet(`<div class="sheet-in">${sheetHead('Off Instagram')}${party}
     <div class="card ig-top">${ring(d - prev, nx[0] - prev, 64, 'ig')}<div class="ig-tx"><b class="ig-n">${d === 0 ? 'Day zero' : plural(d, 'day')}</b><span class="ig-s">off Instagram since ${catDate(igSince())}</span><span class="ig-s">${r ? 'Your title: ' + r[1] + ' ' + esc(r[2]) : 'Your first badge arrives tomorrow'}</span></div></div>
     <p class="ig-nx">Next badge on day ${nx[0]}, ${nx[0] - d === 1 ? 'tomorrow' : 'in ' + plural(nx[0] - d, 'day')}.</p>
+    ${d > 0 ? hmHtml('ig', `<p class="foot hm-f">Every green square is a day off Instagram.</p>`) : ''}
     <div class="ig-shelf">${M.map(x => x[0] <= d
       ? `<button type="button" class="ig-b on" data-act="ig-badge" data-id="${x[0]}"><span class="ig-e" aria-hidden="true">${x[1]}</span><b>${esc(x[2])}</b><small>Day ${x[0]} ✓</small></button>`
       : `<div class="ig-b off"><span class="ig-e" aria-hidden="true">🔒</span><b>Day ${x[0]}</b><small>in ${plural(x[0] - d, 'day')}</small></div>`).join('')}</div></div>`); }
@@ -3395,6 +3428,7 @@ function pageStudy() {
   }
   h += w;
   h += afold('plan', '🗓️ Road to MD', planSection());
+  h += afold('hm', '🔥 Heat map', hmStudyFold(), '');
   h += afold('emap', '🗺️ Exam map', examMapSection());
   h += afold('vs', '⭐ Viva stories', vsSection(), VS().length ? String(VS().length) : '');
   h += afold('pf', '🎓 Portfolio', pfSection(), PF().length ? String(PF().length) : '');
@@ -3487,6 +3521,95 @@ function remRow(r, size, compact) {
   return `<div class="rowwrap rem"${open && !st.doneFor ? ' data-swipe="Done"' : ''}>${remRing(st, size)}<button type="button" class="r-main" style="text-align:left" data-act="rem-edit" data-id="${r.id}"><span class="r-t" style="font-weight:600">${esc(r.title)}</span>${compact ? '' : `<span class="r-s">${esc(remRule(r))}</span>`}${remLine(r, st)}</button>${open && !st.doneFor ? `<button class="btn small ghost" type="button" data-swipe-act data-act="rem-done" data-id="${r.id}" data-k="${st.p.key}">Done</button>` : ''}</div>`;
 }
 const remAttention = () => REMS().map(r => ({ r, st: remStatus(r) })).filter(x => x.st.s !== 'soon' || (!x.st.doneFor && x.st.days <= 3));
+/* ---------- v6.49 plain-English dates in Brain dump (Apoorva, 5 Dec 2026): chrono-node (wanasit, MIT, vendor/chrono.min.js).
+   "OSCE next Friday", "dentist 14 Dec 4pm", "call Amma tomorrow" → a 📌 My plans entry on the calendar (state.events, kind 'mine').
+   "remind me to pay the cook on the 1st every month" / "… every Sunday" → the New reminder sheet, already filled in.
+   Only clear dates count (a named day, a weekday, "tomorrow", "in 2 weeks", "on the 3rd"); a bare month or number is left as a note.
+   Undo in the toast. Switch: settings.nlDateOn (Settings › More settings). ---------- */
+const NL_ORD = /\b(?:on|by|before)\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)\b(?:\s+of\s+(?:every|each|the)\s+month)?/i;
+const NL_EVERY = /\b(?:every|each)\s+(month|weekend|week|monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tue|wed|thu|fri|sat|sun)\b|\b(monthly|weekly)\b/i;
+const nlOn = () => state.settings.nlDateOn !== false;
+const nlTidy = s => s.replace(/\s{2,}/g, ' ').replace(/\s+([,.;:!?])/g, '$1').replace(/^[\s,;:–-]+|[\s,;:–-]+$/g, '').replace(/\s+(?:on|by|at|for|before|from|in)$/i, '').trim();
+const nlCap = s => s.charAt(0).toUpperCase() + s.slice(1);
+function nlNextOrd(n) { const t = today(); const d = dt(t); let y = d.getFullYear(), m = d.getMonth();
+  for (let i = 0; i < 3; i++) { const last = new Date(y, m + 1, 0).getDate(); const c = new Date(y, m, Math.min(n, last)); if (isoOf(c) >= t) return isoOf(c); m++; if (m > 11) { m = 0; y++; } } return t; }
+/* → null, or { title, date, time } for a one-off, or { title, freq, day } for a repeat */
+function nlParse(text) { if (!nlOn()) return null; const ev = text.match(NL_EVERY), od = text.match(NL_ORD);
+  if (ev) { const w = (ev[1] || ev[2] || '').toLowerCase(); let title = text.replace(ev[0], ' ');
+    if (w === 'month' || w === 'monthly') { const day = od ? Math.min(31, Math.max(1, +od[1])) : 1; if (od) title = title.replace(od[0], ' '); return { title: nlCap(nlTidy(title)), freq: 'monthly', day }; }
+    const wi = w === 'weekend' ? -1 : WEEKDAYS.findIndex(x => x.toLowerCase().startsWith(w.slice(0, 3)));
+    if (wi >= 0) return { title: nlCap(nlTidy(title)), freq: 'weekly', day: wi };
+    if (w === 'weekend') return { title: nlCap(nlTidy(title)), freq: 'weekly', day: 5 };
+    if (w === 'week' || w === 'weekly') { const wd = WEEKDAYS.findIndex(x => new RegExp('\\b' + x + '\\b', 'i').test(title)); if (wd >= 0) title = title.replace(new RegExp('\\b(?:on\\s+)?' + WEEKDAYS[wd] + 's?\\b', 'i'), ' '); return { title: nlCap(nlTidy(title)), freq: 'weekly', day: wd >= 0 ? wd : 6 }; }
+    return null; }
+  if (od) return { title: nlCap(nlTidy(text.replace(od[0], ' '))), date: nlNextOrd(+od[1]), time: '' };
+  if (!window.chrono) return null;
+  let r = null; try { r = window.chrono.parse(text, new Date(), { forwardDate: true })[0]; } catch (_) { return null; }
+  if (!r) return null; const st = r.start;
+  const clear = st.isCertain('day') || st.isCertain('weekday') || (st.isCertain('hour') && /\b(today|tonight|this\s+(morning|afternoon|evening))\b/i.test(text) || st.isCertain('hour') && !st.isCertain('month'));
+  if (!clear) return null;
+  const d = st.date(); const date = isoOf(d); if (date < today()) return null;
+  const time = st.isCertain('hour') ? d.toLocaleTimeString('en-IN', { hour: 'numeric', minute: st.get('minute') ? '2-digit' : undefined }).replace(/\s?([ap])\.?m\.?/i, ' $1m') : '';
+  const title = nlTidy(text.slice(0, r.index) + ' ' + text.slice(r.index + r.text.length));
+  return title ? { title: nlCap(title), date, time } : null; }
+/* adds a one-off as a 📌 My plans calendar entry, with Undo */
+function nlAddPlan(p, inp) { const ev = { id: uid(), date: p.date, kind: 'mine', text: p.title.slice(0, 120), ...(p.time ? { time: p.time } : {}), from: 'dump', created: nowISO() };
+  state.events.push(ev); if (inp) inp.value = ''; dumpRefresh();
+  commit('📌 ' + pDate(p.date) + (p.time ? ', ' + p.time : '') + ' · on your calendar', () => { state.events = state.events.filter(e => e.id !== ev.id); commit(); dumpRefresh(); }); }
+/* opens the New reminder sheet filled in from a repeat */
+function nlRemSheet(p) { remSheet(); const sh = $('sheet'); if (!sh) return; const ti = sh.querySelector('input[name=title]'); if (ti) ti.value = p.title.slice(0, 80);
+  const fb = sh.querySelector(`[data-act="rem-freq"][data-f="${p.freq}"]`); if (fb) fb.click();
+  const sel = sh.querySelector(p.freq === 'weekly' ? 'select[name=wday]' : 'select[name=mday]'); if (sel) sel.value = String(p.day); }
+
+/* ---------- v6.50 heat maps (Apoorva, 5 Dec 2026): cal-heatmap (wa0x6e, MIT) on d3 v7 (ISC), both in vendor/, loaded only when a
+   heat map is on screen (about 440 KB, kept offline by sw.js). A page or sheet puts <div class="hm" data-hm="kind"></div>;
+   heatPaint() fills every unpainted one after render() and openSheet(). Kinds: study (minutes a day, Academics › Progress),
+   rev (revisions a day, same fold), spend (card spending a day, Money), ig (days off Instagram, in its sheet).
+   Tap a square for that day's number. If the files can't load, a quiet line says so instead. Switch: settings.heatOn. ---------- */
+let hmLib = null;
+const hmOn = () => state.settings.heatOn !== false;
+function hmLoad() { if (hmLib) return hmLib;
+  const js = src => new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = src; sc.onload = res; sc.onerror = () => rej(new Error(src)); document.head.appendChild(sc); });
+  if (!document.querySelector('link[href="vendor/cal-heatmap.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'vendor/cal-heatmap.css'; document.head.appendChild(l); }
+  return (hmLib = (window.d3 ? Promise.resolve() : js('vendor/d3.min.js')).then(() => window.CalHeatmap ? null : js('vendor/cal-heatmap.min.js')).then(() => window.CalHeatmap).catch(e => { hmLib = null; throw e; })); }
+let hmMode = (() => { try { return localStorage.getItem('studydesk.hmMode') || 'study'; } catch (_) { return 'study'; } })();
+/* one day → value, for each kind */
+function hmData(kind) { const out = {}; const put = (d, v) => { if (d && /^\d{4}-\d\d-\d\d$/.test(d)) out[d] = (out[d] || 0) + v; };
+  if (kind === 'study') (state.log || []).forEach(l => put(d10(l.date), +l.mins || 0));
+  if (kind === 'rev') Object.entries(state.revDays || {}).forEach(([d, n]) => put(d, +n || 0));
+  if (kind === 'spend') { const M = MONEY() || {}, S = M.spend || {}; const seen = new Set((S.items || []).map(i => i.d + '|' + i.a + '|' + (i.card || '')));
+    (S.items || []).concat((M.spends || []).filter(i => !seen.has(i.d + '|' + i.a + '|' + (i.card || '')))).forEach(i => put(i.d, Math.round(+i.a || 0))); }
+  if (kind === 'ig') { const s0 = igSince(); if (s0) { let d = s0; const t = today(); while (d <= t) { put(d, 1); d = addDays(d, 1); } } }
+  return out; }
+const HM_KIND = {
+  study: { months: 4, steps: [1, 30, 60, 120], unit: v => plural(v, 'min') + ' studied', col: ['#F6D5CC', '#EFA48F', '#E0735A', '#B5432C'] },
+  rev: { months: 4, steps: [1, 3, 6, 10], unit: v => plural(v, 'card') + ' revised', col: ['#D8E9DE', '#9FCBB0', '#5FA27C', '#2F6B4F'] },
+  spend: { months: 6, steps: [1, 500, 2000, 5000], unit: v => '₹' + v.toLocaleString('en-IN') + ' spent', col: ['#E6DDF3', '#C3AEE3', '#9A7BCB', '#6B4E9E'] },
+  ig: { months: 0, steps: [1], unit: () => 'Off Instagram ✓', col: ['#9FCBB0'] } };
+function hmHtml(kind, extra) { return hmOn() ? `<div class="hm-wrap"><div class="hm" data-hm="${kind}" aria-label="Heat map"></div>${extra || ''}</div>` : ''; }
+function hmStudyFold() { if (!hmOn()) return ''; const m = hmMode === 'rev' ? 'rev' : 'study'; const D0 = hmData(m), vals = Object.values(D0);
+  const days = Object.keys(D0).filter(d => d >= addDays(today(), -29) && D0[d] > 0).length;
+  return `<div class="seg hm-seg" style="margin-bottom:8px"><button type="button" data-act="hm-mode" data-m="study" aria-pressed="${m === 'study'}">Study minutes</button><button type="button" data-act="hm-mode" data-m="rev" aria-pressed="${m === 'rev'}">Revisions</button></div>
+    ${hmHtml(m, `<p class="foot hm-f">${days ? plural(days, 'day') + ' with ' + (m === 'rev' ? 'revision' : 'study') + ' in the last 30 · darker = more' : m === 'rev' ? 'Revisions are counted from today on. Darker = more.' : 'Log a session and its square fills in. Darker = more.'} · tap a square</p>`)}`; }
+function heatPaint(root) { if (!hmOn() || !root) return; const els = [...root.querySelectorAll('.hm[data-hm]:not([data-done])')]; if (!els.length) return;
+  els.forEach(el => { el.dataset.done = '1'; });
+  hmLoad().then(CH => { if (!CH) throw new Error('no CalHeatmap');
+    els.forEach(el => { if (!el.isConnected) return; const kind = el.dataset.hm, K = HM_KIND[kind]; if (!K) return; const D0 = hmData(kind);
+      const t = today(); let months = K.months;
+      if (kind === 'ig') { const s0 = igSince() || t; months = Math.min(12, Math.max(2, (+t.slice(0, 4) - +s0.slice(0, 4)) * 12 + (+t.slice(5, 7) - +s0.slice(5, 7)) + 1)); }
+      const start = new Date(+t.slice(0, 4), +t.slice(5, 7) - months, 1, 12); /* noon: cal-heatmap reads dates in UTC, so midnight in India fell in the month before */
+      const inSheet = !!el.closest('#sheet'), dark = !inSheet && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+      const cal = new CH(); el.innerHTML = '';
+      cal.paint({ itemSelector: el, theme: dark ? 'dark' : 'light', range: months,
+        date: { start, locale: { weekStart: 1 }, highlight: [new Date(t + 'T12:00')] },
+        domain: { type: 'month', gutter: 6, label: { text: 'MMM', textAlign: 'start', position: 'top' } },
+        subDomain: { type: 'ghDay', radius: 3, width: 12, height: 12, gutter: 3 },
+        data: { source: Object.entries(D0).map(([date, value]) => ({ date: date + 'T12:00:00', value })), x: 'date', y: 'value', groupY: 'sum' },
+        scale: { color: { type: 'threshold', range: K.col, domain: K.steps.slice(1).length ? K.steps.slice(1) : [2] } } }).catch(() => {});
+      cal.on('click', (ev, ts, v) => { const d = isoOf(new Date(ts)); toast(pDate(d) + ' · ' + (v ? K.unit(v) : 'nothing logged')); });
+      requestAnimationFrame(() => { const w = el.closest('.hm-wrap'); if (w) w.scrollLeft = w.scrollWidth; }); });
+  }).catch(() => { els.forEach(el => { if (el.isConnected) el.innerHTML = '<span class="c-s">The heat map needs the internet once to load. It works offline after that.</span>'; }); }); }
+
 /* ---------- Personal calendar: travel, deliveries, festivals & holidays ---------- */
 const FESTS = () => ((D.festivals && D.festivals.items) || []);
 const PERS = () => ((state.private && state.private.personal) || {});
@@ -3521,10 +3644,11 @@ function personalCal() { const t = today(); const P = PERS(); const tr = P.trave
   if (state.settings.careOn !== false) CAT_CARE.forEach(c => { const i = careInfo(c); if (i && i.days <= 30) soon.push({ d: i.days < 0 ? t : i.next, e: c.ico, t: 'Fudge: ' + c.name.toLowerCase(), s: i.days < 0 ? 'due now' : 'Fudge', k: 'cat' }); });
   bdays().filter(b => dIn(b.d) <= 60).forEach(b => soon.push({ d: b.d, e: '🎂', t: b.name + '’s birthday', s: '', k: 'bday' }));
   GCAL().events.filter(x => x.date >= t && dIn(x.date) <= 60).forEach(x => soon.push({ d: x.date, e: '📅', t: x.title, s: [x.time, x.cal].filter(Boolean).join(' · '), k: 'gcal' }));
+  state.events.filter(e => e.kind === 'mine' && e.date >= t && dIn(e.date) <= 60).forEach(e => soon.push({ d: e.date, e: '📌', t: e.text, s: e.time || 'My plans', k: 'mine' }));
   soon.sort((a, b) => a.d.localeCompare(b.d));
   const row = x => `<div class="row pc-row pc-${x.k}"><span class="pc-e" aria-hidden="true">${esc(x.e)}</span><span class="cat-tx"><b>${esc(x.t)}</b><span>${esc(pDate(x.d))}${x.s ? ' · ' + esc(x.s) : ''}</span></span><span class="pc-when">${esc(inWords(dIn(x.d)))}</span></div>`;
   /* v6.09: one dated list with filter chips; next 2 weeks first, the rest under More; full lists folded below */
-  const CH = [['all', 'All'], ['bday', '🎂'], ['parcel', '📦'], ['trip', '🧳'], ['fest', '🎉'], ['cat', '🐈'], ['gcal', '📅']].filter(([k]) => k === 'all' || soon.some(x => x.k === k));
+  const CH = [['all', 'All'], ['bday', '🎂'], ['parcel', '📦'], ['trip', '🧳'], ['fest', '🎉'], ['cat', '🐈'], ['gcal', '📅'], ['mine', '📌']].filter(([k]) => k === 'all' || soon.some(x => x.k === k));
   const F = CH.some(([k]) => k === pcFilter) ? pcFilter : 'all';
   const L = F === 'all' ? soon : soon.filter(x => x.k === F);
   const n14 = Math.max(3, L.filter(x => dIn(x.d) <= 14).length);
@@ -4325,7 +4449,7 @@ function syncCard() {
     <div class="btns" style="margin-top:6px"><button class="btn" type="button" data-act="sync-copy">Copy code</button><button class="btn ghost" type="button" data-act="sync-now">Sync now</button><button class="btn danger" type="button" data-act="sync-off">Turn off on this phone</button></div>`;
 }
 /* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
-const HOW_GROUPS = [['📅 Daily', ['home', 'dump', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'brev', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
+const HOW_GROUPS = [['📅 Daily', ['home', 'dump', 'nldate', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'srs', 'brev', 'heat', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
   ['🏥 Hospital', ['posting', 'ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'recipe', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
 function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
   const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
@@ -4347,6 +4471,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('quiet', '🌙 Quiet morning', ['If the roster shows you on duty yesterday, Today stays quiet until 2 PM: only reminders that are due, cat food if due, and a running study timer. Everything else waits under More today. Turn it off for the day from the moon line, or switch it off in Settings.']),
     it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), ARISCAT for lung complications, STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. ICU & labs: bedside vitals feed NEWS2, MEWS, qSOFA, CURB-65, the Revised Trauma Score and PESI; also a step-by-step blood gas (same reasoning as the daily ABG card), GCS, Wells and sPESI for PE, burns fluid (ABA 2 and Parkland 4 mL/kg/%TBSA), FLACC and CHEOPS, and lab corrections: Cockcroft–Gault, calcium for albumin and sodium for glucose. Patient details are shared by all three tabs. Each shows its formula and source. Always check against your department’s chart.']),
     it('home', '🏠 Today', ['Today shows only the few cards that matter right now (5 by default, change it in Settings). Mornings put the OT, Up next, attendance and your routine first; evenings put bite revision first.', 'Everything else waits under “More today” at the bottom. Cards with nothing to say don’t appear at all: cat food only near reorder time, batteries only when one is low, the backup card only when one is due.']),
+    it('nldate', '📌 Dates in Brain dump', ['Write a note with a clear date and it goes on your calendar as 📌 My plans: “OSCE next Friday”, “dentist 14 Dec 4pm”, “call Amma tomorrow”, “pay the cook on the 1st”. Undo is in the message.', 'Add “every month”, “every Sunday” or “every weekend” and the New reminder sheet opens already filled in, ready to save.', 'Notes without a clear date (“page 21 of Miller”) stay as notes. “buy …” still goes to your cart.', 'My plans show in the calendar and in Personal calendar › Coming up (📌 chip). Switch off in Settings › More settings.']),
     it('dump', '🧠 Brain dump (quick capture)', ['Dump any idea, nothing is sorted.', 'Start with “todo …” and it goes to To-do. Start with “remind me …” and a new reminder opens with the words filled in. “buy …” or a grocery goes to the cart.', 'Type “watched …”, “reading …”, “watching …” or “playing …” and it goes to My year in stories with its cover.']),
     it('cart', '🛒 Shopping cart', ['The cart at the top, next to your photo, holds everything to buy. The red number is how many things are on the list.', 'Typing “buy shampoo” or a grocery (“milk”, “eggs and bread”) in Brain dump still works: it goes straight into the cart.', 'Search in the cart for any everyday thing (food, cleaning, personal care, cat things) and tap + to add it. Grocery staples you buy regularly come back onto the list by themselves when due; tick one when bought and its timer restarts. Under Grocery staples you can add, remove and change how often items come back.', 'A reminder comes on Saturday at 9 AM if anything is due, and on any evening when 3 or more staples are due.']),
     it('study', '📚 Study', ['▶ starts a timer and opens the topic\'s notes: a GoodNotes link or any website (add it under Edit). Web topics and their sessions are named after the website (PubMed, LITFL, YouTube…), not GoodNotes. When you come back to Inemuri, it asks how far you got.', 'Bars show pages read out of total pages, where you\'ve entered page counts.', `Each topic comes back for revision after ${esc(state.settings.intervals.join(', '))} days. Change this under More settings.`, 'PDFs you add are kept on this device only (not synced to your iPad, never uploaded). Back up the originals in Files or Drive.']),
@@ -4359,6 +4484,8 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('fest', '🎉 Festive and season look', ['The tab bar and the Today title at the top (it takes turns with the festival or season name) change 10 days before a festival and go back the day after.', 'On ordinary days they show the season: winter (Dec–Jan), spring (Feb–Mar), summer (Apr–May), monsoon (Jun–Sep) and autumn (Oct–Nov).', 'Turn both off with the Festive look switch in More settings.']),
     it('icon', '🐈‍⬛ Festive app icon', ['Around a festival the cat on the app icon dresses up. The iPhone only reads an icon at the moment you add Inemuri to the Home Screen, so the icon already on your phone stays as it is until you add Inemuri again.', 'Removing the old icon also removes the data saved on that device, so export a backup first and restore it in the new one.']),
     it('dota', '⚔️ Dota 2', ['Hero of the day sits at the top of the Dota 2 tab: one hero’s story in a line, its attribute, attack type and roles. Tap it for how it plays and its complexity. Everything comes from the official Dota 2 hero data.', 'Only tier 1 tournaments are followed, using Liquipedia’s tiers. Tier 2 and 3 events are left out.', 'Matches shows series that are live, coming up (in your time) and results from the last 7 days. Events keeps a finished tournament and its winner for 30 days.', 'Patch & news has the live gameplay patch and Dota updates from the last 30 days. Pull down on Matches to get the latest results.']),
+    it('srs', '🔁 Smart spacing (FSRS)', ['Bite-size notes, ECG and ABG flashcards, viva rounds and OSCE cards all use one scheduler, FSRS (the same idea modern Anki uses).', 'After you check your answer, pick Again (didn\'t know it), Hard (got there slowly), Good (knew it) or Easy (instantly). Each button shows when the card comes back.', 'Cards you find easy space out further and further (up to a year); ones you miss come back tomorrow. Your old revision dates carried over.', 'OSCE cards you grade come back on their own: when some are due, an “OSCE cards due” row shows in Revise today and opens a review round.', 'Switch off in Settings › More settings (Smart spacing) to go back to the old fixed gaps.']),
+    it('heat', '🔥 Heat maps', ['Academics › Progress › Heat map: one square per day, darker = more. Switch between Study minutes and Revisions (revisions are counted from 5 Dec 2026).', 'Money › Spending by day: card spends found in receipts and card alerts, last 6 months.', 'Off Instagram: every green square is a day off.', 'Tap a square for that day\'s number. They need the internet once to load, then work offline. Switch off in Settings › More settings.']),
     it('brev', '🧠 Daily bite revision', ['Today shows up to 3 Bite-size notes a day to revise, starting the day after a note is added. Open one, read it, then tap Got it or Again tomorrow.', 'Got it spaces it out: back in 3 days, then 7, 21, 60 and 120 days. Again tomorrow starts it over. Oldest due notes come first.', 'Your revision progress syncs between iPhone and iPad and is in your backup. Switch it off in Settings.']),
     it('week', '🗓️ Sunday round-up', ['From 5 PM on Sunday (and through Monday), Today shows what you got done in the last 7 days: notes added and revised, cases logged, thesis patients done in OT, topics studied, to-dos done, academic sessions, articles added, days off Instagram, and anything Fudge needs. Facts only. Tap Got it to hide it until next Sunday.']),
     it('pc', '🌙 Post-call mode', ['After a call night, tap the 🌙 Post-call chip under the Today banner (it shows between 5 AM and 6 PM). Today then shows only rest: sleep, eat, hydrate, and one tiny optional thing. Everything else waits under More today.', 'It ends by itself at midnight, or tap Turn off. The automatic quiet morning after a rostered duty is off; you can turn it back on with the switch above.']),
@@ -4454,6 +4581,9 @@ function pageBackup() {
     <label class="row toggle"><span>Open the Finish sheet straight away when you come back mid-session (off: a small “Still studying” note)</span><input type="checkbox" data-setting="finishPopOn" ${S.finishPopOn ? 'checked' : ''}></label>
     <label class="row toggle"><span>Prep for these cases on the OT list</span><input type="checkbox" data-setting="prepOn" ${S.prepOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Exam map in Academics</span><input type="checkbox" data-setting="examMapOn" ${S.examMapOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Dates in Brain dump (“OSCE next Friday” goes on the calendar, “… every month on the 1st” opens a reminder)</span><input type="checkbox" data-setting="nlDateOn" ${S.nlDateOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Heat maps (study and revision days, spending by day, days off Instagram)</span><input type="checkbox" data-setting="heatOn" ${S.heatOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Smart spacing for revision (FSRS: Again / Hard / Good / Easy). Off = the old fixed gaps</span><input type="checkbox" data-setting="fsrsOn" ${S.fsrsOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Daily bite revision on Today (3 notes a day)</span><input type="checkbox" data-setting="biteRevOn" ${S.biteRevOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Daily ECG + ABG flashcards (Today and Academics)</span><input type="checkbox" data-setting="flashOn" ${S.flashOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Real ECG pictures (flashcards and ECG notes)</span><input type="checkbox" data-setting="ecgReal" ${S.ecgReal !== false ? 'checked' : ''}></label>
@@ -4892,6 +5022,12 @@ function pageMoney() {
       <div class="group" style="margin-top:8px">${moreCut('mncat', list, 5).join('')}${moreBtn('mncat', list.length, 5, 'kind')}</div>
       ${(S.notCounted || []).length ? `<p class="mn-note">Not in this total: ${esc(S.notCounted.join(' · '))}.</p>` : ''}</details></div>`;
   }
+  /* v6.50 spending by day: a heat map of card spends found in receipts and card alerts (last 6 months) */
+  if (hmOn() && ((M.spend && (M.spend.items || []).length) || (M.spends || []).length)) {
+    const hd = hmData('spend'), from = addDays(today(), -29), m30 = Object.keys(hd).filter(d => d >= from).reduce((a, d) => a + hd[d], 0);
+    h += `<div class="sec"><details class="mn-fold" data-mnf="hm"${mnFolds.has('hm') ? ' open' : ''}><summary class="card mn-hd"><span class="cat-due-i" aria-hidden="true">🔥</span><div class="mn-tx"><span class="mn-lab">Spending by day</span><b>${inr(m30)}</b><span>last 30 days, from receipts and card alerts</span></div><span class="lv-chev" aria-hidden="true">›</span></summary>
+      ${hmHtml('spend', '<p class="foot hm-f">Darker = more that day · tap a square</p>')}</details></div>`;
+  }
   return h;
 }
 /* Which card where (v6.11, 27 Nov 2026). Benefits checked on the banks' own pages on 27 Nov 2026 (links in CARD_GUIDE.src).
@@ -5090,7 +5226,7 @@ function render() { try { fudgeCheck(); } catch (_) {} try { addParam(); } catch
   if (keepY !== null) { pg.scrollTop = keepPg; window.scrollTo(0, keepY); requestAnimationFrame(() => window.scrollTo(0, keepY)); [...pg.querySelectorAll('.strip,.hab-row,.otw')].forEach((e, i) => { if (strips[i]) e.scrollLeft = strips[i]; }); }
   render.lastTab = tab;
   if (false) $('dock').innerHTML = DOCK.map(k => `<button type="button" data-act="tab" data-tab="${k}" style="--c:var(--f-${k})" aria-label="${SECS[k]}"${k === tab ? ' aria-current="page"' : ''}>${svg(k)}<span>${DOCK_LABEL[k]}</span></button>`).join('');
-  renderTabbar(); festFx(); cartBadge(); nbtCheck(); popApply();
+  renderTabbar(); festFx(); cartBadge(); nbtCheck(); popApply(); try { heatPaint(pg); } catch (_) {}
   { const hr = new Date().getHours(); document.body.classList.toggle('night-tint', state.settings.nightTintOn !== false && (hr >= 22 || hr < 6 || !!quietNow())); }
   if (drawerShown()) renderDrawer(); else render.drawerStale = true;
   if (tab === 'nba') { const s = $('nba-strip'), on = s && s.querySelector('[aria-pressed="true"]'); if (on) s.scrollLeft = on.offsetLeft - s.clientWidth / 2; }
@@ -5608,11 +5744,10 @@ function flashSection() { if (state.settings.flashOn === false) return ''; const
       return `<button type="button" class="row" data-act="fc-ecg" data-id="${esc(c.id)}"><span class="r-main"><span class="r-t">${r ? esc(c.title) : 'Unseen ECG · ' + esc(c.cat || '')}</span><span class="r-s">${r ? (r.lvl ? 'Knew it · back ' + esc(dShort(r.due)) : 'Again · back ' + esc(dShort(r.due))) : esc(c.hook || '')}</span></span>${CHEV}</button>`; }).join('')}${moreBtn('ecglib', L.length, 3, 'ECG')}</div>`; }
   return h + `</div>`; }
 let fc = null; /* the open card: { k:'ecg'|'abg', id, daily, step, seed } */
-function fcMark(ok) { if (!fc) return; const { k, id } = fc; const t = today(); const r = fcRec(k, id) || { lvl: 0, n: 0 };
-  const lvl = ok ? (r.lvl || 0) + 1 : 0, gap = ok ? FC_I[Math.min(lvl - 1, FC_I.length - 1)] : 2;
-  state.flash = { ...(state.flash || {}), [k + '|' + id]: { lvl, n: (r.n || 0) + 1, last: t, due: addDays(t, gap) } };
-  fc = null; closeSheet(); commit(ok ? 'Got it ✓ · back in ' + plural(gap, 'day') : 'It will come back in 2 days 🔁'); }
-const fcBtns = () => `<div class="btns brev-b" style="flex-direction:row"><button class="btn" type="button" data-act="fc-mark" data-ok="1">Got it</button><button class="btn ghost" type="button" data-act="fc-mark" data-ok="0">Again</button></div>`;
+function fcMark(g) { if (!fc) return; const { k, id } = fc; const rec = srsNext(fcRec(k, id), g === true ? 3 : g === false ? 1 : g);
+  state.flash = { ...(state.flash || {}), [k + '|' + id]: rec };
+  fc = null; closeSheet(); commit(srsMsg(rec)); }
+const fcBtns = () => fc ? srsBtns('fc-mark', '', fcRec(fc.k, fc.id)) : '';
 function fcEcgSheet() { const c = ECGS().find(x => x.id === fc.id); if (!c) { toast('That ECG is not in the app yet. Pull down to refresh.'); fc = null; return; }
   const open = fc.step > 0, keep = open || fc.keep; fc.keep = false;
   const views = [['12', '12-lead'], ['strip', 'Strip'], ...(c.img && state.settings.ecgReal !== false ? [['real', 'Real ECG']] : [])];
@@ -5651,18 +5786,17 @@ function vivaStart() { const pool = BITES().filter(b => vivaPts(b).length);
   const rest = pool.filter(b => !due.includes(b)).sort((a, b) => ((brecOf(a.id) || {}).last || '').localeCompare((brecOf(b.id) || {}).last || ''));
   viva = { ids: due.concat(rest).slice(0, 5).map(b => b.id), i: 0, flip: false, ok: 0 }; vivaShow(); }
 function vivaShow() { if (!viva) return; const b = BITES().find(x => x.id === viva.ids[viva.i]);
-  if (!b) { const n = viva.ids.length, ok = viva.ok; viva = null; openSheet(`<div class="sheet-in">${sheetHead('Viva round')}<div class="card viva-end"><span class="viva-big" aria-hidden="true">🎤</span><b>Round done</b><span class="c-s">${ok} of ${n} you knew well. The others come back tomorrow.</span></div><button class="btn wide" type="button" data-act="viva-start">Another round</button></div>`); commit(); return; }
+  if (!b) { const n = viva.ids.length, ok = viva.ok; viva = null; openSheet(`<div class="sheet-in">${sheetHead('Viva round')}<div class="card viva-end"><span class="viva-big" aria-hidden="true">🎤</span><b>Round done</b><span class="c-s">${ok} of ${n} you knew well. Each note comes back when it's due.</span></div><button class="btn wide" type="button" data-act="viva-start">Another round</button></div>`); commit(); return; }
   const P = vivaPts(b);
   openSheet(`<div class="sheet-in">${sheetHead('Viva round · ' + (viva.i + 1) + ' of ' + viva.ids.length)}
     <button type="button" class="card viva-card${viva.flip ? ' flipped' : ''}" data-act="viva-flip" aria-label="${viva.flip ? 'Answer shown' : 'Tap to show the answer'}">
       <span class="bite-cat">${BCAT_ICON[b.cat] || '•'} ${esc(b.cat)}</span><b class="viva-q">${esc(b.title)}</b>
       ${viva.flip ? `<ul class="note-ul viva-a">${P.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${b.pearl ? `<div class="bite-pearl"><b>Remember</b><span>${esc(b.pearl)}</span></div>` : ''}` : `<span class="c-s">Say the ${P.length === 1 ? 'key point' : P.length + ' key points'} out loud, then tap to check.</span>`}
     </button>
-    ${viva.flip ? `<div class="btns brev-b" style="flex-direction:row"><button class="btn" type="button" data-act="viva-mark" data-ok="1">Knew it</button><button class="btn ghost" type="button" data-act="viva-mark" data-ok="0">Again tomorrow</button></div>` : ''}</div>`, viva.flip); }
-function vivaMark(ok) { if (!viva) return; const id = viva.ids[viva.i]; const r = brecOf(id) || { lvl: 0, n: 0 }; const t = today();
-  const lvl = ok ? (r.lvl || 0) + 1 : 0; const gap = ok ? BREV_I[Math.min(lvl - 1, BREV_I.length - 1)] : 1;
-  state.biteRev = { ...(state.biteRev || {}), [id]: { lvl, n: (r.n || 0) + 1, last: t, due: addDays(t, gap) } }; if (save()) syncSoon();
-  if (ok) viva.ok++; viva.i++; viva.flip = false; vivaShow(); }
+    ${viva.flip ? srsBtns('viva-mark', '', brecOf(b.id)) : ''}</div>`, viva.flip); }
+function vivaMark(g) { if (!viva) return; const id = viva.ids[viva.i]; const rec = srsNext(brecOf(id), g);
+  state.biteRev = { ...(state.biteRev || {}), [id]: rec }; if (save()) syncSoon();
+  if (g >= 3) viva.ok++; viva.i++; viva.flip = false; vivaShow(); }
 
 /* ---------- v5.67: Exam map — how much of each domain you've touched ---------- */
 const DOMAINS = [['Drugs', /pharm|drug|anaesthetic agent|opioid|relaxant/i], ['Ventilation', /venti|respir|lung|oxygen/i], ['Physiology', /physio/i], ['Airway', /airway|intubat/i], ['Regional', /regional|block|neurax|spinal|epidural|caudal|local anaes/i], ['Obstetric', /obstet|obg|labou?r|pregnan|caesar/i], ['Paediatric', /paed|pediat|neonat|child|infant/i], ['Cardiac', /cardi|heart|valv|coronary/i], ['Neuro', /neuro|brain|cerebr|spine surgery/i], ['ICU', /icu|critical|sepsis|intensive/i], ['Monitoring & equipment', /monitor|equipment|physics|machine/i], ['Preop & scoring', /preop|pre-op|assessment|scor|asa\b/i]];
@@ -6228,7 +6362,7 @@ function osceSetSheet(id, keep) { const x = OSCE().find(o => o.id === id); if (!
 const osceOpen = new Set();
 function osceTopicSheet(id, i, keep) { const x = OSCE().find(o => o.id === id); const t = x && x.topics[i]; if (!t) return;
   const cards = t.qa.map((c, q) => { const on = osceOpen.has(osceKey(id, i, q));
-    return `<div class="card osce-c" id="osce-${i}-${q}"><span class="c-lab">Q${q + 1} of ${t.qa.length}</span><b class="osce-q">${esc(c.q)}</b>${on ? `<div class="osce-a"><span class="c-lab">Answer</span>${esc(c.a)}</div>` : `<div class="btns"><button type="button" class="btn small" data-act="osce-show" data-id="${esc(id)}" data-s="${i}" data-q="${q}">Show answer</button></div>`}</div>`; }).join('');
+    return `<div class="card osce-c" id="osce-${i}-${q}"><span class="c-lab">Q${q + 1} of ${t.qa.length}</span><b class="osce-q">${esc(c.q)}</b>${on ? `<div class="osce-a"><span class="c-lab">Answer</span>${esc(c.a)}</div>${(() => { const r = (state.osceRev || {})[osceKey(id, i, q)]; return r && r.last === today() ? `<span class="c-s srs-done">✓ Next review ${esc(dShort(r.due))}</span>` : srsBtns('osce-g', `data-id="${esc(id)}" data-s="${i}" data-q="${q}"`, r); })()}` : `<div class="btns"><button type="button" class="btn small" data-act="osce-show" data-id="${esc(id)}" data-s="${i}" data-q="${q}">Show answer</button></div>`}</div>`; }).join('');
   openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>${esc(dShort(t.d))} · ${esc(t.s)}</h2><button type="button" class="link strong" data-act="close">Done</button></div>
     <div class="card"><b>${esc(t.t)}</b><span class="c-s">Say your answer first, then tap Show answer.</span></div>${cards}
     <p class="foot">Checked against: ${esc(t.src)}</p>
@@ -6538,7 +6672,7 @@ function pinPage(on, why) { const B = document.body, S = pinPage.by || (pinPage.
 function lockBody() { const B = document.body; if (B.classList.contains('locked')) return; pinPage(true, 'sheet'); B.classList.add('locked'); }
 function unlockBody() { const B = document.body; if (!B.classList.contains('locked')) return; B.classList.remove('locked'); pinPage(false, 'sheet'); }
 /* keep = the same sheet is growing (next step, reveal answer): stay where she is reading, never jump to the top (Apoorva, 23 Nov 2026) */
-function openSheet(html, keep) { const sh = $('sheet'), was = sh.classList.contains('open'), y = sh.scrollTop; $('sheet-body').innerHTML = html; lineIcons($('sheet-body')); sh.scrollTop = keep && was ? y : 0; if (html.includes('data-cc')) setTimeout(fillCredits, 0); if (was) return;
+function openSheet(html, keep) { const sh = $('sheet'), was = sh.classList.contains('open'), y = sh.scrollTop; $('sheet-body').innerHTML = html; lineIcons($('sheet-body')); try { heatPaint($('sheet-body')); } catch (_) {} sh.scrollTop = keep && was ? y : 0; if (html.includes('data-cc')) setTimeout(fillCredits, 0); if (was) return;
   lockBody(); $('scrim').classList.add('open'); requestAnimationFrame(() => { if (document.body.classList.contains('locked')) sh.classList.add('open'); }); }
 function closeSheet() { $('sheet').classList.remove('open'); $('scrim').classList.remove('open'); unlockBody(); }
 const sheetOpen = () => $('sheet').classList.contains('open') || document.body.classList.contains('locked');
@@ -6944,13 +7078,19 @@ document.addEventListener('click', e => {
     case 'fc-step': if (fc) { fc.step++; fcShow(); } break;
     case 'fc-view': if (fc && fc.k === 'ecg') { fc.view = b.dataset.v; fc.keep = true; fcEcgSheet(); } break;
     case 'fc-all': if (fc) { fc.step = 99; fcShow(); } break;
-    case 'fc-mark': fcMark(b.dataset.ok === '1'); break;
+    case 'fc-mark': fcMark(b.dataset.g ? +b.dataset.g : b.dataset.ok === '1'); break;
     case 'brev-ok': biteRevMark(id, true); break;
+    case 'brev-g': biteRevMark(id, +b.dataset.g); break;
+    case 'hm-mode': hmMode = b.dataset.m === 'rev' ? 'rev' : 'study'; try { localStorage.setItem('studydesk.hmMode', hmMode); } catch (_) {} render(); break;
+    case 'orev-start': osceRevStart(); break;
+    case 'orev-show': if (oRev) { oRev.open = true; osceRevShow(true); const el = document.querySelector('.srs-b'); if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } break;
+    case 'orev-g': if (oRev) { osceGrade(oRev.keys[oRev.i], +b.dataset.g); if (save()) syncSoon(); oRev.i++; oRev.open = false; osceRevShow(); } break;
+    case 'osce-g': { const id = b.dataset.id, i = +b.dataset.s, q = +b.dataset.q, rec = osceGrade(osceKey(id, i, q), +b.dataset.g); if (save()) syncSoon(); toast('Back in ' + plural(srsGap(rec.last, rec.due), 'day')); osceTopicSheet(id, i, true); break; }
     case 'brev-again': biteRevMark(id, false); break;
     case 'prep': prepSheet(id); break;
     case 'viva-start': vivaStart(); break;
     case 'viva-flip': if (viva) { const c = document.querySelector('.viva-card'); if (c && animOn() && !viva.flip) { c.classList.add('flipping'); setTimeout(() => { viva.flip = true; vivaShow(); const n = document.querySelector('.viva-card'); if (n) n.classList.add('flip-in'); }, 180); } else { viva.flip = !viva.flip; vivaShow(); } } break;
-    case 'viva-mark': vivaMark(b.dataset.ok === '1'); break;
+    case 'viva-mark': vivaMark(b.dataset.g ? +b.dataset.g : b.dataset.ok === '1' ? 3 : 1); break;
     case 'emap': emapSheet(b.dataset.c); break;
     case 'quiet-off': state.settings.quietOff = today(); state.settings.quietDay = ''; commit('Quiet mode off for today'); break;
     case 'quiet-on': state.settings.quietDay = today(); state.settings.quietOff = ''; commit('Post-call mode on 🌙 Rest well'); break;
@@ -7325,7 +7465,7 @@ document.addEventListener('submit', e => {
         const td = text.match(/^(?:to-?\s?do|task)\s*[:\-–]?\s+(.+)$/i);
         if (td) { state.todos.push({ id: uid(), text: td[1].trim(), done: false, created: nowISO(), doneAt: null }); if (inp) inp.value = ''; commit('✅ Added to To-do'); break; }
         const rm = text.match(/^remind(?:\s+me)?(?:\s+to)?\s*[:\-–]?\s+(.+)$/i);
-        if (rm) { if (inp) inp.value = ''; remSheet(); const ti = document.querySelector('#sheet input[name=title]'); if (ti) ti.value = rm[1].trim().replace(/^./, c => c.toUpperCase()).slice(0, 80); break; }
+        if (rm) { const np = nlParse(rm[1].trim()); if (np && np.date) { nlAddPlan(np, inp); break; } if (inp) inp.value = ''; if (np && np.freq) { nlRemSheet(np); break; } remSheet(); const ti = document.querySelector('#sheet input[name=title]'); if (ti) ti.value = rm[1].trim().replace(/^./, c => c.toUpperCase()).slice(0, 80); break; }
       }
       const gp = grocParse(text);
       if (gp) { gp.hit.forEach(g => grocSet(g.id, { want: true }));
@@ -7335,7 +7475,9 @@ document.addEventListener('submit', e => {
         if (inp) inp.value = ''; const ok = save(); if (ok) syncSoon(); dumpRefresh();
         const names = gp.hit.map(g => g.name).concat(gp.isGroc ? add : []);
         if (ok) toast((names.length ? '🥬 ' + names.join(', ') + ' added to groceries' : '') + (!gp.isGroc && add.length ? (names.length ? ' · ' : '') + add.join(', ') + ' added to your shopping list' : '')); break; }
-      const buy = parseBuy(text); const mp = !buy && state.settings.mediaOn !== false ? parseMedia(text) : null; let mit = null; if (mp) mit = addMedia(mp, 'dump');
+      const buy = parseBuy(text);
+      if (!buy) { const np = nlParse(text); if (np && np.date) { nlAddPlan(np, inp); break; } if (np && np.freq) { if (inp) inp.value = ''; nlRemSheet(np); break; } }
+      const mp = !buy && state.settings.mediaOn !== false ? parseMedia(text) : null; let mit = null; if (mp) mit = addMedia(mp, 'dump');
       if (!mit) state.dumps = (state.dumps || []).concat([{ id: uid(), text: buy || text, cat: buy ? 'buy' : '', created: nowISO(), updated: nowISO() }]);
       if (inp) inp.value = ''; const ok = save(); if (ok) syncSoon(); dumpRefresh(); if (ok) toast(mit ? `${MT(mit.type)[1]} Added to Off duty · ${MT(mit.type)[2]}` : buy ? 'Added to To buy 🛒' : 'Noted 📝'); break; }
     case 'cart': { const q = (fd.get('q') || '').trim(); if (!q) return; const r = document.querySelector('#cart-res .groc-plus'); cartAdd(r ? r.dataset.name : q); break; }
@@ -7368,7 +7510,7 @@ document.addEventListener('change', e => {
    The access key is typed into this device only (never in code or chat) and is limited to the sync repository. */
 const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrepo';
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
-const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries', 'postDiary'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'readDone', 'penInk', 'inkLog', 'cardPts'], SYNC_OBJ = ['settings', 'profile'];
+const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries', 'postDiary'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'osceRev', 'revDays', 'readDone', 'penInk', 'inkLog', 'cardPts'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
 function syncRecords() {
   const r = {};
@@ -7658,6 +7800,55 @@ function bitesSection() {
   return h + `</div>`;
 }
 
+/* ---------- v6.48 FSRS spaced repetition (Apoorva, 5 Dec 2026): one scheduler for Bite-size notes, ECG/ABG flashcards and OSCE cards.
+   ts-fsrs (open-spaced-repetition, MIT, vendor/ts-fsrs.min.js) works out the next review from four answers: Again / Hard / Good / Easy.
+   Records keep their old fields (lvl, n, last, due) so lists, the week recap and Wrapped keep working; FSRS memory lives in r.f
+   ({s stability, d difficulty, st state, r reps, l lapses}). Old records carry over: their last gap becomes the starting stability.
+   Day steps only (no same-day minutes), 90% recall target, never more than a year apart. If the library is missing (or switched off
+   in Settings › More settings › "Smart spacing") the old fixed gaps are used, so nothing breaks. ---------- */
+const SRS_G = [[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']];
+const SRS_OLD = [3, 7, 21, 60, 120];
+let srsF = null;
+const srsOn = () => state.settings.fsrsOn !== false && !!(window.FSRS && window.FSRS.fsrs);
+const srsSched = () => srsF || (srsF = window.FSRS.fsrs({ enable_fuzz: false, enable_short_term: false, request_retention: 0.9, maximum_interval: 365 }));
+const srsT = d => new Date(d + 'T12:00:00');
+const srsGap = (a, b) => Math.max(1, Math.round((srsT(b) - srsT(a)) / 864e5));
+function srsCard(r) { const F = window.FSRS, c = F.createEmptyCard(srsT(today()));
+  if (r && r.f && r.last) return { ...c, stability: r.f.s, difficulty: r.f.d, state: r.f.st, reps: r.f.r || 1, lapses: r.f.l || 0, scheduled_days: srsGap(r.last, r.due || r.last), last_review: srsT(r.last), due: srsT(r.due || r.last) };
+  if (r && r.last && r.due) { const gap = srsGap(r.last, r.due); /* carried over from the old fixed-gap schedule */
+    return { ...c, stability: r.lvl ? gap : 1, difficulty: r.lvl ? 5 : 7, state: F.State.Review, reps: r.n || 1, lapses: r.lvl ? 0 : 1, scheduled_days: gap, last_review: srsT(r.last), due: srsT(r.due) }; }
+  return c; }
+/* days until the next review for each answer, e.g. [1, 4, 9, 20] */
+function srsPreview(r) { const t = today();
+  if (srsOn()) { try { const res = srsSched().repeat(srsCard(r), srsT(t)); return SRS_G.map(([g]) => Math.max(1, res[g].card.scheduled_days || 1)); } catch (_) {} }
+  const lvl = (r && r.lvl) || 0, good = SRS_OLD[Math.min(lvl, SRS_OLD.length - 1)];
+  return [1, Math.max(1, Math.round(good / 2)), good, Math.round(good * 1.6)]; }
+/* grade g (1–4) → the new record */
+function srsNext(r, g) { const t = today(); g = Math.min(4, Math.max(1, +g || 3)); state.revDays = { ...(state.revDays || {}), [t]: ((state.revDays || {})[t] || 0) + 1 };
+  const lvl = g === 1 ? 0 : ((r && r.lvl) || 0) + 1, n = ((r && r.n) || 0) + 1;
+  if (srsOn()) { try { const c = srsSched().next(srsCard(r), srsT(t), g).card; const gap = Math.max(1, c.scheduled_days || 1);
+    return { lvl, n, last: t, due: addDays(t, gap), g, f: { s: +c.stability.toFixed(3), d: +c.difficulty.toFixed(3), st: c.state, r: c.reps, l: c.lapses } }; } catch (_) {} }
+  const gap = srsPreview(r)[g - 1]; return { lvl, n, last: t, due: addDays(t, gap), g }; }
+const srsWhen = n => n === 1 ? 'tomorrow' : n < 30 ? n + ' d' : n < 365 ? Math.round(n / 30) + ' mo' : '1 yr';
+/* the four answer buttons; act gets data-g = 1–4 */
+function srsBtns(act, attrs, r) { const p = srsPreview(r);
+  return `<div class="srs-b" role="group" aria-label="How well did you know it?">${SRS_G.map(([g, lab], i) => `<button type="button" class="btn srs-g srs-${g}" data-act="${act}" data-g="${g}" ${attrs}><b>${lab}</b><small>${srsWhen(p[i])}</small></button>`).join('')}</div><p class="foot srs-f">Again = didn't know it · Hard = slowly · Good = knew it · Easy = instantly</p>`; }
+function srsMsg(rec) { const n = srsGap(rec.last, rec.due); return rec.g === 1 ? 'It will come back tomorrow 🔁' : 'Got it ✓ · back in ' + plural(n, 'day'); }
+
+/* OSCE cards in the same scheduler: state.osceRev[set|topic|q] (synced). Due ones gather on Today's revision card and in a review round. */
+const osceCardOf = k => { const [id, ti, qi] = k.split('|'); const x = OSCE().find(o => o.id === id); const t = x && x.topics[+ti]; const c = t && t.qa[+qi]; return c ? { k, x, t, c } : null; };
+function osceDueList() { const t = today(), R = state.osceRev || {};
+  return Object.keys(R).filter(k => R[k] && R[k].due <= t && R[k].last !== t).sort((a, b) => R[a].due.localeCompare(R[b].due)).map(osceCardOf).filter(Boolean); }
+let oRev = null; /* { keys, i, open } */
+function osceRevStart() { const L = osceDueList(); if (!L.length) { toast('No OSCE cards due today ✓'); return; } oRev = { keys: L.slice(0, 15).map(x => x.k), i: 0, open: false }; osceRevShow(); }
+function osceRevShow(keep) { if (!oRev) return; const o = osceCardOf(oRev.keys[oRev.i] || '');
+  if (!o) { const n = oRev.keys.length; oRev = null; openSheet(`<div class="sheet-in">${sheetHead('OSCE review')}<div class="card viva-end"><span class="viva-big" aria-hidden="true">🗂️</span><b>All done</b><span class="c-s">${plural(n, 'card')} reviewed. Each comes back when it's due.</span></div></div>`); commit(); return; }
+  const r = (state.osceRev || {})[o.k];
+  openSheet(`<div class="sheet-in">${sheetHead('OSCE review · ' + (oRev.i + 1) + ' of ' + oRev.keys.length)}
+    <div class="card osce-c" id="orev-c"><span class="c-lab">${esc(o.x.title)} · ${esc(o.t.t)}</span><b class="osce-q">${esc(o.c.q)}</b>${oRev.open ? `<div class="osce-a"><span class="c-lab">Answer</span>${esc(o.c.a)}</div>` : `<div class="btns"><button type="button" class="btn small" data-act="orev-show">Show answer</button></div>`}</div>
+    ${oRev.open ? srsBtns('orev-g', '', r) : ''}</div>`, keep); }
+function osceGrade(k, g) { const R = state.osceRev || {}; state.osceRev = { ...R, [k]: srsNext(R[k], g) }; if (!(state.osceSeen || {})[k]) state.osceSeen = { ...(state.osceSeen || {}), [k]: today() }; return state.osceRev[k]; }
+
 /* ---------- v5.63: daily bite revision, Sunday round-up, monthly backup nudge ---------- */
 const BREV_N = 3, BREV_I = [3, 7, 21, 60, 120];
 const d10 = s => !s ? '' : String(s).length === 10 ? String(s) : dayOf(s);
@@ -7668,14 +7859,15 @@ function biteDueList() { const t = today();
 function biteToday() { const t = today(); const done = BITES().filter(b => { const r = brecOf(b.id); return r && r.last === t; });
   const left = Math.max(0, BREV_N - done.length); return { done, todo: left ? biteDueList().slice(0, left).map(x => x.b) : [] }; }
 function biteRevCard() { if (state.settings.biteRevOn === false || !BITES().length) return '';
-  const { done, todo } = biteToday(); if (!todo.length) return '';
+  const { done, todo } = biteToday(); const od = state.settings.osceOn === false ? 0 : osceDueList().length;
+  const oRow = od ? `<button type="button" class="row" data-act="orev-start"><span class="r-main"><span class="r-t">🗂️ OSCE cards due</span><span class="r-s">${plural(od, 'card')} ready for review</span></span>${CHEV}</button>` : '';
+  if (!todo.length) return oRow ? `<div class="sec"><h2 class="sh"><span>🧠 Revise today</span></h2><div class="group">${oRow}</div></div>` : '';
   return `<div class="sec"><h2 class="sh"><span>🧠 Revise today</span><span>${done.length} of ${done.length + todo.length} done · <button type="button" class="link" data-act="viva-start" style="font:inherit;text-transform:none;letter-spacing:0">🎤 Viva round</button></span></h2><div class="group">${todo.map(b => { const r = brecOf(b.id);
-    return `<button type="button" class="row" data-act="brev" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.title)}</span><span class="r-s">${BCAT_ICON[b.cat] || '•'} ${esc(b.cat)} · ${r ? 'revised ' + plural(r.n || 1, 'time') : 'first revision'}</span></span>${CHEV}</button>`; }).join('')}</div></div>`; }
-function biteRevMark(id, ok) { const r = brecOf(id) || { lvl: 0, n: 0 }; const t = today();
-  const lvl = ok ? (r.lvl || 0) + 1 : 0; const gap = ok ? BREV_I[Math.min(lvl - 1, BREV_I.length - 1)] : 1;
-  state.biteRev = { ...(state.biteRev || {}), [id]: { lvl, n: (r.n || 0) + 1, last: t, due: addDays(t, gap) } };
+    return `<button type="button" class="row" data-act="brev" data-id="${esc(b.id)}"><span class="r-main"><span class="r-t">${esc(b.title)}</span><span class="r-s">${BCAT_ICON[b.cat] || '•'} ${esc(b.cat)} · ${r ? 'revised ' + plural(r.n || 1, 'time') : 'first revision'}</span></span>${CHEV}</button>`; }).join('')}${oRow}</div></div>`; }
+function biteRevMark(id, g) { const rec = srsNext(brecOf(id), g === true ? 3 : g === false ? 1 : g);
+  state.biteRev = { ...(state.biteRev || {}), [id]: rec };
   closeSheet(); const left = biteToday().todo.length;
-  commit(!left ? 'All done for today ✓' : ok ? 'Got it ✓ · back in ' + plural(gap, 'day') : 'It will come back tomorrow 🔁'); }
+  commit(!left ? 'All done for today ✓ · back in ' + plural(srsGap(rec.last, rec.due), 'day') : srsMsg(rec)); }
 /* Sunday round-up: what got done in the last 7 days. Shown on Sundays until "Got it". */
 function weekStats() { const t = new Date().getDay() === 1 ? addDays(today(), -1) : today(), from = addDays(t, -6); const inW = d => { const x = d10(d); return x && x >= from && x <= t; };
   const B = BITES(); const bNew = B.filter(b => inW(b.created)).length, bUpd = B.filter(b => b.updated && b.updated !== b.created && inW(b.updated) && !inW(b.created)).length;
@@ -7716,7 +7908,7 @@ function biteSheet(id, rev) {
     ${b.figs && b.figs.length ? (b.summary ? `<p class="note-sum">${esc(b.summary)}</p>` : '') + ecgFigs(b) : ''}
     ${b.sections ? noteBody(b.figs && b.figs.length ? { ...b, summary: '' } : b) : `<ul class="note-ul">${(b.points || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul>${b.refs && b.refs.length ? `<h3 class="sh">References</h3><ol class="note-refs">${b.refs.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></li>`).join('')}</ol>` : ''}`}
     ${b.pearl ? `<div class="bite-pearl"><b>Remember</b><span>${esc(b.pearl)}</span></div>` : ''}
-    ${rev ? `<div class="btns brev-b"><button class="btn" type="button" data-act="brev-ok" data-id="${esc(b.id)}">Got it</button><button class="btn ghost" type="button" data-act="brev-again" data-id="${esc(b.id)}">Again tomorrow</button></div>` : ''}
+    ${rev ? srsBtns('brev-g', `data-id="${esc(b.id)}"`, brecOf(b.id)) : ''}
     <p class="foot">Added ${esc(dShort(b.created || b.updated))}${b.updated && b.updated !== b.created ? ' · updated ' + esc(dShort(b.updated)) : ''}${b.seen > 1 ? ' · asked ' + b.seen + ' times' : ''}. Written in plain words for revision; check references for detail.</p></div>`);
 }
 function pdfSection() {

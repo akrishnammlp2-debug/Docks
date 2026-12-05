@@ -1,11 +1,13 @@
 // Inemuri (formerly Study Desk / Docks) offline support. Bump CACHE whenever index.html, icons or manifest change.
 // The data folder is NOT cached here: the app keeps its own saved copy of each data file.
-const CACHE = 'study-desk-v225';
+const CACHE = 'study-desk-v226';
 const FONTS = 'inemuri-fonts'; // Google fonts, kept so the app looks right offline and doesn't wait for them (v6.31)
 const PICS = 'study-desk-pics'; // Off duty pictures (Wikimedia), kept a few days so they open instantly
 const PIC_DAYS = 3, PIC_MAX = 80;
 const ECGP = 'inemuri-ecg-pics'; // real ECG tracings (Wikimedia Commons, ?ecg=1): kept with no expiry so flashcards and ECG notes work offline
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png', './img/side-sky.jpg'];
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-512.png', './img/side-sky.jpg',
+  // v6.48–6.51 libraries (vendor/LICENSES.md): spaced repetition, dates in Brain dump, storage, heat maps
+  './vendor/ts-fsrs.min.js', './vendor/chrono.min.js', './vendor/dexie.min.js', './vendor/d3.min.js', './vendor/cal-heatmap.min.js', './vendor/cal-heatmap.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
