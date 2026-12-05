@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-04",
-  "title": "The Arnolfini Portrait",
-  "artist": "Jan van Eyck",
-  "artistLife": "Netherlandish, c. 1390–1441",
-  "year": "1434",
-  "medium": "Oil on oak panel",
-  "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
-  "where": "The National Gallery, London",
-  "movement": "Early Netherlandish painting (Northern Renaissance)",
-  "fame": "famous",
+  "date": "2026-12-05",
+  "title": "Clearing after Rain on Mount Inwang (Inwang jesaekdo)",
+  "artist": "Jeong Seon (pen name Gyeomjae)",
+  "artistLife": "Korean, 1676-1759",
+  "year": "1751",
+  "medium": "Ink on paper",
+  "size": "79.2 × 138 cm, wider than your outstretched arm is long, and big for a Joseon painting",
+  "where": "National Museum of Korea, Seoul",
+  "movement": "Joseon dynasty \"true-view\" landscape painting (jingyeong sansuhwa)",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
-   "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
-   "focus": "center 30%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg",
+   "credit": "National Museum of Korea, public domain (image: Wikimedia Commons)",
+   "focus": "center 35%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
+    "p": "A mountain in Seoul just as the rain lets up. A huge dark mass of rock fills the upper part, bands of mist rise from the valleys, and near the bottom a house sits quietly among the trees. In Korea this is a designated National Treasure, and much loved."
    },
    {
     "h": "The artist",
-    "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
+    "p": "Jeong Seon was born in Seoul into a gentry family that had little money. Powerful neighbours helped him get work as a painter, and he later served as a district magistrate in the provinces. He was about 75 when he painted this, and he is often called the father of Korean \"true-view\" landscape."
    },
    {
     "h": "The time",
-    "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
+    "p": "This was Joseon Korea under King Yeongjo. Many earlier landscape painters had shown famous places in China, or imagined scenery based on older models. In the 18th century true-view painting turned the eye firmly to Korea's own mountains and rivers, showing real places with feeling as well as accuracy."
    },
    {
     "h": "What's special",
-    "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
+    "p": "He used only black ink, yet you can feel the wetness. The great rock is built up in heavy, dark, sweeping strokes, while the mist is left soft and pale, so each makes the other stronger. He also stretched reality, making the main peak look taller than it really is. No record says why he painted it; one well-known suggestion is that it was a wish for his sick old friend, the poet Yi Byeong-yeon, to recover, but this is only one theory."
    },
    {
     "h": "Look for",
-    "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
+    "p": "The great black peak, called Chima Rock, looming at the top. The house at the bottom, which may or may not be the friend's. And at the upper right, three short lines of writing with the title, his pen name Gyeomjae and the date, along with two seals bearing his names."
    }
   ],
   "source": {
-   "title": "The National Gallery, London",
-   "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+   "title": "National Museum of Korea",
+   "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
   }
  },
  "history": [
+  {
+   "date": "2026-12-04",
+   "title": "The Arnolfini Portrait",
+   "artist": "Jan van Eyck",
+   "artistLife": "Netherlandish, c. 1390–1441",
+   "year": "1434",
+   "medium": "Oil on oak panel",
+   "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
+   "where": "The National Gallery, London",
+   "movement": "Early Netherlandish painting (Northern Renaissance)",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
+    "focus": "center 30%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
+    },
+    {
+     "h": "The artist",
+     "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
+    },
+    {
+     "h": "The time",
+     "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
+    },
+    {
+     "h": "What's special",
+     "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
+    },
+    {
+     "h": "Look for",
+     "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
+    }
+   ],
+   "source": {
+    "title": "The National Gallery, London",
+    "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+   }
+  },
   {
    "date": "2026-12-03",
    "title": "Interior with a Young Woman Seen from the Back",
