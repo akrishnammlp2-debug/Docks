@@ -80,6 +80,7 @@ if not QUICK:
                        ('ARISCAT', ['ariscat_test.py']),
                       ('Attendance at 8 AM', ['attendance_test.py']),
                       ('Fudge order button', ['cat_order_test.py']),
+                      ('Extra practice, chip rows wrap', ['extra_practice_test.py']),
                       ('Smart revision, dates, heat maps, storage', ['srs_dates_heat_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)
         out = (r.stdout + r.stderr).strip().splitlines()

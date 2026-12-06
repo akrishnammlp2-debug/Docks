@@ -137,6 +137,8 @@ button.row:active{background:var(--surface-2)}
 .seg button[aria-pressed="true"]{background:var(--surface);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600;color:var(--accent)}
 .strip{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
 .strip::-webkit-scrollbar{display:none}
+/* v6.53 (6 Dec 2026): with a mouse a hidden-scrollbar row can't be swiped, so on mouse/trackpad screens chip rows wrap onto more lines */
+@media (hover:hover) and (pointer:fine){.strip,.pc-chips,.cf-tabs{flex-wrap:wrap;overflow-x:visible}}
 .strip button{flex:none;border-radius:999px;padding:7px 13px;background:var(--surface);color:var(--fg-2);font-size:14px;font-weight:500;white-space:nowrap}
 .strip button[aria-pressed="true"]{background:var(--label);color:var(--on-label);font-weight:600}
 .track{height:8px;background:var(--surface-2);border-radius:4px;overflow:hidden}
@@ -1924,6 +1926,7 @@ a.dota-n .r-main{gap:3px}
 /* v6.48 FSRS answer buttons: four in a row, each with when it comes back */
 .srs-b{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 2px}.srs-g{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px!important;min-height:52px;line-height:1.15}.srs-g b{font-size:14px;font-weight:600}.srs-g small{font-size:11.5px;font-weight:600}.srs-1{background:rgba(214,83,83,.16)!important;color:inherit!important}.srs-2{background:rgba(224,165,38,.22)!important;color:inherit!important}.srs-3{background:rgba(47,140,95,.18)!important;color:inherit!important}.srs-4{background:rgba(47,110,170,.16)!important;color:inherit!important}.hm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 2px 0}.hm{min-height:120px;display:inline-block}.hm svg{display:block}.hm-f{margin:6px 0 0}.hm .ch-domain-text,.hm text{font:600 11px var(--font,system-ui)!important}
 .srs-f{margin:2px 0 0;text-align:center;font-size:11.5px}.srs-done{display:block;margin-top:8px}
+.srs-x{margin:10px 0 4px;text-align:center;font-size:13px;color:inherit}
 /* v5.65: Now home, swipe, freshness, settings search, Off duty tabs */
 .home-more{margin-top:2px}
 .home-rest{display:flex;flex-direction:column;gap:inherit}
@@ -4467,7 +4470,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('blocks', '💉 Nerve blocks', ['Academics › Library › Nerve blocks. Filter by region with the chips; tap a block for indications, an at-a-glance card (position, probe, needle, target, volume, what it covers and spares), a schematic ultrasound view (switch labels, needle and spread on or off), a body outline of where it works, and folds for anatomy, technique, complications, tips and viva pearls.', 'Every block lists its sources (NYSORA, BJA Education, ASRA, original papers). The drawings are simplified schematics, not real scans. LA max dose opens your OT calculators; LAST shows the AAGBI steps and lipid doses.']),
     it('reading', '📖 Reading mode', ['Tap the open-book button in the top bar. The tab bar, side menu, wallet, cart, banners and festive decorations disappear, and you get only your reading: bite-size notes, nerve blocks, drugs, textbooks, PDFs, articles, ECG/ABG and OSCE cards.', 'It times your reading as a study session (Reading › Reading mode). Tap Done to stop: Pause keeps it as one session for when you come back; Done reading logs it with what you opened.', 'If you were already timing another topic, that timer keeps going and reading mode just hides the clutter.', 'Nerve blocks and drugs have a ✓ Mark as read button; they fill the Regional and Drugs rings in Academics › Progress › Exam map.']),
     it('drugs', '💊 Drugs', ['Academics › Library › Drugs. Filter by group with the chips; tap a drug for its class, an at-a-glance card (dose, onset, duration, half-life) and folds for how it works, doses, kinetics, effects on the body, uses, side effects, contraindications, kidney/liver/age/pregnancy, interactions, reversal and viva pearls. Groups with a ⚖️ table compare the drugs side by side.', 'Every card lists its sources (drug label/SmPC, BJA Education). Infusion rates are always given per minute and per hour. Dose for a weight opens OT calculators, which own the weight-based numbers.']),
-    it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Got it brings the card back after 4, 10, 25 and then 60 days; Again brings it back in 2 days. ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
+    it('flash', '🫀 ECG & ABG flashcards', ['Every day: one ECG vignette and one ABG. Each ECG card has three views at the top: a drawn 12-lead (all 12 leads drawn from the same beats, plus a 10 s lead II strip), the short strip, and a real tracing of a similar case from Wikimedia Commons (credited under the picture). The ECG Bite-size notes have a "See it on an ECG" box with the same kinds of pictures. Real pictures need the internet the first time; the app then keeps them for offline (switch both in Settings).', 'ECG + ABG: Read it, then tap to reveal. ABGs open one step at a time: pH, primary disorder, compensation, anion gap (corrected for albumin), delta ratio, oxygenation, then the diagnosis.', 'Again, Hard, Good and Easy space each card with smart spacing (FSRS). When no card is due, the card of the day is extra practice: Hard, Good or Easy keep its due date and Again brings it back sooner (switch in More settings). ABG numbers are freshly made each time and always obey Henderson–Hasselbalch. Another ABG (in Academics) gives extra practice.', 'Each card names the source its facts were checked against. They are teaching cards, not a protocol.']),
     it('viva', '🎤 Viva round', ['Five flashcards from the “Points for the exam / viva” in your bite-size notes. Say the points out loud, tap to check, then Knew it or Again tomorrow. It shares the same spacing as the daily bite revision.']),
     it('emap', '🗺️ Exam map', ['One ring per exam area. It counts your bite-size notes (done once revised), your study topics (done once studied) and textbook chapters (done once ticked) in that area. Empty areas show “nothing yet”, so the thin spots stand out.']),
     it('posting', '🩺 Away posting', ['During a posting away from the OT (now: OBG posting, 1–31 Dec), the OT list and SLCM step aside: their tab becomes Posting, they leave the side menu, and the weekend SLCM reminder pauses. All of it comes back by itself the day after the posting ends; your SLCM records stay safe.', 'Posting (tab bar or side menu › Duty roster) shows your duty days, days left, OBG of the day and a posting diary for interesting cases (no names). Your next duty also shows on Today and in the calendar. Tell Claude if a duty date changes.', 'OBG of the day picks one obstetric bite-size note a day for Today and Academics › Today. Switch either off below.']),
@@ -4587,6 +4590,7 @@ function pageBackup() {
     <label class="row toggle"><span>Dates in Brain dump (“OSCE next Friday” goes on the calendar, “… every month on the 1st” opens a reminder)</span><input type="checkbox" data-setting="nlDateOn" ${S.nlDateOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Heat maps (study and revision days, spending by day, days off Instagram)</span><input type="checkbox" data-setting="heatOn" ${S.heatOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Smart spacing for revision (FSRS: Again / Hard / Good / Easy). Off = the old fixed gaps</span><input type="checkbox" data-setting="fsrsOn" ${S.fsrsOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>ECG / ABG cards not due yet are extra practice (Hard, Good and Easy keep the due date)</span><input type="checkbox" data-setting="fcExtraOn" ${S.fcExtraOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Daily bite revision on Today (3 notes a day)</span><input type="checkbox" data-setting="biteRevOn" ${S.biteRevOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Daily ECG + ABG flashcards (Today and Academics)</span><input type="checkbox" data-setting="flashOn" ${S.flashOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Real ECG pictures (flashcards and ECG notes)</span><input type="checkbox" data-setting="ecgReal" ${S.ecgReal !== false ? 'checked' : ''}></label>
@@ -5758,7 +5762,8 @@ function fcPick(k, ids) { const t = today();
   const due = ids.filter(id => { const r = fcRec(k, id); return r && r.due <= t && r.last !== t; }).sort((a, b) => fcRec(k, a).due.localeCompare(fcRec(k, b).due));
   if (due.length) return due[0];
   const fresh = ids.filter(id => !fcRec(k, id)); if (fresh.length) return fresh[0];
-  return ids.slice().sort((a, b) => (fcRec(k, a).last || '').localeCompare(fcRec(k, b).last || ''))[0]; }
+  const seen = id => { const r = fcRec(k, id); return [r.last || '', r.ex || ''].sort()[1]; }; /* extra practice counts as seen */
+  return ids.slice().sort((a, b) => seen(a).localeCompare(seen(b)))[0]; }
 /* v5.87: today's pick is shared across devices (state.fcPicks[date], synced) so phone and iPad show the same ECG/ABG of the day */
 function fcDay() { const t = today(); const P = state.fcPicks || (state.fcPicks = {}); let d = state.fcDay;
   const sh = P[t]; if (sh && (sh.ecg || !ECGS().length)) { if (!d || d.date !== t || d.ecg !== sh.ecg || d.abg !== sh.abg) { d = state.fcDay = { date: t, ecg: sh.ecg, abg: sh.abg, seed: t }; save(); } return d; }
@@ -5767,7 +5772,7 @@ function fcDay() { const t = today(); const P = state.fcPicks || (state.fcPicks 
   const old = addDays(t, -7); Object.keys(P).forEach(k => { if (k < old) delete P[k]; });
   P[t] = { ecg: d.ecg, abg: d.abg }; if (save()) syncSoon();
   return d; }
-const fcDone = (k, id) => { const r = fcRec(k, id); return !!(r && r.last === today()); };
+const fcDone = (k, id) => { const r = fcRec(k, id); return !!(r && (r.last === today() || r.ex === today())); };
 function flashCard() { if (state.settings.flashOn === false) return ''; const d = fcDay();
   const e = ECGS().find(c => c.id === d.ecg), a = ABG_SC.find(s => s.id === d.abg); const eD = e && fcDone('ecg', e.id), aD = a && fcDone('abg', a.id);
   if ((!e || eD) && (!a || aD)) return '';
@@ -5784,10 +5789,19 @@ function flashSection() { if (state.settings.flashOn === false) return ''; const
       return `<button type="button" class="row" data-act="fc-ecg" data-id="${esc(c.id)}"><span class="r-main"><span class="r-t">${r ? esc(c.title) : 'Unseen ECG · ' + esc(c.cat || '')}</span><span class="r-s">${r ? (r.lvl ? 'Knew it · back ' + esc(dShort(r.due)) : 'Again · back ' + esc(dShort(r.due))) : esc(c.hook || '')}</span></span>${CHEV}</button>`; }).join('')}${moreBtn('ecglib', L.length, 3, 'ECG')}</div>`; }
   return h + `</div>`; }
 let fc = null; /* the open card: { k:'ecg'|'abg', id, daily, step, seed } */
-function fcMark(g) { if (!fc) return; const { k, id } = fc; const rec = srsNext(fcRec(k, id), g === true ? 3 : g === false ? 1 : g);
+/* v6.53 extra practice (Apoorva, 6 Dec 2026): a card shown before its due date (the daily pick when nothing is due) is extra practice.
+   Hard / Good / Easy keep its due date and spacing (r.ex = today marks it done); Again still brings it back soon. Switch: settings.fcExtraOn. */
+const fcEarly = r => state.settings.fcExtraOn !== false && !!(r && r.due && r.last && r.due > today() && r.last !== today());
+function fcMark(g) { if (!fc) return; const { k, id } = fc; const old = fcRec(k, id); g = g === true ? 3 : g === false ? 1 : g; let rec, msg;
+  if (g > 1 && fcEarly(old)) { const t = today(); state.revDays = { ...(state.revDays || {}), [t]: ((state.revDays || {})[t] || 0) + 1 };
+    rec = { ...old, ex: t, n: (old.n || 0) + 1 }; msg = 'Extra practice ✓ · still due ' + dShort(old.due); }
+  else { rec = srsNext(old, g); msg = srsMsg(rec); }
   state.flash = { ...(state.flash || {}), [k + '|' + id]: rec };
-  fc = null; closeSheet(); commit(srsMsg(rec)); }
-const fcBtns = () => fc ? srsBtns('fc-mark', '', fcRec(fc.k, fc.id)) : '';
+  fc = null; closeSheet(); commit(msg); }
+const fcBtns = () => { if (!fc) return ''; const r = fcRec(fc.k, fc.id);
+  if (!fcEarly(r)) return srsBtns('fc-mark', '', r);
+  const p = srsPreview(r), keep = 'keeps ' + dShort(r.due);
+  return `<p class="foot srs-x">Extra practice: this card isn't due till <b>${esc(dShort(r.due))}</b>. Hard, Good or Easy keep that date; Again brings it back sooner.</p>` + srsBtns('fc-mark', '', r, [srsWhen(p[0]), keep, keep, keep]); };
 function fcEcgSheet() { const c = ECGS().find(x => x.id === fc.id); if (!c) { toast('That ECG is not in the app yet. Pull down to refresh.'); fc = null; return; }
   const open = fc.step > 0, keep = open || fc.keep; fc.keep = false;
   const views = [['12', '12-lead'], ['strip', 'Strip'], ...(c.img && state.settings.ecgReal !== false ? [['real', 'Real ECG']] : [])];
@@ -7871,8 +7885,8 @@ function srsNext(r, g) { const t = today(); g = Math.min(4, Math.max(1, +g || 3)
   const gap = srsPreview(r)[g - 1]; return { lvl, n, last: t, due: addDays(t, gap), g }; }
 const srsWhen = n => n === 1 ? 'tomorrow' : n < 30 ? n + ' d' : n < 365 ? Math.round(n / 30) + ' mo' : '1 yr';
 /* the four answer buttons; act gets data-g = 1–4 */
-function srsBtns(act, attrs, r) { const p = srsPreview(r);
-  return `<div class="srs-b" role="group" aria-label="How well did you know it?">${SRS_G.map(([g, lab], i) => `<button type="button" class="btn srs-g srs-${g}" data-act="${act}" data-g="${g}" ${attrs}><b>${lab}</b><small>${srsWhen(p[i])}</small></button>`).join('')}</div><p class="foot srs-f">Again = didn't know it · Hard = slowly · Good = knew it · Easy = instantly</p>`; }
+function srsBtns(act, attrs, r, over) { const p = over ? null : srsPreview(r);
+  return `<div class="srs-b" role="group" aria-label="How well did you know it?">${SRS_G.map(([g, lab], i) => `<button type="button" class="btn srs-g srs-${g}" data-act="${act}" data-g="${g}" ${attrs}><b>${lab}</b><small>${esc(over ? over[i] : srsWhen(p[i]))}</small></button>`).join('')}</div><p class="foot srs-f">Again = didn't know it · Hard = slowly · Good = knew it · Easy = instantly</p>`; }
 function srsMsg(rec) { const n = srsGap(rec.last, rec.due); return rec.g === 1 ? 'It will come back tomorrow 🔁' : 'Got it ✓ · back in ' + plural(n, 'day'); }
 
 /* OSCE cards in the same scheduler: state.osceRev[set|topic|q] (synced). Due ones gather on Today's revision card and in a review round. */
