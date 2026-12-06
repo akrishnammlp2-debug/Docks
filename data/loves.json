@@ -1,313 +1,313 @@
 {
-  "updated": "2026-12-05",
-  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
-  "topics": [
-    {
-      "id": "cats",
-      "name": "Cats",
-      "emoji": "🐈"
-    },
-    {
-      "id": "dota2",
-      "name": "Dota 2",
-      "emoji": "🎮"
-    },
-    {
-      "id": "houseplants",
-      "name": "Houseplants",
-      "emoji": "🪴"
-    },
-    {
-      "id": "cooking",
-      "name": "Cooking & nutrition",
-      "emoji": "🍳"
-    },
-    {
-      "id": "finance",
-      "name": "Personal finance",
-      "emoji": "💰"
-    },
-    {
-      "id": "nba",
-      "name": "NBA",
-      "emoji": "🏀"
-    },
-    {
-      "id": "fountain-pens",
-      "name": "Fountain pens",
-      "emoji": "🖋️"
-    },
-    {
-      "id": "history",
-      "name": "History",
-      "emoji": "📜"
-    },
-    {
-      "id": "superheroes",
-      "name": "Superheroes (DC & Marvel)",
-      "emoji": "🦸"
-    },
-    {
-      "id": "nature",
-      "name": "Nature",
-      "emoji": "🌿"
-    },
-    {
-      "id": "nasa",
-      "name": "NASA & space",
-      "emoji": "🚀"
-    },
-    {
-      "id": "mythology",
-      "name": "Mythology",
-      "emoji": "✨"
-    }
-  ],
-  "today": {
-    "date": "2026-12-05",
-    "topic": "cooking",
-    "topicName": "Cooking & nutrition",
-    "kind": "fact",
-    "title": "Onion tears start with a pressure burst",
-    "text": "Cornell engineers filmed onions being cut with high-speed cameras and found that the knife first squeezes the onion, building up pressure until the skin gives way and a fine mist shoots out. The droplets leave at an estimated 5 to 40 metres per second, while the professional chefs they filmed sliced at only about 1 metre per second. The spray can reach about two-thirds of a metre into the air, carrying the irritant towards your eyes. Their kitchen tip: use a sharp knife and cut slowly.",
-    "source": {
-      "title": "Cornell Chronicle: 'Mist opportunity' reveals how onions make cooks cry (2025)",
-      "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
-    },
-    "image": {
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
-      "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
-      "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
-    }
+ "updated": "2026-12-06",
+ "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
+ "topics": [
+  {
+   "id": "cats",
+   "name": "Cats",
+   "emoji": "🐈"
   },
-  "history": [
-    {
-      "date": "2026-12-04",
-      "topic": "nba",
-      "topicName": "NBA",
-      "kind": "fact",
-      "title": "The 'no hot hand' proof had a hidden maths trap",
-      "text": "In 1985, psychologists studied shooting data, including the Philadelphia 76ers' 1980-81 field goals, and concluded that the basketball \"hot hand\" is an illusion. About three decades later, economists Joshua Miller and Adam Sanjurjo found a sneaky bias in how streaks had been counted. Flip a fair coin just three times, work out the share of heads that follow a head, and the average across all possible runs is 5 in 12, not one half. Correcting for this in the original study's controlled shooting test turned a tiny edge after three hits into roughly 13 percentage points, though statisticians still argue about how hot a hand really gets.",
-      "source": {
-        "title": "Miller & Sanjurjo, Surprised by the Hot Hand Fallacy? (Econometrica 2018, open copy)",
-        "url": "https://ar5iv.labs.arxiv.org/html/1902.01265"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
-        "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "topic": "finance",
-      "topicName": "Personal finance",
-      "kind": "fact",
-      "title": "The \"Rule of 72\" is over 500 years old",
-      "text": "To guess how long money takes to double, people divide 72 by the yearly interest rate, and this shortcut appears in a book printed in Venice in 1494. The friar and mathematician Luca Pacioli wrote it in his Summa de Arithmetica: at 6 per cent a year, 72 divided by 6 gives 12 years. The exact answer is about 11.9 years, so the shortcut is remarkably close. Oddly, 70 is closer to the true maths (100 times the natural log of 2 is about 69.3), but 72 often gives better answers at everyday rates, and later mathematicians such as Tartaglia found Pacioli's reason for choosing it puzzling.",
-      "source": {
-        "title": "A Napierian logarithm before Napier (MacTutor, University of St Andrews)",
-        "url": "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacioli.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
-        "credit": "Jacopo de' Barbari (c. 1500), public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "topic": "cats",
-      "topicName": "Cats",
-      "kind": "fact",
-      "title": "A cat's purr may not need a brain signal",
-      "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
-      "source": {
-        "title": "Cats purr differently than previously thought (University of Vienna)",
-        "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
-        "credit": "George Chernilevsky (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "topic": "nature",
-      "topicName": "Nature",
-      "kind": "article",
-      "title": "Europe's 'ancient forests' may have been open meadows",
-      "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
-      "source": {
-        "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
-        "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "topic": "superheroes",
-      "topicName": "Superheroes (DC & Marvel)",
-      "kind": "fact",
-      "title": "Captain America punched Hitler a year before Pearl Harbor",
-      "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
-      "source": {
-        "title": "Captain America Comics (Wikipedia)",
-        "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "topic": "houseplants",
-      "topicName": "Houseplants",
-      "kind": "fact",
-      "title": "Your pothos is a teenager that never grows up",
-      "text": "The pothos trailing off your shelf is stuck in a juvenile phase, still searching for a tree trunk to climb. In the wild it climbs into the canopy, and only then does it grow leaves that are enormous, close to 2 feet long. That climbing stage is also when it starts to flower. Indoors it never gets that far, so pothos plants in homes and offices almost never flower, and few of us ever see the grown-up version.",
-      "source": {
-        "title": "This Isn't Even My Final Form! A Pothos Story (In Defense of Plants)",
-        "url": "https://www.indefenseofplants.com/blog/tag/Pothos"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
-        "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "topic": "nasa",
-      "topicName": "NASA & space",
-      "kind": "article",
-      "title": "Hera has found the crater NASA's DART left on an asteroid moon",
-      "text": "Four years after NASA's DART probe slammed into the little asteroid moon Dimorphos at about 13,600 mph, ESA's Hera spacecraft has arrived to look at the damage up close. Hera is now roughly 30 km away and sees a crater almost as big as the moon itself, one that has flattened a side that used to be rounded. The crash shortened Dimorphos's orbit around its parent asteroid by about 33 minutes, far more than predicted. Hera has also spotted hundreds of boulders nobody knew about, and two tiny CubeSats are due to be released in January.",
-      "source": {
-        "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN via KSL)",
-        "url": "https://www.ksl.com/article/51648123/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
-        "credit": "NASA/Johns Hopkins APL, public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "topic": "fountain-pens",
-      "topicName": "Fountain pens",
-      "kind": "fact",
-      "title": "Your pen's \"iridium\" tip probably has no iridium",
-      "text": "Early gold nibs were tipped with a natural ore of iridium and osmium. An analysis of a 1918 Waterman tip found 54% iridium and 44% osmium. Within a few years makers moved to engineered alloys: a Sheaffer tip from about 1919 held just 7.7% iridium, with tungsten and nickel making up most of it. Modern nib tips generally contain little or no iridium, and Pelikan has said its tips are a tungsten and ruthenium alloy. The word 'iridium' simply stuck, because the industry kept using it long after the metal left the recipe.",
-      "source": {
-        "title": "Nibs.com: Where's the Iridium?",
-        "url": "https://www.nibs.com/article4.html"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
-        "credit": "Plum, free licence (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "topic": "finance",
-      "topicName": "Personal finance",
-      "kind": "article",
-      "title": "Tulip mania may not have been the crash we think",
-      "text": "The famous tale of Dutch tulip mania in 1637, with sailors jailed for eating a bulb and fortunes lost overnight, mostly traces back to Charles Mackay's 1841 book. Historian Anne Goldgar searched the Dutch records and said she could not find anyone who went bankrupt. Not many people were involved, and the economic fallout was small. When buyers refused to honour their contracts, the courts would not step in, so trust in the market fell apart without a wider collapse. Some of the scary stories may even come from pamphlets written by worried Dutch moralists.",
-      "source": {
-        "title": "Smithsonian Magazine: There Never Was Real Tulip Fever",
-        "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
-        "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-25",
-      "topic": "superheroes",
-      "topicName": "Superheroes (DC & Marvel)",
-      "kind": "fact",
-      "title": "Wonder Woman's creator helped invent the lie detector",
-      "text": "William Moulton Marston, the psychologist who wrote Wonder Woman, finished a Harvard psychology PhD in 1921 on detecting deception through the body. His lab work centred on systolic blood pressure, which rises when people lie, and he is credited with one of the earliest lie detector tests. That science is often cited as the inspiration for her Lasso of Truth. When Wonder Woman debuted in All-Star Comics in 1941, Marston wrote every issue until his death in 1947.",
-      "source": {
-        "title": "Wonder Woman's Secret Roots in Psychological Science (APS Observer)",
-        "url": "https://www.psychologicalscience.org/publications/observer/obsonline/wonder-womans-secret-roots-in-psychological-science.html"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
-        "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "topic": "history",
-      "topicName": "History",
-      "kind": "fact",
-      "title": "In 897, Rome put a dead pope on trial",
-      "text": "In 897, Pope Stephen VI had the body of his predecessor Formosus dug up, about nine months after Formosus died. The corpse was propped on a throne for a trial known as the Cadaver Synod, with a deacon appointed to answer the charges on its behalf. Formosus was accused of breaking church law, including moving from one bishopric to another, and was declared guilty. The body was later thrown into the Tiber. Stephen did not last long: he was imprisoned and probably strangled, and the verdict was soon overturned by later popes.",
-      "source": {
-        "title": "Britannica: Cadaver Synod",
-        "url": "https://www.britannica.com/topic/Cadaver-Synod"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
-        "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-23",
-      "topic": "houseplants",
-      "topicName": "Houseplants",
-      "kind": "fact",
-      "title": "Why Swiss cheese plants have holes in their leaves",
-      "text": "Monstera, the \"Swiss cheese plant\", grows in the shady understory of tropical rainforests, where brief patches of sunlight called sunflecks supply a large share of a plant's daily energy. A 2013 model by biologist Christopher Muir in The American Naturalist suggests the holes may help here: leaves with gaps let some light fall through to lower leaves, which makes the plant's growth steadier from day to day. Steadier growth could mean better long-term fitness when light is patchy and unpredictable. It is still a testable hypothesis rather than a settled answer, which is part of the charm of a plant most of us keep on a windowsill.",
-      "source": {
-        "title": "Muir CD (2013), How did the swiss cheese plant get its holes? The American Naturalist 181(2):273-81 (PubMed)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/23348781/"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
-        "credit": "See file page for author and licence (Wikimedia Commons)"
-      }
-    },
-    {
-      "date": "2026-11-22",
-      "topic": "superheroes",
-      "topicName": "Superheroes (DC & Marvel)",
-      "kind": "fact",
-      "title": "Superman's creators sold him for $130",
-      "text": "In 1938, Jerry Siegel and Joe Shuster sold all rights to Superman to the company that became DC Comics for just $130, roughly $3,000 in today's money. They sued in 1946, but real change only came after the 1978 Superman film, when DC agreed to pay each of them $20,000 a year for life and to print a \"created by\" credit. Meanwhile, an unrestored copy of Action Comics No. 1, the issue where Superman debuted, sold for $6 million at Heritage Auctions in April 2024, making it the most valuable comic book ever sold at that time.",
-      "source": {
-        "title": "The Saturday Evening Post: 10 Wild Stories from Comic Book History",
-        "url": "https://www.saturdayeveningpost.com/2026/02/10-wild-stories-from-comic-book-history/"
-      }
-    },
-    {
-      "date": "2026-11-21",
-      "topic": "nature",
-      "topicName": "Nature",
-      "kind": "fact",
-      "title": "The first land animals could barely turn their heads",
-      "text": "Nearly 380 million years ago, fish-like animals such as Tiktaalik began crawling onto land, and it was long assumed that their newly separated necks let them look around. A team led by Dana Korneisel measured how stiff the notochord is in living sturgeon and used those numbers to model the necks of these fossil animals. Even with the head and shoulders anatomically separate, the backbone would have restricted movement so much that head lift was no better than in fish, and shaking the head was impossible. The study, published in Nature, suggests the neck first appeared alongside stronger front limbs for holding up the body, and real flexibility came later.",
-      "source": {
-        "title": "ScienceDaily: Scientists discover that necks didn't evolve for the reason we thought",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261108233101.htm"
-      },
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tiktaalik_roseae_life_restor.jpg?width=1200",
-        "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
-        "credit": "Zina Deretsky, National Science Foundation, public domain (Wikimedia Commons)"
-      }
-    }
-  ]
+  {
+   "id": "dota2",
+   "name": "Dota 2",
+   "emoji": "🎮"
+  },
+  {
+   "id": "houseplants",
+   "name": "Houseplants",
+   "emoji": "🪴"
+  },
+  {
+   "id": "cooking",
+   "name": "Cooking & nutrition",
+   "emoji": "🍳"
+  },
+  {
+   "id": "finance",
+   "name": "Personal finance",
+   "emoji": "💰"
+  },
+  {
+   "id": "nba",
+   "name": "NBA",
+   "emoji": "🏀"
+  },
+  {
+   "id": "fountain-pens",
+   "name": "Fountain pens",
+   "emoji": "🖋️"
+  },
+  {
+   "id": "history",
+   "name": "History",
+   "emoji": "📜"
+  },
+  {
+   "id": "superheroes",
+   "name": "Superheroes (DC & Marvel)",
+   "emoji": "🦸"
+  },
+  {
+   "id": "nature",
+   "name": "Nature",
+   "emoji": "🌿"
+  },
+  {
+   "id": "nasa",
+   "name": "NASA & space",
+   "emoji": "🚀"
+  },
+  {
+   "id": "mythology",
+   "name": "Mythology",
+   "emoji": "✨"
+  }
+ ],
+ "today": {
+  "date": "2026-12-06",
+  "topic": "fountain-pens",
+  "topicName": "Fountain pens",
+  "kind": "fact",
+  "title": "The Parker pen made from shipwreck treasure",
+  "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
+  "source": {
+   "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
+   "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
+  },
+  "image": {
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
+   "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
+  }
+ },
+ "history": [
+  {
+   "date": "2026-12-05",
+   "topic": "cooking",
+   "topicName": "Cooking & nutrition",
+   "kind": "fact",
+   "title": "Onion tears start with a pressure burst",
+   "text": "Cornell engineers filmed onions being cut with high-speed cameras and found that the knife first squeezes the onion, building up pressure until the skin gives way and a fine mist shoots out. The droplets leave at an estimated 5 to 40 metres per second, while the professional chefs they filmed sliced at only about 1 metre per second. The spray can reach about two-thirds of a metre into the air, carrying the irritant towards your eyes. Their kitchen tip: use a sharp knife and cut slowly.",
+   "source": {
+    "title": "Cornell Chronicle: 'Mist opportunity' reveals how onions make cooks cry (2025)",
+    "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
+    "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "nba",
+   "topicName": "NBA",
+   "kind": "fact",
+   "title": "The 'no hot hand' proof had a hidden maths trap",
+   "text": "In 1985, psychologists studied shooting data, including the Philadelphia 76ers' 1980-81 field goals, and concluded that the basketball \"hot hand\" is an illusion. About three decades later, economists Joshua Miller and Adam Sanjurjo found a sneaky bias in how streaks had been counted. Flip a fair coin just three times, work out the share of heads that follow a head, and the average across all possible runs is 5 in 12, not one half. Correcting for this in the original study's controlled shooting test turned a tiny edge after three hits into roughly 13 percentage points, though statisticians still argue about how hot a hand really gets.",
+   "source": {
+    "title": "Miller & Sanjurjo, Surprised by the Hot Hand Fallacy? (Econometrica 2018, open copy)",
+    "url": "https://ar5iv.labs.arxiv.org/html/1902.01265"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
+    "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "topic": "finance",
+   "topicName": "Personal finance",
+   "kind": "fact",
+   "title": "The \"Rule of 72\" is over 500 years old",
+   "text": "To guess how long money takes to double, people divide 72 by the yearly interest rate, and this shortcut appears in a book printed in Venice in 1494. The friar and mathematician Luca Pacioli wrote it in his Summa de Arithmetica: at 6 per cent a year, 72 divided by 6 gives 12 years. The exact answer is about 11.9 years, so the shortcut is remarkably close. Oddly, 70 is closer to the true maths (100 times the natural log of 2 is about 69.3), but 72 often gives better answers at everyday rates, and later mathematicians such as Tartaglia found Pacioli's reason for choosing it puzzling.",
+   "source": {
+    "title": "A Napierian logarithm before Napier (MacTutor, University of St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacioli.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
+    "credit": "Jacopo de' Barbari (c. 1500), public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "cats",
+   "topicName": "Cats",
+   "kind": "fact",
+   "title": "A cat's purr may not need a brain signal",
+   "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
+   "source": {
+    "title": "Cats purr differently than previously thought (University of Vienna)",
+    "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
+    "credit": "George Chernilevsky (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "topic": "nature",
+   "topicName": "Nature",
+   "kind": "article",
+   "title": "Europe's 'ancient forests' may have been open meadows",
+   "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
+   "source": {
+    "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
+    "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Captain America punched Hitler a year before Pearl Harbor",
+   "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
+   "source": {
+    "title": "Captain America Comics (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "Your pothos is a teenager that never grows up",
+   "text": "The pothos trailing off your shelf is stuck in a juvenile phase, still searching for a tree trunk to climb. In the wild it climbs into the canopy, and only then does it grow leaves that are enormous, close to 2 feet long. That climbing stage is also when it starts to flower. Indoors it never gets that far, so pothos plants in homes and offices almost never flower, and few of us ever see the grown-up version.",
+   "source": {
+    "title": "This Isn't Even My Final Form! A Pothos Story (In Defense of Plants)",
+    "url": "https://www.indefenseofplants.com/blog/tag/Pothos"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
+    "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "topic": "nasa",
+   "topicName": "NASA & space",
+   "kind": "article",
+   "title": "Hera has found the crater NASA's DART left on an asteroid moon",
+   "text": "Four years after NASA's DART probe slammed into the little asteroid moon Dimorphos at about 13,600 mph, ESA's Hera spacecraft has arrived to look at the damage up close. Hera is now roughly 30 km away and sees a crater almost as big as the moon itself, one that has flattened a side that used to be rounded. The crash shortened Dimorphos's orbit around its parent asteroid by about 33 minutes, far more than predicted. Hera has also spotted hundreds of boulders nobody knew about, and two tiny CubeSats are due to be released in January.",
+   "source": {
+    "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN via KSL)",
+    "url": "https://www.ksl.com/article/51648123/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
+    "credit": "NASA/Johns Hopkins APL, public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "fact",
+   "title": "Your pen's \"iridium\" tip probably has no iridium",
+   "text": "Early gold nibs were tipped with a natural ore of iridium and osmium. An analysis of a 1918 Waterman tip found 54% iridium and 44% osmium. Within a few years makers moved to engineered alloys: a Sheaffer tip from about 1919 held just 7.7% iridium, with tungsten and nickel making up most of it. Modern nib tips generally contain little or no iridium, and Pelikan has said its tips are a tungsten and ruthenium alloy. The word 'iridium' simply stuck, because the industry kept using it long after the metal left the recipe.",
+   "source": {
+    "title": "Nibs.com: Where's the Iridium?",
+    "url": "https://www.nibs.com/article4.html"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
+    "credit": "Plum, free licence (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "topic": "finance",
+   "topicName": "Personal finance",
+   "kind": "article",
+   "title": "Tulip mania may not have been the crash we think",
+   "text": "The famous tale of Dutch tulip mania in 1637, with sailors jailed for eating a bulb and fortunes lost overnight, mostly traces back to Charles Mackay's 1841 book. Historian Anne Goldgar searched the Dutch records and said she could not find anyone who went bankrupt. Not many people were involved, and the economic fallout was small. When buyers refused to honour their contracts, the courts would not step in, so trust in the market fell apart without a wider collapse. Some of the scary stories may even come from pamphlets written by worried Dutch moralists.",
+   "source": {
+    "title": "Smithsonian Magazine: There Never Was Real Tulip Fever",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
+    "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Wonder Woman's creator helped invent the lie detector",
+   "text": "William Moulton Marston, the psychologist who wrote Wonder Woman, finished a Harvard psychology PhD in 1921 on detecting deception through the body. His lab work centred on systolic blood pressure, which rises when people lie, and he is credited with one of the earliest lie detector tests. That science is often cited as the inspiration for her Lasso of Truth. When Wonder Woman debuted in All-Star Comics in 1941, Marston wrote every issue until his death in 1947.",
+   "source": {
+    "title": "Wonder Woman's Secret Roots in Psychological Science (APS Observer)",
+    "url": "https://www.psychologicalscience.org/publications/observer/obsonline/wonder-womans-secret-roots-in-psychological-science.html"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
+    "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "In 897, Rome put a dead pope on trial",
+   "text": "In 897, Pope Stephen VI had the body of his predecessor Formosus dug up, about nine months after Formosus died. The corpse was propped on a throne for a trial known as the Cadaver Synod, with a deacon appointed to answer the charges on its behalf. Formosus was accused of breaking church law, including moving from one bishopric to another, and was declared guilty. The body was later thrown into the Tiber. Stephen did not last long: he was imprisoned and probably strangled, and the verdict was soon overturned by later popes.",
+   "source": {
+    "title": "Britannica: Cadaver Synod",
+    "url": "https://www.britannica.com/topic/Cadaver-Synod"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
+    "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "Why Swiss cheese plants have holes in their leaves",
+   "text": "Monstera, the \"Swiss cheese plant\", grows in the shady understory of tropical rainforests, where brief patches of sunlight called sunflecks supply a large share of a plant's daily energy. A 2013 model by biologist Christopher Muir in The American Naturalist suggests the holes may help here: leaves with gaps let some light fall through to lower leaves, which makes the plant's growth steadier from day to day. Steadier growth could mean better long-term fitness when light is patchy and unpredictable. It is still a testable hypothesis rather than a settled answer, which is part of the charm of a plant most of us keep on a windowsill.",
+   "source": {
+    "title": "Muir CD (2013), How did the swiss cheese plant get its holes? The American Naturalist 181(2):273-81 (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23348781/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
+    "credit": "See file page for author and licence (Wikimedia Commons)"
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "topic": "superheroes",
+   "topicName": "Superheroes (DC & Marvel)",
+   "kind": "fact",
+   "title": "Superman's creators sold him for $130",
+   "text": "In 1938, Jerry Siegel and Joe Shuster sold all rights to Superman to the company that became DC Comics for just $130, roughly $3,000 in today's money. They sued in 1946, but real change only came after the 1978 Superman film, when DC agreed to pay each of them $20,000 a year for life and to print a \"created by\" credit. Meanwhile, an unrestored copy of Action Comics No. 1, the issue where Superman debuted, sold for $6 million at Heritage Auctions in April 2024, making it the most valuable comic book ever sold at that time.",
+   "source": {
+    "title": "The Saturday Evening Post: 10 Wild Stories from Comic Book History",
+    "url": "https://www.saturdayeveningpost.com/2026/02/10-wild-stories-from-comic-book-history/"
+   }
+  }
+ ]
 }

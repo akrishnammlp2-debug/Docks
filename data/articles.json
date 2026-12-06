@@ -105,45 +105,6 @@
    "doi": "10.1111/anae.14033",
    "pmid": "28891203",
    "url": "https://doi.org/10.1111/anae.14033"
-  },
-  {
-   "id": "33332150",
-   "added": "2026-11-29",
-   "topic": "mitral stenosis grading",
-   "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
-   "journal": "Circulation",
-   "year": 2021,
-   "type": "Guideline",
-   "why": "Source of the current MS staging: severe = MVA ≤1.5 cm², very severe ≤1.0, and when to intervene.",
-   "doi": "10.1161/CIR.0000000000000923",
-   "pmid": "33332150",
-   "url": "https://doi.org/10.1161/CIR.0000000000000923"
-  },
-  {
-   "id": "15581380",
-   "added": "2026-11-29",
-   "topic": "remifentanil",
-   "title": "Remifentanil update: clinical science and utility.",
-   "journal": "CNS Drugs",
-   "year": 2004,
-   "type": "Review",
-   "why": "Covers remifentanil's esterase metabolism, flat CSHT, clinical uses and the post-op analgesia gap.",
-   "doi": "10.2165/00023210-200418150-00004",
-   "pmid": "15581380",
-   "url": "https://doi.org/10.2165/00023210-200418150-00004"
-  },
-  {
-   "id": "36097573",
-   "added": "2026-11-29",
-   "topic": "awake fibreoptic",
-   "title": "Awake tracheal intubation",
-   "journal": "BJA Educ",
-   "year": 2022,
-   "type": "Review",
-   "why": "Clear review of ATI set-up, topicalisation doses, airway blocks, sedation and troubleshooting.",
-   "doi": "10.1016/j.bjae.2022.03.006",
-   "pmid": "36097573",
-   "url": "https://doi.org/10.1016/j.bjae.2022.03.006"
   }
  ]
 }
