@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-05",
-  "title": "Clearing after Rain on Mount Inwang (Inwang jesaekdo)",
-  "artist": "Jeong Seon (pen name Gyeomjae)",
-  "artistLife": "Korean, 1676-1759",
-  "year": "1751",
-  "medium": "Ink on paper",
-  "size": "79.2 × 138 cm, wider than your outstretched arm is long, and big for a Joseon painting",
-  "where": "National Museum of Korea, Seoul",
-  "movement": "Joseon dynasty \"true-view\" landscape painting (jingyeong sansuhwa)",
-  "fame": "hidden gem",
+  "date": "2026-12-06",
+  "title": "The Seduction of Yusuf (Yusuf and Zulaykha)",
+  "artist": "Kamal al-Din Behzad",
+  "artistLife": "Persian, born in Herat, about 1455 to about 1536",
+  "year": "1488",
+  "medium": "Manuscript painting on paper, with colour, ink and gold",
+  "size": "A single page inside a book, made to be held close and studied slowly",
+  "where": "Egyptian National Library and Archives, Cairo",
+  "movement": "Persian manuscript painting, Herat school (late Timurid)",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg",
-   "credit": "National Museum of Korea, public domain (image: Wikimedia Commons)",
-   "focus": "center 35%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg",
+   "credit": "Egyptian National Library and Archives, public domain (image: Wikimedia Commons)",
+   "focus": "center 30%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A mountain in Seoul just as the rain lets up. A huge dark mass of rock fills the upper part, bands of mist rise from the valleys, and near the bottom a house sits quietly among the trees. In Korea this is a designated National Treasure, and much loved."
+    "p": "A palace seen like an open doll's house, full of rooms, doors, stairs and rich patterns. In one chamber Zulaykha reaches out and catches at the clothes of Yusuf (Joseph, known from both the Bible and the Quran) as he tries to get away. Lines of Persian poetry are woven right into the design."
    },
    {
     "h": "The artist",
-    "p": "Jeong Seon was born in Seoul into a gentry family that had little money. Powerful neighbours helped him get work as a painter, and he later served as a district magistrate in the provinces. He was about 75 when he painted this, and he is often called the father of Korean \"true-view\" landscape."
+    "p": "Behzad was orphaned young and brought up in Herat by the painter Mirak Naqqash, who also taught him. He led the royal workshop in Herat and later worked for the new Safavid rulers in Tabriz. He is often counted as the most celebrated of all Persian painters."
    },
    {
     "h": "The time",
-    "p": "This was Joseon Korea under King Yeongjo. Many earlier landscape painters had shown famous places in China, or imagined scenery based on older models. In the 18th century true-view painting turned the eye firmly to Korea's own mountains and rivers, showing real places with feeling as well as accuracy."
+    "p": "Herat, now in Afghanistan, was the capital of the Timurid sultan Husayn Bayqara and a brilliant centre of poetry and art. This page comes from a copy of the Bustan (The Orchard), a book by the poet Sa'di, made for the sultan's library. Calligraphers and painters worked together to produce such books by hand."
    },
    {
     "h": "What's special",
-    "p": "He used only black ink, yet you can feel the wetness. The great rock is built up in heavy, dark, sweeping strokes, while the mist is left soft and pale, so each makes the other stronger. He also stretched reality, making the main peak look taller than it really is. No record says why he painted it; one well-known suggestion is that it was a wish for his sick old friend, the poet Yi Byeong-yeon, to recover, but this is only one theory."
+    "p": "Sa'di tells the episode briefly, but Behzad seems to have borrowed from a newer poem by Jami, finished in 1483, in which Zulaykha builds a palace of seven chambers to trap Yusuf. So the building itself tells the story: a maze that feels impossible to escape. Flat, jewel-like colour lets you see every room at once, without the single viewpoint of European perspective."
    },
    {
     "h": "Look for",
-    "p": "The great black peak, called Chima Rock, looming at the top. The house at the bottom, which may or may not be the friend's. And at the upper right, three short lines of writing with the title, his pen name Gyeomjae and the date, along with two seals bearing his names."
+    "p": "The flame-like halo around Yusuf's head. The many closed doors, and the stairway you have to climb with your eyes to reach the pair. The panels of writing that sit inside the architecture as if they were part of the building."
    }
   ],
   "source": {
-   "title": "National Museum of Korea",
-   "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
+   "title": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-05",
+   "title": "Clearing after Rain on Mount Inwang (Inwang jesaekdo)",
+   "artist": "Jeong Seon (pen name Gyeomjae)",
+   "artistLife": "Korean, 1676-1759",
+   "year": "1751",
+   "medium": "Ink on paper",
+   "size": "79.2 × 138 cm, wider than your outstretched arm is long, and big for a Joseon painting",
+   "where": "National Museum of Korea, Seoul",
+   "movement": "Joseon dynasty \"true-view\" landscape painting (jingyeong sansuhwa)",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg",
+    "credit": "National Museum of Korea, public domain (image: Wikimedia Commons)",
+    "focus": "center 35%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A mountain in Seoul just as the rain lets up. A huge dark mass of rock fills the upper part, bands of mist rise from the valleys, and near the bottom a house sits quietly among the trees. In Korea this is a designated National Treasure, and much loved."
+    },
+    {
+     "h": "The artist",
+     "p": "Jeong Seon was born in Seoul into a gentry family that had little money. Powerful neighbours helped him get work as a painter, and he later served as a district magistrate in the provinces. He was about 75 when he painted this, and he is often called the father of Korean \"true-view\" landscape."
+    },
+    {
+     "h": "The time",
+     "p": "This was Joseon Korea under King Yeongjo. Many earlier landscape painters had shown famous places in China, or imagined scenery based on older models. In the 18th century true-view painting turned the eye firmly to Korea's own mountains and rivers, showing real places with feeling as well as accuracy."
+    },
+    {
+     "h": "What's special",
+     "p": "He used only black ink, yet you can feel the wetness. The great rock is built up in heavy, dark, sweeping strokes, while the mist is left soft and pale, so each makes the other stronger. He also stretched reality, making the main peak look taller than it really is. No record says why he painted it; one well-known suggestion is that it was a wish for his sick old friend, the poet Yi Byeong-yeon, to recover, but this is only one theory."
+    },
+    {
+     "h": "Look for",
+     "p": "The great black peak, called Chima Rock, looming at the top. The house at the bottom, which may or may not be the friend's. And at the upper right, three short lines of writing with the title, his pen name Gyeomjae and the date, along with two seals bearing his names."
+    }
+   ],
+   "source": {
+    "title": "National Museum of Korea",
+    "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
+   }
+  },
   {
    "date": "2026-12-04",
    "title": "The Arnolfini Portrait",
