@@ -2293,6 +2293,7 @@ body.wide .gal-grid{grid-template-columns:repeat(5,1fr)}
 .fdg-food.soon{border-color:var(--st-soon)}
 .fdg-btn{width:100%;margin-top:6px}
 .fdg-done{display:block;margin-top:6px;font-weight:700;color:var(--st-done)}
+.fdg-again{display:block;margin-top:4px;font-size:13px;opacity:.75;color:inherit;text-decoration:underline;background:none;border:0;padding:4px 0}
 .fdg-hist summary{cursor:pointer;color:var(--fg-2);font-size:13px;margin-top:8px}
 .fdg-care .cat-tx{flex:1}.fdg-care.soon b{color:var(--st-over)}
 .fdg-seg{margin-top:10px}
@@ -3745,7 +3746,7 @@ function catSheet(keep) { const F = catFoods();
       return `<div class="card cat-card"><div class="lv-top"><span class="lv-chip">${f.kind === 'wet' ? '🥫 Wet' : '🥣 Dry'}</span><span class="lv-kind">${esc(i.every)}</span></div>
         <b class="lv-t">${esc(f.name)}</b><span class="cat-prod">${esc(f.product || '')}</span>
         <p class="lv-x">${i.soon ? `<b>Reorder ${catWhen(i)}</b> (${catDate(i.next)}).` : `Next order around <b>${catDate(i.next)}</b>, ${catWhen(i)}.`}</p>
-        <div class="btns"><button type="button" class="btn small cat-btn" data-act="cat-ordered" data-id="${esc(f.id)}">I ordered it today</button></div>
+        ${i.soon ? `<div class="btns"><button type="button" class="btn small cat-btn" data-act="cat-ordered" data-id="${esc(f.id)}">I ordered it today</button></div>` : `<span class="fdg-done">✓ Ordered ${catDate(i.last)}</span><button type="button" class="link fdg-again" data-act="cat-ordered" data-id="${esc(f.id)}">Ordered again today?</button>`}
         <div class="cat-hist"><span class="cat-hh">Orders</span>${i.all.slice(0, 8).map(d => `<span>${catDate(d)} ${d.slice(0, 4)}${d === (state.catOrdered || {})[f.id] ? ' · marked in Inemuri' : ''}</span>`).join('')}</div></div>`; }).join('')}
     <a class="btn ghost cat-amz" href="https://www.amazon.in/gp/buyagain" target="_blank" rel="noopener">Reorder on Amazon (Buy Again) ↗</a>
     <p class="foot">Orders come from the Amazon account (scanned ${esc(catDate(((state.private || {}).cat || {}).scanned || today()))}). Inemuri reminds you on Today when fewer than ${CAT_WARN} days are left. Say "check cat food" to Claude to re-scan Amazon.</p></div>`, keep); }
@@ -3761,7 +3762,7 @@ function pageFudge() {
     return `<div class="card fdg-food${i && i.soon ? ' soon' : ''}"><div class="lv-top"><span class="lv-chip">${f.kind === 'wet' ? '🥫 Wet food' : '🥣 Dry food'}</span><span class="lv-kind">${i ? esc(i.every) : ''}</span></div>
       <b class="lv-t">${esc(f.name)}</b>${f.product ? `<span class="cat-prod">${esc(f.product)}</span>` : ''}
       <p class="lv-x">${!i ? 'No orders found yet.' : mine ? `Ordered today. Next order around <b>${catDate(i.next)}</b>.` : i.soon ? `<b>Reorder ${catWhen(i)}</b> (${catDate(i.next)}).` : `Last ordered ${catDate(i.last)}. Next around <b>${catDate(i.next)}</b>, ${catWhen(i)}.`}</p>
-      ${mine ? `<span class="fdg-done">✓ Marked as ordered today</span>` : `<button type="button" class="btn fdg-btn" data-act="cat-ordered" data-id="${esc(f.id)}">I ordered ${f.kind === 'wet' ? 'wet' : 'dry'} food today</button>`}
+      ${mine ? `<span class="fdg-done">✓ Marked as ordered today</span>` : i && !i.soon ? `<span class="fdg-done">✓ Ordered ${catDate(i.last)}</span><button type="button" class="link fdg-again" data-act="cat-ordered" data-id="${esc(f.id)}">Ordered again today?</button>` : `<button type="button" class="btn fdg-btn" data-act="cat-ordered" data-id="${esc(f.id)}">I ordered ${f.kind === 'wet' ? 'wet' : 'dry'} food today</button>`}
       ${i ? `<details class="fdg-hist"><summary>Past orders (${i.all.length})</summary><div class="cat-hist">${i.all.slice(0, 8).map(d => `<span>${catDate(d)} ${d.slice(0, 4)}${d === (state.catOrdered || {})[f.id] ? ' · marked in Inemuri' : ''}</span>`).join('')}</div></details>` : ''}</div>`; };
   const foods = F.slice().sort((a, b) => (a.kind === 'dry' ? 0 : 1) - (b.kind === 'dry' ? 0 : 1));
   h += `<div class="sec"><h2 class="sh">His food</h2>${foods.length ? `<div class="fdg-grid">${foods.map(orderRow).join('')}</div>`
