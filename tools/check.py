@@ -73,6 +73,7 @@ if not QUICK:
                        ('Tab bar swipe', ['tabbar_swipe_test.py']),
                        ('Even top bar', ['topbar_even_test.py']),
                        ('Pause habits', ['habit_pause_test.py']),
+                       ('Paused days not counted as missed', ['habit_pause_days_test.py']),
                        ('Away posting (OBG Dec 2026)', ['posting_test.py']),
                        ('Duty nights skip the night routine', ['duty_night_test.py']),
                        ('Plant dial', ['plant_dial_test.py']),

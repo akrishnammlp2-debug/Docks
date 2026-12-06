@@ -38,6 +38,8 @@ async def main():
                 if SHOTS: await pg.locator('#sheet .pl-dial').screenshot(path=f'/tmp/dial-{scheme}.png')
                 # tap a night piece: it ticks and the sheet redraws in place
                 hid = await pg.evaluate("HABITS().find(isNightHab).id")
+                # after midnight a night habit belongs to yesterday's evening, which the seed already ticked: start it unticked
+                await pg.evaluate(f"(() => {{ const h = HABITS().find(x => x.id === '{hid}'); delete state.habitDone[habitKey(h, habitDay(h))]; habitMonthSheet(null, true); }})()"); await pg.wait_for_timeout(300)
                 await pg.locator(f'#sheet .pd-seg[data-id="{hid}"]').dispatch_event('click'); await pg.wait_for_timeout(400)
                 ok(await pg.evaluate(f"!!state.habitDone[habitKey(HABITS().find(h => h.id === '{hid}'), habitDay(HABITS().find(h => h.id === '{hid}')))]"), f'{scheme}: tapping a ring piece ticks the habit')
                 ok(await pg.locator(f'#sheet .pd-seg.on[data-id="{hid}"]').count() == 1, f'{scheme}: the piece fills straight away')
