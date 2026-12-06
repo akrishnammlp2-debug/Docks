@@ -2294,6 +2294,8 @@ body.wide .gal-grid{grid-template-columns:repeat(5,1fr)}
 .fdg-btn{width:100%;margin-top:6px}
 .fdg-done{display:block;margin-top:6px;font-weight:700;color:var(--st-done)}
 .fdg-again{display:block;margin-top:4px;font-size:13px;opacity:.75;color:inherit;text-decoration:underline;background:none;border:0;padding:4px 0}
+.fdg-cr{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0;margin-left:8px}.fdg-cr .fdg-again{margin-top:0;padding:2px 0;font-size:12px}
+.fdg-ok{font-weight:700;font-size:13px;color:var(--st-done);white-space:nowrap}
 .fdg-hist summary{cursor:pointer;color:var(--fg-2);font-size:13px;margin-top:8px}
 .fdg-care .cat-tx{flex:1}.fdg-care.soon b{color:var(--st-over)}
 .fdg-seg{margin-top:10px}
@@ -3740,7 +3742,7 @@ function catSheet(keep) { const F = catFoods();
     return `<div class="card cat-card"><div class="lv-top"><span class="lv-chip">${c.ico} ${esc(c.name)}</span><span class="lv-kind">${c.id === 'groom' ? (ge === 7 ? 'every week' : 'every 2 weeks') : c.id === 'vet' ? 'every year' : 'every 3 months'}</span></div>
       <p class="lv-x">Last done <b>${catDate(i.last)} ${i.last.slice(0, 4)}</b>. ${i.soon ? `<b>${careWhen(i)[0].toUpperCase() + careWhen(i).slice(1)}</b>.` : `Next around <b>${catDate(i.next)}</b>, ${careWhen(i)}.`}</p>
       ${c.note ? `<span class="c-m">${esc(c.note)}</span>` : `<div class="care-seg">${[[7, 'Every week'], [14, 'Every 2 weeks']].map(([n, l]) => `<button type="button" data-act="groom-every" data-id="${n}" class="${ge === n ? 'on' : ''}">${l}</button>`).join('')}</div>`}
-      <div class="btns"><button type="button" class="btn small cat-btn" data-act="care-done" data-id="${c.id}">Done today</button></div></div>`; }).join('')}<h3 class="sh">His food</h3>`;
+      ${i.soon ? `<div class="btns"><button type="button" class="btn small cat-btn" data-act="care-done" data-id="${c.id}">Done today</button></div>` : `<span class="fdg-done">✓ Done ${catDate(i.last)}</span><button type="button" class="link fdg-again" data-act="care-done" data-id="${c.id}">Done again today?</button>`}</div>`; }).join('')}<h3 class="sh">His food</h3>`;
   openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>🐈 Fudge</h2><button type="button" class="link strong" data-act="close">Done</button></div>
     ${care}${F.map(f => { const i = catInfo(f); if (!i) return '';
       return `<div class="card cat-card"><div class="lv-top"><span class="lv-chip">${f.kind === 'wet' ? '🥫 Wet' : '🥣 Dry'}</span><span class="lv-kind">${esc(i.every)}</span></div>
@@ -3771,7 +3773,7 @@ function pageFudge() {
   /* 2. care */
   if (state.settings.careOn !== false) { const ge = +state.settings.groomEvery || 14;
     const rows = CAT_CARE.map(c => { const i = careInfo(c); if (!i) return '';
-      return `<div class="row fdg-care${i.soon ? ' soon' : ''}"><span class="fudge-e" aria-hidden="true">${c.ico}</span><span class="cat-tx"><b>${esc(c.name)}</b><span>Last ${catDate(i.last)} ${i.last.slice(0, 4)} · ${i.soon ? careWhen(i) : 'next ' + catDate(i.next)}${c.id === 'groom' ? ' · ' + (ge === 7 ? 'every week' : 'every 2 weeks') : ''}</span></span><button type="button" class="btn small cat-btn" data-act="care-done" data-id="${c.id}">Done today</button></div>`; }).join('');
+      return `<div class="row fdg-care${i.soon ? ' soon' : ''}"><span class="fudge-e" aria-hidden="true">${c.ico}</span><span class="cat-tx"><b>${esc(c.name)}</b><span>Last ${catDate(i.last)} ${i.last.slice(0, 4)} · ${i.soon ? careWhen(i) : 'next ' + catDate(i.next)}${c.id === 'groom' ? ' · ' + (ge === 7 ? 'every week' : 'every 2 weeks') : ''}</span></span>${i.soon ? `<button type="button" class="btn small cat-btn" data-act="care-done" data-id="${c.id}">Done today</button>` : `<span class="fdg-cr"><span class="fdg-ok">✓ Done</span><button type="button" class="link fdg-again" data-act="care-done" data-id="${c.id}">Again today?</button></span>`}</div>`; }).join('');
     if (rows) h += `<div class="sec"><h2 class="sh">His care</h2><div class="group">${rows}</div><div class="care-seg fdg-seg">${[[7, 'Groom every week'], [14, 'Groom every 2 weeks']].map(([n, l]) => `<button type="button" data-act="groom-every" data-id="${n}" class="${ge === n ? 'on' : ''}">${l}</button>`).join('')}</div></div>`; }
   /* 3. collection */
   if (state.settings.fudgeOn !== false) { const g = fudgeHas();
