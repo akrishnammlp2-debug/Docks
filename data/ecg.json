@@ -1128,6 +1128,853 @@
     "by": "Dhaval Desai, MD, MPH (via NLM)",
     "what": "junctional rhythm"
    }
+  },
+  {
+   "id": "stemi-ant",
+   "cat": "Ischaemia",
+   "hook": "Chest pain on the ward, day 1 after surgery",
+   "vignette": "A 58-year-old man, day 1 after a total hip replacement, has had crushing central chest pain and sweating for 30 minutes. BP 108/70, HR 96. Leads V2 and V3:",
+   "q": "What does the ECG show, and what will you do?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V2",
+     "r": "sinus",
+     "rate": 96,
+     "st": 0.35,
+     "t": 0.55
+    },
+    {
+     "n": "V3",
+     "r": "sinus",
+     "rate": 96,
+     "st": 0.4,
+     "t": 0.55
+    }
+   ],
+   "twelve": {
+    "V1": {
+     "st": 0.15,
+     "t": 0.3
+    },
+    "V4": {
+     "st": 0.3,
+     "t": 0.5
+    },
+    "V5": {
+     "st": 0.12
+    },
+    "I": {
+     "st": 0.08
+    },
+    "aVL": {
+     "st": 0.1
+    },
+    "II": {
+     "st": -0.06
+    },
+    "III": {
+     "st": -0.1,
+     "t": 0.05
+    },
+    "aVF": {
+     "st": -0.08
+    }
+   },
+   "title": "Acute anterior STEMI",
+   "findings": [
+    "ST elevation in V2–V4 (above the 2 mm cut-off for men aged 40 or more in V2–V3)",
+    "Smaller ST elevation in V1, I and aVL",
+    "Reciprocal ST depression in the inferior leads"
+   ],
+   "manage": [
+    "Call the cardiology team now: this needs reperfusion, ideally primary PCI within 120 minutes of the ECG diagnosis",
+    "Aspirin, oxygen only if SpO₂ is below 90%, pain relief",
+    "Talk to the surgeon early about bleeding risk with antiplatelets and anticoagulation for PCI"
+   ],
+   "pearl": "Cut-offs in V2–V3: 2.5 mm in men under 40, 2 mm in men 40 and over, 1.5 mm in women. Every other lead: 1 mm in two neighbouring leads.",
+   "src": "2023 ESC Guidelines for acute coronary syndromes; Fourth Universal Definition of MI (Thygesen 2018)"
+  },
+  {
+   "id": "pericarditis",
+   "cat": "Other",
+   "hook": "Young, pleuritic pain, ST up everywhere",
+   "vignette": "A 26-year-old man listed for elective septoplasty mentions sharp chest pain for 3 days, worse lying flat and better sitting forward. He had a cold 2 weeks ago. HR 104. Leads II and aVR:",
+   "q": "What is the diagnosis, and does it change your plan for today?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 104,
+     "st": 0.12,
+     "prd": 0.08,
+     "t": 0.35,
+     "qt": 330
+    },
+    {
+     "n": "aVR",
+     "r": "sinus",
+     "rate": 104,
+     "st": -0.1,
+     "prd": -0.08,
+     "t": -0.25,
+     "qt": 330,
+     "Q": 0,
+     "R": 0.15,
+     "S": 0.75
+    }
+   ],
+   "twelve": {
+    "all": {
+     "st": 0.1,
+     "prd": 0.07
+    },
+    "aVR": {
+     "st": -0.1,
+     "prd": -0.08
+    },
+    "V1": {
+     "st": 0,
+     "prd": 0
+    }
+   },
+   "title": "Acute pericarditis",
+   "findings": [
+    "Widespread concave (saddle-shaped) ST elevation of about 1 mm",
+    "PR depression in most leads",
+    "ST depression and PR elevation in aVR",
+    "Sinus tachycardia"
+   ],
+   "manage": [
+    "Postpone elective surgery",
+    "Check STEMI features first: ST depression outside aVR/V1, ST elevation in III greater than II, convex ST elevation",
+    "Echo for an effusion or tamponade; first-line treatment is aspirin or an NSAID plus colchicine, with rest from exercise"
+   ],
+   "pearl": "aVR is the giveaway: it is the only lead looking into the cavity, so it shows the mirror image, ST down and PR up.",
+   "src": "LITFL pericarditis; 2015 ESC Guidelines on pericardial diseases"
+  },
+  {
+   "id": "wellens",
+   "cat": "Ischaemia",
+   "hook": "Pain-free now, deep T waves in V2–V3",
+   "vignette": "Pre-op clinic: a 52-year-old smoker listed for elective inguinal hernia repair had 20 minutes of chest pain 2 days ago. He is pain-free today. Troponin is just above normal. Leads V2 and V3:",
+   "q": "What is this pattern, and is he fit for surgery?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V2",
+     "r": "sinus",
+     "rate": 70,
+     "R": 0.6,
+     "S": 1.2,
+     "t": -0.7,
+     "tw": 55
+    },
+    {
+     "n": "V3",
+     "r": "sinus",
+     "rate": 70,
+     "R": 0.9,
+     "S": 0.8,
+     "t": -0.75,
+     "tw": 55
+    }
+   ],
+   "twelve": {
+    "V1": {
+     "t": -0.3
+    },
+    "V4": {
+     "t": -0.5,
+     "tw": 55
+    },
+    "V5": {
+     "t": -0.15
+    }
+   },
+   "title": "Wellens syndrome (type B): critical proximal LAD stenosis",
+   "findings": [
+    "Deep, symmetrical T-wave inversion in V2–V3 (extending to V4)",
+    "ST segment flat or barely raised (under 1 mm)",
+    "No Q waves; R-wave progression preserved",
+    "Seen while pain-free"
+   ],
+   "manage": [
+    "Cancel the elective operation",
+    "Refer to cardiology for urgent angiography",
+    "Do not send for a stress test: it can provoke a large anterior MI or arrest"
+   ],
+   "pearl": "Type A is biphasic (up then down) T waves, about a quarter of cases; type B is deep symmetrical inversion, about three quarters. Both mean a tight proximal LAD.",
+   "src": "LITFL Wellens syndrome (Rhinehart 2002 criteria)"
+  },
+  {
+   "id": "dewinter",
+   "cat": "Ischaemia",
+   "hook": "No ST elevation, but tall T waves and chest pain",
+   "vignette": "In recovery after a laparoscopic appendicectomy, a 49-year-old man develops severe central chest pain and is grey and sweaty. Leads V2 and V3:",
+   "q": "There is no ST elevation. Is this a STEMI?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V2",
+     "r": "sinus",
+     "rate": 88,
+     "R": 0.5,
+     "S": 1.1,
+     "st": -0.32,
+     "stc": true,
+     "t": 0.95,
+     "tw": 50
+    },
+    {
+     "n": "V3",
+     "r": "sinus",
+     "rate": 88,
+     "R": 0.8,
+     "S": 0.8,
+     "st": -0.32,
+     "stc": true,
+     "t": 1.0,
+     "tw": 50
+    }
+   ],
+   "twelve": {
+    "V4": {
+     "st": -0.3,
+     "stc": true,
+     "t": 0.9
+    },
+    "V5": {
+     "st": -0.2,
+     "stc": true,
+     "t": 0.6
+    },
+    "V6": {
+     "st": -0.12,
+     "stc": true,
+     "t": 0.4
+    },
+    "aVR": {
+     "st": 0.08
+    }
+   },
+   "title": "De Winter T waves: proximal LAD occlusion",
+   "findings": [
+    "Upsloping ST depression of more than 1 mm at the J point in the precordial leads",
+    "Tall, symmetrical T waves rising from below the baseline",
+    "No precordial ST elevation",
+    "Slight ST elevation in aVR"
+   ],
+   "manage": [
+    "Treat as a STEMI equivalent: call cardiology for immediate reperfusion",
+    "Aspirin and analgesia; discuss antithrombotics with the surgeon",
+    "Repeat the ECG every few minutes; it can evolve into anterior ST elevation"
+   ],
+   "pearl": "No ST elevation does not mean no occlusion. De Winter T waves come from a proximal LAD block, before the first diagonal.",
+   "src": "LITFL de Winter T wave"
+  },
+  {
+   "id": "lvh",
+   "cat": "Other",
+   "hook": "Very tall complexes in a hypertensive patient",
+   "vignette": "Pre-op clinic: a 66-year-old woman with long-standing hypertension is listed for a knee replacement. BP today 168/96. Leads V1 and V5:",
+   "q": "What does the ECG show, and what will you look for before anaesthesia?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V1",
+     "r": "sinus",
+     "rate": 76,
+     "shape": "rS",
+     "S": 2.2,
+     "t": 0.15
+    },
+    {
+     "n": "V5",
+     "r": "sinus",
+     "rate": 76,
+     "Q": 0.1,
+     "R": 2.8,
+     "S": 0.1,
+     "st": -0.1,
+     "t": -0.3
+    }
+   ],
+   "twelve": {
+    "pat": "lvh"
+   },
+   "title": "Left ventricular hypertrophy with a strain pattern",
+   "findings": [
+    "S in V1 + R in V5 = 22 + 28 = 50 mm (Sokolow–Lyon: 35 mm or more)",
+    "ST depression and T-wave inversion in the lateral leads (strain)",
+    "Sinus rhythm"
+   ],
+   "manage": [
+    "Listen for an ejection murmur; get an echo if you hear one (aortic stenosis also causes LVH)",
+    "Bring her blood pressure under better control before elective surgery",
+    "Under anaesthesia avoid hypotension and tachycardia: a thick, stiff ventricle needs filling time and diastolic pressure"
+   ],
+   "pearl": "Cornell criterion: R in aVL + S in V3 above 28 mm in men or 20 mm in women. Strain changes make LVH more likely to be real.",
+   "src": "LITFL left ventricular hypertrophy"
+  },
+  {
+   "id": "rvh",
+   "cat": "Other",
+   "hook": "Tall R in V1 and a right axis",
+   "vignette": "A 45-year-old woman with known pulmonary hypertension is booked for a hysterectomy. She gets breathless on one flight of stairs. Leads V1 and II:",
+   "q": "What does the ECG show, and what matters most for her anaesthetic?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V1",
+     "r": "sinus",
+     "rate": 92,
+     "shape": "Rs",
+     "R": 1.1,
+     "S": 0.2,
+     "st": -0.08,
+     "t": -0.25
+    },
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 92,
+     "R": 0.9,
+     "p": 0.3,
+     "t": -0.1
+    }
+   ],
+   "twelve": {
+    "pat": "rvh",
+    "III": {
+     "t": -0.12
+    },
+    "aVF": {
+     "t": -0.1
+    }
+   },
+   "title": "Right ventricular hypertrophy with strain",
+   "findings": [
+    "Dominant R wave in V1 (R taller than S, over 7 mm)",
+    "Right axis deviation; deep S waves in I, aVL and V5–V6",
+    "ST depression and T-wave inversion in V1–V3 and the inferior leads (RV strain)",
+    "Tall P waves in II (P pulmonale)"
+   ],
+   "manage": [
+    "Plan with the pulmonary hypertension team: this is a high-risk patient",
+    "Avoid anything that raises pulmonary vascular resistance: hypoxia, hypercapnia, acidosis, pain, cold",
+    "Keep systemic pressure up so the right ventricle stays perfused"
+   ],
+   "pearl": "RVH needs a QRS under 120 ms: a tall R in V1 with a broad QRS is RBBB, not RVH.",
+   "src": "LITFL right ventricular hypertrophy"
+  },
+  {
+   "id": "bifasc",
+   "cat": "Conduction",
+   "hook": "RBBB and a left axis before a spinal",
+   "vignette": "A 74-year-old man listed for TURP under spinal anaesthesia. No fainting, dizzy spells or breathlessness. Leads V1 and II:",
+   "q": "Name the conduction problem. Does he need a pacing wire first?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V1",
+     "r": "sinus",
+     "rate": 70,
+     "shape": "rsr",
+     "rp": 0.9,
+     "S": 0.5,
+     "qrs": 135,
+     "t": -0.2
+    },
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 70,
+     "shape": "rS",
+     "S": 0.8,
+     "qrs": 135,
+     "t": 0.1
+    }
+   ],
+   "twelve": {
+    "pat": "rbbb",
+    "I": {
+     "shape": "Rsw",
+     "Q": 0.1,
+     "R": 0.8,
+     "S": 0.3
+    },
+    "II": {
+     "shape": "rS",
+     "S": 0.8,
+     "t": 0.1
+    },
+    "III": {
+     "shape": "rS",
+     "S": 1.0,
+     "t": 0.05
+    },
+    "aVF": {
+     "shape": "rS",
+     "S": 0.85,
+     "t": 0.08
+    },
+    "aVL": {
+     "shape": "Rsw",
+     "Q": 0.1,
+     "R": 0.95,
+     "S": 0.2
+    }
+   },
+   "title": "Bifascicular block: RBBB with left anterior fascicular block",
+   "findings": [
+    "RBBB: QRS over 120 ms, rSR′ in V1, wide S in I and V6",
+    "Left axis deviation: rS in II, III and aVF; qR in I and aVL (LAFB)",
+    "PR interval normal"
+   ],
+   "manage": [
+    "Ask about syncope or presyncope: if present, refer before surgery (pacing may be needed)",
+    "Asymptomatic: no prophylactic temporary wire; have transcutaneous pacing pads and atropine ready",
+    "Avoid drugs that slow AV conduction where you can"
+   ],
+   "pearl": "Progression to complete heart block is about 1% a year without symptoms but around 17% a year after syncope. Symptoms, not the ECG alone, decide.",
+   "src": "LITFL bifascicular block; Gauss et al, Anesthesiology 1998 (perioperative bradyarrhythmias with bifascicular block)"
+  },
+  {
+   "id": "digoxin",
+   "cat": "Other",
+   "hook": "Sagging ST segments in AF",
+   "vignette": "An 81-year-old woman with a fractured neck of femur has AF and takes digoxin. She is not nauseous and her vision is normal. Lead V5:",
+   "q": "What is the ST shape, and does it mean digoxin toxicity?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V5",
+     "r": "af",
+     "rate": 76,
+     "R": 1.2,
+     "S": 0.2,
+     "st": -0.3,
+     "stc": true,
+     "t": 0.05,
+     "qt": 330,
+     "am": 0.3
+    }
+   ],
+   "twelve": {
+    "all": {
+     "st": -0.2,
+     "stc": true,
+     "t": 0.04
+    },
+    "aVR": {
+     "st": 0.05
+    },
+    "V1": {
+     "st": -0.04
+    },
+    "V2": {
+     "st": -0.06
+    }
+   },
+   "title": "Digoxin effect (in atrial fibrillation)",
+   "findings": [
+    "Downsloping, scooped ST depression: the 'reverse tick'",
+    "Flattened T waves and a short QT",
+    "Irregularly irregular rhythm (AF) at a controlled rate"
+   ],
+   "manage": [
+    "This is digoxin effect, not toxicity: it only shows she is taking it",
+    "Check potassium (and magnesium and renal function): low potassium makes toxicity more likely",
+    "Think toxicity if there are new arrhythmias (frequent ectopics, AV block) or nausea and visual change, and check a level"
+   ],
+   "pearl": "Digoxin effect appears at normal doses. The ST shape tells you about the drug, not the dose.",
+   "src": "LITFL digoxin effect"
+  },
+  {
+   "id": "af-wpw",
+   "cat": "Tachyarrhythmia",
+   "hook": "Very fast, irregular and broad",
+   "vignette": "A 24-year-old in the pre-op holding area for an ACL repair suddenly feels his heart racing. BP 98/62, HR around 220 and irregular. Lead II:",
+   "q": "What is the rhythm, and which drugs must you avoid?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "af",
+     "rate": 215,
+     "qrs": 135,
+     "dl": 60,
+     "Q": 0,
+     "R": 1.2,
+     "S": 0.2,
+     "t": -0.15,
+     "qt": 280
+    }
+   ],
+   "twelve": {
+    "pat": "wpw"
+   },
+   "title": "Pre-excited atrial fibrillation (AF with WPW)",
+   "findings": [
+    "Irregularly irregular, rate over 200/min",
+    "Broad QRS complexes that vary a little in width from beat to beat",
+    "Stable axis (unlike polymorphic VT)"
+   ],
+   "manage": [
+    "Do not give AV node blockers: adenosine, beta-blockers, verapamil or diltiazem, digoxin. They push conduction down the accessory pathway and can cause VF",
+    "Unstable (shock, syncope, ischaemia, heart failure): synchronised DC cardioversion",
+    "Stable: DC cardioversion or a drug that acts on the pathway (procainamide), then refer for ablation"
+   ],
+   "pearl": "A rate too fast for the AV node (over 250 in places) with broad, slightly changing complexes is pre-excitation until proven otherwise.",
+   "src": "LITFL AF/flutter in pre-excitation; RCUK Adult tachyarrhythmia algorithm 2025"
+  },
+  {
+   "id": "block21",
+   "cat": "Conduction",
+   "hook": "Every other P wave is blocked",
+   "vignette": "Pre-op clinic: a 70-year-old woman for cataract surgery is found to have a pulse of 40. She feels well. Lead II:",
+   "q": "Is this Mobitz I or Mobitz II?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "av",
+     "arate": 80,
+     "seq": [
+      200,
+      null
+     ]
+    }
+   ],
+   "twelve": {},
+   "title": "Second-degree AV block with 2:1 conduction",
+   "findings": [
+    "Two P waves for every QRS; atrial rate about 80, ventricular rate about 40",
+    "PR of the conducted beats is constant",
+    "Narrow QRS"
+   ],
+   "manage": [
+    "It cannot be called Mobitz I or II from this strip: there is only one PR before each blocked P",
+    "Clues: narrow QRS and long PR point to the AV node (often helped by atropine); a broad QRS points below it (atropine may make it worse; needs pacing)",
+    "Refer to cardiology before elective surgery; record a longer strip and look for Wenckebach runs"
+   ],
+   "pearl": "Fixed-ratio block is named by its ratio (2:1, 3:1). 'Mobitz' needs at least two conducted beats in a row to judge the PR.",
+   "src": "LITFL fixed-ratio AV block; Barold, PACE 2001 (2:1 AV block)"
+  },
+  {
+   "id": "lead-rev",
+   "cat": "Other",
+   "hook": "Lead I upside down, aVR upright",
+   "vignette": "A pre-op ECG on a healthy 35-year-old is reported by the machine as 'possible dextrocardia'. The chest leads look normal. Leads I and aVR:",
+   "q": "What has happened?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "I",
+     "r": "sinus",
+     "rate": 72,
+     "p": -0.08,
+     "Q": 0,
+     "R": 0.1,
+     "S": 0.7,
+     "t": -0.25
+    },
+    {
+     "n": "aVR",
+     "r": "sinus",
+     "rate": 72,
+     "p": 0.05,
+     "Q": 0.04,
+     "R": 0.4,
+     "S": 0.25,
+     "t": 0.12
+    }
+   ],
+   "twelve": {
+    "II": {
+     "p": 0.06,
+     "Q": 0.05,
+     "R": 0.5,
+     "S": 0.25,
+     "t": 0.12
+    },
+    "III": {
+     "p": 0.15,
+     "Q": 0.06,
+     "R": 1.1,
+     "S": 0.2,
+     "t": 0.3
+    },
+    "aVL": {
+     "p": -0.1,
+     "Q": 0,
+     "R": 0.12,
+     "S": 0.75,
+     "t": -0.25
+    }
+   },
+   "title": "Left arm / right arm electrode reversal",
+   "findings": [
+    "Lead I completely inverted: P, QRS and T all negative",
+    "aVR upright (it has swapped with aVL)",
+    "II and III swapped; aVF unchanged",
+    "Normal R-wave progression in V1–V6"
+   ],
+   "manage": [
+    "Check the electrodes and repeat the ECG",
+    "Do not act on the 'abnormal axis' or 'dextrocardia' report"
+   ],
+   "pearl": "Dextrocardia also inverts lead I, but its chest leads lose R-wave progression. Normal chest leads mean the arm leads are swapped.",
+   "src": "LITFL limb lead reversal (LA/RA)"
+  },
+  {
+   "id": "p-asystole",
+   "cat": "Arrest",
+   "hook": "Pulseless, with P waves only",
+   "vignette": "During a hip fracture fixation under spinal anaesthesia, an 84-year-old man becomes profoundly bradycardic and then loses his pulse. Lead II:",
+   "q": "What is the rhythm, and what is the one extra treatment to think of?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "chb",
+     "arate": 70,
+     "vrate": 1,
+     "off": 99000,
+     "p": 0.18
+    }
+   ],
+   "twelve": {},
+   "title": "Ventricular standstill (P-wave asystole)",
+   "findings": [
+    "Regular P waves at about 70/min",
+    "No QRS complexes at all",
+    "Patient pulseless: cardiac arrest, non-shockable rhythm"
+   ],
+   "manage": [
+    "Start CPR 30:2 and give adrenaline 1 mg IV as soon as possible",
+    "Because P waves are present, pacing may restore ventricular beats: get pads on and pace",
+    "Look for causes: high block from the spinal, vagal reflex, hypoxia, bleeding"
+   ],
+   "pearl": "Always look for P waves when you see asystole. True asystole is not paced; asystole with P waves may respond to it.",
+   "src": "RCUK ALS: cardiac arrest rhythms; RCUK Adult ALS algorithm 2025"
+  },
+  {
+   "id": "hypercalc",
+   "cat": "Electrolytes",
+   "hook": "QT too short",
+   "vignette": "A 62-year-old woman with primary hyperparathyroidism is listed for parathyroidectomy. Corrected calcium 3.6 mmol/L; she is thirsty and confused. Lead II:",
+   "q": "What is the ECG change, and what comes first in treatment?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 72,
+     "qt": 290,
+     "t": 0.3,
+     "tw": 38
+    }
+   ],
+   "twelve": {},
+   "title": "Hypercalcaemia: short QT",
+   "findings": [
+    "Short QT interval (the T wave follows the QRS very closely)",
+    "ST segment almost absent",
+    "Sinus rhythm"
+   ],
+   "manage": [
+    "Rehydrate: IV 0.9% saline, 4–6 L over 24 hours as the heart and kidneys allow",
+    "If still high after fluids, an IV bisphosphonate",
+    "Severe (above 3.4 mmol/L): monitor the ECG; very high levels can cause Osborn waves, VT and VF"
+   ],
+   "pearl": "Calcium moves the QT: low calcium lengthens it, high calcium shortens it.",
+   "src": "LITFL hypercalcaemia; Society for Endocrinology emergency guidance (Walsh 2016)"
+  },
+  {
+   "id": "sah",
+   "cat": "Other",
+   "hook": "Giant inverted T waves after a bleed in the head",
+   "vignette": "Neuro ICU: a 48-year-old woman with a grade 4 subarachnoid haemorrhage is listed for coiling. No chest pain. HR 52. Leads V3 and II:",
+   "q": "Is this myocardial ischaemia?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V3",
+     "r": "sinus",
+     "rate": 52,
+     "R": 0.7,
+     "S": 0.8,
+     "t": -1.0,
+     "tw": 75,
+     "qt": 600
+    },
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 52,
+     "t": -0.6,
+     "tw": 75,
+     "qt": 600
+    }
+   ],
+   "twelve": {
+    "all": {
+     "t": -0.7,
+     "tw": 75,
+     "qt": 600
+    },
+    "aVR": {
+     "t": 0.35
+    },
+    "V1": {
+     "t": -0.3
+    },
+    "V2": {
+     "t": -0.8
+    },
+    "V4": {
+     "t": -1.0
+    },
+    "V5": {
+     "t": -0.8
+    }
+   },
+   "title": "Cerebral T waves from raised intracranial pressure",
+   "findings": [
+    "Widespread, deep, broad T-wave inversion ('cerebral T waves')",
+    "Long QT (more than half the R–R interval)",
+    "Sinus bradycardia"
+   ],
+   "manage": [
+    "Read it in context: this is a brain cause, not a coronary one",
+    "Get an echo if she is haemodynamically unstable (neurogenic stunned myocardium)",
+    "Correct potassium and magnesium and avoid QT-prolonging drugs; bradycardia with hypertension may be the Cushing reflex of rising ICP"
+   ],
+   "pearl": "Seen in up to about 70% of SAH. Wellens and hypokalaemia can look similar, but neither gives T waves this big.",
+   "src": "LITFL raised intracranial pressure; Gregory, CEACCP 2012 (cardiovascular complications of brain injury)"
+  },
+  {
+   "id": "aivr",
+   "cat": "Tachyarrhythmia",
+   "hook": "Broad and regular, but only 80",
+   "vignette": "ICU: a 61-year-old 30 minutes after thrombolysis for an inferior STEMI. BP 118/72, he feels fine. Lead II:",
+   "q": "Is this VT? What will you do?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "vt",
+     "rate": 82,
+     "qrs": 150,
+     "shape": "vt",
+     "R": 1.2,
+     "S": 0.3,
+     "t": -0.35,
+     "qt": 380
+    }
+   ],
+   "twelve": {
+    "pat": "vent"
+   },
+   "title": "Accelerated idioventricular rhythm (AIVR)",
+   "findings": [
+    "Regular broad-complex rhythm (QRS over 120 ms)",
+    "Rate about 80: between a ventricular escape (under 50) and VT (over about 110–120)",
+    "No P waves before the complexes"
+   ],
+   "manage": [
+    "Usually no treatment: it is benign and stops when the sinus rate takes over again",
+    "Do not cardiovert it or give antiarrhythmics",
+    "Classic sign of reperfusion; keep monitoring and treat the underlying MI"
+   ],
+   "pearl": "Rate decides the name of a broad regular ventricular rhythm: under 50 escape, 50–110 AIVR, above that VT.",
+   "src": "LITFL accelerated idioventricular rhythm"
+  },
+  {
+   "id": "ocr",
+   "cat": "Bradyarrhythmia",
+   "hook": "Squint surgery, heart rate halves",
+   "vignette": "A 5-year-old under sevoflurane for squint surgery. Baseline HR 110. As the surgeon pulls on the medial rectus, the rate drops suddenly. Lead II:",
+   "q": "What is happening, and what are your steps?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "II",
+     "r": "sinus",
+     "rate": 48,
+     "p": 0.15
+    }
+   ],
+   "twelve": {},
+   "title": "Oculocardiac reflex: sudden sinus bradycardia",
+   "findings": [
+    "Sinus bradycardia about 48/min, down by more than 20% from baseline",
+    "Normal P waves, PR and QRS"
+   ],
+   "manage": [
+    "Ask the surgeon to stop pulling on the muscle: the rate usually recovers at once",
+    "Check oxygenation, ventilation (CO₂) and anaesthetic depth",
+    "If it persists or recurs: atropine 10–20 mcg/kg IV or glycopyrrolate 10 mcg/kg IV"
+   ],
+   "pearl": "Trigeminal (ophthalmic branch) in, vagus out. Children, hypoxia, hypercapnia and light anaesthesia make it more likely; it fatigues with repeated traction.",
+   "src": "OpenAnesthesia: oculocardiac reflex; Rodgers & Cox, Can J Anaesth 2010"
+  },
+  {
+   "id": "sgarbossa",
+   "cat": "Ischaemia",
+   "hook": "Known LBBB, new chest pain",
+   "vignette": "In recovery, a 72-year-old man with a known old LBBB develops central chest pain and sweating. Leads V5 and V6:",
+   "q": "Can you diagnose an acute MI with LBBB? What do you see?",
+   "dur": 6000,
+   "leads": [
+    {
+     "n": "V5",
+     "r": "sinus",
+     "rate": 84,
+     "shape": "mR",
+     "R": 1.0,
+     "qrs": 150,
+     "st": 0.18,
+     "t": 0.35
+    },
+    {
+     "n": "V6",
+     "r": "sinus",
+     "rate": 84,
+     "shape": "mR",
+     "R": 1.0,
+     "qrs": 150,
+     "st": 0.15,
+     "t": 0.3
+    }
+   ],
+   "twelve": {
+    "pat": "lbbb",
+    "I": {
+     "st": 0.12,
+     "t": 0.25
+    },
+    "aVL": {
+     "st": 0.12,
+     "t": 0.2
+    }
+   },
+   "title": "LBBB with concordant ST elevation (positive Sgarbossa)",
+   "findings": [
+    "LBBB: broad QRS, broad notched R in I, aVL, V5–V6, deep S in V1",
+    "ST elevation of 1 mm or more in the SAME direction as the QRS (concordant) in V5–V6, I and aVL",
+    "In plain LBBB the ST should go the opposite way to the QRS"
+   ],
+   "manage": [
+    "Smith-modified Sgarbossa is positive: treat as an occlusion MI and call cardiology for reperfusion",
+    "Aspirin and analgesia; discuss antithrombotics with the surgeon",
+    "Compare with an old ECG if one is quickly available"
+   ],
+   "pearl": "Smith-modified Sgarbossa (any one): concordant ST elevation 1 mm or more; concordant ST depression 1 mm or more in V1–V3; discordant ST elevation at least 25% of the preceding S wave.",
+   "src": "LITFL Sgarbossa criteria (Smith 2012 modification)"
   }
  ]
 }
