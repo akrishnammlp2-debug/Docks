@@ -1389,7 +1389,7 @@ body::before{will-change:transform;transform:translateZ(0)}
 .cat-amz{display:flex;align-items:center;justify-content:center;text-align:center;margin-top:6px;text-decoration:none}
 
 /* things I've ordered v5.20 */
-.shop-tabs{display:flex;gap:6px;margin-bottom:12px}
+.shop-tabs{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.shop-tabs button{flex:0 0 auto}.shop-oth{margin:-4px 0 10px}
 .shop-tabs button{padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px;background:rgba(255,255,255,.55);color:#1C2621!important;border:1px solid rgba(28,38,33,.18)}
 .shop-tabs button.on{background:#2B6448;color:#FFFFFF!important;border-color:#2B6448}
 .shop-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
@@ -2505,7 +2505,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.55 · Low days';
+const APP_VERSION = '6.56 · Every store';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -5009,20 +5009,34 @@ function mediaAddSheet() { openSheet(`<form data-form="media" class="sheet-in" a
 const SHOP = () => ((state.private && state.private.shop) || {});
 const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
 function shopYear(st) { const y = today().slice(0, 4); return (st.orders || []).filter(o => (o.date || '').startsWith(y)).sort((a, b) => b.date.localeCompare(a.date)); }
+/* v6.56 (7 Dec 2026): every store. A store with 3+ orders this year (SHOP_OWN), or pinned (Amazon, Nykaa), gets its own block;
+   rarer stores share one "Other stores" block. Store data: orders-amazon (website), orders (Nykaa), orders-mail (Gmail scan, every other day). */
+const SHOP_OWN = 3, SHOP_PIN = ['amazon', 'nykaa'];
+function shopGroups() { const S = SHOP().stores || {}; const own = [], other = [];
+  Object.keys(S).forEach(k => ((SHOP_PIN.includes(k) || S[k].pin || shopYear(S[k]).length >= SHOP_OWN) ? own : other).push(k));
+  const n = k => shopYear(S[k]).length; own.sort((a, b) => (SHOP_PIN.indexOf(a) + 1 || 99) - (SHOP_PIN.indexOf(b) + 1 || 99) || n(b) - n(a)); other.sort((a, b) => n(b) - n(a));
+  return { own, other }; }
 function shopTile() { const S = SHOP().stores || {}; const keys = Object.keys(S); if (!keys.length) return '';
   let orders = 0, items = 0; keys.forEach(k => shopYear(S[k]).forEach(o => { orders++; o.items.forEach(i => items += i.q || 1); }));
-  return `<div class="sec"><button type="button" class="card lv-tile" data-act="shop-open" data-id="${esc(keys[0])}"><span class="lv-ic" aria-hidden="true">🛍️</span><span class="lv-tx"><span class="lv-eb">Things I've ordered in ${today().slice(0, 4)}</span><b>${plural(orders, 'order')} · ${plural(items, 'item')}</b><span class="lv-sub">${keys.map(k => esc(S[k].name)).join(' · ')}</span></span><span class="lv-chev" aria-hidden="true">›</span></button></div>`; }
-function shopBody(key) { const S = SHOP().stores || {}; const keys = Object.keys(S); const k = S[key] ? key : keys[0]; const st = S[k] || {}; const O = shopYear(st);
+  const G = shopGroups(); const names = G.own.map(k => esc(S[k].name)).concat(G.other.length ? [plural(G.other.length, 'other store')] : []);
+  return `<div class="sec"><button type="button" class="card lv-tile" data-act="shop-open" data-id="${esc(G.own[0] || '_other')}"><span class="lv-ic" aria-hidden="true">🛍️</span><span class="lv-tx"><span class="lv-eb">Things I've ordered in ${today().slice(0, 4)}</span><b>${plural(orders, 'order')} · ${plural(items, 'item')}</b><span class="lv-sub">${names.join(' · ')}</span></span><span class="lv-chev" aria-hidden="true">›</span></button></div>`; }
+function shopBody(key) { const S = SHOP().stores || {}; const keys = Object.keys(S);
+  if (!keys.length) return `<div class="card tb-empty"><span class="tb-empty-i" aria-hidden="true">🛍️</span><span class="c-t">No orders yet</span><span class="c-s">Your orders from Amazon, Nykaa, Myntra and other stores appear here once they're synced to this device.</span></div>`;
+  const G = shopGroups(); const tabs = G.own.slice(); if (G.other.length) tabs.push('_other');
+  let k = key === '_other' || G.other.includes(key) ? (G.other.length ? '_other' : tabs[0]) : (S[key] ? key : tabs[0]);
+  const isOther = k === '_other'; const y = today().slice(0, 4);
+  const O = isOther ? G.other.flatMap(x => shopYear(S[x]).map(o => ({ ...o, _st: S[x].name }))).sort((a, b) => b.date.localeCompare(a.date)) : shopYear(S[k] || {});
   const units = O.reduce((n, o) => n + o.items.reduce((m, i) => m + (i.q || 1), 0), 0); const spent = O.reduce((n, o) => n + (+o.total || 0), 0);
   const cnt = {}; O.forEach(o => o.items.forEach(i => { if (!i.p) return; const nm = i.n.replace(/\s*\(free\)/i, ''); cnt[nm] = (cnt[nm] || 0) + 1; }));
   const again = Object.entries(cnt).filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1]);
-  if (!keys.length) return `<div class="card tb-empty"><span class="tb-empty-i" aria-hidden="true">🛍️</span><span class="c-t">No orders yet</span><span class="c-s">Your Nykaa and Amazon orders appear here once they're synced to this device.</span></div>`;
-  return `<div class="shop-tabs">${keys.map(x => `<button type="button" data-act="shop-open" data-id="${esc(x)}"${x === k ? ' aria-pressed="true" class="on"' : ''}>${esc(S[x].name)}</button>`).join('')}</div>
+  const tabName = x => x === '_other' ? 'Other stores' : esc(S[x].name);
+  return `<div class="shop-tabs">${tabs.map(x => `<button type="button" data-act="shop-open" data-id="${esc(x)}"${x === k ? ' aria-pressed="true" class="on"' : ''}>${tabName(x)}</button>`).join('')}</div>
     <div class="shop-stats"><div><b>${O.length}</b><span>orders</span></div><div><b>${units}</b><span>items</span></div><div><b>${inr(spent)}</b><span>spent</span></div></div>
+    ${isOther ? `<p class="foot shop-oth">${G.other.map(x => esc(S[x].name)).join(' · ')}. A store moves to its own tab at ${SHOP_OWN} orders in ${y}.</p>` : ''}
     ${again.length ? `<div class="card shop-again"><span class="cat-hh">Bought more than once</span>${again.map(([n, c]) => `<span>${esc(n)} <b>×${c}</b></span>`).join('')}</div>` : ''}
-    ${O.map((o, j) => `<details class="card shop-order"${j === 0 ? ' open' : ''}><summary><span class="cat-tx"><b>${catDate(o.date)}</b><span>${plural(o.items.reduce((m, i) => m + (i.q || 1), 0), 'item')} · ${inr(o.total)}${o.delivered ? ' · delivered ' + catDate(o.delivered) : ''}</span></span><span class="lv-chev" aria-hidden="true">›</span></summary>
+    ${O.map((o, j) => `<details class="card shop-order"${j === 0 ? ' open' : ''}><summary><span class="cat-tx"><b>${o._st ? esc(o._st) + ' · ' : ''}${catDate(o.date)}</b><span>${plural(o.items.reduce((m, i) => m + (i.q || 1), 0), 'item')}${o.total ? ' · ' + inr(o.total) : ''}${o.delivered ? ' · delivered ' + catDate(o.delivered) : (o.eta ? ' · arriving ' + catDate(o.eta) : '')}</span></span><span class="lv-chev" aria-hidden="true">›</span></summary>
       <div class="shop-items">${o.items.map(i => `<div class="shop-it"><span class="shop-n">${esc(i.n)}${i.s ? ` <em>${esc(i.s)}</em>` : ''}</span><span class="shop-p">${i.q > 1 ? i.q + ' × ' : ''}${i.p ? inr(i.p) : (i.p === 0 ? 'Free' : '')}</span></div>`).join('')}</div>
-      <span class="shop-no">Order ${esc(o.no)}</span></details>`).join('')}`; }
+      ${o.no ? `<span class="shop-no">Order ${esc(o.no)}</span>` : ''}</details>`).join('')}`; }
 let shopKey = null;
 /* ---------- Money (v6.10, 27 Nov 2026) ----------
    Locked private file "money" (tools/lock.mjs): card bills from CRED emails, Airtel Wi-Fi, month totals, Coin SIP allotments and

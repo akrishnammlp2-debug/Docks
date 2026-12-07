@@ -36,6 +36,7 @@
   "money-live.enc.json",
   "money.enc.json",
   "orders-amazon.enc.json",
+  "orders-mail.enc.json",
   "orders.enc.json",
   "personal.enc.json",
   "presenters-2026-11.enc.json",
@@ -48,5 +49,5 @@
   "thesis-2026-12-03.enc.json",
   "thesis-seq.enc.json"
  ],
- "updated": "2026-12-07T07:10:09.476Z"
+ "updated": "2026-12-07T17:36:15.320Z"
 }

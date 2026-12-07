@@ -39,6 +39,9 @@ It is built only for her and will never be monetised.
 - **"Did it arrive?" (v6.07, 27 Nov 2026):** on or after a parcel's expected day the app asks her (Today card, top of Personal calendar, chip on Academic calendar, dot on the Calendar tab, count in the side menu). Arrived → `state.delSt[key] = 'y|date'` and it leaves every list; Not yet → asks again tomorrow. Keys come from `delKey()` (store + date + item). Switch: `settings.delAskOn`.
 - **Amazon:** scan the Amazon.in website in her Chrome (Claude in Chrome), never Gmail. The account is Jesal's (shared); "her orders" are those shipped/delivered to Apoorva Krishna. Lock them with `node tools/lock.mjs lock <plain.json> orders-amazon` (`shop.stores.amazon`), keeping every order from this year.
 
+- **Every store (v6.56, 7 Dec 2026):** other stores (Myntra, The Stack, Scooboo, Knya …) come from Gmail order emails, read-only, in the locked file `orders-mail` (`shop.stores.<key>`; never amazon or nykaa, which have their own files). Scheduled task "Inemuri: orders from email" refreshes it every other day (change-checked with data/private/orders-mail.hash). Physical shopping orders only: no food delivery (Swiggy/Instamart/Zomato), investments, subscriptions or Steam/game purchases. One order shipped in parcels with different dates = one entry per parcel (same order no + " · parcel n"; total only on the first).
+- **Own tab or "Other stores" (`shopGroups`):** Amazon, Nykaa and stores with `pin: true` (Myntra, The Stack: her choice) always get their own tab; any other store gets one at 3+ orders this year (`SHOP_OWN`); the rest share "Other stores" (store name on each order). Test: `tools/checks/shop_groups_test.py`.
+
 ## Privacy
 - Never commit patient names, hospital numbers (UHID) or anything identifying in plain text.
 - Private data goes only through `tools/lock.mjs` into `data/private/*.enc.json`. Unlocked private files must never be committed.

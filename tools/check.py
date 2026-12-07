@@ -83,7 +83,8 @@ if not QUICK:
                       ('Fudge order button', ['cat_order_test.py']),
                       ('Extra practice, chip rows wrap', ['extra_practice_test.py']),
                       ('Smart revision, dates, heat maps, storage', ['srs_dates_heat_test.py']),
-                      ('Low days: Start 10 min, first thing, treats after study, Fudge hours', ['lowday_test.py'])]:
+                      ('Low days: Start 10 min, first thing, treats after study, Fudge hours', ['lowday_test.py']),
+                      ('My orders: every store, Other stores', ['shop_groups_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)
         out = (r.stdout + r.stderr).strip().splitlines()
         step(name, r.returncode == 0, ' | '.join([l for l in out if 'FAIL' in l or '=>' in l or 'Error' in l][:6]) or (out[-1] if out else ''))
