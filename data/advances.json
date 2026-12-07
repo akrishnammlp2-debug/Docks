@@ -1,7 +1,136 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43132082",
+   "doi": "10.1016/S0140-6736(26)01764-2",
+   "added": "2026-12-07",
+   "date": "2026-12-03",
+   "title": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+   "journal": "Lancet",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Analgesia",
+    "Pharmacology"
+   ],
+   "summary": "ROCKet randomised 4884 adults having major surgery under general anaesthesia (abdominal, thoracic, joint or spine) to a ketamine infusion (0.5 mg/kg bolus, then 0.125 mg/kg/h for up to 72 h) or saline. Chronic pain or death at 3 months was 22.6% with ketamine and 24.6% with placebo, which was not a significant difference (RR 0.91, 95% CI 0.83-1.01). Psychomimetic side-effects were about twice as common (28% vs 13%).",
+   "why": "A large, well-powered trial suggesting routine ketamine will not prevent chronic post-surgical pain, useful for viva answers on multimodal analgesia."
+  },
+  {
+   "pmid": "43133904",
+   "doi": "10.1111/anae.70464",
+   "added": "2026-12-07",
+   "date": "2026-12-03",
+   "title": "Deep vs. standard neuromuscular blockade and intra-operative safety in complex laparoscopic surgery: a multicentre randomised controlled trial.",
+   "journal": "Anaesthesia",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Neuromuscular block",
+    "Perioperative medicine"
+   ],
+   "summary": "EURO-relax compared deep with standard neuromuscular blockade in 723 patients having complex robotic or laparoscopic abdominal surgery at standard insufflation pressure. Significant intra-operative adverse events were similar (14.9% vs 18.3%, p=0.26), although deep block gave fewer cases of poor surgical conditions (6.6% vs 43.5%) and no surgical stops from movement. Postoperative outcomes did not differ.",
+   "why": "Deep block improves the surgeon's view but not patient safety, which helps when deciding how much relaxant and sugammadex (costly in India) to use."
+  },
+  {
+   "pmid": "43138617",
+   "doi": "10.1097/EJA.0000000000002452",
+   "added": "2026-12-07",
+   "date": "2027-01-01",
+   "title": "Peri-operative pain management for oesophagectomy: A systematic review and procedure-specific postoperative pain management (PROSPECT) recommendations.",
+   "journal": "Eur J Anaesthesiol",
+   "type": "Guideline",
+   "area": "Anaesthesia",
+   "tags": [
+    "Analgesia",
+    "Regional",
+    "Thoracic"
+   ],
+   "summary": "This PROSPECT review pooled 32 randomised trials (3045 patients) on pain control after oesophagectomy and added a Delphi consensus step. Continuous thoracic epidural analgesia was the one technique clearly shown to lower pain scores and opioid use, so it remains the gold standard. Other regional blocks looked promising but did not have enough evidence for a formal recommendation, and multimodal analgesia forms the base.",
+   "why": "A handy procedure-specific summary for thoracic and upper GI cases and for exam questions on epidural versus newer blocks."
+  },
+  {
+   "pmid": "43131981",
+   "doi": "10.1016/j.jclinane.2026.112380",
+   "added": "2026-12-07",
+   "date": "2026-12-03",
+   "title": "Comparative efficacy and safety of palonosetron versus ondansetron for prevention of postoperative nausea and vomiting: A systematic review and meta-analysis.",
+   "journal": "J Clin Anesth",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "PONV",
+    "Pharmacology"
+   ],
+   "summary": "Fifty-nine randomised trials in adults compared intravenous palonosetron with ondansetron for PONV prevention. Palonosetron cut nausea (RR 0.50, NNT 6), vomiting (RR 0.42, NNT 9) and delayed vomiting beyond 24 h (RR 0.21) compared with single-dose ondansetron, but not against repeated or higher ondansetron dosing. The authors note heterogeneity and bias concerns.",
+   "why": "Useful when choosing a 5-HT3 antagonist for high-risk patients, though palonosetron costs more than generic ondansetron."
+  },
+  {
+   "pmid": "43139269",
+   "doi": "10.1016/j.chest.2026.11.036",
+   "added": "2026-12-07",
+   "date": "2026-12-04",
+   "title": "Post-Extubation Respiratory Support Strategies in Trauma ICU Patients: A Single-Center Pragmatic Randomized Trial.",
+   "journal": "Chest",
+   "type": "RCT",
+   "area": "Critical care",
+   "tags": [
+    "Ventilation",
+    "Trauma"
+   ],
+   "summary": "In 453 ventilated trauma patients who passed a spontaneous breathing trial, extubation was followed by facemask oxygen, CPAP or high-flow nasal cannula. Re-intubation within 72 h was 6.7%, 6.5% and 9.9% respectively (p=0.46), with no clear difference in the brain-injury subgroup. The trial was small, so a real benefit or harm could not be excluded.",
+   "why": "Suggests HFNC or CPAP are not clearly better than plain oxygen after extubation in trauma, relevant where HFNC supplies are limited."
+  },
+  {
+   "pmid": "43133389",
+   "doi": "10.1186/s13054-026-06320-2",
+   "added": "2026-12-07",
+   "date": "2026-09-11",
+   "title": "Dynamic EtCO₂/PETCO₂ changes for predicting fluid responsiveness during preload challenge in mechanically ventilated adults: a systematic review and meta-analysis.",
+   "journal": "Crit Care",
+   "type": "Meta-analysis",
+   "area": "Critical care",
+   "tags": [
+    "Fluids",
+    "Haemodynamics"
+   ],
+   "summary": "Twenty studies (about 1500 observations) tested whether a rise in end-tidal CO2 after passive leg raising or a fluid challenge predicts fluid responsiveness. Pooled sensitivity was 75% and specificity 85% (AUC 0.87), but certainty was low and no single cut-off was supported. It works only with stable ventilation.",
+   "why": "A free, bedside adjunct using the capnograph already on every ventilated patient, helpful where cardiac output monitors are scarce."
+  },
+  {
+   "pmid": "43140283",
+   "doi": "10.1002/pan.70362",
+   "added": "2026-12-07",
+   "date": "2026-12-04",
+   "title": "Lateral Versus Supine Extubation in Pediatric Palatoplasty: A Randomized Controlled Trial.",
+   "journal": "Paediatr Anaesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Paediatric",
+    "Airway"
+   ],
+   "summary": "A randomised trial from PGIMER Chandigarh comparing lateral with supine positioning for extubation in children having cleft palate repair. PubMed does not yet show an abstract, so results are not summarised here; please read the paper.",
+   "why": "Cleft palate surgery is common in India and airway safety at extubation is a frequent viva topic."
+  },
+  {
+   "pmid": "43143088",
+   "doi": "10.1016/j.jclinane.2026.112401",
+   "added": "2026-12-07",
+   "date": "2026-12-05",
+   "title": "Interventions to reduce extubation cough after thyroidectomy: A systematic review and meta-analysis of randomised trials.",
+   "journal": "J Clin Anesth",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Airway",
+    "Pharmacology"
+   ],
+   "summary": "Forty-seven trials (4944 patients) of ways to blunt coughing at extubation after thyroidectomy were pooled. Taken together they lowered moderate or severe cough (RR 0.40, moderate certainty) and hoarseness, but evidence for any single drug, including dexmedetomidine, was sparse and uncertain. No preferred strategy emerged.",
+   "why": "Smooth emergence matters after thyroid surgery (neck haematoma, nerve injury), but this shows there is no proven best drug yet."
+  },
   {
    "pmid": "43121061",
    "doi": "10.1002/pan.70365",
