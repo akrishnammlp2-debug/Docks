@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-06",
-  "topic": "fountain-pens",
-  "topicName": "Fountain pens",
+  "date": "2026-12-07",
+  "topic": "history",
+  "topicName": "History",
   "kind": "fact",
-  "title": "The Parker pen made from shipwreck treasure",
-  "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
+  "title": "One shot pig, 461 soldiers and a 12-year standoff",
+  "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
   "source": {
-   "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
-   "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
+   "title": "The Pig War - National Park Service (San Juan Island NHP)",
+   "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
-   "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
+   "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-06",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "fact",
+   "title": "The Parker pen made from shipwreck treasure",
+   "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
+   "source": {
+    "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
+    "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
+    "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-05",
    "topic": "cooking",
@@ -295,18 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
     "credit": "See file page for author and licence (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-22",
-   "topic": "superheroes",
-   "topicName": "Superheroes (DC & Marvel)",
-   "kind": "fact",
-   "title": "Superman's creators sold him for $130",
-   "text": "In 1938, Jerry Siegel and Joe Shuster sold all rights to Superman to the company that became DC Comics for just $130, roughly $3,000 in today's money. They sued in 1946, but real change only came after the 1978 Superman film, when DC agreed to pay each of them $20,000 a year for life and to print a \"created by\" credit. Meanwhile, an unrestored copy of Action Comics No. 1, the issue where Superman debuted, sold for $6 million at Heritage Auctions in April 2024, making it the most valuable comic book ever sold at that time.",
-   "source": {
-    "title": "The Saturday Evening Post: 10 Wild Stories from Comic Book History",
-    "url": "https://www.saturdayeveningpost.com/2026/02/10-wild-stories-from-comic-book-history/"
    }
   }
  ]
