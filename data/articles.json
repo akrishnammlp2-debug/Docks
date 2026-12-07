@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
  "items": [
+  {
+   "id": "41358893",
+   "added": "2026-12-07",
+   "topic": "diabetes diagnosis",
+   "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026",
+   "journal": "Diabetes Care",
+   "year": 2026,
+   "type": "Guideline",
+   "why": "Current ADA tables for diabetes and prediabetes cut-offs, how to confirm a diagnosis, and when HbA1c is unreliable",
+   "doi": "10.2337/dc26-S002",
+   "pmid": "41358893",
+   "url": "https://doi.org/10.2337/dc26-S002"
+  },
   {
    "id": "36176645",
    "added": "2026-12-05",
