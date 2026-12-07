@@ -15,7 +15,7 @@ It is built only for her and will never be monetised.
 ## Design rules (keep these in every change)
 - One owner per kind of data; offline-first; daily features must work offline.
 - Honest failure messages; warm, non-blaming wording; quiet defaults; every behaviour can be switched off.
-- No mood tracking. The app never moves money.
+- No mood tracking (she reconsidered a mood board on 7 Dec 2026 and chose the low-day helpers below instead; ask before adding one). The app never moves money.
 - Uncluttered home screen. Panel instructions / "How it works" go under Settings, never inside the panels.
 - Any long list shows only the first 3–5 items (depending on space) with a "More" option.
 - Wide tables (e.g. OT list) keep every column and scroll sideways.
@@ -200,3 +200,12 @@ It is built only for her and will never be monetised.
 ## Paused days (v6.54, 7 Dec 2026)
 - Resuming a paused habit (This month › Resume, or unticking pause) saves each paused day in `h.off` (dates), so those days aren't counted as missed. `habFree(h, day)` = duty night or paused day; used by `monthStats` and `dayScore`. Paused squares show light brown stripes; tapping a past missed/paused square in This month toggles it (`hab-offday`).
 - `habFix()` ran once for creatine (`h.offFix`): her 2-day pause before this fix was marked from the gap in her ticks. Test: `tools/checks/habit_pause_days_test.py`.
+
+## Low days (v6.55, 7 Dec 2026)
+- She struggles to stay motivated; instead of a mood board she chose these (all switchable in Settings › More settings; test `tools/checks/lowday_test.py`):
+- **Start 10 min** (`start10Card`, score 98, under attendance and a running timer): shows until she has studied 10 min that day (`studyMinsOn(day)` = logged minutes + running timer). Starts the timer with `state.active.goal = 10` on last night's plan, or a picker (`start10Sheet`: recent topics or free text → `quickTopic`, subject "Quick start"). The 20 s timer tick toasts once at the goal (`goalHit`). Switch `settings.startOn`.
+- **First thing tomorrow** (`ftCard`/`ftSheet`, from 7 PM until 4 AM): `state.firstTask[date] = {t, cue, topic, at, done}` (synced). Start 10 min uses it and sets `done`. Switch `settings.firstOn`.
+- **Treats after study** (`funLocked()`): NBA and Dota 2 pages (wrapped in `PAGES`), the painting tile in Off duty and the Sixers card on Today open only after 10 min of study that day. Never locked on a duty day (`dutiesFor(today)`) or while `quietNow()`. No "open anyway" on purpose; the switch is `settings.funLockOn`.
+- **The long game** (`goalsCard`, Today side column): days to MD exam, thesis ring (`thNumbers`), Exam map ring, thesis due date; taps to Academics › Progress. Hides the old exam countdown chip while on. Switch `settings.goalsOn`.
+- **Last 30 days** (`doneStats`, `doneWallSheet`): sheet, Progress fold `dw`, and a Today card only after two days with no logged study or card reviews (`didStudy`). Switch `settings.doneWallOn`.
+- **Fudge from study hours** (`FUDGE_HRS`, 5 → 400 hours of logged study): `FUDGE_ITEMS()` is now a function = hour items + old finds she already had (`FUDGE_OLD`, no longer awarded).
