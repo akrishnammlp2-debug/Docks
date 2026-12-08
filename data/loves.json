@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08T06:35:42+05:30",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-07",
-  "topic": "history",
-  "topicName": "History",
+  "date": "2026-12-08",
+  "topic": "fountain-pens",
+  "topicName": "Fountain pens",
   "kind": "fact",
-  "title": "One shot pig, 461 soldiers and a 12-year standoff",
-  "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
+  "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
+  "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
   "source": {
-   "title": "The Pig War - National Park Service (San Juan Island NHP)",
-   "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+   "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
+   "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
-   "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
+   "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-07",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "One shot pig, 461 soldiers and a 12-year standoff",
+   "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
+   "source": {
+    "title": "The Pig War - National Park Service (San Juan Island NHP)",
+    "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
+    "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-06",
    "topic": "fountain-pens",
@@ -295,23 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
     "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "fact",
-   "title": "Why Swiss cheese plants have holes in their leaves",
-   "text": "Monstera, the \"Swiss cheese plant\", grows in the shady understory of tropical rainforests, where brief patches of sunlight called sunflecks supply a large share of a plant's daily energy. A 2013 model by biologist Christopher Muir in The American Naturalist suggests the holes may help here: leaves with gaps let some light fall through to lower leaves, which makes the plant's growth steadier from day to day. Steadier growth could mean better long-term fitness when light is patchy and unpredictable. It is still a testable hypothesis rather than a settled answer, which is part of the charm of a plant most of us keep on a windowsill.",
-   "source": {
-    "title": "Muir CD (2013), How did the swiss cheese plant get its holes? The American Naturalist 181(2):273-81 (PubMed)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23348781/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monstera_deliciosa2.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Monstera_deliciosa2.jpg",
-    "credit": "See file page for author and licence (Wikimedia Commons)"
    }
   }
  ]
