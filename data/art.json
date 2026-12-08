@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-07",
-  "title": "The Hunt in the Forest",
-  "artist": "Paolo Uccello",
-  "artistLife": "Italian (Florentine), born about 1397, died 1475",
-  "year": "about 1465–1470",
-  "medium": "Tempera and oil, with traces of gold, on wood panel",
-  "size": "73.3 × 177 cm — long and low, like a window you look through at shoulder height",
-  "where": "Ashmolean Museum, Oxford",
-  "movement": "Early Italian Renaissance",
-  "fame": "hidden gem",
+  "date": "2026-12-08",
+  "title": "Las Meninas (The Maids of Honour)",
+  "artist": "Diego Velázquez",
+  "artistLife": "Spanish, born 1599, died 1660",
+  "year": "1656",
+  "medium": "Oil on canvas",
+  "size": "318 × 276 cm: taller than a tall man standing on another's shoulders, so the people in it are nearly life-size",
+  "where": "Museo Nacional del Prado, Madrid",
+  "movement": "Spanish Golden Age (Baroque)",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_The_Hunt_in_the_Forest.jpg",
-   "credit": "Ashmolean Museum, Oxford, public domain (image: Wikimedia Commons)",
-   "focus": "center 45%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+   "credit": "Museo del Prado, Madrid, public domain (image: Wikimedia Commons)",
+   "focus": "center 60%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A hunt at night, deep in a dark forest. Riders in bright red, blue and white, huntsmen on foot and a pack of hounds all rush towards the middle of the picture, chasing deer between tall, slim trees. It feels half real, half like a fairy tale."
+    "p": "A little princess, the five-year-old Infanta Margarita Teresa, stands in the middle of a big, dim room in the royal palace, with two young ladies-in-waiting fussing over her. Around them are two court dwarfs, a sleepy dog, a chaperone and a guard, and a man pausing in a bright doorway at the back. On the left, the painter himself steps back from an enormous canvas and looks straight out at us."
    },
    {
     "h": "The artist",
-    "p": "Paolo di Dono was nicknamed Uccello, which means 'bird', most likely because of the lively birds and animals in his work. He worked in Florence and was famous for his love of perspective, the art of making a flat surface look deep. This hunt is one of his last known paintings."
+    "p": "Diego Velázquez came from Seville and became painter to King Philip IV of Spain, spending most of his life at the court in Madrid. He rose higher than any painter there, eventually holding a senior palace post with keys to the king's own rooms. He longed to be accepted as a nobleman, not just a craftsman, and he was finally admitted to the knightly Order of Santiago a few years after finishing this picture."
    },
    {
     "h": "The time",
-    "p": "In the 1400s wealthy Italian families filled their homes with painted furniture and panels. A long picture like this was probably made to decorate a room or the back of a large chest, and was meant to be seen at about shoulder height. We don't know who ordered it; the museum thinks it may have been for a rich home in Florence or Urbino."
+    "p": "In the 1650s Spain still ruled a vast empire, but its power was slipping after long, costly wars. The court was strict and full of ceremony, and paintings like this were made for the king's private enjoyment, not for the public. The room shown was a real space in the old Alcázar palace in Madrid, which Velázquez used as his studio."
    },
    {
     "h": "What's special",
-    "p": "Uccello laid a grid over the panel and set one vanishing point in the centre, so the trees, riders and hounds all shrink towards it and pull your eye deep into the woods. Tiny flecks of gold in the leaves would have glittered in candlelight, and the bright figures stand out against the dark trunks. The museum calls the night hunt playful and symbolic rather than realistic."
+    "p": "It is often called a painting about painting: who is Velázquez actually painting on that hidden canvas? The answer seems to be in the mirror on the back wall, which reflects the king and queen, so we are standing exactly where they stand. Up close, the dresses and hands are just quick, loose strokes of paint; step back and they turn into silk, lace and light. Later painters such as Édouard Manet admired it hugely."
    },
    {
     "h": "Look for",
-    "p": "The crescent moons on the horses' trappings, a nod to Diana, the goddess of hunting. Also the cut branches and logs on the ground, which help trace the lines of perspective."
+    "p": "The small mirror on the back wall with the blurry king and queen. The red cross on Velázquez's chest: it was added after his death, once he had become a knight. And the boy on the right nudging the big dog with his foot."
    }
   ],
   "source": {
-   "title": "Ashmolean Museum, Oxford",
-   "url": "https://ashmolean.org/hunt-forest"
+   "title": "Museo Nacional del Prado",
+   "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-07",
+   "title": "The Hunt in the Forest",
+   "artist": "Paolo Uccello",
+   "artistLife": "Italian (Florentine), born about 1397, died 1475",
+   "year": "about 1465–1470",
+   "medium": "Tempera and oil, with traces of gold, on wood panel",
+   "size": "73.3 × 177 cm — long and low, like a window you look through at shoulder height",
+   "where": "Ashmolean Museum, Oxford",
+   "movement": "Early Italian Renaissance",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_The_Hunt_in_the_Forest.jpg",
+    "credit": "Ashmolean Museum, Oxford, public domain (image: Wikimedia Commons)",
+    "focus": "center 45%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A hunt at night, deep in a dark forest. Riders in bright red, blue and white, huntsmen on foot and a pack of hounds all rush towards the middle of the picture, chasing deer between tall, slim trees. It feels half real, half like a fairy tale."
+    },
+    {
+     "h": "The artist",
+     "p": "Paolo di Dono was nicknamed Uccello, which means 'bird', most likely because of the lively birds and animals in his work. He worked in Florence and was famous for his love of perspective, the art of making a flat surface look deep. This hunt is one of his last known paintings."
+    },
+    {
+     "h": "The time",
+     "p": "In the 1400s wealthy Italian families filled their homes with painted furniture and panels. A long picture like this was probably made to decorate a room or the back of a large chest, and was meant to be seen at about shoulder height. We don't know who ordered it; the museum thinks it may have been for a rich home in Florence or Urbino."
+    },
+    {
+     "h": "What's special",
+     "p": "Uccello laid a grid over the panel and set one vanishing point in the centre, so the trees, riders and hounds all shrink towards it and pull your eye deep into the woods. Tiny flecks of gold in the leaves would have glittered in candlelight, and the bright figures stand out against the dark trunks. The museum calls the night hunt playful and symbolic rather than realistic."
+    },
+    {
+     "h": "Look for",
+     "p": "The crescent moons on the horses' trappings, a nod to Diana, the goddess of hunting. Also the cut branches and logs on the ground, which help trace the lines of perspective."
+    }
+   ],
+   "source": {
+    "title": "Ashmolean Museum, Oxford",
+    "url": "https://ashmolean.org/hunt-forest"
+   }
+  },
   {
    "date": "2026-12-06",
    "title": "The Seduction of Yusuf (Yusuf and Zulaykha)",
