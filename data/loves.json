@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:35:42+05:30",
+ "updated": "2026-12-09",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-08",
-  "topic": "fountain-pens",
-  "topicName": "Fountain pens",
+  "date": "2026-12-09",
+  "topic": "history",
+  "topicName": "History",
   "kind": "fact",
-  "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
-  "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
+  "title": "The 'War of the Bucket' wasn't really about a bucket",
+  "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
   "source": {
-   "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
-   "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
+   "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
+   "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
-   "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
+   "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-08",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "fact",
+   "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
+   "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
+   "source": {
+    "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
+    "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
+    "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-07",
    "topic": "history",
@@ -295,23 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
     "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-24",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "In 897, Rome put a dead pope on trial",
-   "text": "In 897, Pope Stephen VI had the body of his predecessor Formosus dug up, about nine months after Formosus died. The corpse was propped on a throne for a trial known as the Cadaver Synod, with a deacon appointed to answer the charges on its behalf. Formosus was accused of breaking church law, including moving from one bishopric to another, and was declared guilty. The body was later thrown into the Tiber. Stephen did not last long: he was imprisoned and probably strangled, and the verdict was soon overturned by later popes.",
-   "source": {
-    "title": "Britannica: Cadaver Synod",
-    "url": "https://www.britannica.com/topic/Cadaver-Synod"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Jean_Paul_Laurens_Le_Pape_Formose_et_Etienne_VI_1870.jpg",
-    "credit": "Jean-Paul Laurens (1870), public domain (Wikimedia Commons)"
    }
   }
  ]
