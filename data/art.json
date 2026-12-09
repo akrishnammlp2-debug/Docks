@@ -1,53 +1,98 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-08",
-  "title": "Las Meninas (The Maids of Honour)",
-  "artist": "Diego Velázquez",
-  "artistLife": "Spanish, born 1599, died 1660",
-  "year": "1656",
-  "medium": "Oil on canvas",
-  "size": "318 × 276 cm: taller than a tall man standing on another's shoulders, so the people in it are nearly life-size",
-  "where": "Museo Nacional del Prado, Madrid",
-  "movement": "Spanish Golden Age (Baroque)",
-  "fame": "famous",
+  "date": "2026-12-09",
+  "title": "The Dying Inayat Khan",
+  "artist": "Balchand",
+  "artistLife": "Indian (Mughal court painter), active about 1600-1640",
+  "year": "1618",
+  "medium": "Opaque watercolour (gouache) on paper",
+  "size": "About 12 × 15 cm: roughly postcard-sized, made to be held in the hands and looked at closely",
+  "where": "Bodleian Library, Oxford",
+  "movement": "Mughal painting (reign of Jahangir)",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
-   "credit": "Museo del Prado, Madrid, public domain (image: Wikimedia Commons)",
-   "focus": "center 60%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg",
+   "credit": "Bodleian Library, Oxford, public domain (image: Wikimedia Commons)"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A little princess, the five-year-old Infanta Margarita Teresa, stands in the middle of a big, dim room in the royal palace, with two young ladies-in-waiting fussing over her. Around them are two court dwarfs, a sleepy dog, a chaperone and a guard, and a man pausing in a bright doorway at the back. On the left, the painter himself steps back from an enormous canvas and looks straight out at us."
+    "p": "A painfully thin man lies propped up on cushions on a simple Indian cot (a charpai), his open green robe showing the bones of his chest and his stick-like arms. Behind him is a plain, pale wall with a dark doorway and small niches holding bottles. There is almost nothing else in the picture: just a dying man, looking out quietly."
    },
    {
     "h": "The artist",
-    "p": "Diego Velázquez came from Seville and became painter to King Philip IV of Spain, spending most of his life at the court in Madrid. He rose higher than any painter there, eventually holding a senior palace post with keys to the king's own rooms. He longed to be accepted as a nobleman, not just a craftsman, and he was finally admitted to the knightly Order of Santiago a few years after finishing this picture."
+    "p": "Balchand was one of the leading painters in the workshop of the Mughal emperors, active from about 1600 to 1640 under Akbar, Jahangir and Shah Jahan. A note on the sheet, written by Shah Jahan himself, calls this 'the likeness of Inayat Khan, the work of Balchand', and Balchand signed himself 'servant of the court'. Some earlier scholars credited it to another master, Govardhan, so you may see either name."
    },
    {
     "h": "The time",
-    "p": "In the 1650s Spain still ruled a vast empire, but its power was slipping after long, costly wars. The court was strict and full of ceremony, and paintings like this were made for the king's private enjoyment, not for the public. The room shown was a real space in the old Alcázar palace in Madrid, which Velázquez used as his studio."
+    "p": "Inayat Khan was a close courtier of the emperor Jahangir, and was addicted to opium and wine. In October 1618 he was brought before the emperor, so wasted that Jahangir wrote in his memoir that he had never seen anything like it, and ordered his painters to record the sight. Inayat Khan died the next day. Jahangir loved natural curiosities and asked his artists to paint rare birds, animals and people exactly as they were."
    },
    {
     "h": "What's special",
-    "p": "It is often called a painting about painting: who is Velázquez actually painting on that hidden canvas? The answer seems to be in the mirror on the back wall, which reflects the king and queen, so we are standing exactly where they stand. Up close, the dresses and hands are just quick, loose strokes of paint; step back and they turn into silk, lace and light. Later painters such as Édouard Manet admired it hugely."
+    "p": "Most Mughal portraits flatter their sitters with jewels and fine clothes; this one is honest to the point of being a medical record, showing cachexia (severe wasting) with calm, careful brushwork. The pale, almost empty background makes the body the whole story. A preparatory brush drawing for it survives at the Museum of Fine Arts, Boston, so we can see how the artist worked it out."
    },
    {
     "h": "Look for",
-    "p": "The small mirror on the back wall with the blurry king and queen. The red cross on Velázquez's chest: it was added after his death, once he had become a knight. And the boy on the right nudging the big dog with his foot."
+    "p": "The sunken cheeks and the ribs showing under the open robe; the thin wrists against the plump white bolsters; and the bottles in the wall niches, a quiet hint at what led him here."
    }
   ],
   "source": {
-   "title": "Museo Nacional del Prado",
-   "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+   "title": "Bodleian Library, Oxford (Commons record of MS. Ouseley Add. 171b, f. 4r)",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-08",
+   "title": "Las Meninas (The Maids of Honour)",
+   "artist": "Diego Velázquez",
+   "artistLife": "Spanish, born 1599, died 1660",
+   "year": "1656",
+   "medium": "Oil on canvas",
+   "size": "318 × 276 cm: taller than a tall man standing on another's shoulders, so the people in it are nearly life-size",
+   "where": "Museo Nacional del Prado, Madrid",
+   "movement": "Spanish Golden Age (Baroque)",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+    "credit": "Museo del Prado, Madrid, public domain (image: Wikimedia Commons)",
+    "focus": "center 60%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A little princess, the five-year-old Infanta Margarita Teresa, stands in the middle of a big, dim room in the royal palace, with two young ladies-in-waiting fussing over her. Around them are two court dwarfs, a sleepy dog, a chaperone and a guard, and a man pausing in a bright doorway at the back. On the left, the painter himself steps back from an enormous canvas and looks straight out at us."
+    },
+    {
+     "h": "The artist",
+     "p": "Diego Velázquez came from Seville and became painter to King Philip IV of Spain, spending most of his life at the court in Madrid. He rose higher than any painter there, eventually holding a senior palace post with keys to the king's own rooms. He longed to be accepted as a nobleman, not just a craftsman, and he was finally admitted to the knightly Order of Santiago a few years after finishing this picture."
+    },
+    {
+     "h": "The time",
+     "p": "In the 1650s Spain still ruled a vast empire, but its power was slipping after long, costly wars. The court was strict and full of ceremony, and paintings like this were made for the king's private enjoyment, not for the public. The room shown was a real space in the old Alcázar palace in Madrid, which Velázquez used as his studio."
+    },
+    {
+     "h": "What's special",
+     "p": "It is often called a painting about painting: who is Velázquez actually painting on that hidden canvas? The answer seems to be in the mirror on the back wall, which reflects the king and queen, so we are standing exactly where they stand. Up close, the dresses and hands are just quick, loose strokes of paint; step back and they turn into silk, lace and light. Later painters such as Édouard Manet admired it hugely."
+    },
+    {
+     "h": "Look for",
+     "p": "The small mirror on the back wall with the blurry king and queen. The red cross on Velázquez's chest: it was added after his death, once he had become a knight. And the boy on the right nudging the big dog with his foot."
+    }
+   ],
+   "source": {
+    "title": "Museo Nacional del Prado",
+    "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+   }
+  },
   {
    "date": "2026-12-07",
    "title": "The Hunt in the Forest",
