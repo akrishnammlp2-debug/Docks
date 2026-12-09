@@ -212,3 +212,10 @@ It is built only for her and will never be monetised.
 - **The long game** (`goalsCard`, Today side column): days to MD exam, thesis ring (`thNumbers`), Exam map ring, thesis due date; taps to Academics › Progress. Hides the old exam countdown chip while on. Switch `settings.goalsOn`.
 - **Last 30 days** (`doneStats`, `doneWallSheet`): sheet, Progress fold `dw`, and a Today card only after two days with no logged study or card reviews (`didStudy`). Switch `settings.doneWallOn`.
 - **Fudge from study hours** (`FUDGE_HRS`, 5 → 400 hours of logged study): `FUDGE_ITEMS()` is now a function = hour items + old finds she already had (`FUDGE_OLD`, no longer awarded).
+
+## One shared study timer (v6.57, 9 Dec 2026)
+- A timer left running on her laptop showed yesterday's session, and finishing it logged it as today's. Now `state.active` syncs as one record `timer:` (`timerShare` strips `goalHit`, which stays per device; `null` = no timer). Start, pause, finish or discard on any device reaches the others at their next sync; newest wins. `timerIn` applies it: finished elsewhere → cleared with a toast; a different newer timer → replaces this one with a toast (`timerNote`). `state.active.dev` = device it started on (`devName()`), shown as "started on iPad".
+- **Forgotten timer** (`timerStale`): crossed midnight or ≥ 3 h (`TIMER_STALE`, her choice). Today card says "Left running? Since …"; the Finish sheet warns and the Minutes box starts **empty** (her choice) and must be filled. Reading mode's "Done reading" on a stale session opens the Finish sheet.
+- **Sessions are logged on the day they started** (`logDateFor`: an older day = start + minutes, kept inside that day).
+- Topic History rows have a day picker (`.lg-date`, `data-logdate`) to move a logged session to another day (keeps the time).
+- Test: `tools/checks/shared_timer_test.py`.

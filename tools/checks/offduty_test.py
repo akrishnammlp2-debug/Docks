@@ -70,7 +70,7 @@ async def main():
             await pg.evaluate("state.settings.recipeOn = true; isWeekend = __wd; 0")
             ok(await pg.evaluate("!document.querySelector('[data-afold=tattoo]') && !('tattoo' in state)"), 'tattoo ideas are gone')
             # ---- Dota hero of the day
-            await pg.evaluate("goTab('dota')"); await pg.wait_for_timeout(300)
+            await pg.evaluate("state.settings.funLockOn = false; goTab('dota')"); await pg.wait_for_timeout(300)
             ok(await pg.evaluate("!!document.querySelector('.dh-card .dh-n') && D.dotaheroes.heroes.some(h => h.name === document.querySelector('.dh-n').textContent)"), 'hero of the day shows in the Dota 2 tab')
             await pg.evaluate("goTab('today')"); await pg.wait_for_timeout(300)
             ok(await pg.evaluate("!document.querySelector('.dh-card')"), 'and not on Today')

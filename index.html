@@ -93,6 +93,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .row{position:relative;display:flex;align-items:center;gap:12px;min-height:46px;padding:11px 14px;width:100%;text-align:left;color:var(--fg);min-width:0}
 .group>*+.row::before,.group>*+.rowwrap::before{content:"";position:absolute;top:0;right:0;left:14px;height:.5px;background:var(--sep)}
 .rowwrap{position:relative;display:flex;align-items:center}
+.lg-dl{position:relative;display:inline-block;cursor:pointer}.lg-date{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;font-size:16px}
+.tm-old{margin:6px 0}
 .rowwrap .row{flex:1}
 button.row:active{background:var(--surface-2)}
 .row.empty{color:var(--fg-3)}
@@ -2505,7 +2507,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.56 · Every store';
+const APP_VERSION = '6.57 · One shared timer';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -2612,6 +2614,7 @@ const stateReady = (async () => { if (!sdb) return;
   } catch (_) { sdbOk = false; } })();
 stateReady.then(() => { if (render.stateFix && render.lastTab) { render.stateFix = 0; render(); } });
 function save() {
+  try { if (state.active && !state.active.dev) { const n = devName(); if (n) state.active.dev = n; } } catch (_) {}
   try { stampAll(); } catch (_) {}
   try { state.meta.savedAt = nowISO(); } catch (_) {}
   let s = '';
@@ -3400,7 +3403,7 @@ function quickTopic(name) { name = String(name || '').trim().slice(0, 80); if (!
 function startOn(tid) { const tp = byId(state.topics, tid); if (!tp) return;
   if (state.active && state.active.topicId !== tid && !confirm('You are already timing “' + ((byId(state.topics, state.active.topicId) || {}).name || 'another topic') + '”. Switch? (That session is not logged.)')) return;
   if (state.active && state.active.topicId === tid) resumeActive(); else state.active = { topicId: tid, start: nowISO(), goal: FUN_MINS };
-  closeSheet(); save(); if (tab !== 'today' && tab !== 'study') goTab('today'); else render();
+  closeSheet(); save(); syncSoon(); if (tab !== 'today' && tab !== 'study') goTab('today'); else render();
   if (tp.link && isGNLink(tp.link)) { toast('10 minutes, starting now. Opening GoodNotes…'); setTimeout(() => openLink(tp.link), 400); }
   else if (tp.link) { toast('10 minutes, starting now. Opening ' + siteName(tp.link) + '…'); openLink(tp.link); }
   else toast('10 minutes, starting now. I’ll tell you when they’re up.'); }
@@ -3492,8 +3495,9 @@ function resumeActive() { const a = state.active; if (!a || !a.pausedAt) return;
 function timerCard() {
   if (!state.active) return '';
   const t = byId(state.topics, state.active.topicId); if (!t) return '';
-  const P = !!state.active.pausedAt;
-  return `<div class="card hero${P ? ' t-paused' : ''}"><span class="c-lab">${P ? 'Paused · ' + new Date(state.active.pausedAt).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }) : 'Studying now'}${t.link ? ' · ' + esc(siteName(t.link)) : ''}</span><div class="timer"><span class="t-min">${P ? '⏸' : '⏱'} ${fmtMins(activeMins())}</span><span class="c-s" style="flex:1;min-width:0">${esc(t.name)}</span></div>
+  const P = !!state.active.pausedAt, A = state.active, old = timerStale(A), far = A.dev && A.dev !== devName();
+  const lab = old ? 'Left running? Since ' + (dayOf(A.start) === today() ? '' : dShort(dayOf(A.start)) + ', ') + new Date(A.start).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }) : P ? 'Paused · ' + new Date(A.pausedAt).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' }) : 'Studying now';
+  return `<div class="card hero${P ? ' t-paused' : ''}"><span class="c-lab">${esc(lab)}${far ? ' · started on ' + esc(A.dev) : ''}${t.link ? ' · ' + esc(siteName(t.link)) : ''}</span><div class="timer"><span class="t-min">${P ? '⏸' : '⏱'} ${fmtMins(activeMins())}</span><span class="c-s" style="flex:1;min-width:0">${esc(t.name)}</span></div>
     <div class="btns" style="flex-direction:row;margin-top:4px;flex-wrap:wrap"><button class="btn small" type="button" data-act="${P ? 'timer-resume' : 'timer-pause'}" style="background:var(--on-label);color:var(--label)">${P ? '▶ Resume' : '⏸ Pause'}</button><button class="btn small ghost" type="button" data-act="finish-open">Finish &amp; log</button>${t.link ? `<a class="btn small ghost" href="${esc(t.link)}"${isGNLink(t.link) ? '' : ' target="_blank" rel="noopener"'} style="text-decoration:none">Open ${esc(siteName(t.link))}</a>` : ''}</div></div>`;
 }
 /* Academics in three tabs (v6.09, 27 Nov 2026): Today = do now, Library = read, Progress = how it's going. Sections fold to one row. */
@@ -7031,14 +7035,16 @@ function topicSheet(id) {
       <div class="group"><label class="row field"><span class="f-l">Minutes</span><input name="mins" type="number" min="0" max="900" inputmode="numeric" placeholder="e.g. 45"></label>
       <label class="row field"><span class="f-l">Up to page</span><input name="page" type="number" min="0" max="5000" inputmode="numeric" placeholder="${q.page ? 'last: ' + q.page : 'optional'}"></label></div>
       <input class="tin" name="note" maxlength="140" autocomplete="off" placeholder="One-line note (optional)"><button class="btn ghost wide" type="submit">Log session today</button></form>
-    <div class="sec"><h3 class="sh">History</h3>${entries.length ? `<div class="group">${entries.slice(0, 40).map(l => `<div class="rowwrap"><div class="row"><span class="r-main"><span class="r-t" style="font-size:15px">${esc(dShort(dayOf(l.date)))} ${dt(dayOf(l.date)).getFullYear()}${l.mins ? ' · ' + fmtMins(l.mins) : ''}${l.page ? ' · to p. ' + esc(l.page) : ''}${l.src ? ' · ' + esc(l.src) : ''}</span>${l.note ? `<span class="r-s">${esc(l.note)}</span>` : ''}</span></div><button class="xbtn" type="button" data-act="del-log" data-id="${l.id}" aria-label="Remove entry">×</button></div>`).join('')}</div>` : '<p class="foot">Nothing logged yet.</p>'}</div>`);
+    <div class="sec"><h3 class="sh">History</h3>${entries.length ? `<div class="group">${entries.slice(0, 40).map(l => `<div class="rowwrap"><div class="row"><span class="r-main"><span class="r-t" style="font-size:15px"><label class="lg-dl" title="Change the day">${esc(dShort(dayOf(l.date)))} ${dt(dayOf(l.date)).getFullYear()} ✎<input type="date" class="lg-date" data-logdate="${l.id}" data-topic="${id}" value="${dayOf(l.date)}" max="${today()}" aria-label="Change the day of this session"></label>${l.mins ? ' · ' + fmtMins(l.mins) : ''}${l.page ? ' · to p. ' + esc(l.page) : ''}${l.src ? ' · ' + esc(l.src) : ''}</span>${l.note ? `<span class="r-s">${esc(l.note)}</span>` : ''}</span></div><button class="xbtn" type="button" data-act="del-log" data-id="${l.id}" aria-label="Remove entry">×</button></div>`).join('')}</div>` : '<p class="foot">Nothing logged yet.</p>'}</div>`);
 }
 function finishSheet() {
   const a = state.active; if (!a) return; const t = byId(state.topics, a.topicId); if (!t) { state.active = null; save(); return; }
-  const q = topicStats(t);
+  const q = topicStats(t), old = timerStale(a), stTime = new Date(a.start).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' });
+  const stWhen = dayOf(a.start) === today() ? stTime : dShort(dayOf(a.start)) + ', ' + stTime;
   openSheet(`<form data-form="finish" class="sheet-in" autocomplete="off"><div class="sheet-head"><button type="button" class="link" data-act="close">Later</button><h2>Finish session</h2><button type="submit" class="link strong">Log</button></div>
-    <div class="sheet-title"><span class="c-lab">Studied${t.link ? ' on ' + esc(siteName(t.link)) : ''}</span><h3>${esc(t.name)}</h3><span class="muted">Started ${new Date(a.start).toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit' })}</span></div>
-    <div class="group"><label class="row field"><span class="f-l">Minutes</span><input name="mins" type="number" min="0" max="900" inputmode="numeric" value="${activeMins()}"></label>
+    <div class="sheet-title"><span class="c-lab">Studied${t.link ? ' on ' + esc(siteName(t.link)) : ''}</span><h3>${esc(t.name)}</h3><span class="muted">Started ${esc(stWhen)}${a.dev ? ' on ' + esc(a.dev) : ''}</span></div>
+    ${old ? `<div class="card cat-due tm-old"><span class="c-s"><b>Left running?</b> This timer has been on since ${esc(stWhen)} (${esc(fmtMins(activeMins()))}). How long did you actually study?${dayOf(a.start) !== today() ? ' It will be logged on ' + esc(dShort(dayOf(a.start))) + ', the day you started.' : ''}</span></div>` : ''}
+    <div class="group"><label class="row field"><span class="f-l">Minutes</span><input name="mins" type="number" min="0" max="900" inputmode="numeric" ${old ? 'placeholder="type minutes" data-old="1"' : `value="${activeMins()}"`}></label>
     <label class="row field"><span class="f-l">Up to page</span><input name="page" type="number" min="0" max="5000" inputmode="numeric" placeholder="${q.total ? 'of ' + q.total + (q.page ? ', last ' + q.page : '') : (q.page ? 'last: ' + q.page : 'optional')}" data-autofocus></label></div>
     <input class="tin" name="note" maxlength="140" placeholder="One-line note (optional)">
     <button class="btn wide" type="submit">Log session</button></form>
@@ -7071,8 +7077,9 @@ function readStopSheet() { const a = readSess(); if (!a) { readExit(); return; }
     <p class="foot">Pause keeps this as one session: turn reading mode on again and the timer carries on. Done logs it now under Reading › Reading mode.</p></div>`); }
 function readExit(how) { const a = readSess();
   if (a && how === 'pause') pauseActive();
+  if (a && how === 'done' && timerStale(a)) { try { localStorage.removeItem('studydesk.reading'); } catch (_) {} closeSheet(); tab = 'study'; render(); finishSheet(); return; }
   if (a && how === 'done') { const mins = activeMins(), r = a.read || []; const note = r.length ? ('Read: ' + r.join(', ')).slice(0, 140) : '';
-    state.log.push({ id: uid(), topicId: a.topicId, date: nowISO(), note, mins, page: 0, src: 'Reading mode' }); state.active = null; }
+    state.log.push({ id: uid(), topicId: a.topicId, date: logDateFor(a, mins), note, mins, page: 0, src: 'Reading mode' }); state.active = null; }
   try { localStorage.removeItem('studydesk.reading'); } catch (_) {}
   closeSheet(); save(); syncSoon(); tab = 'study'; render(); window.scrollTo(0, 0);
   toast(how === 'done' ? 'Session logged ✓ ' + fmtMins((state.log[state.log.length - 1] || {}).mins || 0) : how === 'pause' ? 'Paused. Turn reading mode on to carry on' : 'Reading mode off'); }
@@ -7511,7 +7518,7 @@ document.addEventListener('click', e => {
     case 'study-now': {
       const t = byId(state.topics, id); if (!t) return;
       if (state.active && state.active.topicId !== id && !confirm('You are already timing “' + ((byId(state.topics, state.active.topicId) || {}).name || 'another topic') + '”. Switch to this topic? (That session is not logged.)')) return;
-      if (state.active && state.active.topicId === id) resumeActive(); else state.active = { topicId: id, start: nowISO() }; closeSheet(); save(); render();
+      if (state.active && state.active.topicId === id) resumeActive(); else state.active = { topicId: id, start: nowISO() }; closeSheet(); save(); syncSoon(); render();
       if (t.link && isGNLink(t.link)) { toast('Timer started. Opening GoodNotes…'); setTimeout(() => openLink(t.link), 400); }
       else if (t.link) { toast('Timer started. Opening ' + siteName(t.link) + '…'); openLink(t.link); }
       else toast('Timer started. Open your notes, then come back here.');
@@ -7672,10 +7679,11 @@ document.addEventListener('submit', e => {
       closeSheet(); commit(id === today() ? 'Saved for this morning 🌅' : 'Saved. See you in the morning 🌅'); break; }
     case 'st10': { const t = (fd.get('t') || '').trim(); if (!t) { toast('Type what you’ll study, or pick one above'); return; } startOn(quickTopic(t)); break; }
     case 'finish': {
-      const a = state.active; if (!a) { closeSheet(); return; }
+      const a = state.active; if (!a) { closeSheet(); toast('This session was already finished on another device'); return; }
+      if (timerStale(a) && !String(fd.get('mins') || '').trim()) { toast('Type how many minutes you actually studied'); return; }
       const mins = Math.max(0, parseInt(fd.get('mins'), 10) || 0), page = Math.max(0, parseInt(fd.get('page'), 10) || 0);
-      { const tt = byId(state.topics, a.topicId); state.log.push({ id: uid(), topicId: a.topicId, date: nowISO(), note: (fd.get('note') || '').trim(), mins, page, ...(tt && tt.link ? { src: siteName(tt.link) } : {}) }); }
-      state.active = null; closeSheet(); commit('Session logged ✓ ' + fmtMins(mins)); break; }
+      { const tt = byId(state.topics, a.topicId); state.log.push({ id: uid(), topicId: a.topicId, date: logDateFor(a, mins), note: (fd.get('note') || '').trim(), mins, page, ...(a.reading ? { src: 'Reading mode' } : tt && tt.link ? { src: siteName(tt.link) } : {}) }); }
+      state.active = null; closeSheet(); commit('Session logged ✓ ' + fmtMins(mins) + (dayOf(a.start) !== today() ? ' on ' + dShort(dayOf(a.start)) : '')); break; }
     case 'logany': {
       const tid = logTopicFor(fd.get('topic') || 'new', fd); if (!tid) { toast('Type what you read'); return; } const mins = Math.max(0, parseInt(fd.get('mins'), 10) || 0), page = Math.max(0, parseInt(fd.get('page'), 10) || 0);
       { const tt = byId(state.topics, tid); state.log.push({ id: uid(), topicId: tid, date: nowISO(), note: (fd.get('note') || '').trim(), mins, page, ...(tt && tt.link ? { src: siteName(tt.link) } : {}) }); } closeSheet(); commit('Session logged ✓' + ((byId(state.topics, tid) || {}).link ? ' · ' + siteName(byId(state.topics, tid).link) : '')); break; }
@@ -7710,6 +7718,14 @@ document.addEventListener('submit', e => {
       const inp = document.querySelector('form[data-form="todo"] input'); if (inp) inp.focus(); break; }
   }
 });
+/* v6.57: move a logged session to another day (topic History). Keeps the time of day. */
+document.addEventListener('change', e => {
+  const id = e.target.dataset && e.target.dataset.logdate; if (!id) return;
+  const l = state.log.find(x => x.id === id), v = e.target.value; if (!l || !/^\d{4}-\d{2}-\d{2}$/.test(v) || v > today()) return;
+  const old = new Date(l.date), d = dt(v); d.setHours(old.getHours(), old.getMinutes(), 0, 0); l.date = d.toISOString();
+  const lb = e.target.parentElement; if (lb && lb.firstChild) lb.firstChild.textContent = dShort(v) + ' ' + d.getFullYear() + ' ✎';
+  commit('Moved to ' + dShort(v));
+});
 document.addEventListener('change', e => {
   const k = e.target.dataset && e.target.dataset.setting; if (!k) return;
   const S = state.settings; const el = e.target;
@@ -7731,12 +7747,35 @@ const SYNC_TOKEN_KEY = 'studydesk.synctoken', SYNC_REPO_KEY = 'studydesk.syncrep
 const syncCfg = () => { try { return { token: localStorage.getItem(SYNC_TOKEN_KEY) || '', repo: localStorage.getItem(SYNC_REPO_KEY) || 'akrishnammlp2-debug/docks-sync' }; } catch (_) { return { token: '', repo: '' }; } };
 const SYNC_ARR = ['subjects', 'topics', 'log', 'todos', 'events', 'reminders', 'habits', 'dumps', 'media', 'groceries', 'postDiary'], SYNC_MAP = ['otDone', 'remDone', 'advSaved', 'remSeeded', 'bookDone', 'myCases', 'habitDone', 'loveMine', 'catOrdered', 'attDone', 'upWatch', 'biteRev', 'flash', 'fcPicks', 'thesisRec', 'thesisDone', 'thesisNo', 'thesisWhy', 'thesisRead', 'thesisSteps', 'catCare', 'pcDone', 'crSeen', 'artFav', 'vstory', 'presenting', 'presPrep', 'portfolio', 'penDone', 'packs', 'delSt', 'osceSeen', 'osceRev', 'revDays', 'readDone', 'penInk', 'inkLog', 'cardPts', 'firstTask'], SYNC_OBJ = ['settings', 'profile'];
 function fnv(str) { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); } return (h >>> 0).toString(36); }
+/* v6.57 (9 Dec 2026): one shared study timer. state.active travels as the record 'timer:' (null = no timer), so starting,
+   pausing, finishing or discarding on one device reaches the others; the newest change wins. goalHit stays per device
+   (the 20 s tick sets it and must not make an old timer look new). `dev` = the device it was started on. */
+function timerShare(a) { if (!a) return null; const { goalHit: _g, ...x } = a; return x; }
+function timerIn(v) {
+  const a = state.active, same = a && v && a.start === v.start && a.topicId === v.topicId;
+  if (a && !v) { timerNote = 'Your study timer was finished on ' + (a.dev && a.dev !== devName() ? a.dev : 'another device'); state.active = null; return; }
+  if (!v) return;
+  if (a && !same) timerNote = 'Your timer here was replaced by the one started on ' + (v.dev || 'another device');
+  state.active = same ? { ...v, ...(a.goalHit ? { goalHit: a.goalHit } : {}) } : { ...v }; if (!state.active.dev) state.active.dev = 'another device';
+}
+let timerNote = '';
+function devName() { try { const me = device && pairedDevices.find(d => d.kid === device.kid); return me ? me.name : ''; } catch (_) { return ''; } }
+/* forgotten timer: crossed midnight, or 3+ hours (paused time left out) */
+const TIMER_STALE = 180;
+const timerStale = a => !!a && (dayOf(a.start) !== today() || activeMins() >= TIMER_STALE);
+/* a session is logged on the day it started: same day = now; an older day = start + minutes, kept inside that day */
+function logDateFor(a, mins) {
+  if (!a || dayOf(a.start) === today()) return nowISO();
+  const st = new Date(a.start), end = new Date(st.getTime() + (mins || 0) * 60e3), last = new Date(st); last.setHours(23, 59, 0, 0);
+  return (end > last ? last : end).toISOString();
+}
 function syncRecords() {
   const r = {};
   SYNC_ARR.forEach(c => (state[c] || []).forEach(x => { if (x && x.id) r[c + ':' + x.id] = x; }));
   SYNC_MAP.forEach(c => Object.keys(state[c] || {}).forEach(k => { r[c + ':' + k] = state[c][k]; }));
   SYNC_OBJ.forEach(c => Object.keys(state[c] || {}).forEach(k => { r[c + ':' + k] = state[c][k]; }));
   r['advSeen:'] = state.advSeen || '';
+  r['timer:'] = timerShare(state.active);
   return r;
 }
 function syncBook() { if (!state.sync) state.sync = { stamps: {}, deleted: {}, joined: false }; return state.sync; }
@@ -7751,6 +7790,7 @@ function applyRecord(k, v) {
   if (SYNC_ARR.includes(c)) { const arr = state[c] || (state[c] = []); const ix = arr.findIndex(x => x.id === id); if (ix >= 0) arr[ix] = v; else arr.push(v); }
   else if (SYNC_MAP.includes(c) || SYNC_OBJ.includes(c)) { state[c] = { ...(state[c] || {}), [id]: v }; }
   else if (c === 'advSeen') state.advSeen = v;
+  else if (c === 'timer') timerIn(v);
 }
 function removeRecord(k) {
   const i = k.indexOf(':'); const c = k.slice(0, i), id = k.slice(i + 1);
@@ -7855,7 +7895,8 @@ async function deviceSync(manual) {
       if (or2.ok) { S.lastOutbox = osig; save(); }
     }
     devSync = { status: 'ok', at: nowISO(), from, changed };
-    if (manual) toast(changed ? plural(changed, 'change') + ' from your other devices ✓' : 'In sync ✓');
+    if (timerNote) { const m = timerNote; timerNote = ''; if (sheetOpen() && document.querySelector('#sheet form[data-form="finish"]') && !state.active) closeSheet(); toast(m); }
+    else if (manual) toast(changed ? plural(changed, 'change') + ' from your other devices ✓' : 'In sync ✓');
   } catch (e) {
     const offline = e instanceof TypeError || !navigator.onLine;
     devSync = { status: 'error', msg: offline ? "Couldn't reach GitHub just now. Your changes are kept and will sync later." : "Couldn't sync: " + ((e && e.message) || 'unknown error') + '.' };
