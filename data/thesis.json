@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "note": "Thesis: TURP cases picked from urology lists (not TURBT). No patient names, ages, sex or hospital numbers here; those live in data/private/thesis-YYYY-MM-DD.enc.json. Never pruned.",
  "rule": "Only cases whose procedure says TURP (or transurethral resection of prostate). Exclude TURBT / bladder tumour and combined procedures (e.g. TURP + hemorrhoidectomy) and KHSB ward cases.",
  "card": {
@@ -66,6 +66,36 @@
    "procedure": "TURP (SAB)",
    "unit": "URO 3",
    "notes": "BPE (50 cc) · Ward MM4 · Case 3"
+  },
+  {
+   "id": "th-2026-12-10-01",
+   "date": "2026-12-10",
+   "order": 1,
+   "ot": "Uro OT A",
+   "procedure": "TURP",
+   "unit": "URO 2",
+   "surgeon": "Dr. Rama Rani K / Jamie",
+   "notes": "BPE (70 cc) · Ward MM4 · Case 1"
+  },
+  {
+   "id": "th-2026-12-10-02",
+   "date": "2026-12-10",
+   "order": 2,
+   "ot": "Uro OT A",
+   "procedure": "TURP (SA)",
+   "unit": "URO 2",
+   "surgeon": "Dr. Rama Rani K / Jamie",
+   "notes": "BPE (60 cc) · Ward MM4 · Case 3 · AK"
+  },
+  {
+   "id": "th-2026-12-10-03",
+   "date": "2026-12-10",
+   "order": 3,
+   "ot": "Uro OT B",
+   "procedure": "TURP (SA)",
+   "unit": "URO 3",
+   "surgeon": "Dr. Rama Rani K / Kartikey",
+   "notes": "BPE (30 cc) · Ward MM4 · Case 2 · AK"
   }
  ]
 }
