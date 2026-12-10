@@ -1,52 +1,98 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-09",
-  "title": "The Dying Inayat Khan",
-  "artist": "Balchand",
-  "artistLife": "Indian (Mughal court painter), active about 1600-1640",
-  "year": "1618",
-  "medium": "Opaque watercolour (gouache) on paper",
-  "size": "About 12 × 15 cm: roughly postcard-sized, made to be held in the hands and looked at closely",
-  "where": "Bodleian Library, Oxford",
-  "movement": "Mughal painting (reign of Jahangir)",
-  "fame": "hidden gem",
+  "date": "2026-12-10",
+  "title": "The Banjo Lesson",
+  "artist": "Henry Ossawa Tanner",
+  "artistLife": "American, 1859-1937",
+  "year": "1893",
+  "medium": "Oil on canvas",
+  "size": "About 124 × 90 cm: a tall canvas, big enough that the two figures feel like people in the room with you",
+  "where": "Hampton University Museum, Hampton, Virginia",
+  "movement": "American realism (genre painting), late 19th century",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg",
-   "credit": "Bodleian Library, Oxford, public domain (image: Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
+   "credit": "Hampton University Museum, public domain (image: Wikimedia Commons)",
+   "focus": "center 35%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A painfully thin man lies propped up on cushions on a simple Indian cot (a charpai), his open green robe showing the bones of his chest and his stick-like arms. Behind him is a plain, pale wall with a dark doorway and small niches holding bottles. There is almost nothing else in the picture: just a dying man, looking out quietly."
+    "p": "In a bare, simple room an old man sits with a young boy standing between his knees, helping him hold a banjo that is nearly too big for him. The boy picks at the strings while the man steadies the weight and watches. Behind them are a few plates and a loaf of bread, and cooking pots rest on the floorboards."
    },
    {
     "h": "The artist",
-    "p": "Balchand was one of the leading painters in the workshop of the Mughal emperors, active from about 1600 to 1640 under Akbar, Jahangir and Shah Jahan. A note on the sheet, written by Shah Jahan himself, calls this 'the likeness of Inayat Khan, the work of Balchand', and Balchand signed himself 'servant of the court'. Some earlier scholars credited it to another master, Govardhan, so you may see either name."
+    "p": "Tanner grew up in Philadelphia, the son of a bishop of the African Methodist Episcopal Church, and studied with the realist painter Thomas Eakins at the Pennsylvania Academy. In 1891 he went to Paris to study at the Académie Julian and made France his home. He became the first African American painter to win wide international fame, later mostly for religious scenes."
    },
    {
     "h": "The time",
-    "p": "Inayat Khan was a close courtier of the emperor Jahangir, and was addicted to opium and wine. In October 1618 he was brought before the emperor, so wasted that Jahangir wrote in his memoir that he had never seen anything like it, and ordered his painters to record the sight. Inayat Khan died the next day. Jahangir loved natural curiosities and asked his artists to paint rare birds, animals and people exactly as they were."
+    "p": "This was America a generation after slavery ended, with segregation hardening into law. Popular pictures and blackface minstrel shows often turned Black people, and the banjo itself, into a joke. Tanner answered with a quiet scene of patience and skill passed from one generation to the next; the same year, 1893, he spoke in Chicago on Black Americans in art."
    },
    {
     "h": "What's special",
-    "p": "Most Mughal portraits flatter their sitters with jewels and fine clothes; this one is honest to the point of being a medical record, showing cachexia (severe wasting) with calm, careful brushwork. The pale, almost empty background makes the body the whole story. A preparatory brush drawing for it survives at the Museum of Fine Arts, Boston, so we can see how the artist worked it out."
+    "p": "Look how the light works: a cool glow from one side and a warm firelight from the other, both from sources we never see, wrap the pair in their own private world. The faces and hands are painted with great care, while much of the room is looser and softer. In 1894 it became his first painting accepted at the Paris Salon, the big yearly exhibition."
    },
    {
     "h": "Look for",
-    "p": "The sunken cheeks and the ribs showing under the open robe; the thin wrists against the plump white bolsters; and the bottles in the wall niches, a quiet hint at what led him here."
+    "p": "The two pairs of hands sharing the work of one instrument; the bright touch of light on the boy's forehead; and his look of total concentration."
    }
   ],
   "source": {
-   "title": "Bodleian Library, Oxford (Commons record of MS. Ouseley Add. 171b, f. 4r)",
-   "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg"
+   "title": "Hampton University Museum (Commons record of the painting)",
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-09",
+   "title": "The Dying Inayat Khan",
+   "artist": "Balchand",
+   "artistLife": "Indian (Mughal court painter), active about 1600-1640",
+   "year": "1618",
+   "medium": "Opaque watercolour (gouache) on paper",
+   "size": "About 12 × 15 cm: roughly postcard-sized, made to be held in the hands and looked at closely",
+   "where": "Bodleian Library, Oxford",
+   "movement": "Mughal painting (reign of Jahangir)",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg",
+    "credit": "Bodleian Library, Oxford, public domain (image: Wikimedia Commons)"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A painfully thin man lies propped up on cushions on a simple Indian cot (a charpai), his open green robe showing the bones of his chest and his stick-like arms. Behind him is a plain, pale wall with a dark doorway and small niches holding bottles. There is almost nothing else in the picture: just a dying man, looking out quietly."
+    },
+    {
+     "h": "The artist",
+     "p": "Balchand was one of the leading painters in the workshop of the Mughal emperors, active from about 1600 to 1640 under Akbar, Jahangir and Shah Jahan. A note on the sheet, written by Shah Jahan himself, calls this 'the likeness of Inayat Khan, the work of Balchand', and Balchand signed himself 'servant of the court'. Some earlier scholars credited it to another master, Govardhan, so you may see either name."
+    },
+    {
+     "h": "The time",
+     "p": "Inayat Khan was a close courtier of the emperor Jahangir, and was addicted to opium and wine. In October 1618 he was brought before the emperor, so wasted that Jahangir wrote in his memoir that he had never seen anything like it, and ordered his painters to record the sight. Inayat Khan died the next day. Jahangir loved natural curiosities and asked his artists to paint rare birds, animals and people exactly as they were."
+    },
+    {
+     "h": "What's special",
+     "p": "Most Mughal portraits flatter their sitters with jewels and fine clothes; this one is honest to the point of being a medical record, showing cachexia (severe wasting) with calm, careful brushwork. The pale, almost empty background makes the body the whole story. A preparatory brush drawing for it survives at the Museum of Fine Arts, Boston, so we can see how the artist worked it out."
+    },
+    {
+     "h": "Look for",
+     "p": "The sunken cheeks and the ribs showing under the open robe; the thin wrists against the plump white bolsters; and the bottles in the wall niches, a quiet hint at what led him here."
+    }
+   ],
+   "source": {
+    "title": "Bodleian Library, Oxford (Commons record of MS. Ouseley Add. 171b, f. 4r)",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg"
+   }
+  },
   {
    "date": "2026-12-08",
    "title": "Las Meninas (The Maids of Honour)",
