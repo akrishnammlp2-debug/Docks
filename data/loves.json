@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-09",
-  "topic": "history",
-  "topicName": "History",
+  "date": "2026-12-10",
+  "topic": "cats",
+  "topicName": "Cats",
   "kind": "fact",
-  "title": "The 'War of the Bucket' wasn't really about a bucket",
-  "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
+  "title": "Some scaredy-cats are actually shy, like human babies",
+  "text": "A Kyoto University team led by Madoka Hattori adapted a personality questionnaire made for human infants and had owners score 310 cats with it. The cats fell into four types: highly sociable, sociable, fearful and shy. The shy ones are the surprise: they were very frightened of new people or toys, yet still went up to them, a tug-of-war between fear and curiosity. That mix was more common in male cats and cats born stray, though this comes from owners' reports, not from watching the cats directly. The study appeared in PLOS One in November 2026.",
   "source": {
-   "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
-   "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
+   "title": "Some cats are shy, just like human infants (EurekAlert, PLOS)",
+   "url": "https://www.eurekalert.org/news-releases/1149589"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
-   "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
+   "credit": "Author and licence on the file page (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-09",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "The 'War of the Bucket' wasn't really about a bucket",
+   "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
+   "source": {
+    "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
+    "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
+    "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-08",
    "topic": "fountain-pens",
@@ -295,23 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
     "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "topic": "superheroes",
-   "topicName": "Superheroes (DC & Marvel)",
-   "kind": "fact",
-   "title": "Wonder Woman's creator helped invent the lie detector",
-   "text": "William Moulton Marston, the psychologist who wrote Wonder Woman, finished a Harvard psychology PhD in 1921 on detecting deception through the body. His lab work centred on systolic blood pressure, which rises when people lie, and he is credited with one of the earliest lie detector tests. That science is often cited as the inspiration for her Lasso of Truth. When Wonder Woman debuted in All-Star Comics in 1941, Marston wrote every issue until his death in 1947.",
-   "source": {
-    "title": "Wonder Woman's Secret Roots in Psychological Science (APS Observer)",
-    "url": "https://www.psychologicalscience.org/publications/observer/obsonline/wonder-womans-secret-roots-in-psychological-science.html"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
-    "credit": "Wellcome Collection, CC BY 4.0 (Wikimedia Commons)"
    }
   }
  ]
