@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-10",
-  "topic": "cats",
-  "topicName": "Cats",
+  "date": "2026-12-11",
+  "topic": "superheroes",
+  "topicName": "Superheroes (DC & Marvel)",
   "kind": "fact",
-  "title": "Some scaredy-cats are actually shy, like human babies",
-  "text": "A Kyoto University team led by Madoka Hattori adapted a personality questionnaire made for human infants and had owners score 310 cats with it. The cats fell into four types: highly sociable, sociable, fearful and shy. The shy ones are the surprise: they were very frightened of new people or toys, yet still went up to them, a tug-of-war between fear and curiosity. That mix was more common in male cats and cats born stray, though this comes from owners' reports, not from watching the cats directly. The study appeared in PLOS One in November 2026.",
+  "title": "Spider-Man got married at a real baseball stadium",
+  "text": "In June 1987, Marvel staged Spider-Man and Mary Jane's wedding live at New York's Shea Stadium before a Mets game, with Stan Lee officiating in front of more than 45,000 fans. Mary Jane's dress was a real designer piece by Willi Smith, and it was his last project before he died. Fans got a free copy of the wedding comic at the gate. Former Marvel editor-in-chief Jim Shooter, who was there, recalls that hardly anyone watched, and many of those comics seemed to end up as paper planes or in the bin.",
   "source": {
-   "title": "Some cats are shy, just like human infants (EurekAlert, PLOS)",
-   "url": "https://www.eurekalert.org/news-releases/1149589"
+   "title": "Three Comic Book Weddings (Jim Shooter's blog)",
+   "url": "https://jimshooter.com/2011/09/three-comic-book-weddings-or-holy.html/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg",
    "credit": "Author and licence on the file page (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-10",
+   "topic": "cats",
+   "topicName": "Cats",
+   "kind": "fact",
+   "title": "Some scaredy-cats are actually shy, like human babies",
+   "text": "A Kyoto University team led by Madoka Hattori adapted a personality questionnaire made for human infants and had owners score 310 cats with it. The cats fell into four types: highly sociable, sociable, fearful and shy. The shy ones are the surprise: they were very frightened of new people or toys, yet still went up to them, a tug-of-war between fear and curiosity. That mix was more common in male cats and cats born stray, though this comes from owners' reports, not from watching the cats directly. The study appeared in PLOS One in November 2026.",
+   "source": {
+    "title": "Some cats are shy, just like human infants (EurekAlert, PLOS)",
+    "url": "https://www.eurekalert.org/news-releases/1149589"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
+    "credit": "Author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-09",
    "topic": "history",
@@ -295,23 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
     "credit": "Plum, free licence (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "topic": "finance",
-   "topicName": "Personal finance",
-   "kind": "article",
-   "title": "Tulip mania may not have been the crash we think",
-   "text": "The famous tale of Dutch tulip mania in 1637, with sailors jailed for eating a bulb and fortunes lost overnight, mostly traces back to Charles Mackay's 1841 book. Historian Anne Goldgar searched the Dutch records and said she could not find anyone who went bankrupt. Not many people were involved, and the economic fallout was small. When buyers refused to honour their contracts, the courts would not step in, so trust in the market fell apart without a wider collapse. Some of the scary stories may even come from pamphlets written by worried Dutch moralists.",
-   "source": {
-    "title": "Smithsonian Magazine: There Never Was Real Tulip Fever",
-    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Semper_Augustus_Tulip_17th_century.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Semper_Augustus_Tulip_17th_century.jpg",
-    "credit": "Unknown 17th-century artist, public domain (Wikimedia Commons)"
    }
   }
  ]
