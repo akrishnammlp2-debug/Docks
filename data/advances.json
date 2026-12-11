@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43158489",
+   "doi": "10.1097/ALN.0000000000006371",
+   "added": "2026-12-11",
+   "date": "2026-12-08",
+   "title": "2027 American Society of Anesthesiologists Practice Advisory for Preoperative Assessment and Optimization.",
+   "journal": "Anesthesiology",
+   "type": "Guideline",
+   "area": "Anaesthesia",
+   "tags": [
+    "Perioperative medicine"
+   ],
+   "summary": "A new ASA practice advisory on assessing and optimising patients before surgery. PubMed has no abstract yet, so its recommendations are not known from this record; read the full document.",
+   "why": "Pre-anaesthetic assessment is daily work and a sure exam topic, so this is worth reading in full and comparing with your department's PAC protocol."
+  },
+  {
+   "pmid": "43158488",
+   "doi": "10.1097/ALN.0000000000006370",
+   "added": "2026-12-11",
+   "date": "2026-12-08",
+   "title": "2027 American Society of Anesthesiologists Practice Advisory on Perioperative Pain Management Using Local and Regional Analgesia for Orthopedic Surgeries.",
+   "journal": "Anesthesiology",
+   "type": "Guideline",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "A new ASA practice advisory on local and regional analgesia for orthopaedic operations. PubMed has no abstract yet, so which blocks or techniques it favours is not known from this record; read the full document.",
+   "why": "It is likely to be quoted in viva answers on blocks for hip, knee and shoulder surgery, which are routine on orthopaedic lists."
+  },
+  {
+   "pmid": "43161986",
+   "doi": "10.1093/ajrccm/aamag664",
+   "added": "2026-12-11",
+   "date": "2026-12-09",
+   "title": "Heterogeneity of Treatment Effect of High PEEP on Survival in Acute Respiratory Distress Syndrome.",
+   "journal": "Am J Respir Crit Care Med",
+   "type": "Meta-analysis",
+   "area": "Critical care",
+   "tags": [
+    "ARDS",
+    "Ventilation"
+   ],
+   "summary": "Individual data from 3,622 ARDS patients in six randomised trials were re-analysed to find who gains survival from higher PEEP. The way PEEP was titrated and the use of recruitment manoeuvres showed no differing effect, and prediction models did not hold up in external validation; the PaO2/FiO2 subgroup effect appeared only when the ratio was measured at a PEEP of 8 cmH2O or less.",
+   "why": "The usual teaching that PaO2/FiO2 below 200 favours higher PEEP needs a caveat about the PEEP at which it was measured, which makes a good ICU viva point."
+  },
+  {
+   "pmid": "43158682",
+   "doi": "10.1001/jama.2026.24529",
+   "added": "2026-12-11",
+   "date": "2026-12-09",
+   "title": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
+   "journal": "JAMA",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Obstetric",
+    "Resuscitation",
+    "Paediatric"
+   ],
+   "summary": "This cluster-randomised crossover trial in 7 Indian hospitals enrolled 3,448 non-vigorous babies of 35 to 42 weeks, comparing cord milking with clamping within 60 seconds. Death or moderate to severe hypoxic-ischaemic encephalopathy was similar (16.3% vs 15.7%, adjusted OR 1.10, 95% CI 0.77-1.56), as were serious adverse events.",
+   "why": "Large Indian evidence directly relevant to newborn resuscitation at caesarean section: milking the cord did not improve outcomes in babies needing help at birth."
+  },
+  {
+   "pmid": "43153977",
+   "doi": "10.1016/j.jclinane.2026.112405",
+   "added": "2026-12-11",
+   "date": "2026-12-08",
+   "title": "Effect of erector spinae plane block on moderate-to-severe pain at rest 3 months after total mastectomy with immediate implant-based reconstruction: A double-blind, randomized controlled trial.",
+   "journal": "J Clin Anesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "140 women having mastectomy with immediate implant reconstruction received a pre-operative erector spinae block (20 mL 0.5% ropivacaine) or a saline sham. Moderate to severe pain at rest at 3 months was the same (21.9% vs 21.5%), and secondary outcomes, including early pain and opioid use, did not differ.",
+   "why": "A sham-controlled reminder that a single-shot ESP block should not be assumed to prevent chronic post-mastectomy pain."
+  },
+  {
+   "pmid": "43161029",
+   "doi": "10.1136/rapm-2026-108699",
+   "added": "2026-12-11",
+   "date": "2026-12-09",
+   "title": "Local anesthetic delivered as patient-titratable boluses versus a continuous infusion via perineural popliteal-sciatic catheters after ambulatory foot and ankle surgery: a randomized controlled trial.",
+   "journal": "Reg Anesth Pain Med",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "After day-case foot or ankle surgery, 47 patients with popliteal sciatic catheters got ropivacaine 0.2% as a 6 mL/h infusion or as automatic 8 mL boluses every 2 hours with an adjustable volume; the trial was unblinded and stopped early. Boluses gave lower pain scores the next day (median 0 vs 2.5) and the reservoir lasted longer (126 vs 76 h), though patients hardly ever changed the bolus size.",
+   "why": "Intermittent boluses can give better analgesia with less local anaesthetic than an infusion, if a pump that delivers them is available."
+  },
   {
    "pmid": "43144702",
    "doi": "10.1111/anae.70470",
