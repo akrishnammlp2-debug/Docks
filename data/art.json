@@ -1,647 +1,693 @@
 {
- "updated": "2026-12-11",
- "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
- "today": {
-  "date": "2026-12-11",
-  "title": "Morning Glories",
-  "artist": "Suzuki Kiitsu",
-  "artistLife": "Japanese, 1796-1858",
-  "year": "early 19th century",
-  "medium": "Pair of six-panel folding screens; ink, colour and gold leaf on paper",
-  "size": "each screen about 178 × 380 cm (taller than most people, and over 7 metres wide side by side)",
-  "where": "The Metropolitan Museum of Art, New York",
-  "movement": "Edo Rinpa school (Japan, Edo period)",
-  "fame": "hidden gem",
-  "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg",
-   "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)"
-  },
-  "sections": [
-   {
-    "h": "The painting",
-    "p": "Big blue morning glories with pale centres and fresh green leaves wind across a field of pure gold. On the right-hand screen they climb up from the ground; on the left they tumble down, as if from a trellis you can't see. There is no sky, soil or fence, just the plants and the glow."
-   },
-   {
-    "h": "The artist",
-    "p": "Kiitsu is said to have come from a family of dyers, and he trained in textile dyeing. In 1813 he became a pupil of the painter Sakai Hōitsu and grew into his leading assistant. After Hōitsu died in 1828, he gradually found a bolder, more graphic style of his own."
-   },
-   {
-    "h": "The time",
-    "p": "This was Japan's Edo period, when the Tokugawa shoguns ruled and Edo (today's Tokyo) was their capital. The official taste of the government favoured the Kano school of painters. The Rinpa style, born in Kyoto about two centuries earlier, was carried to Edo and given new life by Hōitsu and Kiitsu."
-   },
-   {
-    "h": "What's special",
-    "p": "Thick mineral colours sit on gold leaf, so the flowers look almost raised and the screens could bounce light back into a dim room. Each bloom is closely observed, yet together they make a rhythm like a textile pattern. That pull between real and decorative is a hallmark of Kiitsu, and it looks surprisingly modern."
-   },
-   {
-    "h": "Look for",
-    "p": "Read it from right to left, as it was meant to be seen. Notice how the vines change direction between the two screens, and how the empty gold gives your eye places to rest. Then zoom in on the pale heart of a single flower."
-   }
-  ],
-  "source": {
-   "title": "The Metropolitan Museum of Art",
-   "url": "https://www.metmuseum.org/art/collection/search/48982"
-  }
- },
- "history": [
-  {
-   "date": "2026-12-10",
-   "title": "The Banjo Lesson",
-   "artist": "Henry Ossawa Tanner",
-   "artistLife": "American, 1859-1937",
-   "year": "1893",
-   "medium": "Oil on canvas",
-   "size": "About 124 × 90 cm: a tall canvas, big enough that the two figures feel like people in the room with you",
-   "where": "Hampton University Museum, Hampton, Virginia",
-   "movement": "American realism (genre painting), late 19th century",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
-    "credit": "Hampton University Museum, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "In a bare, simple room an old man sits with a young boy standing between his knees, helping him hold a banjo that is nearly too big for him. The boy picks at the strings while the man steadies the weight and watches. Behind them are a few plates and a loaf of bread, and cooking pots rest on the floorboards."
+  "updated": "2026-12-12",
+  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
+  "today": {
+    "date": "2026-12-12",
+    "title": "Under the Wave off Kanagawa (The Great Wave)",
+    "artist": "Katsushika Hokusai",
+    "artistLife": "Japanese, 1760-1849",
+    "year": "about 1830-33",
+    "medium": "Colour woodblock print (oban size), from the series Thirty-Six Views of Mount Fuji",
+    "size": "25.4 × 37.6 cm (about the size of a sheet of A4 paper folded in half and a bit more, small enough to hold in two hands)",
+    "where": "Art Institute of Chicago, USA (this print; other impressions are in many museums)",
+    "movement": "Ukiyo-e, Edo period Japan",
+    "fame": "famous",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=1200",
+      "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=300",
+      "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=2400",
+      "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)",
+      "focus": "center 40%"
     },
-    {
-     "h": "The artist",
-     "p": "Tanner grew up in Philadelphia, the son of a bishop of the African Methodist Episcopal Church, and studied with the realist painter Thomas Eakins at the Pennsylvania Academy. In 1891 he went to Paris to study at the Académie Julian and made France his home. He became the first African American painter to win wide international fame, later mostly for religious scenes."
-    },
-    {
-     "h": "The time",
-     "p": "This was America a generation after slavery ended, with segregation hardening into law. Popular pictures and blackface minstrel shows often turned Black people, and the banjo itself, into a joke. Tanner answered with a quiet scene of patience and skill passed from one generation to the next; the same year, 1893, he spoke in Chicago on Black Americans in art."
-    },
-    {
-     "h": "What's special",
-     "p": "Look how the light works: a cool glow from one side and a warm firelight from the other, both from sources we never see, wrap the pair in their own private world. The faces and hands are painted with great care, while much of the room is looser and softer. In 1894 it became his first painting accepted at the Paris Salon, the big yearly exhibition."
-    },
-    {
-     "h": "Look for",
-     "p": "The two pairs of hands sharing the work of one instrument; the bright touch of light on the boy's forehead; and his look of total concentration."
+    "sections": [
+      {
+        "h": "The painting",
+        "p": "A huge wave curls over like a claw, its fingertips of foam reaching down towards two small boats. Far away, under the crest, sits tiny Mount Fuji. It is really a print, not a painted picture, but it is one of the most recognised images in the world."
+      },
+      {
+        "h": "The artist",
+        "p": "Hokusai was already 70 when he began this series, and he kept saying he would only truly become a good artist as he got older. He changed his name many times in his life. On this print he signs as Hokusai aratame Iitsu, which means 'Hokusai, now called Iitsu'."
+      },
+      {
+        "h": "The time",
+        "p": "Japan was in the Edo period, ruled by the Tokugawa shoguns, and city people were buying affordable colour prints of actors, beautiful places and travel. A publisher, Nishimura-ya Yohachi, ordered the Fuji series because views of famous places sold well. A new, cheaper blue pigment (called Berlin blue) had also just arrived."
+      },
+      {
+        "h": "What's special",
+        "p": "Many copies were printed from carved wooden blocks, one block for each colour, so ordinary people could own it. The Art Institute notes that Hokusai made generous use of the new blue for sky and water. The big surprise is the view: instead of making Fuji grand, he makes it small and puts the sea in charge."
+      },
+      {
+        "h": "Look for",
+        "p": "Spot Fuji, small and white inside the wave's curve. Then notice how the foam on the top of the wave looks like fingers. Also see how the boats sit low in the trough, tiny against the water."
+      }
+    ],
+    "source": {
+      "title": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
     }
-   ],
-   "source": {
-    "title": "Hampton University Museum (Commons record of the painting)",
-    "url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg"
-   }
   },
-  {
-   "date": "2026-12-09",
-   "title": "The Dying Inayat Khan",
-   "artist": "Balchand",
-   "artistLife": "Indian (Mughal court painter), active about 1600-1640",
-   "year": "1618",
-   "medium": "Opaque watercolour (gouache) on paper",
-   "size": "About 12 × 15 cm: roughly postcard-sized, made to be held in the hands and looked at closely",
-   "where": "Bodleian Library, Oxford",
-   "movement": "Mughal painting (reign of Jahangir)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg",
-    "credit": "Bodleian Library, Oxford, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
+  "history": [
     {
-     "h": "The painting",
-     "p": "A painfully thin man lies propped up on cushions on a simple Indian cot (a charpai), his open green robe showing the bones of his chest and his stick-like arms. Behind him is a plain, pale wall with a dark doorway and small niches holding bottles. There is almost nothing else in the picture: just a dying man, looking out quietly."
+      "date": "2026-12-11",
+      "title": "Morning Glories",
+      "artist": "Suzuki Kiitsu",
+      "artistLife": "Japanese, 1796-1858",
+      "year": "early 19th century",
+      "medium": "Pair of six-panel folding screens; ink, colour and gold leaf on paper",
+      "size": "each screen about 178 × 380 cm (taller than most people, and over 7 metres wide side by side)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "Edo Rinpa school (Japan, Edo period)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Big blue morning glories with pale centres and fresh green leaves wind across a field of pure gold. On the right-hand screen they climb up from the ground; on the left they tumble down, as if from a trellis you can't see. There is no sky, soil or fence, just the plants and the glow."
+        },
+        {
+          "h": "The artist",
+          "p": "Kiitsu is said to have come from a family of dyers, and he trained in textile dyeing. In 1813 he became a pupil of the painter Sakai Hōitsu and grew into his leading assistant. After Hōitsu died in 1828, he gradually found a bolder, more graphic style of his own."
+        },
+        {
+          "h": "The time",
+          "p": "This was Japan's Edo period, when the Tokugawa shoguns ruled and Edo (today's Tokyo) was their capital. The official taste of the government favoured the Kano school of painters. The Rinpa style, born in Kyoto about two centuries earlier, was carried to Edo and given new life by Hōitsu and Kiitsu."
+        },
+        {
+          "h": "What's special",
+          "p": "Thick mineral colours sit on gold leaf, so the flowers look almost raised and the screens could bounce light back into a dim room. Each bloom is closely observed, yet together they make a rhythm like a textile pattern. That pull between real and decorative is a hallmark of Kiitsu, and it looks surprisingly modern."
+        },
+        {
+          "h": "Look for",
+          "p": "Read it from right to left, as it was meant to be seen. Notice how the vines change direction between the two screens, and how the empty gold gives your eye places to rest. Then zoom in on the pale heart of a single flower."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/48982"
+      }
     },
     {
-     "h": "The artist",
-     "p": "Balchand was one of the leading painters in the workshop of the Mughal emperors, active from about 1600 to 1640 under Akbar, Jahangir and Shah Jahan. A note on the sheet, written by Shah Jahan himself, calls this 'the likeness of Inayat Khan, the work of Balchand', and Balchand signed himself 'servant of the court'. Some earlier scholars credited it to another master, Govardhan, so you may see either name."
+      "date": "2026-12-10",
+      "title": "The Banjo Lesson",
+      "artist": "Henry Ossawa Tanner",
+      "artistLife": "American, 1859-1937",
+      "year": "1893",
+      "medium": "Oil on canvas",
+      "size": "About 124 × 90 cm: a tall canvas, big enough that the two figures feel like people in the room with you",
+      "where": "Hampton University Museum, Hampton, Virginia",
+      "movement": "American realism (genre painting), late 19th century",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
+        "credit": "Hampton University Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "In a bare, simple room an old man sits with a young boy standing between his knees, helping him hold a banjo that is nearly too big for him. The boy picks at the strings while the man steadies the weight and watches. Behind them are a few plates and a loaf of bread, and cooking pots rest on the floorboards."
+        },
+        {
+          "h": "The artist",
+          "p": "Tanner grew up in Philadelphia, the son of a bishop of the African Methodist Episcopal Church, and studied with the realist painter Thomas Eakins at the Pennsylvania Academy. In 1891 he went to Paris to study at the Académie Julian and made France his home. He became the first African American painter to win wide international fame, later mostly for religious scenes."
+        },
+        {
+          "h": "The time",
+          "p": "This was America a generation after slavery ended, with segregation hardening into law. Popular pictures and blackface minstrel shows often turned Black people, and the banjo itself, into a joke. Tanner answered with a quiet scene of patience and skill passed from one generation to the next; the same year, 1893, he spoke in Chicago on Black Americans in art."
+        },
+        {
+          "h": "What's special",
+          "p": "Look how the light works: a cool glow from one side and a warm firelight from the other, both from sources we never see, wrap the pair in their own private world. The faces and hands are painted with great care, while much of the room is looser and softer. In 1894 it became his first painting accepted at the Paris Salon, the big yearly exhibition."
+        },
+        {
+          "h": "Look for",
+          "p": "The two pairs of hands sharing the work of one instrument; the bright touch of light on the boy's forehead; and his look of total concentration."
+        }
+      ],
+      "source": {
+        "title": "Hampton University Museum (Commons record of the painting)",
+        "url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg"
+      }
     },
     {
-     "h": "The time",
-     "p": "Inayat Khan was a close courtier of the emperor Jahangir, and was addicted to opium and wine. In October 1618 he was brought before the emperor, so wasted that Jahangir wrote in his memoir that he had never seen anything like it, and ordered his painters to record the sight. Inayat Khan died the next day. Jahangir loved natural curiosities and asked his artists to paint rare birds, animals and people exactly as they were."
+      "date": "2026-12-09",
+      "title": "The Dying Inayat Khan",
+      "artist": "Balchand",
+      "artistLife": "Indian (Mughal court painter), active about 1600-1640",
+      "year": "1618",
+      "medium": "Opaque watercolour (gouache) on paper",
+      "size": "About 12 × 15 cm: roughly postcard-sized, made to be held in the hands and looked at closely",
+      "where": "Bodleian Library, Oxford",
+      "movement": "Mughal painting (reign of Jahangir)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg",
+        "credit": "Bodleian Library, Oxford, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A painfully thin man lies propped up on cushions on a simple Indian cot (a charpai), his open green robe showing the bones of his chest and his stick-like arms. Behind him is a plain, pale wall with a dark doorway and small niches holding bottles. There is almost nothing else in the picture: just a dying man, looking out quietly."
+        },
+        {
+          "h": "The artist",
+          "p": "Balchand was one of the leading painters in the workshop of the Mughal emperors, active from about 1600 to 1640 under Akbar, Jahangir and Shah Jahan. A note on the sheet, written by Shah Jahan himself, calls this 'the likeness of Inayat Khan, the work of Balchand', and Balchand signed himself 'servant of the court'. Some earlier scholars credited it to another master, Govardhan, so you may see either name."
+        },
+        {
+          "h": "The time",
+          "p": "Inayat Khan was a close courtier of the emperor Jahangir, and was addicted to opium and wine. In October 1618 he was brought before the emperor, so wasted that Jahangir wrote in his memoir that he had never seen anything like it, and ordered his painters to record the sight. Inayat Khan died the next day. Jahangir loved natural curiosities and asked his artists to paint rare birds, animals and people exactly as they were."
+        },
+        {
+          "h": "What's special",
+          "p": "Most Mughal portraits flatter their sitters with jewels and fine clothes; this one is honest to the point of being a medical record, showing cachexia (severe wasting) with calm, careful brushwork. The pale, almost empty background makes the body the whole story. A preparatory brush drawing for it survives at the Museum of Fine Arts, Boston, so we can see how the artist worked it out."
+        },
+        {
+          "h": "Look for",
+          "p": "The sunken cheeks and the ribs showing under the open robe; the thin wrists against the plump white bolsters; and the bottles in the wall niches, a quiet hint at what led him here."
+        }
+      ],
+      "source": {
+        "title": "Bodleian Library, Oxford (Commons record of MS. Ouseley Add. 171b, f. 4r)",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg"
+      }
     },
     {
-     "h": "What's special",
-     "p": "Most Mughal portraits flatter their sitters with jewels and fine clothes; this one is honest to the point of being a medical record, showing cachexia (severe wasting) with calm, careful brushwork. The pale, almost empty background makes the body the whole story. A preparatory brush drawing for it survives at the Museum of Fine Arts, Boston, so we can see how the artist worked it out."
+      "date": "2026-12-08",
+      "title": "Las Meninas (The Maids of Honour)",
+      "artist": "Diego Velázquez",
+      "artistLife": "Spanish, born 1599, died 1660",
+      "year": "1656",
+      "medium": "Oil on canvas",
+      "size": "318 × 276 cm: taller than a tall man standing on another's shoulders, so the people in it are nearly life-size",
+      "where": "Museo Nacional del Prado, Madrid",
+      "movement": "Spanish Golden Age (Baroque)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+        "credit": "Museo del Prado, Madrid, public domain (image: Wikimedia Commons)",
+        "focus": "center 60%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A little princess, the five-year-old Infanta Margarita Teresa, stands in the middle of a big, dim room in the royal palace, with two young ladies-in-waiting fussing over her. Around them are two court dwarfs, a sleepy dog, a chaperone and a guard, and a man pausing in a bright doorway at the back. On the left, the painter himself steps back from an enormous canvas and looks straight out at us."
+        },
+        {
+          "h": "The artist",
+          "p": "Diego Velázquez came from Seville and became painter to King Philip IV of Spain, spending most of his life at the court in Madrid. He rose higher than any painter there, eventually holding a senior palace post with keys to the king's own rooms. He longed to be accepted as a nobleman, not just a craftsman, and he was finally admitted to the knightly Order of Santiago a few years after finishing this picture."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1650s Spain still ruled a vast empire, but its power was slipping after long, costly wars. The court was strict and full of ceremony, and paintings like this were made for the king's private enjoyment, not for the public. The room shown was a real space in the old Alcázar palace in Madrid, which Velázquez used as his studio."
+        },
+        {
+          "h": "What's special",
+          "p": "It is often called a painting about painting: who is Velázquez actually painting on that hidden canvas? The answer seems to be in the mirror on the back wall, which reflects the king and queen, so we are standing exactly where they stand. Up close, the dresses and hands are just quick, loose strokes of paint; step back and they turn into silk, lace and light. Later painters such as Édouard Manet admired it hugely."
+        },
+        {
+          "h": "Look for",
+          "p": "The small mirror on the back wall with the blurry king and queen. The red cross on Velázquez's chest: it was added after his death, once he had become a knight. And the boy on the right nudging the big dog with his foot."
+        }
+      ],
+      "source": {
+        "title": "Museo Nacional del Prado",
+        "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+      }
     },
     {
-     "h": "Look for",
-     "p": "The sunken cheeks and the ribs showing under the open robe; the thin wrists against the plump white bolsters; and the bottles in the wall niches, a quiet hint at what led him here."
+      "date": "2026-12-07",
+      "title": "The Hunt in the Forest",
+      "artist": "Paolo Uccello",
+      "artistLife": "Italian (Florentine), born about 1397, died 1475",
+      "year": "about 1465–1470",
+      "medium": "Tempera and oil, with traces of gold, on wood panel",
+      "size": "73.3 × 177 cm — long and low, like a window you look through at shoulder height",
+      "where": "Ashmolean Museum, Oxford",
+      "movement": "Early Italian Renaissance",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_The_Hunt_in_the_Forest.jpg",
+        "credit": "Ashmolean Museum, Oxford, public domain (image: Wikimedia Commons)",
+        "focus": "center 45%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A hunt at night, deep in a dark forest. Riders in bright red, blue and white, huntsmen on foot and a pack of hounds all rush towards the middle of the picture, chasing deer between tall, slim trees. It feels half real, half like a fairy tale."
+        },
+        {
+          "h": "The artist",
+          "p": "Paolo di Dono was nicknamed Uccello, which means 'bird', most likely because of the lively birds and animals in his work. He worked in Florence and was famous for his love of perspective, the art of making a flat surface look deep. This hunt is one of his last known paintings."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1400s wealthy Italian families filled their homes with painted furniture and panels. A long picture like this was probably made to decorate a room or the back of a large chest, and was meant to be seen at about shoulder height. We don't know who ordered it; the museum thinks it may have been for a rich home in Florence or Urbino."
+        },
+        {
+          "h": "What's special",
+          "p": "Uccello laid a grid over the panel and set one vanishing point in the centre, so the trees, riders and hounds all shrink towards it and pull your eye deep into the woods. Tiny flecks of gold in the leaves would have glittered in candlelight, and the bright figures stand out against the dark trunks. The museum calls the night hunt playful and symbolic rather than realistic."
+        },
+        {
+          "h": "Look for",
+          "p": "The crescent moons on the horses' trappings, a nod to Diana, the goddess of hunting. Also the cut branches and logs on the ground, which help trace the lines of perspective."
+        }
+      ],
+      "source": {
+        "title": "Ashmolean Museum, Oxford",
+        "url": "https://ashmolean.org/hunt-forest"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "title": "The Seduction of Yusuf (Yusuf and Zulaykha)",
+      "artist": "Kamal al-Din Behzad",
+      "artistLife": "Persian, born in Herat, about 1455 to about 1536",
+      "year": "1488",
+      "medium": "Manuscript painting on paper, with colour, ink and gold",
+      "size": "A single page inside a book, made to be held close and studied slowly",
+      "where": "Egyptian National Library and Archives, Cairo",
+      "movement": "Persian manuscript painting, Herat school (late Timurid)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg",
+        "credit": "Egyptian National Library and Archives, public domain (image: Wikimedia Commons)",
+        "focus": "center 30%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A palace seen like an open doll's house, full of rooms, doors, stairs and rich patterns. In one chamber Zulaykha reaches out and catches at the clothes of Yusuf (Joseph, known from both the Bible and the Quran) as he tries to get away. Lines of Persian poetry are woven right into the design."
+        },
+        {
+          "h": "The artist",
+          "p": "Behzad was orphaned young and brought up in Herat by the painter Mirak Naqqash, who also taught him. He led the royal workshop in Herat and later worked for the new Safavid rulers in Tabriz. He is often counted as the most celebrated of all Persian painters."
+        },
+        {
+          "h": "The time",
+          "p": "Herat, now in Afghanistan, was the capital of the Timurid sultan Husayn Bayqara and a brilliant centre of poetry and art. This page comes from a copy of the Bustan (The Orchard), a book by the poet Sa'di, made for the sultan's library. Calligraphers and painters worked together to produce such books by hand."
+        },
+        {
+          "h": "What's special",
+          "p": "Sa'di tells the episode briefly, but Behzad seems to have borrowed from a newer poem by Jami, finished in 1483, in which Zulaykha builds a palace of seven chambers to trap Yusuf. So the building itself tells the story: a maze that feels impossible to escape. Flat, jewel-like colour lets you see every room at once, without the single viewpoint of European perspective."
+        },
+        {
+          "h": "Look for",
+          "p": "The flame-like halo around Yusuf's head. The many closed doors, and the stairway you have to climb with your eyes to reach the pair. The panels of writing that sit inside the architecture as if they were part of the building."
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Clearing after Rain on Mount Inwang (Inwang jesaekdo)",
+      "artist": "Jeong Seon (pen name Gyeomjae)",
+      "artistLife": "Korean, 1676-1759",
+      "year": "1751",
+      "medium": "Ink on paper",
+      "size": "79.2 × 138 cm, wider than your outstretched arm is long, and big for a Joseon painting",
+      "where": "National Museum of Korea, Seoul",
+      "movement": "Joseon dynasty \"true-view\" landscape painting (jingyeong sansuhwa)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg",
+        "credit": "National Museum of Korea, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A mountain in Seoul just as the rain lets up. A huge dark mass of rock fills the upper part, bands of mist rise from the valleys, and near the bottom a house sits quietly among the trees. In Korea this is a designated National Treasure, and much loved."
+        },
+        {
+          "h": "The artist",
+          "p": "Jeong Seon was born in Seoul into a gentry family that had little money. Powerful neighbours helped him get work as a painter, and he later served as a district magistrate in the provinces. He was about 75 when he painted this, and he is often called the father of Korean \"true-view\" landscape."
+        },
+        {
+          "h": "The time",
+          "p": "This was Joseon Korea under King Yeongjo. Many earlier landscape painters had shown famous places in China, or imagined scenery based on older models. In the 18th century true-view painting turned the eye firmly to Korea's own mountains and rivers, showing real places with feeling as well as accuracy."
+        },
+        {
+          "h": "What's special",
+          "p": "He used only black ink, yet you can feel the wetness. The great rock is built up in heavy, dark, sweeping strokes, while the mist is left soft and pale, so each makes the other stronger. He also stretched reality, making the main peak look taller than it really is. No record says why he painted it; one well-known suggestion is that it was a wish for his sick old friend, the poet Yi Byeong-yeon, to recover, but this is only one theory."
+        },
+        {
+          "h": "Look for",
+          "p": "The great black peak, called Chima Rock, looming at the top. The house at the bottom, which may or may not be the friend's. And at the upper right, three short lines of writing with the title, his pen name Gyeomjae and the date, along with two seals bearing his names."
+        }
+      ],
+      "source": {
+        "title": "National Museum of Korea",
+        "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "title": "The Arnolfini Portrait",
+      "artist": "Jan van Eyck",
+      "artistLife": "Netherlandish, c. 1390–1441",
+      "year": "1434",
+      "medium": "Oil on oak panel",
+      "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
+      "where": "The National Gallery, London",
+      "movement": "Early Netherlandish painting (Northern Renaissance)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
+        "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
+        "focus": "center 30%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
+        },
+        {
+          "h": "The artist",
+          "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
+        },
+        {
+          "h": "What's special",
+          "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
+        },
+        {
+          "h": "Look for",
+          "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
+        }
+      ],
+      "source": {
+        "title": "The National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Interior with a Young Woman Seen from the Back",
+      "artist": "Vilhelm Hammershøi",
+      "artistLife": "Danish, 1864–1916",
+      "year": "1903–04",
+      "medium": "Oil on canvas",
+      "size": "60.5 × 50.5 cm (about the size of a small tray, a painting you could hold in your arms)",
+      "where": "Randers Kunstmuseum (Randers Museum of Art), Randers, Denmark",
+      "movement": "Danish Symbolist-leaning interior painting, c. 1900",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg",
+        "credit": "Randers Kunstmuseum, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A young woman stands with her back to us in a plain, quiet room. Everything is soft grey, with just touches of blue, yellow and brown. The room is built from straight up-and-down and side-to-side lines, and the only gentle curves are her body and a white-and-blue porcelain tureen on a cabinet."
+        },
+        {
+          "h": "The artist",
+          "p": "Vilhelm Hammershøi was a Danish painter, remembered as the painter of quiet rooms. He lived from 1864 to 1916 and became one of Denmark's most important artists around 1900. The woman here is his wife, Ida, whom he painted again and again with her face turned away."
+        },
+        {
+          "h": "The time",
+          "p": "The room is the couple's own home at Strandgade 30 in Copenhagen, where they lived from about 1899 to 1909. Around 1900 many homes were crammed with heavy furniture and busy decoration. Hammershøi's calm, nearly empty rooms went the other way, and the look is now seen as an early taste of Scandinavian design."
+        },
+        {
+          "h": "What's special",
+          "p": "Nothing dramatic happens, and that is the point. He builds the whole mood from grey tones and sunlight. A window we cannot see lights her neck and the walls, and the light even shows dust floating in the air that would otherwise stay hidden. Because we cannot see her face, we are free to imagine what she is thinking."
+        },
+        {
+          "h": "Look for",
+          "p": "Notice the patch of sunlight on her neck and on the wall. Then find the white-and-blue tureen on the cabinet, the one bright, curvy object in a room of straight lines."
+        }
+      ],
+      "source": {
+        "title": "Randers Kunstmuseum",
+        "url": "https://randerskunstmuseum.dk/hammershoi-interior-med-ung-kvinde-det-fra-ryggen/"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Along the River During the Qingming Festival",
+      "artist": "Zhang Zeduan (attributed)",
+      "artistLife": "Chinese (Song dynasty), 1085–1145",
+      "year": "12th century",
+      "medium": "Handscroll, ink and colour on silk",
+      "size": "25.5 cm high × 5.25 m long (about as tall as a school ruler and as long as a small room)",
+      "where": "Palace Museum, Beijing",
+      "movement": "Song dynasty Chinese painting (genre and city scenes)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
+        "credit": "Palace Museum, Beijing, public domain (image: Wikimedia Commons)",
+        "focus": "center 50%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "This is a scroll you unroll slowly, right to left, like a walk through a city. It starts in quiet countryside, follows a busy river and canal, and arrives in a crowded town of shops, inns, boats and bridges. Count the people and you reach about 800, each doing something small and ordinary."
+        },
+        {
+          "h": "The artist",
+          "p": "Zhang Zeduan is traditionally named as the painter, and an inscription of 1186 calls him a court academician. Honestly, very little is known about him, and even that attribution is presumed rather than proven. What we do know is that he was brilliant at drawing buildings and boats with ruler-straight precision."
+        },
+        {
+          "h": "The time",
+          "p": "The scene is usually read as Bianjing (today's Kaifeng), capital of the Northern Song dynasty, one of the largest and most commercial cities in the world then. Scholars still debate whether the picture was made before or after 1127, when the Song lost the north, and whether the season is the Qingming festival or early autumn. The scroll later passed through emperors' collections and was recovered in 1945 after leaving the Forbidden City in 1924."
+        },
+        {
+          "h": "What's special",
+          "p": "Most great Chinese paintings of this age show misty mountains. This one shows everyday working life: porters, boatmen, fortune-tellers, doctors and merchants. Counts of the full scroll give 814 people, 28 boats, 60 animals and 170 trees. It is drawn with fine ink lines and light colour on silk, and it is among the most famous paintings in China."
+        },
+        {
+          "h": "Look for",
+          "p": "At the centre, a wooden arched bridge called the Rainbow Bridge, with a boat about to bump it while people lean over the rail to shout. Also spot the donkeys and carts near the city gate, and the tiny shop signs. (The image here is a detail of the original; the whole scroll is far longer.)"
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons: Along the River During the Qingming Festival (detail of original)",
+        "url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
+      "artist": "José María Velasco",
+      "artistLife": "Mexican, 1840–1912",
+      "year": "1877",
+      "medium": "Oil on canvas",
+      "size": "A wide, panoramic landscape, made to be looked into slowly",
+      "where": "Museo Nacional de Arte, Mexico City",
+      "movement": "19th-century landscape painting (Mexican academic realism)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
+        "credit": "Museo Nacional de Arte, public domain (image: Wikimedia Commons)",
+        "focus": "center 45%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Imagine standing on a hillside above Mexico City in the 1870s. Far below, the city sits on the valley floor, and beyond it two great snow-capped volcanoes, Popocatépetl and Iztaccíhuatl, rise against a huge sky. Velasco painted this view many times; in the 1877 version an eagle flies in the foreground with its prey, an old symbol of Mexico."
+        },
+        {
+          "h": "The artist",
+          "p": "José María Velasco was born in 1840 in Temascalcingo, in central Mexico. He studied painting at the Academy of San Carlos under the Italian landscape teacher Eugenio Landesio. He also studied zoology, botany, mathematics, geology and surveying. He was a serious scientist as well as a painter, and he even described a new salamander from a lake in the valley."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1800s Mexico was building a sense of itself as a new nation, and landscape painting became a way to show people their own country. Velasco's teacher Landesio had painted the same valley in warmer, reddish tones. Velasco wanted something truer to what he saw, so he made studies of plants, animals and cloud shapes before painting."
+        },
+        {
+          "h": "What's special",
+          "p": "The painting uses realistic, naturalistic techniques to give an almost photographic feeling of air and distance, which was unusual then and caused some debate. Velasco's science shows in the accurate clouds and plants. He painted the Valley of Mexico in about seven versions, and it is considered his masterpiece."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the two volcanoes on the horizon and see how soft and hazy they look compared with the sharp foreground. Then look for the eagle, and notice how much of the picture is sky."
+        }
+      ],
+      "source": {
+        "title": "Museo Nacional de Arte (MUNAL), Mexico City",
+        "url": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Girl with a Pearl Earring",
+      "artist": "Johannes Vermeer",
+      "artistLife": "Dutch, 1632–1675",
+      "year": "c. 1665",
+      "medium": "Oil on canvas",
+      "size": "about 44.5 × 39 cm (17½ × 15⅜ in), roughly the size of a small tray",
+      "where": "Mauritshuis, The Hague, Netherlands",
+      "movement": "Dutch Golden Age",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
+        "credit": "Mauritshuis, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A young woman looks over her shoulder straight at us, lips slightly parted, as if she has just heard her name called. She wears a blue and yellow turban and a large, softly glowing pearl, and the background is plain dark."
+        },
+        {
+          "h": "The artist",
+          "p": "Johannes Vermeer lived almost all his life in Delft, a small Dutch town. He painted slowly, so only about three dozen paintings are firmly his, and he was not wealthy; when he died at 43 he left his wife and many children in debt."
+        },
+        {
+          "h": "The time",
+          "p": "The Netherlands in the 1660s was a rich trading republic, and merchants and townspeople, not kings or the Church, bought most paintings for their homes. This is why Dutch artists often painted quiet everyday scenes and faces instead of saints and rulers."
+        },
+        {
+          "h": "What's special",
+          "p": "This is a 'tronie': a character study of a face or an expression, not a portrait of a particular person, so nobody knows who the girl was. The blue of the turban was made from ground lapis lazuli, a very costly stone, and a few tiny touches of white paint make the pearl and the wet shine of her lips. Scientific study at the museum found the dark background was once a deep green glaze that has faded with time. The painting was sold for just a few guilders in 1881 and given to the museum in 1902, long before it became world-famous."
+        },
+        {
+          "h": "Look for",
+          "p": "The pearl: it is only a few brushstrokes, a bright spot and a soft reflection below, with no hook or string. Then the corners of her mouth and eyes, where the soft shading gives the face its life."
+        }
+      ],
+      "source": {
+        "title": "Mauritshuis, The Hague",
+        "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Bharat Mata (Mother India)",
+      "artist": "Abanindranath Tagore",
+      "artistLife": "Indian (Bengali), 1871–1951",
+      "year": "1905",
+      "medium": "Watercolour / gouache wash on paper",
+      "size": "about 26.7 × 15.2 cm (10½ × 6 in), smaller than a sheet of notebook paper",
+      "where": "Victoria Memorial Hall, Kolkata, India",
+      "movement": "Bengal School of Art (Swadeshi era)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
+        "credit": "Victoria Memorial Hall, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A young woman in a saffron robe stands barefoot against a soft, misty background, with a halo glowing behind her head. She has four arms, and each hand holds one simple thing: a book, sheaves of rice, a piece of white cloth and a string of prayer beads."
+        },
+        {
+          "h": "The artist",
+          "p": "Abanindranath Tagore was the nephew of the poet Rabindranath Tagore and grew up in the famous Tagore family home in Calcutta. He trained in European-style painting but turned toward Indian and Asian traditions, and he later taught art and trained many students who carried the new style across India."
+        },
+        {
+          "h": "The time",
+          "p": "1905 was the year Bengal was divided by the British, and people answered with the Swadeshi movement: boycotting foreign goods and choosing Indian-made ones. Abanindranath first thought of the figure as 'Banga Mata' (Mother Bengal). Sister Nivedita then renamed it Bharat Mata, so the idea grew from a province to the whole country."
+        },
+        {
+          "h": "What's special",
+          "p": "Instead of a queen or a warrior, the nation is shown as a calm, gentle woman, and her four gifts stand for learning, food, clothing and faith. The soft wash technique, with colours that blend like mist, drew on Japanese and Mughal painting, and it became the signature look of the Bengal School. Many art historians treat this small picture as the start of that movement."
+        },
+        {
+          "h": "Look for",
+          "p": "Count the four things in her hands and match each to what it means. Notice her bare feet and the gentle halo: she is a mother, not a ruler. Then look at how the background fades away, with almost no hard outlines."
+        }
+      ],
+      "source": {
+        "title": "Victoria Memorial Hall, Kolkata (via Museums of India)",
+        "url": "https://www.museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Arrangement in Grey and Black No. 1 (Whistler's Mother)",
+      "artist": "James McNeill Whistler",
+      "artistLife": "American, 1834–1903",
+      "year": "1871",
+      "medium": "Oil on canvas",
+      "size": "144.3 × 162.4 cm (a little taller than a typical adult, so she is almost life-size)",
+      "where": "Musée d'Orsay, Paris",
+      "movement": "Aestheticism (art for art's sake), American in London",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+        "credit": "Musée d'Orsay, public domain (image: Wikimedia Commons)",
+        "focus": "center 30%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "An elderly woman in black, with a white lace cap, sits very still in profile, her hands folded in her lap. She faces a plain grey wall that has one dark picture frame and a curtain beside her. The shapes are simple and balanced, and the colours are almost all greys and blacks. It feels calm, a little sad, and very quiet."
+        },
+        {
+          "h": "The artist",
+          "p": "James McNeill Whistler was born in Lowell, Massachusetts, in 1834. He studied in Paris and moved to London in 1859. He was famous for his sharp wit as much as for his painting. The sitter is his mother, Anna, who was about 67 and had come to live with him in London. She wears black and her wedding ring, long after her husband's death."
+        },
+        {
+          "h": "The time",
+          "p": "In the 1870s, many Victorian viewers expected paintings to tell a story or teach a moral. Whistler wanted to show that a picture could be about shapes, tones and harmony, as music is. That is why he called it an 'Arrangement', not a portrait. The Royal Academy in London showed it in 1872. Critics were puzzled by its pose, its bare design and its almost grey-only palette."
+        },
+        {
+          "h": "What's special",
+          "p": "Whistler used a tight range of muted tones and a strong grid of horizontals and verticals, so the figure feels part of the design. Reports differ on why she is seated: one says a model cancelled and Anna sat in, another that she grew too tired to stand. Whistler later said that, for the public, it should not matter who the sitter was. Yet it became an icon of motherhood. In 1891 the French state bought it, and Britannica calls it one of the most recognised paintings in the world."
+        },
+        {
+          "h": "Look for",
+          "p": "Notice how the dark frame on the wall and the curtain line up with her profile. Then spot the single butterfly-like monogram, Whistler's signature, at the top left. See how the white of her cap and hands is the brightest note in the whole picture."
+        }
+      ],
+      "source": {
+        "title": "Musée d'Orsay",
+        "url": "https://www.musee-orsay.fr/en/artworks/974"
+      }
     }
-   ],
-   "source": {
-    "title": "Bodleian Library, Oxford (Commons record of MS. Ouseley Add. 171b, f. 4r)",
-    "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_(Bod_MS._Ouseley_Add._171b_f._4r).jpg"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Las Meninas (The Maids of Honour)",
-   "artist": "Diego Velázquez",
-   "artistLife": "Spanish, born 1599, died 1660",
-   "year": "1656",
-   "medium": "Oil on canvas",
-   "size": "318 × 276 cm: taller than a tall man standing on another's shoulders, so the people in it are nearly life-size",
-   "where": "Museo Nacional del Prado, Madrid",
-   "movement": "Spanish Golden Age (Baroque)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
-    "credit": "Museo del Prado, Madrid, public domain (image: Wikimedia Commons)",
-    "focus": "center 60%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A little princess, the five-year-old Infanta Margarita Teresa, stands in the middle of a big, dim room in the royal palace, with two young ladies-in-waiting fussing over her. Around them are two court dwarfs, a sleepy dog, a chaperone and a guard, and a man pausing in a bright doorway at the back. On the left, the painter himself steps back from an enormous canvas and looks straight out at us."
-    },
-    {
-     "h": "The artist",
-     "p": "Diego Velázquez came from Seville and became painter to King Philip IV of Spain, spending most of his life at the court in Madrid. He rose higher than any painter there, eventually holding a senior palace post with keys to the king's own rooms. He longed to be accepted as a nobleman, not just a craftsman, and he was finally admitted to the knightly Order of Santiago a few years after finishing this picture."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1650s Spain still ruled a vast empire, but its power was slipping after long, costly wars. The court was strict and full of ceremony, and paintings like this were made for the king's private enjoyment, not for the public. The room shown was a real space in the old Alcázar palace in Madrid, which Velázquez used as his studio."
-    },
-    {
-     "h": "What's special",
-     "p": "It is often called a painting about painting: who is Velázquez actually painting on that hidden canvas? The answer seems to be in the mirror on the back wall, which reflects the king and queen, so we are standing exactly where they stand. Up close, the dresses and hands are just quick, loose strokes of paint; step back and they turn into silk, lace and light. Later painters such as Édouard Manet admired it hugely."
-    },
-    {
-     "h": "Look for",
-     "p": "The small mirror on the back wall with the blurry king and queen. The red cross on Velázquez's chest: it was added after his death, once he had become a knight. And the boy on the right nudging the big dog with his foot."
-    }
-   ],
-   "source": {
-    "title": "Museo Nacional del Prado",
-    "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "title": "The Hunt in the Forest",
-   "artist": "Paolo Uccello",
-   "artistLife": "Italian (Florentine), born about 1397, died 1475",
-   "year": "about 1465–1470",
-   "medium": "Tempera and oil, with traces of gold, on wood panel",
-   "size": "73.3 × 177 cm — long and low, like a window you look through at shoulder height",
-   "where": "Ashmolean Museum, Oxford",
-   "movement": "Early Italian Renaissance",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_Uccello_The_Hunt_in_the_Forest.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Uccello_The_Hunt_in_the_Forest.jpg",
-    "credit": "Ashmolean Museum, Oxford, public domain (image: Wikimedia Commons)",
-    "focus": "center 45%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A hunt at night, deep in a dark forest. Riders in bright red, blue and white, huntsmen on foot and a pack of hounds all rush towards the middle of the picture, chasing deer between tall, slim trees. It feels half real, half like a fairy tale."
-    },
-    {
-     "h": "The artist",
-     "p": "Paolo di Dono was nicknamed Uccello, which means 'bird', most likely because of the lively birds and animals in his work. He worked in Florence and was famous for his love of perspective, the art of making a flat surface look deep. This hunt is one of his last known paintings."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1400s wealthy Italian families filled their homes with painted furniture and panels. A long picture like this was probably made to decorate a room or the back of a large chest, and was meant to be seen at about shoulder height. We don't know who ordered it; the museum thinks it may have been for a rich home in Florence or Urbino."
-    },
-    {
-     "h": "What's special",
-     "p": "Uccello laid a grid over the panel and set one vanishing point in the centre, so the trees, riders and hounds all shrink towards it and pull your eye deep into the woods. Tiny flecks of gold in the leaves would have glittered in candlelight, and the bright figures stand out against the dark trunks. The museum calls the night hunt playful and symbolic rather than realistic."
-    },
-    {
-     "h": "Look for",
-     "p": "The crescent moons on the horses' trappings, a nod to Diana, the goddess of hunting. Also the cut branches and logs on the ground, which help trace the lines of perspective."
-    }
-   ],
-   "source": {
-    "title": "Ashmolean Museum, Oxford",
-    "url": "https://ashmolean.org/hunt-forest"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "title": "The Seduction of Yusuf (Yusuf and Zulaykha)",
-   "artist": "Kamal al-Din Behzad",
-   "artistLife": "Persian, born in Herat, about 1455 to about 1536",
-   "year": "1488",
-   "medium": "Manuscript painting on paper, with colour, ink and gold",
-   "size": "A single page inside a book, made to be held close and studied slowly",
-   "where": "Egyptian National Library and Archives, Cairo",
-   "movement": "Persian manuscript painting, Herat school (late Timurid)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusef_Zuleykha.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg",
-    "credit": "Egyptian National Library and Archives, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A palace seen like an open doll's house, full of rooms, doors, stairs and rich patterns. In one chamber Zulaykha reaches out and catches at the clothes of Yusuf (Joseph, known from both the Bible and the Quran) as he tries to get away. Lines of Persian poetry are woven right into the design."
-    },
-    {
-     "h": "The artist",
-     "p": "Behzad was orphaned young and brought up in Herat by the painter Mirak Naqqash, who also taught him. He led the royal workshop in Herat and later worked for the new Safavid rulers in Tabriz. He is often counted as the most celebrated of all Persian painters."
-    },
-    {
-     "h": "The time",
-     "p": "Herat, now in Afghanistan, was the capital of the Timurid sultan Husayn Bayqara and a brilliant centre of poetry and art. This page comes from a copy of the Bustan (The Orchard), a book by the poet Sa'di, made for the sultan's library. Calligraphers and painters worked together to produce such books by hand."
-    },
-    {
-     "h": "What's special",
-     "p": "Sa'di tells the episode briefly, but Behzad seems to have borrowed from a newer poem by Jami, finished in 1483, in which Zulaykha builds a palace of seven chambers to trap Yusuf. So the building itself tells the story: a maze that feels impossible to escape. Flat, jewel-like colour lets you see every room at once, without the single viewpoint of European perspective."
-    },
-    {
-     "h": "Look for",
-     "p": "The flame-like halo around Yusuf's head. The many closed doors, and the stairway you have to climb with your eyes to reach the pair. The panels of writing that sit inside the architecture as if they were part of the building."
-    }
-   ],
-   "source": {
-    "title": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Yusef_Zuleykha.jpg"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Clearing after Rain on Mount Inwang (Inwang jesaekdo)",
-   "artist": "Jeong Seon (pen name Gyeomjae)",
-   "artistLife": "Korean, 1676-1759",
-   "year": "1751",
-   "medium": "Ink on paper",
-   "size": "79.2 × 138 cm, wider than your outstretched arm is long, and big for a Joseon painting",
-   "where": "National Museum of Korea, Seoul",
-   "movement": "Joseon dynasty \"true-view\" landscape painting (jingyeong sansuhwa)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Inwangjesaekdo.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg",
-    "credit": "National Museum of Korea, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A mountain in Seoul just as the rain lets up. A huge dark mass of rock fills the upper part, bands of mist rise from the valleys, and near the bottom a house sits quietly among the trees. In Korea this is a designated National Treasure, and much loved."
-    },
-    {
-     "h": "The artist",
-     "p": "Jeong Seon was born in Seoul into a gentry family that had little money. Powerful neighbours helped him get work as a painter, and he later served as a district magistrate in the provinces. He was about 75 when he painted this, and he is often called the father of Korean \"true-view\" landscape."
-    },
-    {
-     "h": "The time",
-     "p": "This was Joseon Korea under King Yeongjo. Many earlier landscape painters had shown famous places in China, or imagined scenery based on older models. In the 18th century true-view painting turned the eye firmly to Korea's own mountains and rivers, showing real places with feeling as well as accuracy."
-    },
-    {
-     "h": "What's special",
-     "p": "He used only black ink, yet you can feel the wetness. The great rock is built up in heavy, dark, sweeping strokes, while the mist is left soft and pale, so each makes the other stronger. He also stretched reality, making the main peak look taller than it really is. No record says why he painted it; one well-known suggestion is that it was a wish for his sick old friend, the poet Yi Byeong-yeon, to recover, but this is only one theory."
-    },
-    {
-     "h": "Look for",
-     "p": "The great black peak, called Chima Rock, looming at the top. The house at the bottom, which may or may not be the friend's. And at the upper right, three short lines of writing with the title, his pen name Gyeomjae and the date, along with two seals bearing his names."
-    }
-   ],
-   "source": {
-    "title": "National Museum of Korea",
-    "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The Arnolfini Portrait",
-   "artist": "Jan van Eyck",
-   "artistLife": "Netherlandish, c. 1390–1441",
-   "year": "1434",
-   "medium": "Oil on oak panel",
-   "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
-   "where": "The National Gallery, London",
-   "movement": "Early Netherlandish painting (Northern Renaissance)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
-    "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
-    },
-    {
-     "h": "The artist",
-     "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
-    },
-    {
-     "h": "What's special",
-     "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
-    },
-    {
-     "h": "Look for",
-     "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
-    }
-   ],
-   "source": {
-    "title": "The National Gallery, London",
-    "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Interior with a Young Woman Seen from the Back",
-   "artist": "Vilhelm Hammershøi",
-   "artistLife": "Danish, 1864–1916",
-   "year": "1903–04",
-   "medium": "Oil on canvas",
-   "size": "60.5 × 50.5 cm (about the size of a small tray, a painting you could hold in your arms)",
-   "where": "Randers Kunstmuseum (Randers Museum of Art), Randers, Denmark",
-   "movement": "Danish Symbolist-leaning interior painting, c. 1900",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg",
-    "credit": "Randers Kunstmuseum, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A young woman stands with her back to us in a plain, quiet room. Everything is soft grey, with just touches of blue, yellow and brown. The room is built from straight up-and-down and side-to-side lines, and the only gentle curves are her body and a white-and-blue porcelain tureen on a cabinet."
-    },
-    {
-     "h": "The artist",
-     "p": "Vilhelm Hammershøi was a Danish painter, remembered as the painter of quiet rooms. He lived from 1864 to 1916 and became one of Denmark's most important artists around 1900. The woman here is his wife, Ida, whom he painted again and again with her face turned away."
-    },
-    {
-     "h": "The time",
-     "p": "The room is the couple's own home at Strandgade 30 in Copenhagen, where they lived from about 1899 to 1909. Around 1900 many homes were crammed with heavy furniture and busy decoration. Hammershøi's calm, nearly empty rooms went the other way, and the look is now seen as an early taste of Scandinavian design."
-    },
-    {
-     "h": "What's special",
-     "p": "Nothing dramatic happens, and that is the point. He builds the whole mood from grey tones and sunlight. A window we cannot see lights her neck and the walls, and the light even shows dust floating in the air that would otherwise stay hidden. Because we cannot see her face, we are free to imagine what she is thinking."
-    },
-    {
-     "h": "Look for",
-     "p": "Notice the patch of sunlight on her neck and on the wall. Then find the white-and-blue tureen on the cabinet, the one bright, curvy object in a room of straight lines."
-    }
-   ],
-   "source": {
-    "title": "Randers Kunstmuseum",
-    "url": "https://randerskunstmuseum.dk/hammershoi-interior-med-ung-kvinde-det-fra-ryggen/"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Along the River During the Qingming Festival",
-   "artist": "Zhang Zeduan (attributed)",
-   "artistLife": "Chinese (Song dynasty), 1085–1145",
-   "year": "12th century",
-   "medium": "Handscroll, ink and colour on silk",
-   "size": "25.5 cm high × 5.25 m long (about as tall as a school ruler and as long as a small room)",
-   "where": "Palace Museum, Beijing",
-   "movement": "Song dynasty Chinese painting (genre and city scenes)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
-    "credit": "Palace Museum, Beijing, public domain (image: Wikimedia Commons)",
-    "focus": "center 50%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "This is a scroll you unroll slowly, right to left, like a walk through a city. It starts in quiet countryside, follows a busy river and canal, and arrives in a crowded town of shops, inns, boats and bridges. Count the people and you reach about 800, each doing something small and ordinary."
-    },
-    {
-     "h": "The artist",
-     "p": "Zhang Zeduan is traditionally named as the painter, and an inscription of 1186 calls him a court academician. Honestly, very little is known about him, and even that attribution is presumed rather than proven. What we do know is that he was brilliant at drawing buildings and boats with ruler-straight precision."
-    },
-    {
-     "h": "The time",
-     "p": "The scene is usually read as Bianjing (today's Kaifeng), capital of the Northern Song dynasty, one of the largest and most commercial cities in the world then. Scholars still debate whether the picture was made before or after 1127, when the Song lost the north, and whether the season is the Qingming festival or early autumn. The scroll later passed through emperors' collections and was recovered in 1945 after leaving the Forbidden City in 1924."
-    },
-    {
-     "h": "What's special",
-     "p": "Most great Chinese paintings of this age show misty mountains. This one shows everyday working life: porters, boatmen, fortune-tellers, doctors and merchants. Counts of the full scroll give 814 people, 28 boats, 60 animals and 170 trees. It is drawn with fine ink lines and light colour on silk, and it is among the most famous paintings in China."
-    },
-    {
-     "h": "Look for",
-     "p": "At the centre, a wooden arched bridge called the Rainbow Bridge, with a boat about to bump it while people lean over the rail to shout. Also spot the donkeys and carts near the city gate, and the tiny shop signs. (The image here is a detail of the original; the whole scroll is far longer.)"
-    }
-   ],
-   "source": {
-    "title": "Wikimedia Commons: Along the River During the Qingming Festival (detail of original)",
-    "url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
-   "artist": "José María Velasco",
-   "artistLife": "Mexican, 1840–1912",
-   "year": "1877",
-   "medium": "Oil on canvas",
-   "size": "A wide, panoramic landscape, made to be looked into slowly",
-   "where": "Museo Nacional de Arte, Mexico City",
-   "movement": "19th-century landscape painting (Mexican academic realism)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
-    "credit": "Museo Nacional de Arte, public domain (image: Wikimedia Commons)",
-    "focus": "center 45%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "Imagine standing on a hillside above Mexico City in the 1870s. Far below, the city sits on the valley floor, and beyond it two great snow-capped volcanoes, Popocatépetl and Iztaccíhuatl, rise against a huge sky. Velasco painted this view many times; in the 1877 version an eagle flies in the foreground with its prey, an old symbol of Mexico."
-    },
-    {
-     "h": "The artist",
-     "p": "José María Velasco was born in 1840 in Temascalcingo, in central Mexico. He studied painting at the Academy of San Carlos under the Italian landscape teacher Eugenio Landesio. He also studied zoology, botany, mathematics, geology and surveying. He was a serious scientist as well as a painter, and he even described a new salamander from a lake in the valley."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1800s Mexico was building a sense of itself as a new nation, and landscape painting became a way to show people their own country. Velasco's teacher Landesio had painted the same valley in warmer, reddish tones. Velasco wanted something truer to what he saw, so he made studies of plants, animals and cloud shapes before painting."
-    },
-    {
-     "h": "What's special",
-     "p": "The painting uses realistic, naturalistic techniques to give an almost photographic feeling of air and distance, which was unusual then and caused some debate. Velasco's science shows in the accurate clouds and plants. He painted the Valley of Mexico in about seven versions, and it is considered his masterpiece."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the two volcanoes on the horizon and see how soft and hazy they look compared with the sharp foreground. Then look for the eagle, and notice how much of the picture is sky."
-    }
-   ],
-   "source": {
-    "title": "Museo Nacional de Arte (MUNAL), Mexico City",
-    "url": "https://commons.wikimedia.org/wiki/File:José_María_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Girl with a Pearl Earring",
-   "artist": "Johannes Vermeer",
-   "artistLife": "Dutch, 1632–1675",
-   "year": "c. 1665",
-   "medium": "Oil on canvas",
-   "size": "about 44.5 × 39 cm (17½ × 15⅜ in), roughly the size of a small tray",
-   "where": "Mauritshuis, The Hague, Netherlands",
-   "movement": "Dutch Golden Age",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_with_a_Pearl_Earring.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
-    "credit": "Mauritshuis, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A young woman looks over her shoulder straight at us, lips slightly parted, as if she has just heard her name called. She wears a blue and yellow turban and a large, softly glowing pearl, and the background is plain dark."
-    },
-    {
-     "h": "The artist",
-     "p": "Johannes Vermeer lived almost all his life in Delft, a small Dutch town. He painted slowly, so only about three dozen paintings are firmly his, and he was not wealthy; when he died at 43 he left his wife and many children in debt."
-    },
-    {
-     "h": "The time",
-     "p": "The Netherlands in the 1660s was a rich trading republic, and merchants and townspeople, not kings or the Church, bought most paintings for their homes. This is why Dutch artists often painted quiet everyday scenes and faces instead of saints and rulers."
-    },
-    {
-     "h": "What's special",
-     "p": "This is a 'tronie': a character study of a face or an expression, not a portrait of a particular person, so nobody knows who the girl was. The blue of the turban was made from ground lapis lazuli, a very costly stone, and a few tiny touches of white paint make the pearl and the wet shine of her lips. Scientific study at the museum found the dark background was once a deep green glaze that has faded with time. The painting was sold for just a few guilders in 1881 and given to the museum in 1902, long before it became world-famous."
-    },
-    {
-     "h": "Look for",
-     "p": "The pearl: it is only a few brushstrokes, a bright spot and a soft reflection below, with no hook or string. Then the corners of her mouth and eyes, where the soft shading gives the face its life."
-    }
-   ],
-   "source": {
-    "title": "Mauritshuis, The Hague",
-    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Bharat Mata (Mother India)",
-   "artist": "Abanindranath Tagore",
-   "artistLife": "Indian (Bengali), 1871–1951",
-   "year": "1905",
-   "medium": "Watercolour / gouache wash on paper",
-   "size": "about 26.7 × 15.2 cm (10½ × 6 in), smaller than a sheet of notebook paper",
-   "where": "Victoria Memorial Hall, Kolkata, India",
-   "movement": "Bengal School of Art (Swadeshi era)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharat_Mata_by_Abanindranath_Tagore.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
-    "credit": "Victoria Memorial Hall, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A young woman in a saffron robe stands barefoot against a soft, misty background, with a halo glowing behind her head. She has four arms, and each hand holds one simple thing: a book, sheaves of rice, a piece of white cloth and a string of prayer beads."
-    },
-    {
-     "h": "The artist",
-     "p": "Abanindranath Tagore was the nephew of the poet Rabindranath Tagore and grew up in the famous Tagore family home in Calcutta. He trained in European-style painting but turned toward Indian and Asian traditions, and he later taught art and trained many students who carried the new style across India."
-    },
-    {
-     "h": "The time",
-     "p": "1905 was the year Bengal was divided by the British, and people answered with the Swadeshi movement: boycotting foreign goods and choosing Indian-made ones. Abanindranath first thought of the figure as 'Banga Mata' (Mother Bengal). Sister Nivedita then renamed it Bharat Mata, so the idea grew from a province to the whole country."
-    },
-    {
-     "h": "What's special",
-     "p": "Instead of a queen or a warrior, the nation is shown as a calm, gentle woman, and her four gifts stand for learning, food, clothing and faith. The soft wash technique, with colours that blend like mist, drew on Japanese and Mughal painting, and it became the signature look of the Bengal School. Many art historians treat this small picture as the start of that movement."
-    },
-    {
-     "h": "Look for",
-     "p": "Count the four things in her hands and match each to what it means. Notice her bare feet and the gentle halo: she is a mother, not a ruler. Then look at how the background fades away, with almost no hard outlines."
-    }
-   ],
-   "source": {
-    "title": "Victoria Memorial Hall, Kolkata (via Museums of India)",
-    "url": "https://www.museumsofindia.gov.in/repository/record/vmh_kol-RBS27ANT-16706"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Arrangement in Grey and Black No. 1 (Whistler's Mother)",
-   "artist": "James McNeill Whistler",
-   "artistLife": "American, 1834–1903",
-   "year": "1871",
-   "medium": "Oil on canvas",
-   "size": "144.3 × 162.4 cm (a little taller than a typical adult, so she is almost life-size)",
-   "where": "Musée d'Orsay, Paris",
-   "movement": "Aestheticism (art for art's sake), American in London",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers_Mother_high_res.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
-    "credit": "Musée d'Orsay, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "An elderly woman in black, with a white lace cap, sits very still in profile, her hands folded in her lap. She faces a plain grey wall that has one dark picture frame and a curtain beside her. The shapes are simple and balanced, and the colours are almost all greys and blacks. It feels calm, a little sad, and very quiet."
-    },
-    {
-     "h": "The artist",
-     "p": "James McNeill Whistler was born in Lowell, Massachusetts, in 1834. He studied in Paris and moved to London in 1859. He was famous for his sharp wit as much as for his painting. The sitter is his mother, Anna, who was about 67 and had come to live with him in London. She wears black and her wedding ring, long after her husband's death."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1870s, many Victorian viewers expected paintings to tell a story or teach a moral. Whistler wanted to show that a picture could be about shapes, tones and harmony, as music is. That is why he called it an 'Arrangement', not a portrait. The Royal Academy in London showed it in 1872. Critics were puzzled by its pose, its bare design and its almost grey-only palette."
-    },
-    {
-     "h": "What's special",
-     "p": "Whistler used a tight range of muted tones and a strong grid of horizontals and verticals, so the figure feels part of the design. Reports differ on why she is seated: one says a model cancelled and Anna sat in, another that she grew too tired to stand. Whistler later said that, for the public, it should not matter who the sitter was. Yet it became an icon of motherhood. In 1891 the French state bought it, and Britannica calls it one of the most recognised paintings in the world."
-    },
-    {
-     "h": "Look for",
-     "p": "Notice how the dark frame on the wall and the curtain line up with her profile. Then spot the single butterfly-like monogram, Whistler's signature, at the top left. See how the white of her cap and hands is the brightest note in the whole picture."
-    }
-   ],
-   "source": {
-    "title": "Musée d'Orsay",
-    "url": "https://www.musee-orsay.fr/en/artworks/974"
-   }
-  }
- ]
+  ]
 }
