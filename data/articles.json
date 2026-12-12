@@ -14,19 +14,6 @@
    "doi": "10.2337/dc26-S002",
    "pmid": "41358893",
    "url": "https://doi.org/10.2337/dc26-S002"
-  },
-  {
-   "id": "36176645",
-   "added": "2026-12-05",
-   "topic": "ABG validation",
-   "title": "Fundamentals of Arterial Blood Gas Interpretation",
-   "journal": "Kidney360",
-   "year": 2022,
-   "type": "Review",
-   "why": "Walks through the Henderson [H+] check for internal validity, the rule of 80 and pH to H+ shortcuts, then a full complex ABG read",
-   "doi": "10.34067/KID.0008102021",
-   "pmid": "36176645",
-   "url": "https://doi.org/10.34067/KID.0008102021"
   }
  ]
 }
