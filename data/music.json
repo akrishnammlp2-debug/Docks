@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "lists": [
   {
    "id": "global",
@@ -72,68 +72,68 @@
   {
    "id": "insta",
    "label": "Instagram",
-   "sub": "Most-used on Instagram Reels, week of 10 Nov 2026",
-   "source": "https://soundmatcha.com/trending/",
+   "sub": "Most-used on Instagram Reels, week of 13 Dec 2026",
+   "source": "https://virlo.ai/data/trending-songs-on-instagram",
    "songs": [
     {
-     "t": "APT.",
-     "a": "ROSÉ & Bruno Mars"
+     "t": "December Magic",
+     "a": "Peaceful Reveries"
     },
     {
-     "t": "Ordinary",
-     "a": "Alex Warren"
+     "t": "VOGUE",
+     "a": "Don Toliver ft. Tame Impala & FKA Twigs"
     },
     {
-     "t": "Beautiful Things",
-     "a": "Benson Boone"
+     "t": "Flower In A Hurricane",
+     "a": "Justice, Tame Impala & SZA ft. King Gizzard & The Lizard Wizard"
     },
     {
-     "t": "Die With A Smile",
-     "a": "Lady Gaga & Bruno Mars"
+     "t": "Love is Blind",
+     "a": "CODE KUNST ft. Jung Kook"
     },
     {
-     "t": "Papaoutai (Afro Soul)",
-     "a": "mikeeysmind, Chill77 & Unjaps"
+     "t": "The End Of The World (From \"Avengers: Doomsday\")",
+     "a": "SIENNA SPIRO"
     },
     {
-     "t": "The Sound of Silence (CYRIL Remix)",
-     "a": "Disturbed"
+     "t": "Hot Cocoa Swing",
+     "a": "Peaceful Reveries"
     },
     {
-     "t": "As It Was",
-     "a": "Harry Styles"
+     "t": "Me And The Devil Instrumental",
+     "a": "Ergashov"
     },
     {
-     "t": "Viva La Vida",
-     "a": "Coldplay"
+     "t": "Timeless (Instrumental)",
+     "a": "The Weeknd ft. Playboi Carti"
     },
     {
-     "t": "Dai Dai",
-     "a": "Shakira & Burna Boy"
+     "t": "Last Christmas (Remastered)",
+     "a": "Wham!"
     },
     {
-     "t": "Raindance",
-     "a": "Dave & Tems"
+     "t": "Christmas Joy",
+     "a": "Vladimir Takinov"
     },
     {
-     "t": "Dracula",
-     "a": "Tame Impala"
+     "t": "Dilruba Dilnasheen",
+     "a": "Rito Riba & Siddhant kaushal"
     },
     {
-     "t": "So Easy (To Fall In Love)",
-     "a": "Olivia Dean"
+     "t": "My Moon My Man",
+     "a": "Abachia"
     },
     {
-     "t": "End of Beginning",
-     "a": "Djo"
+     "t": "Saxophone Getting Louder",
+     "a": "NDIOUGA KÉBÉ RECORDS"
     },
     {
-     "t": "Runaway",
-     "a": "AURORA"
+     "t": "All I Want for Christmas Is You",
+     "a": "Mariah Carey"
     },
     {
-     "t": "Perfect",
-     "a": "Ed Sheeran"
+     "t": "Last Christmas (Instrumental)",
+     "a": "Wham!"
     }
    ]
   },
