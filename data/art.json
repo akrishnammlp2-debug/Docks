@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-12",
-  "title": "Under the Wave off Kanagawa (The Great Wave)",
-  "artist": "Katsushika Hokusai",
-  "artistLife": "Japanese, 1760-1849",
-  "year": "about 1830-33",
-  "medium": "Colour woodblock print (oban size), from the series Thirty-Six Views of Mount Fuji",
-  "size": "25.4 × 37.6 cm (about the size of a sheet of A4 paper folded in half and a bit more, small enough to hold in two hands)",
-  "where": "Art Institute of Chicago, USA (this print; other impressions are in many museums)",
-  "movement": "Ukiyo-e, Edo period Japan",
-  "fame": "famous",
+  "date": "2026-12-13",
+  "title": "Saudade (Longing)",
+  "artist": "José Ferraz de Almeida Júnior",
+  "artistLife": "Brazilian, 1850-1899",
+  "year": "1899",
+  "medium": "Oil on canvas",
+  "size": "197 × 101 cm (tall and narrow, about the size of a door)",
+  "where": "Pinacoteca de São Paulo, Brazil",
+  "movement": "Brazilian Realism, late 19th century",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
-   "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)",
-   "focus": "center 40%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
+   "credit": "Pinacoteca de São Paulo, public domain (image: Wikimedia Commons)",
+   "focus": "center 30%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A huge wave curls over like a claw, its fingertips of foam reaching down towards two small boats. Far away, under the crest, sits tiny Mount Fuji. It is really a print, not a painted picture, but it is one of the most recognised images in the world."
+    "p": "A young woman in dark clothes leans by an open window, looking down at a photograph. She presses a black shawl to her mouth and a tear runs down her face, while a straw hat hangs on the worn wall as if its owner is not coming back. 'Saudade' is a Portuguese word for the aching longing for someone or something that is gone."
    },
    {
     "h": "The artist",
-    "p": "Hokusai was already 70 when he began this series, and he kept saying he would only truly become a good artist as he got older. He changed his name many times in his life. On this print he signs as Hokusai aratame Iitsu, which means 'Hokusai, now called Iitsu'."
+    "p": "Almeida Júnior was born in the small town of Itu, in São Paulo state. He studied at the art academy in Rio, and Emperor Pedro II then paid for him to train in Paris, where he studied with the academic painter Alexandre Cabanel. He came home in 1882 and became known for painting caipiras, the country people of inland São Paulo."
    },
    {
     "h": "The time",
-    "p": "Japan was in the Edo period, ruled by the Tokugawa shoguns, and city people were buying affordable colour prints of actors, beautiful places and travel. A publisher, Nishimura-ya Yohachi, ordered the Fuji series because views of famous places sold well. A new, cheaper blue pigment (called Berlin blue) had also just arrived."
+    "p": "Brazil had just changed enormously: slavery was abolished in 1888, and in 1889 the monarchy that had funded his studies gave way to a republic. São Paulo was growing rich on coffee. Against that rush of change, he kept turning to quiet rural rooms and ordinary people."
    },
    {
     "h": "What's special",
-    "p": "Many copies were printed from carved wooden blocks, one block for each colour, so ordinary people could own it. The Art Institute notes that Hokusai made generous use of the new blue for sky and water. The big surprise is the view: instead of making Fuji grand, he makes it small and puts the sea in charge."
+    "p": "He used his careful Paris training on an everyday woman, not a queen or goddess, and let a few plain objects tell the story. The cool light from the window picks her out against the warm, earthy browns. It was painted in 1899, the last year of his life: he was murdered that November by the husband of a woman he had long been in love with."
    },
    {
     "h": "Look for",
-    "p": "Spot Fuji, small and white inside the wave's curve. Then notice how the foam on the top of the wave looks like fingers. Also see how the boats sit low in the trough, tiny against the water."
+    "p": "Find the straw hat in the upper left. Then look at how the shawl hides her mouth, so her eyes and that single tear have to say everything."
    }
   ],
   "source": {
-   "title": "Art Institute of Chicago",
-   "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
+   "title": "Pinacoteca de São Paulo (Google Arts & Culture)",
+   "url": "https://artsandculture.google.com/asset/saudade-longing/7gHV1kRVIzKC2w"
   }
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "title": "Under the Wave off Kanagawa (The Great Wave)",
+   "artist": "Katsushika Hokusai",
+   "artistLife": "Japanese, 1760-1849",
+   "year": "about 1830-33",
+   "medium": "Colour woodblock print (oban size), from the series Thirty-Six Views of Mount Fuji",
+   "size": "25.4 × 37.6 cm (about the size of a sheet of A4 paper folded in half and a bit more, small enough to hold in two hands)",
+   "where": "Art Institute of Chicago, USA (this print; other impressions are in many museums)",
+   "movement": "Ukiyo-e, Edo period Japan",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+    "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)",
+    "focus": "center 40%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A huge wave curls over like a claw, its fingertips of foam reaching down towards two small boats. Far away, under the crest, sits tiny Mount Fuji. It is really a print, not a painted picture, but it is one of the most recognised images in the world."
+    },
+    {
+     "h": "The artist",
+     "p": "Hokusai was already 70 when he began this series, and he kept saying he would only truly become a good artist as he got older. He changed his name many times in his life. On this print he signs as Hokusai aratame Iitsu, which means 'Hokusai, now called Iitsu'."
+    },
+    {
+     "h": "The time",
+     "p": "Japan was in the Edo period, ruled by the Tokugawa shoguns, and city people were buying affordable colour prints of actors, beautiful places and travel. A publisher, Nishimura-ya Yohachi, ordered the Fuji series because views of famous places sold well. A new, cheaper blue pigment (called Berlin blue) had also just arrived."
+    },
+    {
+     "h": "What's special",
+     "p": "Many copies were printed from carved wooden blocks, one block for each colour, so ordinary people could own it. The Art Institute notes that Hokusai made generous use of the new blue for sky and water. The big surprise is the view: instead of making Fuji grand, he makes it small and puts the sea in charge."
+    },
+    {
+     "h": "Look for",
+     "p": "Spot Fuji, small and white inside the wave's curve. Then notice how the foam on the top of the wave looks like fingers. Also see how the boats sit low in the trough, tiny against the water."
+    }
+   ],
+   "source": {
+    "title": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
+   }
+  },
   {
    "date": "2026-12-11",
    "title": "Morning Glories",
