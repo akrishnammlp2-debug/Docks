@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-12",
-  "topic": "history",
-  "topicName": "History",
-  "kind": "fact",
-  "title": "Paris's besieged mail flew out by balloon, back by pigeon",
-  "text": "During the 128-day Prussian siege of Paris in 1870-71, about 67 balloons lifted off carrying passengers, roughly 400 pigeons and millions of letters. Balloons can't fly back against the wind, so the pigeons were driven out to the provinces and released to carry news home. In November 1870 the photographer René Dagron was contracted to shrink messages onto microfilm, each piece weighing about 0.05 grams, so one bird could carry up to 20. In Paris the tiny films were projected with a magic lantern onto a wall and copied out by clerks.",
+  "date": "2026-12-13",
+  "topic": "fountain-pens",
+  "topicName": "Fountain pens",
+  "kind": "article",
+  "title": "That 'iridium' nib tip may have no iridium at all",
+  "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
   "source": {
-   "title": "You've Got (Balloon) Mail, Air & Space Magazine (Smithsonian)",
-   "url": "https://www.smithsonianmag.com/air-space-magazine/youve-got-balloon-mail-145532947/"
+   "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
+   "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
    "credit": "Author and licence on the file page (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "Paris's besieged mail flew out by balloon, back by pigeon",
+   "text": "During the 128-day Prussian siege of Paris in 1870-71, about 67 balloons lifted off carrying passengers, roughly 400 pigeons and millions of letters. Balloons can't fly back against the wind, so the pigeons were driven out to the provinces and released to carry news home. In November 1870 the photographer René Dagron was contracted to shrink messages onto microfilm, each piece weighing about 0.05 grams, so one bird could carry up to 20. In Paris the tiny films were projected with a magic lantern onto a wall and copied out by clerks.",
+   "source": {
+    "title": "You've Got (Balloon) Mail, Air & Space Magazine (Smithsonian)",
+    "url": "https://www.smithsonianmag.com/air-space-magazine/youve-got-balloon-mail-145532947/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
+    "credit": "Author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-11",
    "topic": "superheroes",
@@ -295,23 +312,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
     "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "topic": "nasa",
-   "topicName": "NASA & space",
-   "kind": "article",
-   "title": "Hera has found the crater NASA's DART left on an asteroid moon",
-   "text": "Four years after NASA's DART probe slammed into the little asteroid moon Dimorphos at about 13,600 mph, ESA's Hera spacecraft has arrived to look at the damage up close. Hera is now roughly 30 km away and sees a crater almost as big as the moon itself, one that has flattened a side that used to be rounded. The crash shortened Dimorphos's orbit around its parent asteroid by about 33 minutes, far more than predicted. Hera has also spotted hundreds of boulders nobody knew about, and two tiny CubeSats are due to be released in January.",
-   "source": {
-    "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN via KSL)",
-    "url": "https://www.ksl.com/article/51648123/new-images-reveal-stadium-size-crater-left-by-humanitys-first-planetary-defense-test"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_image_showing_all_of_Dimorphos_by_DART.png?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Dimorphos_by_DART.png",
-    "credit": "NASA/Johns Hopkins APL, public domain (Wikimedia Commons)"
    }
   }
  ]
