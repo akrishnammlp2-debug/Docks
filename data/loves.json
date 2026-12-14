@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-13",
-  "topic": "fountain-pens",
-  "topicName": "Fountain pens",
+  "date": "2026-12-14",
+  "topic": "houseplants",
+  "topicName": "Houseplants",
   "kind": "article",
-  "title": "That 'iridium' nib tip may have no iridium at all",
-  "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
+  "title": "Your money plant's leaf veins draw a maths map",
+  "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
   "source": {
-   "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
-   "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
+   "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
    "credit": "Author and licence on the file page (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-13",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "article",
+   "title": "That 'iridium' nib tip may have no iridium at all",
+   "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
+   "source": {
+    "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
+    "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
+    "credit": "Author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-12",
    "topic": "history",
@@ -295,23 +312,6 @@
    "source": {
     "title": "Captain America Comics (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "fact",
-   "title": "Your pothos is a teenager that never grows up",
-   "text": "The pothos trailing off your shelf is stuck in a juvenile phase, still searching for a tree trunk to climb. In the wild it climbs into the canopy, and only then does it grow leaves that are enormous, close to 2 feet long. That climbing stage is also when it starts to flower. Indoors it never gets that far, so pothos plants in homes and offices almost never flower, and few of us ever see the grown-up version.",
-   "source": {
-    "title": "This Isn't Even My Final Form! A Pothos Story (In Defense of Plants)",
-    "url": "https://www.indefenseofplants.com/blog/tag/Pothos"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epipremnum_aureum_(405626861).jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(405626861).jpg",
-    "credit": "Author and free licence as shown on the Commons file page (Wikimedia Commons)"
    }
   }
  ]
