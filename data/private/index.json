@@ -41,6 +41,7 @@
   "personal.enc.json",
   "presenters-2026-11.enc.json",
   "presenters-2026-12.enc.json",
+  "presenters-2027-01.enc.json",
   "profile.enc.json",
   "reminders.enc.json",
   "roster-2026-11.enc.json",
@@ -50,5 +51,5 @@
   "thesis-2026-12-10.enc.json",
   "thesis-seq.enc.json"
  ],
- "updated": "2026-12-14T02:04:30.863Z"
+ "updated": "2026-12-14T12:15:05.379Z"
 }

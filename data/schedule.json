@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-14",
   "sessionTime": "7:45 to 8:45 AM",
-  "source": "Department of Anaesthesiology academic program, November and December 2026",
+  "source": "Department of Anaesthesiology academic program, November 2026 to January 2027",
   "rule": "Whenever sessions are added here, give every session that has a topic a 'read' list of 1-3 real articles (BJA Education preferred; verify title and DOI on PubMed; never invent). Skip sessions with no topic (Clancon, OSCE, open journal club).",
   "items": [
     {
@@ -438,6 +438,306 @@
       "short": "OSCE",
       "session": "OSCE test / quiz",
       "topic": ""
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "acad",
+      "short": "Case",
+      "session": "Case Presentation",
+      "topic": "17-day-old preterm neonate (born at 33 weeks) with vomiting, suspected duodenal atresia, for emergency laparotomy",
+      "read": [
+        {
+          "title": "Anaesthesia for urgent and emergency surgery",
+          "journal": "Early Human Development",
+          "year": 2010,
+          "why": "General principles for a newborn needing urgent surgery: assessment, aspiration risk, induction and the post-op plan.",
+          "url": "https://doi.org/10.1016/j.earlhumdev.2010.08.008"
+        },
+        {
+          "title": "Management of fluids in neonatal surgery",
+          "journal": "BJA Education",
+          "year": 2018,
+          "why": "Vomiting neonate: dehydration, electrolytes, glucose and maintenance fluids around surgery.",
+          "url": "https://doi.org/10.1016/j.bjae.2018.03.006"
+        },
+        {
+          "title": "Anaesthesia for inguinal hernia repair in the newborn or ex-premature infant",
+          "journal": "BJA Education",
+          "year": 2018,
+          "why": "Preterm physiology and postoperative apnoea risk; useful for the ex-33-weeker part of the case.",
+          "url": "https://doi.org/10.1016/j.bjae.2018.04.004"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "acad",
+      "short": "Case",
+      "session": "Case Presentation",
+      "topic": "18-year-old male with TMJ ankylosis",
+      "read": [
+        {
+          "title": "Perioperative airway management techniques and complications in patients with temporomandibular joint ankylosis",
+          "journal": "Saudi Journal of Anaesthesia",
+          "year": 2025,
+          "why": "372 Indian TMJ ankylosis patients: fibreoptic intubation as the technique of choice; OSA and retrognathia raise mask ventilation and extubation problems.",
+          "url": "https://doi.org/10.4103/sja.sja_414_24"
+        },
+        {
+          "title": "Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults",
+          "journal": "Anaesthesia",
+          "year": 2020,
+          "why": "The standard for planning awake fibreoptic intubation in an 18-year-old.",
+          "url": "https://doi.org/10.1111/anae.14904"
+        },
+        {
+          "title": "Management of young patients with temporomandibular joint ankylosis: a surgical and anesthetic challenge",
+          "journal": "Indian Journal of Surgery",
+          "year": 2016,
+          "why": "Surgical background and the anaesthetic challenges in young patients.",
+          "url": "https://doi.org/10.1007/s12262-016-1551-5"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "acad",
+      "short": "Faculty lecture",
+      "session": "Faculty Lecture",
+      "topic": "TIVA: principles and practice",
+      "read": [
+        {
+          "title": "Guidelines for the safe practice of total intravenous anaesthesia (TIVA): joint guidelines from the Association of Anaesthetists and the Society for Intravenous Anaesthesia",
+          "journal": "Anaesthesia",
+          "year": 2019,
+          "why": "Main read: safe set-up, lines, pumps, depth monitoring and avoiding awareness with TIVA.",
+          "url": "https://doi.org/10.1111/anae.14428"
+        },
+        {
+          "title": "Safety and recovery profile of patients after inhalational anaesthesia versus target-controlled or manual total intravenous anaesthesia: a systematic review and meta-analysis of randomised controlled trials",
+          "journal": "British Journal of Anaesthesia",
+          "year": 2025,
+          "why": "Recent evidence on TIVA vs volatile outcomes, handy for questions after the lecture.",
+          "url": "https://doi.org/10.1016/j.bja.2025.02.007"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "kind": "acad",
+      "short": "Seminar",
+      "session": "Postgraduate Seminar",
+      "topic": "Placental drug transfer: clinical impact of anaesthetic agents on fetus and neonate",
+      "read": [
+        {
+          "title": "Physiological and anatomical determinants of placental drug transfer",
+          "journal": "Journal of Physiology",
+          "year": 2026,
+          "why": "Review of how drugs cross the placenta: the physiology and anatomy behind transfer.",
+          "url": "https://doi.org/10.1113/JP289604"
+        },
+        {
+          "title": "Anaesthesia for non-obstetric surgery during pregnancy",
+          "journal": "BJA Education",
+          "year": 2023,
+          "why": "Clinical side: fetal effects of anaesthetic drugs and how to protect the fetus during surgery.",
+          "url": "https://doi.org/10.1016/j.bjae.2022.12.001"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "kind": "acad",
+      "short": "Clancon",
+      "session": "Clancon",
+      "topic": ""
+    },
+    {
+      "date": "2027-01-15",
+      "kind": "acad",
+      "short": "Group disc.",
+      "session": "Group Discussion",
+      "topic": "78-year-old with severe COPD on home O2, pulmonary hypertension with RV dysfunction, AF on warfarin (INR 3 to 1.7), for hip fracture repair within 24 h",
+      "read": [
+        {
+          "title": "Guideline for the management of hip fractures 2020: guideline by the Association of Anaesthetists",
+          "journal": "Anaesthesia",
+          "year": 2021,
+          "why": "Main read: timing of surgery, mode of anaesthesia, analgesia, anticoagulants and BCIS.",
+          "url": "https://doi.org/10.1111/anae.15291"
+        },
+        {
+          "title": "Pulmonary hypertension and its management in patients undergoing non-cardiac surgery",
+          "journal": "Anaesthesia",
+          "year": 2015,
+          "why": "For the RV dysfunction and raised PA pressure: what to avoid and how to support the RV.",
+          "url": "https://doi.org/10.1111/anae.12831"
+        },
+        {
+          "title": "Perioperative management of oral anticoagulation",
+          "journal": "BJA Education",
+          "year": 2018,
+          "why": "Warfarin, INR targets and reversal before surgery and neuraxial block.",
+          "url": "https://doi.org/10.1016/j.bjae.2018.05.007"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "acad",
+      "short": "Pro-con",
+      "session": "Pro-con Session",
+      "topic": "GA vs spinal anaesthesia for category 1 caesarean delivery",
+      "read": [
+        {
+          "title": "Obstetric Anaesthetists' Association and Difficult Airway Society guidelines for the management of difficult and failed tracheal intubation in obstetrics",
+          "journal": "Anaesthesia",
+          "year": 2015,
+          "why": "The GA side: safe obstetric GA and the failed intubation algorithms.",
+          "url": "https://doi.org/10.1111/anae.13260"
+        },
+        {
+          "title": "Choice of anaesthesia for category-1 caesarean section in women with anticipated difficult tracheal intubation: the use of decision analysis",
+          "journal": "Anaesthesia",
+          "year": 2017,
+          "why": "Head-to-head numbers: RSI about 100 s vs rapid spinal about 6 min vs awake fibreoptic about 9 min.",
+          "url": "https://doi.org/10.1111/anae.13729"
+        },
+        {
+          "title": "Anaesthetic management of obstetric emergencies",
+          "journal": "Indian Journal of Anaesthesia",
+          "year": 2018,
+          "why": "Indian perspective: categories, decision-to-delivery interval and rapid sequence spinal.",
+          "url": "https://doi.org/10.4103/ija.IJA_590_18"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "kind": "acad",
+      "short": "Journal club",
+      "session": "Journal Club",
+      "topic": "Original article (Scopus-indexed Q1/Q2 journal, 2023 onwards)"
+    },
+    {
+      "date": "2027-01-22",
+      "kind": "acad",
+      "short": "Case",
+      "session": "Case Presentation",
+      "topic": "65-year-old hypertensive chronic smoker with claudication for aorto-bifemoral bypass",
+      "read": [
+        {
+          "title": "2022 ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery",
+          "journal": "European Heart Journal",
+          "year": 2022,
+          "why": "Pre-op risk assessment for high-risk vascular surgery: tests, biomarkers and drugs to continue.",
+          "url": "https://doi.org/10.1093/eurheartj/ehac270"
+        },
+        {
+          "title": "The pathophysiology of aortic cross-clamping",
+          "journal": "Best Practice & Research Clinical Anaesthesiology",
+          "year": 2016,
+          "why": "Clamp and unclamp physiology, the core viva for aortic surgery.",
+          "url": "https://doi.org/10.1016/j.bpa.2016.07.006"
+        },
+        {
+          "title": "Pulmonary complications after open abdominal aortic surgery: a systematic review and meta-analysis",
+          "journal": "Journal of Cardiothoracic and Vascular Anesthesia",
+          "year": 2017,
+          "why": "Smoker after open aortic surgery: how common pulmonary complications are and who is at risk.",
+          "url": "https://doi.org/10.1053/j.jvca.2016.09.034"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "kind": "acad",
+      "short": "Case",
+      "session": "Case Presentation",
+      "topic": "2-day-old neonate for lumbosacral meningomyelocele repair",
+      "read": [
+        {
+          "title": "Pediatric neuroanesthesia: neural tube defects",
+          "journal": "Anesthesiology Clinics of North America",
+          "year": 2001,
+          "why": "Older but focused review of anaesthesia for neural tube defect repair (positioning, airway, latex, fluids).",
+          "url": "https://doi.org/10.1016/s0889-8537(05)70225-x"
+        },
+        {
+          "title": "Anaesthesia for urgent and emergency surgery",
+          "journal": "Early Human Development",
+          "year": 2010,
+          "why": "General principles for anaesthetising a newborn for urgent surgery.",
+          "url": "https://doi.org/10.1016/j.earlhumdev.2010.08.008"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "kind": "acad",
+      "short": "Seminar",
+      "session": "Postgraduate Seminar",
+      "topic": "Anaesthetic implications of perioperative antiplatelet and anticoagulant therapy",
+      "read": [
+        {
+          "title": "Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: ASRA evidence-based guidelines (fourth edition)",
+          "journal": "Regional Anesthesia & Pain Medicine",
+          "year": 2018,
+          "why": "The ASRA timings for neuraxial and deep blocks.",
+          "url": "https://doi.org/10.1097/AAP.0000000000000763"
+        },
+        {
+          "title": "Regional anaesthesia in patients on antithrombotic drugs: joint ESAIC/ESRA guidelines",
+          "journal": "European Journal of Anaesthesiology",
+          "year": 2022,
+          "why": "The European timings; compare with ASRA and note where they differ.",
+          "url": "https://doi.org/10.1097/EJA.0000000000001600"
+        },
+        {
+          "title": "Perioperative management of oral anticoagulation",
+          "journal": "BJA Education",
+          "year": 2018,
+          "why": "Warfarin and DOACs: stopping, bridging and restarting.",
+          "url": "https://doi.org/10.1016/j.bjae.2018.05.007"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "acad",
+      "short": "Guest lecture",
+      "session": "Guest Lecture (Integrated teaching)",
+      "topic": "Perioperative management of adult and paediatric transplant",
+      "read": [
+        {
+          "title": "The care of donors and recipients in adult living donor liver transplantation",
+          "journal": "BJA Education",
+          "year": 2022,
+          "why": "Adult side: donor and recipient care in living donor liver transplant, the commonest model in India.",
+          "url": "https://doi.org/10.1016/j.bjae.2022.06.004"
+        },
+        {
+          "title": "Anaesthesia for paediatric liver transplantation",
+          "journal": "BJA Education",
+          "year": 2026,
+          "why": "Paediatric liver transplant anaesthesia.",
+          "url": "https://doi.org/10.1016/j.bjae.2026.02.007"
+        },
+        {
+          "title": "Perioperative management of kidney transplantation in children",
+          "journal": "BJA Education",
+          "year": 2026,
+          "why": "Paediatric kidney transplant.",
+          "url": "https://doi.org/10.1016/j.bjae.2026.05.005"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "exam",
+      "short": "OSCE",
+      "session": "OSCE test / quiz",
+      "topic": "Regional anaesthesia"
     }
   ]
 }
