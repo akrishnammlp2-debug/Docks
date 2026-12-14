@@ -1,53 +1,98 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-13",
-  "title": "Saudade (Longing)",
-  "artist": "José Ferraz de Almeida Júnior",
-  "artistLife": "Brazilian, 1850-1899",
-  "year": "1899",
-  "medium": "Oil on canvas",
-  "size": "197 × 101 cm (tall and narrow, about the size of a door)",
-  "where": "Pinacoteca de São Paulo, Brazil",
-  "movement": "Brazilian Realism, late 19th century",
-  "fame": "hidden gem",
+  "date": "2026-12-14",
+  "title": "Hunters in the Snow (Winter)",
+  "artist": "Pieter Bruegel the Elder",
+  "artistLife": "Netherlandish, about 1525/30-1569",
+  "year": "1565",
+  "medium": "Oil on oak panel",
+  "size": "116.5 × 162 cm (wide, about the size of a large dining tabletop)",
+  "where": "Kunsthistorisches Museum, Vienna, Austria",
+  "movement": "Northern Renaissance, 16th century",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
-   "credit": "Pinacoteca de São Paulo, public domain (image: Wikimedia Commons)",
-   "focus": "center 30%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+   "credit": "Kunsthistorisches Museum, Vienna, public domain (image: Wikimedia Commons)"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A young woman in dark clothes leans by an open window, looking down at a photograph. She presses a black shawl to her mouth and a tear runs down her face, while a straw hat hangs on the worn wall as if its owner is not coming back. 'Saudade' is a Portuguese word for the aching longing for someone or something that is gone."
+    "p": "Three tired hunters trudge home through deep snow with their thin, weary dogs, and all they have to show for the day is one fox. Below them a whole valley opens up: villagers skating and playing on frozen ponds, a fire blazing outside an inn, and sharp mountains far away."
    },
    {
     "h": "The artist",
-    "p": "Almeida Júnior was born in the small town of Itu, in São Paulo state. He studied at the art academy in Rio, and Emperor Pedro II then paid for him to train in Paris, where he studied with the academic painter Alexandre Cabanel. He came home in 1882 and became known for painting caipiras, the country people of inland São Paulo."
+    "p": "Bruegel worked in Antwerp and later Brussels, and became famous for landscapes and scenes of peasant life. As a young man he travelled to Italy, and the Alps he saw on that journey seem to have stayed with him: flat Flanders has no mountains like these."
    },
    {
     "h": "The time",
-    "p": "Brazil had just changed enormously: slavery was abolished in 1888, and in 1889 the monarchy that had funded his studies gave way to a republic. São Paulo was growing rich on coffee. Against that rush of change, he kept turning to quiet rural rooms and ordinary people."
+    "p": "The Low Countries were ruled by the Spanish Habsburgs, and quarrels over religion were heating up towards open revolt. Antwerp was a rich trading city where merchants bought art; one of them, Niclaes Jonghelinck, ordered this as part of a series on the seasons of the year. It was also the Little Ice Age, and the winter of 1564-65 was bitterly cold."
    },
    {
     "h": "What's special",
-    "p": "He used his careful Paris training on an everyday woman, not a queen or goddess, and let a few plain objects tell the story. The cool light from the window picks her out against the warm, earthy browns. It was painted in 1899, the last year of his life: he was murdered that November by the husband of a woman he had long been in love with."
+    "p": "Instead of saints or heroes, the main subject is the season itself and how ordinary people live through it. A slope of dark trees and figures leads your eye diagonally down into the distance, while cool whites, greys and blue-greens make you feel the cold. Five paintings from the series survive, and this is the best loved."
    },
    {
     "h": "Look for",
-    "p": "Find the straw hat in the upper left. Then look at how the shawl hides her mouth, so her eyes and that single tear have to say everything."
+    "p": "Spot the inn sign that has nearly come loose, and the small fire where people are getting ready to singe a pig. Then follow the bird gliding across the sky and find the tiny skaters below it."
    }
   ],
   "source": {
-   "title": "Pinacoteca de São Paulo (Google Arts & Culture)",
-   "url": "https://artsandculture.google.com/asset/saudade-longing/7gHV1kRVIzKC2w"
+   "title": "Kunsthistorisches Museum, Vienna",
+   "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
   }
  },
  "history": [
+  {
+   "date": "2026-12-13",
+   "title": "Saudade (Longing)",
+   "artist": "José Ferraz de Almeida Júnior",
+   "artistLife": "Brazilian, 1850-1899",
+   "year": "1899",
+   "medium": "Oil on canvas",
+   "size": "197 × 101 cm (tall and narrow, about the size of a door)",
+   "where": "Pinacoteca de São Paulo, Brazil",
+   "movement": "Brazilian Realism, late 19th century",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
+    "credit": "Pinacoteca de São Paulo, public domain (image: Wikimedia Commons)",
+    "focus": "center 30%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A young woman in dark clothes leans by an open window, looking down at a photograph. She presses a black shawl to her mouth and a tear runs down her face, while a straw hat hangs on the worn wall as if its owner is not coming back. 'Saudade' is a Portuguese word for the aching longing for someone or something that is gone."
+    },
+    {
+     "h": "The artist",
+     "p": "Almeida Júnior was born in the small town of Itu, in São Paulo state. He studied at the art academy in Rio, and Emperor Pedro II then paid for him to train in Paris, where he studied with the academic painter Alexandre Cabanel. He came home in 1882 and became known for painting caipiras, the country people of inland São Paulo."
+    },
+    {
+     "h": "The time",
+     "p": "Brazil had just changed enormously: slavery was abolished in 1888, and in 1889 the monarchy that had funded his studies gave way to a republic. São Paulo was growing rich on coffee. Against that rush of change, he kept turning to quiet rural rooms and ordinary people."
+    },
+    {
+     "h": "What's special",
+     "p": "He used his careful Paris training on an everyday woman, not a queen or goddess, and let a few plain objects tell the story. The cool light from the window picks her out against the warm, earthy browns. It was painted in 1899, the last year of his life: he was murdered that November by the husband of a woman he had long been in love with."
+    },
+    {
+     "h": "Look for",
+     "p": "Find the straw hat in the upper left. Then look at how the shawl hides her mouth, so her eyes and that single tear have to say everything."
+    }
+   ],
+   "source": {
+    "title": "Pinacoteca de São Paulo (Google Arts & Culture)",
+    "url": "https://artsandculture.google.com/asset/saudade-longing/7gHV1kRVIzKC2w"
+   }
+  },
   {
    "date": "2026-12-12",
    "title": "Under the Wave off Kanagawa (The Great Wave)",
