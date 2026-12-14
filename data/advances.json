@@ -1,7 +1,120 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43167173",
+   "doi": "10.1016/j.bja.2026.10.028",
+   "added": "2026-12-14",
+   "date": "2026-12-10",
+   "title": "Sugammadex, neostigmine, and postoperative nausea and vomiting: a pre-planned secondary analysis of the SNaPP international randomised clinical trial.",
+   "journal": "Br J Anaesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "PONV",
+    "Neuromuscular block"
+   ],
+   "summary": "A planned secondary analysis of an international trial in older adults having major abdominal or thoracic surgery, comparing sugammadex with neostigmine for reversal. PONV by day 1 was almost identical (39.5% vs 39.1% of 3,473 patients assessed, risk ratio 1.01, 95% CI 0.93-1.10), with no dose effect and no subgroup that did better with either drug.",
+   "why": "It challenges the consensus-guideline advice to choose sugammadex to reduce PONV, so cost in India should not be justified on that ground."
+  },
+  {
+   "pmid": "43173129",
+   "doi": "10.1016/j.bja.2026.10.025",
+   "added": "2026-12-14",
+   "date": "2026-12-11",
+   "title": "Brachial plexus block techniques for upper limb surgery distal to the shoulder: a Bayesian network meta-analysis of randomised controlled trials.",
+   "journal": "Br J Anaesth",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional"
+   ],
+   "summary": "36 randomised trials (3,005 adults) compared five ultrasound-guided brachial plexus approaches for surgery below the shoulder. No approach was consistently best: supraclavicular ranked quickest to perform by small, uncertain margins, and axillary had faster sensory onset (about 14 minutes sooner than supraclavicular), but from only three trials with 95 patients.",
+   "why": "A ready viva answer on choosing a block for forearm and hand surgery: pick by patient factors and your own skill rather than a supposed best approach."
+  },
+  {
+   "pmid": "43171684",
+   "doi": "10.1213/ANE.0000000000008465",
+   "added": "2026-12-14",
+   "date": "2026-12-11",
+   "title": "Perioperative Pain Management With Regional Analgesic Techniques for Visceral Cancer Surgery: A Systematic Review and Meta-Analysis With a Focus on Peripheral Regional Analgesia.",
+   "journal": "Anesth Analg",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia"
+   ],
+   "summary": "57 randomised trials (4,975 adults) having open or laparoscopic abdominal cancer surgery were pooled. Peripheral blocks lowered 24-hour pain only slightly versus no block or sham (about 0.6-0.7 points out of 10), and may give about 1 point more pain on movement than an epidural, on very low-certainty evidence.",
+   "why": "Fascial plane blocks should not be presented as equal to an epidural for major abdominal cancer surgery."
+  },
+  {
+   "pmid": "43171683",
+   "doi": "10.1213/ANE.0000000000008500",
+   "added": "2026-12-14",
+   "date": "2026-12-11",
+   "title": "Regional Anesthesia and Analgesia Techniques After Kidney Transplantation: A Systematic Review and Network Meta-analysis.",
+   "journal": "Anesth Analg",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia",
+    "Renal"
+   ],
+   "summary": "20 randomised trials (1,271 adults) of regional analgesia after kidney transplant were compared. Blocks reduced 24-hour pain versus sham (about 1.4 points out of 10, three trials) but not clearly versus intravenous PCA, and no technique could be named as best; graft outcome data were sparse and certainty was mostly low.",
+   "why": "Useful when planning analgesia for renal transplant, where NSAIDs are avoided and opioid choice is limited."
+  },
+  {
+   "pmid": "43172131",
+   "doi": "10.1016/j.jclinane.2026.112403",
+   "added": "2026-12-14",
+   "date": "2026-12-11",
+   "title": "Parasternal intercostal plane block combined with serratus anterior plane block versus parasternal intercostal plane block plus systemic morphine for postoperative analgesia after cardiac surgery via median sternotomy: A randomized controlled trial.",
+   "journal": "J Clin Anesth",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Analgesia",
+    "Cardiac"
+   ],
+   "summary": "69 adults having sternotomy all got bilateral parasternal blocks, plus either a serratus anterior block on the chest drain side or a fixed dose of IV morphine 0.1 mg/kg. The serratus group had less drain-site pain and needed less rescue morphine in 24 hours (median 8 vs 32 mg), though general resting pain at 12 and 24 hours favoured the morphine group, and the fixed morphine dose in one arm only clouds the comparison.",
+   "why": "Shows that parasternal blocks miss the chest drain sites, and why unequal co-analgesia between arms should be spotted when appraising a trial."
+  },
+  {
+   "pmid": "43167983",
+   "doi": "10.1093/ajrccm/aamag668",
+   "added": "2026-12-14",
+   "date": "2026-12-11",
+   "title": "Positive end-expiratory pressure titration with electrical impedance tomography versus low PEEP/FiO2 table for patients with acute respiratory distress syndrome: the PET multicenter randomized trial.",
+   "journal": "Am J Respir Crit Care Med",
+   "type": "RCT",
+   "area": "Critical care",
+   "tags": [
+    "ARDS",
+    "Ventilation"
+   ],
+   "summary": "676 ventilated ARDS patients in 17 Chinese ICUs had PEEP set either by electrical impedance tomography or by the low PEEP/FiO2 table. 28-day mortality was the same (30.4% vs 30.0%), ICU stay and ventilator-free days did not differ, and the tomography group had higher plateau and driving pressures at 1 hour.",
+   "why": "The simple, free PEEP/FiO2 table remains a sound default where this expensive monitor is not available."
+  },
+  {
+   "pmid": "43167898",
+   "doi": "10.1186/s13054-026-05952-8",
+   "added": "2026-12-14",
+   "date": "2026-12-10",
+   "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+   "journal": "Crit Care",
+   "type": "RCT",
+   "area": "Critical care",
+   "tags": [
+    "Acid-base",
+    "Pharmacology"
+   ],
+   "summary": "100 adults with diabetic ketoacidosis at one US hospital received IV thiamine 200 mg or placebo every 12 hours for 2 days. The rise in bicarbonate over 24 hours (the primary outcome) and insulin duration did not differ, while ICU stay was shorter with thiamine (median 1.2 vs 1.5 days).",
+   "why": "Thiamine is cheap, but a secondary outcome from a single small trial is not enough to make it routine in DKA."
+  },
   {
    "pmid": "43158489",
    "doi": "10.1097/ALN.0000000000006371",
