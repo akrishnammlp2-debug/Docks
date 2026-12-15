@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-14",
-  "topic": "houseplants",
-  "topicName": "Houseplants",
+  "date": "2026-12-15",
+  "topic": "cats",
+  "topicName": "Cats",
   "kind": "article",
-  "title": "Your money plant's leaf veins draw a maths map",
-  "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
+  "title": "Your cat's 'cuddle hormone' seems to track yours",
+  "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
   "source": {
-   "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
+   "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
+   "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
    "credit": "Author and licence on the file page (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-14",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "article",
+   "title": "Your money plant's leaf veins draw a maths map",
+   "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
+   "source": {
+    "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
+    "credit": "Author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-13",
    "topic": "fountain-pens",
@@ -300,18 +317,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
     "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "topic": "superheroes",
-   "topicName": "Superheroes (DC & Marvel)",
-   "kind": "fact",
-   "title": "Captain America punched Hitler a year before Pearl Harbor",
-   "text": "Captain America Comics #1 went on sale on 20 December 1940, with a March 1941 cover date. Its cover showed the hero punching Adolf Hitler, a full year into World War II but about a year before the attack on Pearl Harbor. The issue sold nearly a million copies, yet creators Joe Simon and Jack Kirby also got a pile of threatening letters. Menacing groups loitered outside their office, so police protection was posted, and New York's mayor Fiorello La Guardia personally called to back them.",
-   "source": {
-    "title": "Captain America Comics (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Captain_America_Comics"
    }
   }
  ]
