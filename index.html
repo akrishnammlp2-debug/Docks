@@ -2507,7 +2507,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.58 · Ticks from chat';
+const APP_VERSION = '6.58.1 · Ticks from chat';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -8322,7 +8322,7 @@ async function privateSync(manual) {
     if (cfg.token) { try { const dr = await fetch('keys/devices.json', { cache: 'no-cache' }); paired = dr.ok ? await dr.json() : null; } catch (_) {} }
     const files = idx.files || [];
     const txts = await Promise.all(files.map(async f => { const er = await fetch('data/private/' + encodeURIComponent(f), { cache: 'no-cache' }); if (!er.ok) throw new Error(f + ': HTTP ' + er.status); return er.text(); }));
-    const all = idxTxt + '\n' + txts.join('\n') + '\n' + JSON.stringify(paired) + '|' + device.kid + '|' + !!cfg.token; const sig = all.length + '.' + fnv(all);
+    const all = idxTxt + '\n' + txts.join('\n') + '\n' + JSON.stringify(paired) + '|' + device.kid + '|' + !!cfg.token + '|' + APP_VERSION; /* v6.58: a new app version opens the locked files once, so new kinds of data (like habit ticks) aren't skipped */ const sig = all.length + '.' + fnv(all);
     let lastSig = ''; try { lastSig = localStorage.getItem(PRIV_SIG) || ''; } catch (_) {}
     if (!manual && lastSig === sig && state.private && state.private.synced) { quiet = syncState.status === 'ok'; syncState = { ...syncState, status: 'ok', at: nowISO() }; return; }
     for (let fi = 0; fi < files.length; fi++) {
