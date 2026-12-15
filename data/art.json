@@ -1,52 +1,97 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-14",
-  "title": "Hunters in the Snow (Winter)",
-  "artist": "Pieter Bruegel the Elder",
-  "artistLife": "Netherlandish, about 1525/30-1569",
-  "year": "1565",
-  "medium": "Oil on oak panel",
-  "size": "116.5 × 162 cm (wide, about the size of a large dining tabletop)",
-  "where": "Kunsthistorisches Museum, Vienna, Austria",
-  "movement": "Northern Renaissance, 16th century",
-  "fame": "famous",
+  "date": "2026-12-15",
+  "title": "Raja Balwant Singh Looking at a Painting",
+  "artist": "Nainsukh",
+  "artistLife": "Indian (from Guler, Himachal Pradesh), about 1710-1778",
+  "year": "about 1745-1750",
+  "medium": "Opaque watercolour and gold on paper",
+  "size": "21 × 30 cm (about the size of a sheet of A4 paper)",
+  "where": "Museum Rietberg, Zurich, Switzerland",
+  "movement": "Pahari miniature painting (the Indian hill courts), 18th century",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
-   "credit": "Kunsthistorisches Museum, Vienna, public domain (image: Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg",
+   "credit": "Museum Rietberg, Zurich, public domain (image: Wikimedia Commons)"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "Three tired hunters trudge home through deep snow with their thin, weary dogs, and all they have to show for the day is one fox. Below them a whole valley opens up: villagers skating and playing on frozen ponds, a fire blazing outside an inn, and sharp mountains far away."
+    "p": "A small hill ruler, Balwant Singh of Jasrota, studies a picture of Krishna with great attention while his hookah stands by and musicians play. Behind him the painter himself leans forward politely, waiting to hear what his patron thinks. It is a painting about the moment of showing someone your painting."
    },
    {
     "h": "The artist",
-    "p": "Bruegel worked in Antwerp and later Brussels, and became famous for landscapes and scenes of peasant life. As a young man he travelled to Italy, and the Alps he saw on that journey seem to have stayed with him: flat Flanders has no mountains like these."
+    "p": "Nainsukh was born in Guler, the younger son of the painter Pandit Seu, and learnt the craft in the family workshop alongside his brother Manaku. Around 1740 he moved to Jasrota, where he worked for Balwant Singh for many years and even went with him into exile. After his patron died in 1763, he moved on to the court of Basohli."
    },
    {
     "h": "The time",
-    "p": "The Low Countries were ruled by the Spanish Habsburgs, and quarrels over religion were heating up towards open revolt. Antwerp was a rich trading city where merchants bought art; one of them, Niclaes Jonghelinck, ordered this as part of a series on the seasons of the year. It was also the Little Ice Age, and the winter of 1564-65 was bitterly cold."
+    "p": "Mughal power was weakening, and artists and ideas from the imperial style were finding homes in the small kingdoms of the Himalayan foothills. After Nadir Shah of Persia took Delhi in 1739, trade shifted through the hills and helped those states prosper. Balwant Singh was a very minor prince, so life around him was less formal, and Nainsukh could paint everyday moments."
    },
    {
     "h": "What's special",
-    "p": "Instead of saints or heroes, the main subject is the season itself and how ordinary people live through it. A slope of dark trees and figures leads your eye diagonally down into the distance, while cool whites, greys and blue-greens make you feel the cold. Five paintings from the series survive, and this is the best loved."
+    "p": "Nainsukh blended the careful, lifelike observation of Mughal painting with the hill tradition he grew up in. Instead of gods or grand court ceremony, he gives us a quiet, personal scene that feels almost like a snapshot. It is also rare and charming to see an artist put himself into the picture, face to face with the worry of being judged."
    },
    {
     "h": "Look for",
-    "p": "Spot the inn sign that has nearly come loose, and the small fire where people are getting ready to singe a pig. Then follow the bird gliding across the sky and find the tiny skaters below it."
+    "p": "Find Nainsukh bowing slightly behind his patron, and the little picture of Krishna that has all of Balwant Singh's attention. Then notice the hookah wrapped in cloth and the leafy trees beyond the porch."
    }
   ],
   "source": {
-   "title": "Kunsthistorisches Museum, Vienna",
-   "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
+   "title": "The Metropolitan Museum of Art (record of the Museum Rietberg's painting, once on loan)",
+   "url": "https://www.metmuseum.org/art/collection/search/76038"
   }
  },
  "history": [
+  {
+   "date": "2026-12-14",
+   "title": "Hunters in the Snow (Winter)",
+   "artist": "Pieter Bruegel the Elder",
+   "artistLife": "Netherlandish, about 1525/30-1569",
+   "year": "1565",
+   "medium": "Oil on oak panel",
+   "size": "116.5 × 162 cm (wide, about the size of a large dining tabletop)",
+   "where": "Kunsthistorisches Museum, Vienna, Austria",
+   "movement": "Northern Renaissance, 16th century",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+    "credit": "Kunsthistorisches Museum, Vienna, public domain (image: Wikimedia Commons)"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "Three tired hunters trudge home through deep snow with their thin, weary dogs, and all they have to show for the day is one fox. Below them a whole valley opens up: villagers skating and playing on frozen ponds, a fire blazing outside an inn, and sharp mountains far away."
+    },
+    {
+     "h": "The artist",
+     "p": "Bruegel worked in Antwerp and later Brussels, and became famous for landscapes and scenes of peasant life. As a young man he travelled to Italy, and the Alps he saw on that journey seem to have stayed with him: flat Flanders has no mountains like these."
+    },
+    {
+     "h": "The time",
+     "p": "The Low Countries were ruled by the Spanish Habsburgs, and quarrels over religion were heating up towards open revolt. Antwerp was a rich trading city where merchants bought art; one of them, Niclaes Jonghelinck, ordered this as part of a series on the seasons of the year. It was also the Little Ice Age, and the winter of 1564-65 was bitterly cold."
+    },
+    {
+     "h": "What's special",
+     "p": "Instead of saints or heroes, the main subject is the season itself and how ordinary people live through it. A slope of dark trees and figures leads your eye diagonally down into the distance, while cool whites, greys and blue-greens make you feel the cold. Five paintings from the series survive, and this is the best loved."
+    },
+    {
+     "h": "Look for",
+     "p": "Spot the inn sign that has nearly come loose, and the small fire where people are getting ready to singe a pig. Then follow the bird gliding across the sky and find the tiny skaters below it."
+    }
+   ],
+   "source": {
+    "title": "Kunsthistorisches Museum, Vienna",
+    "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
+   }
+  },
   {
    "date": "2026-12-13",
    "title": "Saudade (Longing)",
