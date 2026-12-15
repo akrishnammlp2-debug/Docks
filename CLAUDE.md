@@ -174,7 +174,7 @@ It is built only for her and will never be monetised.
 - Top bar is three icons each side with the title (Today / season) dead centre: left = avatar, cart, wallet; right = reading mode, search, +. Columns are `minmax(0,1fr) auto minmax(0,1fr)` so the title stays centred. A new top-bar icon must keep both sides equal. Test: `tools/checks/topbar_even_test.py`.
 
 ## Pause habits (v6.38, 30 Nov 2026)
-- A habit can be paused (`h.paused` = date) from Edit habits (pause box) and resumed from This month (`hab-pause`) or by unticking. `HABITS()` = active habits only (Today, notifications, month ring, plant); `HABITS_ALL()` includes paused ones (edit sheet, paused list). She paused creatine (no plans to buy it). Test: `tools/checks/habit_pause_test.py`.
+- A habit can be paused (`h.paused` = date) from Edit habits (pause box) and resumed from This month (`hab-pause`) or by unticking. `HABITS()` = active habits only (Today, notifications, month ring, plant); `HABITS_ALL()` includes paused ones (edit sheet, paused list). She paused creatine on 30 Nov, then resumed it herself (corrected 15 Dec 2026: it is active). Test: `tools/checks/habit_pause_test.py`.
 
 ## Away posting (v6.39, 1 Dec 2026)
 - She is on a **district OBG posting 1–31 Dec 2026** (`data/posting.json`: dates only, no colleagues). While today is inside from → to and `settings.postingOn` is on: OT list and SLCM step aside (`postPaused('ot'|'slcm')`): tab bar shows **Posting** (roster tab) instead of OT list (`TBP()`), side menu hides OT list and SLCM cases, reminders whose title has "SLCM" pause (`REMS()`; never deleted), OT/cases tiles hide on Today. Everything returns by itself after `to`. Never remove SLCM records.
@@ -219,3 +219,8 @@ It is built only for her and will never be monetised.
 - **Sessions are logged on the day they started** (`logDateFor`: an older day = start + minutes, kept inside that day).
 - Topic History rows have a day picker (`.lg-date`, `data-logdate`) to move a logged session to another day (keeps the time).
 - Test: `tools/checks/shared_timer_test.py`.
+
+## Ticks from chat (v6.58, 15 Dec 2026)
+- When she says in chat she did some habits, lock them: plain `{app:'study-desk-private', updated, habitTicks:{ticks:[{id, h: habit id, d: YYYY-MM-DD, at}]}}` → `node tools/lock.mjs lock <plain.json> habit-ticks` (one file, replaced each time; keep only the last 7 days of ticks in it). Plain file outside the repo, never committed.
+- Habit ids: m-sun Sunscreen, m-face Wash face, m-balcony Balcony plants, m-living Living room plants, m-creatine Creatine; night h-brush, h-floss, h-supp, h-moist, h-water (plus any she added in `state.habits`, which Claude can't see). If her words don't clearly match a habit, ask.
+- `chatTicksApply()` (after private sync) ticks each one once (`state.chatTicks[id]`, synced), last 7 days only, never future days; toast "Claude ticked …" with Undo. Switch `settings.chatTickOn`. Test: `tools/checks/chat_ticks_test.py`.
