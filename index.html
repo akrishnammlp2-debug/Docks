@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap"></noscript>
 <style>
 /* Look carried over from EverythingEverywhere: each section wears an anaesthesia syringe-label colour.
    Today = induction yellow, Study = antiemetic salmon, To-do = local-anaesthetic grey, Academics = opioid blue,
@@ -1030,6 +1030,15 @@ body,button,input,select,textarea,td,th,.r-t,.r-s,.c-t,.c-s,.c-big,.bk-t,.read-i
 .gb-sa{font-family:"Noto Serif Devanagari","Tiro Devanagari Sanskrit",serif;font-size:14px;line-height:1.45;color:#FFE9C9}
 .gb-tr{font-size:13.5px;line-height:1.38;color:#FFF6EE;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .gb-more{margin-top:auto;align-self:flex-start;font-size:13px;font-weight:600;color:#3B2A5C;background:#FFE9C9;border-radius:999px;padding:6px 12px}
+/* v6.60 (16 Dec 2026): her ask — verse centred, Sanskrit bigger and bold, Read more easier to see and never cut off (gitaFit) */
+.tban.gb .tban-b{align-items:center;justify-content:safe center;text-align:center;gap:6px;padding:14px 18px 14px}
+.gb-t{font-size:15px;opacity:.95}
+.gb-sa{font-size:clamp(15px,4.3vw,18px);font-weight:700;line-height:1.5;color:#FFE3B3;letter-spacing:.01em;text-shadow:0 0 14px rgba(255,214,150,.45),0 1px 2px rgba(0,0,0,.35);margin:2px 0}
+.gb-tr{font-size:13px;line-height:1.38;opacity:.92;-webkit-line-clamp:var(--gb-lines,2);max-width:34em}
+.gb-tr.gb-none{display:none}
+.gb-more{margin-top:4px;align-self:center;flex:none;font-size:13.5px;font-weight:700;color:#2E1F4A;background:#FFF3DC;border:1.5px solid #fff;border-radius:999px;padding:7px 18px;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+.gb-more::after{content:" ›"}
+#page .tban.gb .tban-b .gb-more{color:#2E1F4A!important}/* dark mode's "#page button{color:inherit}" made the text pale on the pale button */
 body.no-anim .tban.gb .tban-f,body.no-anim .tban.gb .tban-b{transition:none!important}
 @media (prefers-reduced-motion:reduce){.tban.gb .tban-f,.tban.gb .tban-b{transition:none!important}}
 .gs-sa{font-family:"Noto Serif Devanagari","Tiro Devanagari Sanskrit",serif;font-size:17px;line-height:1.6;margin:6px 0 2px;color:inherit}
@@ -2532,7 +2541,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.59 · Gita banner';
+const APP_VERSION = '6.60 · Gita centred';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -3333,6 +3342,14 @@ const gitaSort = V => V.slice().sort((a, b) => a.ch - b.ch || parseInt(a.v, 10) 
 function gitaToday() { const V = GITA(); if (!V) return null; return V.reduce((a, b) => (b.date > a.date ? b : a)); }
 function gitaBack(g) {
   return `<div class="tban-b" data-act="ban-flip" role="button" tabindex="0" aria-hidden="${!banFlip}" aria-label="Flip back to the picture"><span class="gb-eb">🪷 Bhagavad Gita · ${esc(g.ch + '.' + g.v)}</span><span class="gb-t">${esc(g.title)}</span><span class="gb-sa">${(g.sa || []).map(x => esc(x)).join('<br>')}</span><span class="gb-tr">${esc(g.tr || '')}</span><button type="button" class="gb-more" data-act="gita-open" data-id="${esc(g.id)}">Read more</button></div>`; }
+/* v6.60: keep Read more fully inside the banner: fewer translation lines (2 → 1 → hidden) until it fits. Runs after render and on resize. */
+function gitaFit() { const b = document.querySelector('.tban.gb .tban-b'); if (!b) return; const tr = b.querySelector('.gb-tr'), m = b.querySelector('.gb-more'), sa = b.querySelector('.gb-sa'); if (!tr || !m) return;
+  const fits = () => b.getBoundingClientRect().height === 0 || b.scrollHeight <= b.clientHeight + 1 && m.getBoundingClientRect().bottom <= b.getBoundingClientRect().bottom - 8;
+  tr.classList.remove('gb-none'); if (sa) sa.style.fontSize = '';
+  for (const n of [2, 1, 0]) { if (n) tr.style.setProperty('--gb-lines', n); else tr.classList.add('gb-none'); if (fits()) return; }
+  if (sa) for (let f = parseFloat(getComputedStyle(sa).fontSize) - 1; f >= 12 && !fits(); f--) sa.style.fontSize = f + 'px'; }
+addEventListener('resize', () => { try { gitaFit(); } catch (_) {} });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { try { gitaFit(); } catch (_) {} });
 function gitaSheet(id) { const V = gitaSort(GITA() || []); const k = V.findIndex(x => x.id === id); const g = V[k]; if (!g) return; const pv = V[k - 1], nx = V[k + 1];
   openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>Bhagavad Gita</h2><button type="button" class="link strong" data-act="close">Done</button></div>
     <p class="c-s">Chapter ${g.ch} · Verse ${esc(g.v)}${g.id === (gitaToday() || {}).id ? ' · today' : ''}</p><h3 class="rc-t">${esc(g.title)}</h3>
@@ -5448,7 +5465,7 @@ function render() { try { fudgeCheck(); } catch (_) {} try { addParam(); } catch
   if (keepY !== null) { pg.scrollTop = keepPg; window.scrollTo(0, keepY); requestAnimationFrame(() => window.scrollTo(0, keepY)); [...pg.querySelectorAll('.strip,.hab-row,.otw')].forEach((e, i) => { if (strips[i]) e.scrollLeft = strips[i]; }); }
   render.lastTab = tab;
   if (false) $('dock').innerHTML = DOCK.map(k => `<button type="button" data-act="tab" data-tab="${k}" style="--c:var(--f-${k})" aria-label="${SECS[k]}"${k === tab ? ' aria-current="page"' : ''}>${svg(k)}<span>${DOCK_LABEL[k]}</span></button>`).join('');
-  renderTabbar(); festFx(); cartBadge(); nbtCheck(); popApply(); try { heatPaint(pg); } catch (_) {}
+  renderTabbar(); festFx(); cartBadge(); nbtCheck(); popApply(); try { heatPaint(pg); } catch (_) {} try { gitaFit(); } catch (_) {}
   { const hr = new Date().getHours(); document.body.classList.toggle('night-tint', state.settings.nightTintOn !== false && (hr >= 22 || hr < 6 || !!quietNow())); }
   if (drawerShown()) renderDrawer(); else render.drawerStale = true;
   if (tab === 'nba') { const s = $('nba-strip'), on = s && s.querySelector('[aria-pressed="true"]'); if (on) s.scrollLeft = on.offsetLeft - s.clientWidth / 2; }

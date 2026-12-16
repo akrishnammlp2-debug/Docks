@@ -43,6 +43,13 @@ async def main():
                     # back face fits inside the banner
                     ok(await pg.evaluate("(() => { const b = document.querySelector('.tban-b'), m = b.querySelector('.gb-more'); return m.getBoundingClientRect().bottom <= b.getBoundingClientRect().bottom + 1; })()"), tag + ': Read more fits inside the banner')
                     await pg.screenshot(path=str(SHOTS / f'back-{scheme}-{w}.png'), clip={'x': 0, 'y': 0, 'width': w, 'height': 380})
+                    # v6.60: centred, bold Sanskrit; a long 4-line verse still keeps Read more inside
+                    ok(await pg.evaluate("(() => { const b = document.querySelector('.tban-b'), sa = b.querySelector('.gb-sa'), m = b.querySelector('.gb-more'); const br = b.getBoundingClientRect(), mr = m.getBoundingClientRect(); return getComputedStyle(b).textAlign === 'center' && parseInt(getComputedStyle(sa).fontWeight) >= 700 && Math.abs((mr.left + mr.right) / 2 - (br.left + br.right) / 2) < 3; })()"), tag + ': verse centred, Sanskrit bold, Read more centred')
+                    ok(await pg.evaluate("getComputedStyle(document.querySelector('.gb-more')).color === 'rgb(46, 31, 74)'"), tag + ': Read more text is dark on its light button')
+                    await pg.evaluate("(() => { const v = state.private.gita.verses.find(x => x.id === '6.26'); v.sa = ['श्रीभगवानुवाच ।','पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः ।','नानाविधानि दिव्यानि नानावर्णाकृतीनि च ॥५॥']; v.title = 'A Very Long Title For The Vision Of The Universal Form Of The Lord'; render(); })()"); await pg.wait_for_timeout(400)
+                    ok(await pg.evaluate("(() => { const b = document.querySelector('.tban-b'), m = b.querySelector('.gb-more'); return m.getBoundingClientRect().bottom <= b.getBoundingClientRect().bottom + 1; })()"), tag + ': long verse: Read more still inside the banner')
+                    await pg.screenshot(path=str(SHOTS / f'back-long-{scheme}-{w}.png'), clip={'x': 0, 'y': 0, 'width': w, 'height': 380})
+                    await pg.evaluate("state.private.gita.verses = " + V + "; render(); 0"); await pg.wait_for_timeout(300)
                     await pg.click('.gb-more'); await pg.wait_for_timeout(500)
                     s = await pg.evaluate("document.getElementById('sheet-body').innerText")
                     ok('Word by word' in s and 'Takeaway' in s and '2 of 2' in s, tag + ': Read more opens the verse sheet')
