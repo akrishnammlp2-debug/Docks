@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-15",
-  "topic": "cats",
-  "topicName": "Cats",
-  "kind": "article",
-  "title": "Your cat's 'cuddle hormone' seems to track yours",
-  "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
+  "date": "2026-12-16",
+  "topic": "cooking",
+  "topicName": "Cooking & nutrition",
+  "kind": "fact",
+  "title": "Cooled, reheated rice can ease the sugar spike",
+  "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
   "source": {
-   "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
-   "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
+   "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
-   "credit": "Author and licence on the file page (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
+   "credit": "See file page for author and licence (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-15",
+   "topic": "cats",
+   "topicName": "Cats",
+   "kind": "article",
+   "title": "Your cat's 'cuddle hormone' seems to track yours",
+   "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
+   "source": {
+    "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
+    "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
+    "credit": "Author and licence on the file page (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-14",
    "topic": "houseplants",
@@ -300,23 +317,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
     "credit": "George Chernilevsky (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "topic": "nature",
-   "topicName": "Nature",
-   "kind": "article",
-   "title": "Europe's 'ancient forests' may have been open meadows",
-   "text": "A new study in Biological Conservation, led by Szymon Czyżewski and Jens-Christian Svenning at Aarhus University, pulls together fossil pollen, charcoal from ancient wildfires, chemistry in animal teeth and bones, fossil insects and ancient DNA from sediments. Its picture is surprising: for roughly 20 million years Europe was a shifting patchwork of scattered trees, open woodland, grassland and wildflower meadows, not one unbroken dark forest. Elephants, rhinoceroses, aurochs and bison kept the land open by grazing and trampling. The authors argue that today's dense forests are a fairly recent development, and that farmland species like larks and the European hamster may have evolved in those ancient open woodlands.",
-   "source": {
-    "title": "Scientists discover Europe's ancient forests were nothing like we imagined (ScienceDaily, Aarhus University)",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261104012333.htm"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/European_bison_(Bison_bonasus)_male_Białowieza.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_male_Białowieza.jpg",
-    "credit": "Charles J Sharp, CC BY-SA 4.0 (Wikimedia Commons)"
    }
   }
  ]
