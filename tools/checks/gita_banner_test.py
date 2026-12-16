@@ -30,7 +30,7 @@ async def main():
                     pg = await ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
                     await pg.goto('http://localhost:8782/index.html'); await pg.wait_for_timeout(1500)
                     tag = f'{scheme} {w}px'
-                    ok(await pg.evaluate("mergePrivate(null, {gita: {verses: [1]}}).gita.verses.length === 1"), tag + ': mergePrivate keeps gita')
+                    ok(await pg.evaluate("mergePrivate(mergePrivate(null, {gita: {verses: [{id:'a'}]}}), {gita: {verses: [{id:'b'},{id:'a'}]}}).gita.verses.length === 2"), tag + ': mergePrivate keeps gita')
                     ok(await pg.evaluate("!document.querySelector('.tban.gb') && !!document.querySelector('.tban')"), tag + ': no verses → plain banner')
                     await pg.evaluate("state.private = {...(state.private||{}), gita: {verses: " + V + "}}; goTab('today'); closeSheet(); 0"); await pg.wait_for_timeout(500)
                     ok(await pg.evaluate("gitaToday().id === '6.26'"), tag + ': newest email verse is today\'s')

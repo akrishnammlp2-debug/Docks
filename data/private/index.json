@@ -33,7 +33,9 @@
   "cases.enc.json",
   "catfood.enc.json",
   "gcal.enc.json",
-  "gita.enc.json",
+  "gita-2026-10.enc.json",
+  "gita-2026-11.enc.json",
+  "gita-2026-12.enc.json",
   "habit-ticks.enc.json",
   "money-live.enc.json",
   "money.enc.json",
@@ -53,5 +55,5 @@
   "thesis-2026-12-10.enc.json",
   "thesis-seq.enc.json"
  ],
- "updated": "2026-12-16T09:51:27.190Z"
+ "updated": "2026-12-16T09:56:35.001Z"
 }
