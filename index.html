@@ -1012,6 +1012,31 @@ body,button,input,select,textarea,td,th,.r-t,.r-s,.c-t,.c-s,.c-big,.bk-t,.read-i
 .tban .hello-s{font-size:12.5px!important;text-shadow:none!important}
 .paw{width:17px;height:17px;flex:none;fill:#fff;opacity:.95}
 
+/* v6.59 (16 Dec 2026): Bhagavad Gita verse on the back of the Today banner (tap to flip) */
+.tban.gb{perspective:1400px;overflow:visible;box-shadow:none;background:none!important}
+.tban.gb .tban-f,.tban.gb .tban-b{position:absolute;inset:0;border-radius:26px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .6s cubic-bezier(.3,.7,.3,1);box-shadow:var(--tile-shadow)}
+.tban.gb .tban-f{display:flex;align-items:flex-end;cursor:pointer}
+.tban.gb .tban-f.tban-day{background:linear-gradient(180deg,#9CC9EF,#D6EAF6 72%)}.tban.gb .tban-f.tban-dawn{background:linear-gradient(180deg,#5B6FA8,#E9A9A0 75%)}.tban.gb .tban-f.tban-dusk{background:linear-gradient(180deg,#45507F,#E7A27A 78%)}.tban.gb .tban-f.tban-night{background:linear-gradient(180deg,#0E1428,#2A3866 82%)}
+.tban.gb .tban-f::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 65%,rgba(0,0,0,.25))}
+.tban.gb .tban-txt{position:relative;z-index:2}
+.tban.gb .tban-b{transform:rotateY(-180deg);background:linear-gradient(160deg,#3B2A5C 0%,#6B3A6E 55%,#A2546A 100%);color:#FFF6EE;padding:14px 16px 12px;display:flex;flex-direction:column;gap:5px;cursor:pointer;text-align:left}
+.tban.gb::after{display:none}
+.tban.gb .tban-f,.tban.gb .tban-b{transition:transform .6s cubic-bezier(.3,.7,.3,1),visibility 0s linear .3s}
+.tban.gb .tban-b{visibility:hidden}
+.tban.gb.flip .tban-f{transform:rotateY(180deg);visibility:hidden}.tban.gb.flip .tban-b{transform:rotateY(0);visibility:visible}
+.tban.gb .tban-flipic{position:absolute;z-index:3;right:12px;bottom:12px;width:30px;height:30px;border-radius:999px;display:grid;place-items:center;background:rgba(10,14,24,.36);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:15px}
+.gb-eb{font-size:12px;font-weight:600;letter-spacing:.02em;color:#F6D9B8}
+.gb-t{font-size:16px;font-weight:700;line-height:1.2;color:#fff}
+.gb-sa{font-family:"Noto Serif Devanagari","Tiro Devanagari Sanskrit",serif;font-size:14px;line-height:1.45;color:#FFE9C9}
+.gb-tr{font-size:13.5px;line-height:1.38;color:#FFF6EE;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gb-more{margin-top:auto;align-self:flex-start;font-size:13px;font-weight:600;color:#3B2A5C;background:#FFE9C9;border-radius:999px;padding:6px 12px}
+body.no-anim .tban.gb .tban-f,body.no-anim .tban.gb .tban-b{transition:none!important}
+@media (prefers-reduced-motion:reduce){.tban.gb .tban-f,.tban.gb .tban-b{transition:none!important}}
+.gs-sa{font-family:"Noto Serif Devanagari","Tiro Devanagari Sanskrit",serif;font-size:17px;line-height:1.6;margin:6px 0 2px;color:inherit}
+.gs-ia{font-style:italic;font-size:14px;line-height:1.5;opacity:.8;margin:0 0 10px}
+.gs-tr{font-size:15.5px;line-height:1.5;margin:0 0 6px}
+.gs-dec{display:flex;flex-direction:column;gap:5px;margin:0;padding:0;list-style:none;font-size:14px}.gs-dec b{font-weight:600}
+.gs-nav{display:flex;justify-content:space-between;gap:8px;margin:14px 0 4px}
 /* habits */
 .habc{gap:8px}
 .hab-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:2px}
@@ -2507,7 +2532,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.58.1 · Ticks from chat';
+const APP_VERSION = '6.59 · Gita banner';
 const KEY = 'studydesk.v1';
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
@@ -3297,11 +3322,34 @@ function wxChip() {
 function gTile(tab, tint, ico, val, lab, ringHTML) {
   return `<button class="gt" type="button" data-act="goto" data-tab="${tab}" style="--tb:var(--t-${tint});--ti:var(--t-${tint}-i)">${ringHTML || `<span class="gt-i" aria-hidden="true">${ico}</span>`}<span class="gt-v">${val}</span><span class="gt-l">${lab}</span></button>`;
 }
+/* v6.59 (16 Dec 2026): Bhagavad Gita verse of the day on the back of the Today banner. Verses come from her
+   Bhagavad Gita Daily (Substack) emails, locked privately (file gita: {gita: {updated, verses: [{id, ch, v, title, date,
+   url, sa[], iast[], tr, sub, dec[], take}]}}) because the commentary is the author's. Tap the banner to flip;
+   "Read more" opens the full verse with word meanings and prev/next. Switch: settings.gitaOn. */
+let banFlip = false;
+const GITA = () => { const g = (state.private || {}).gita; return g && Array.isArray(g.verses) && g.verses.length ? g.verses : null; };
+const gitaOn = () => state.settings.gitaOn !== false && !!GITA();
+const gitaSort = V => V.slice().sort((a, b) => a.ch - b.ch || parseInt(a.v, 10) - parseInt(b.v, 10));
+function gitaToday() { const V = GITA(); if (!V) return null; return V.reduce((a, b) => (b.date > a.date ? b : a)); }
+function gitaBack(g) {
+  return `<div class="tban-b" data-act="ban-flip" role="button" tabindex="0" aria-hidden="${!banFlip}" aria-label="Flip back to the picture"><span class="gb-eb">🪷 Bhagavad Gita · ${esc(g.ch + '.' + g.v)}</span><span class="gb-t">${esc(g.title)}</span><span class="gb-sa">${(g.sa || []).map(x => esc(x)).join('<br>')}</span><span class="gb-tr">${esc(g.tr || '')}</span><button type="button" class="gb-more" data-act="gita-open" data-id="${esc(g.id)}">Read more</button></div>`; }
+function gitaSheet(id) { const V = gitaSort(GITA() || []); const k = V.findIndex(x => x.id === id); const g = V[k]; if (!g) return; const pv = V[k - 1], nx = V[k + 1];
+  openSheet(`<div class="sheet-in"><div class="sheet-head"><span></span><h2>Bhagavad Gita</h2><button type="button" class="link strong" data-act="close">Done</button></div>
+    <p class="c-s">Chapter ${g.ch} · Verse ${esc(g.v)}${g.id === (gitaToday() || {}).id ? ' · today' : ''}</p><h3 class="rc-t">${esc(g.title)}</h3>
+    <p class="gs-sa">${(g.sa || []).map(x => esc(x)).join('<br>')}</p><p class="gs-ia">${(g.iast || []).map(x => esc(x)).join('<br>')}</p>
+    <p class="gs-tr">“${esc(g.tr || '')}”</p>
+    ${g.take ? `<h3 class="sh">Takeaway${g.sub ? ' · ' + esc(g.sub) : ''}</h3><p class="c-s">${esc(g.take)}</p>` : ''}
+    ${(g.dec || []).length ? `<h3 class="sh">Word by word</h3><ul class="gs-dec">${moreCut('gitadec', g.dec, 5).map(x => { const m = x.split(/:\s*/); return `<li>${m.length > 1 ? `<b>${esc(m[0])}</b>: ${esc(m.slice(1).join(': '))}` : esc(x)}</li>`; }).join('')}</ul>${moreBtn('gitadec', g.dec.length, 5, 'word')}` : ''}
+    ${g.url ? `<p class="c-s"><a class="link" href="${esc(g.url)}" target="_blank" rel="noopener">Read the full post on Bhagavad Gita Daily ›</a></p>` : ''}
+    <div class="gs-nav">${pv ? `<button type="button" class="btn ghost" data-act="gita-open" data-id="${esc(pv.id)}">‹ ${esc(pv.ch + '.' + pv.v)}</button>` : '<span></span>'}<span class="c-s" style="align-self:center">${k + 1} of ${V.length}</span>${nx ? `<button type="button" class="btn ghost" data-act="gita-open" data-id="${esc(nx.id)}">${esc(nx.ch + '.' + nx.v)} ›</button>` : '<span></span>'}</div></div>`); }
 function pageToday() {
   if (!heroLoaded) heroLoad();
   const t = today(); const P = profile(); const gi = { 'Good morning': '☀️', 'Good afternoon': '🌤️', 'Good evening': '🌇', 'Good night': '🌙' }[greeting()] || '';
   const pic = heroPics.length ? heroPics[heroIdx % heroPics.length] : ''; const ph = skyPhase();
-  let h = `<div class="tban tban-${ph}${pic ? ' has-pic' : ''}">${pic ? `<img class="tban-pic" src="${picUrl(pic)}" alt="" decoding="async">` : tbanArt(ph)}<button class="tban-cam" type="button" data-act="hero-pics" aria-label="Change banner pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button><div class="tban-top"><span class="tban-date">${esc(dLong(t))}</span>${wxChip()}</div><div class="tban-txt"><h1 class="hello-t">${esc(greeting())}${P.name ? ', ' + esc(P.name.split(' ')[0]) : ''}<svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16.2" rx="4.6" ry="3.8"/><ellipse cx="5.6" cy="10.6" rx="1.9" ry="2.4" transform="rotate(-18 5.6 10.6)"/><ellipse cx="9.4" cy="6.6" rx="2" ry="2.6" transform="rotate(-6 9.4 6.6)"/><ellipse cx="14.6" cy="6.6" rx="2" ry="2.6" transform="rotate(6 14.6 6.6)"/><ellipse cx="18.4" cy="10.6" rx="1.9" ry="2.4" transform="rotate(18 18.4 10.6)"/></svg></h1><span class="hello-s">${esc(helloLine())}</span></div></div>`;
+  const gv = gitaOn() ? gitaToday() : null;
+  const bInner = `${pic ? `<img class="tban-pic" src="${picUrl(pic)}" alt="" decoding="async">` : tbanArt(ph)}<button class="tban-cam" type="button" data-act="hero-pics" aria-label="Change banner pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2h6l2 2h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg></button><div class="tban-top"><span class="tban-date">${esc(dLong(t))}</span>${wxChip()}</div><div class="tban-txt"><h1 class="hello-t">${esc(greeting())}${P.name ? ', ' + esc(P.name.split(' ')[0]) : ''}<svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16.2" rx="4.6" ry="3.8"/><ellipse cx="5.6" cy="10.6" rx="1.9" ry="2.4" transform="rotate(-18 5.6 10.6)"/><ellipse cx="9.4" cy="6.6" rx="2" ry="2.6" transform="rotate(-6 9.4 6.6)"/><ellipse cx="14.6" cy="6.6" rx="2" ry="2.6" transform="rotate(6 14.6 6.6)"/><ellipse cx="18.4" cy="10.6" rx="1.9" ry="2.4" transform="rotate(18 18.4 10.6)"/></svg></h1><span class="hello-s">${esc(helloLine())}</span></div>`;
+  let h = gv ? `<div class="tban gb${banFlip ? ' flip' : ''}"><div class="tban-f tban-${ph}${pic ? ' has-pic' : ''}" data-act="ban-flip" role="button" tabindex="0" aria-label="Flip the banner for today’s Bhagavad Gita verse" aria-hidden="${banFlip}">${bInner}<span class="tban-flipic" aria-hidden="true">🪷</span></div>${gitaBack(gv)}</div>`
+    : `<div class="tban tban-${ph}${pic ? ' has-pic' : ''}">${bInner}</div>`;
   h += igPill();
   h += dumpCard();
   /* "Now" stack (v5.65): every card gets a score for this time of day; the top few show, the rest wait under "More today".
@@ -4596,7 +4644,7 @@ function syncCard() {
     <div class="btns" style="margin-top:6px"><button class="btn" type="button" data-act="sync-copy">Copy code</button><button class="btn ghost" type="button" data-act="sync-now">Sync now</button><button class="btn danger" type="button" data-act="sync-off">Turn off on this phone</button></div>`;
 }
 /* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
-const HOW_GROUPS = [['📅 Daily', ['lowday', 'home', 'dump', 'nldate', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'chattick', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'srs', 'brev', 'heat', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
+const HOW_GROUPS = [['📅 Daily', ['lowday', 'gita', 'home', 'dump', 'nldate', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'chattick', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'srs', 'brev', 'heat', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
   ['🏥 Hospital', ['posting', 'ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'recipe', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
 function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
   const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
@@ -4619,6 +4667,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('quiet', '🌙 Quiet morning', ['If the roster shows you on duty yesterday, Today stays quiet until 2 PM: only reminders that are due, cat food if due, and a running study timer. Everything else waits under More today. Turn it off for the day from the moon line, or switch it off in Settings.']),
     it('calc', '🧮 OT calculators', ['From the OT list (and the side menu). Two tabs. In OT: weight scalars, maximum allowable blood loss, local anaesthetic maximum doses, airway and paediatric numbers (with laryngeal mask size), drug doses by weight, and under More in OT: infusion rates (always per minute and per hour), ventilation by predicted body weight, major haemorrhage, a TEG/ROTEM guide and TCI models. Pre-op risk: BMI (WHO and Asian Indian), RCRI (Lee and CCS figures), ARISCAT for lung complications, STOP-Bang, DASI and METs, Wilson, COPUR, Child-Pugh, MELD-Na and MELD 3.0, CHA₂DS₂-VA/VASc, FRAIL and the Clinical Frailty Scale. ICU & labs: bedside vitals feed NEWS2, MEWS, qSOFA, CURB-65, the Revised Trauma Score and PESI; also a step-by-step blood gas (same reasoning as the daily ABG card), GCS, Wells and sPESI for PE, burns fluid (ABA 2 and Parkland 4 mL/kg/%TBSA), FLACC and CHEOPS, and lab corrections: Cockcroft–Gault, calcium for albumin and sodium for glucose. Patient details are shared by all three tabs. Each shows its formula and source. Always check against your department’s chart.']),
     it('lowday', '🌱 Low days', ['Start 10 min sits at the top of Today until you have studied 10 minutes. It starts the timer on last night’s plan, or lets you pick a topic. At 10 minutes you get a nudge; keep going or stop.', 'From 7 PM, Today asks for your first thing tomorrow, and what it comes right after (“right after tea”).', 'NBA, Dota 2 and the painting of the day open after 10 minutes of study that day. They are never locked on a duty day or while post-call.', 'The long game shows days to the MD exam, thesis patients and the Exam map. If you haven’t studied for two days, Today shows what you did in the last 30 days (also in Academics › Progress).', 'Each of these has a switch in Settings › More settings.']),
+    it('gita', '🪷 Bhagavad Gita', ['Tap the picture at the top of Today and it flips to today’s Bhagavad Gita verse (the newest one from your Bhagavad Gita Daily emails). Tap it again to flip back.', 'Read more shows the Sanskrit, transliteration, translation, takeaway and word-by-word meanings, with ‹ › to go through earlier verses and a link to the full post.', 'Claude checks your email for new verses every day. The verses are kept privately (locked like your other private files). Switch it off in Settings › More settings.']),
     it('home', '🏠 Today', ['Today shows only the few cards that matter right now (5 by default, change it in Settings). Mornings put the OT, Up next, attendance and your routine first; evenings put bite revision first.', 'Everything else waits under “More today” at the bottom. Cards with nothing to say don’t appear at all: cat food only near reorder time, batteries only when one is low, the backup card only when one is due.']),
     it('nldate', '📌 Dates in Brain dump', ['Write a note with a clear date and it goes on your calendar as 📌 My plans: “OSCE next Friday”, “dentist 14 Dec 4pm”, “call Amma tomorrow”, “pay the cook on the 1st”. Undo is in the message.', 'Add “every month”, “every Sunday” or “every weekend” and the New reminder sheet opens already filled in, ready to save.', 'Notes without a clear date (“page 21 of Miller”) stay as notes. “buy …” still goes to your cart.', 'My plans show in the calendar and in Personal calendar › Coming up (📌 chip). Switch off in Settings › More settings.']),
     it('dump', '🧠 Brain dump (quick capture)', ['Dump any idea, nothing is sorted.', 'Start with “todo …” and it goes to To-do. Start with “remind me …” and a new reminder opens with the words filled in. “buy …” or a grocery goes to the cart.', 'Type “watched …”, “reading …”, “watching …” or “playing …” and it goes to My year in stories with its cover.']),
@@ -4703,6 +4752,7 @@ function pageBackup() {
     <label class="row toggle"><span>NBA, Dota 2 and the painting open after 10 min of study</span><input type="checkbox" data-setting="funLockOn" ${S.funLockOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>The long game (exam, thesis, Exam map) on Today</span><input type="checkbox" data-setting="goalsOn" ${S.goalsOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Last 30 days (Today after two days off, and Progress)</span><input type="checkbox" data-setting="doneWallOn" ${S.doneWallOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Bhagavad Gita verse on the back of the Today banner</span><input type="checkbox" data-setting="gitaOn" ${S.gitaOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Weekend recipe (Off duty and Today, Saturdays and Sundays)</span><input type="checkbox" data-setting="recipeOn" ${S.recipeOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Dota 2 hero of the day (Dota 2 tab)</span><input type="checkbox" data-setting="dotaHeroOn" ${S.dotaHeroOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Money: card points (what your points are worth)</span><input type="checkbox" data-setting="ptsOn" ${S.ptsOn !== false ? 'checked' : ''}></label>
@@ -7246,7 +7296,7 @@ document.addEventListener('focusout', () => { if (render.pending) setTimeout(() 
 document.addEventListener('keydown', e => {
   const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
   if (e.key === 'Escape' && $('sheet').classList.contains('open')) { e.preventDefault(); closeSheet(); return; }
-  if ((e.key === 'Enter' || e.key === ' ') && document.activeElement && document.activeElement.classList.contains('thcard')) { e.preventDefault(); document.activeElement.click(); return; }
+  if ((e.key === 'Enter' || e.key === ' ') && document.activeElement && (document.activeElement.classList.contains('thcard') || document.activeElement.dataset.act === 'ban-flip')) { e.preventDefault(); document.activeElement.click(); return; }
   if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !typing && !sheetOpen() && !(document.activeElement && document.activeElement.closest('.strip,.tblwrap,.cf'))) {
     const b = $('page').querySelector(`[data-act="th-month"][data-d="${e.key === 'ArrowRight' ? 1 : -1}"],[data-act="month"][data-d="${e.key === 'ArrowRight' ? 1 : -1}"]`); if (b) { e.preventDefault(); b.click(); return; } }
 });
@@ -7285,6 +7335,8 @@ document.addEventListener('click', e => {
     case 'photo-pick': $('photoFile').click(); break;
     case 'pdf-add': $('pdfFile').click(); break;
     case 'hero-pics': heroSheet(); break;
+    case 'ban-flip': { banFlip = !banFlip; const el = document.querySelector('.tban.gb'); if (el) { el.classList.toggle('flip', banFlip); const f = el.querySelector('.tban-f'), bk = el.querySelector('.tban-b'); if (f) f.setAttribute('aria-hidden', banFlip); if (bk) bk.setAttribute('aria-hidden', !banFlip); } break; }
+    case 'gita-open': gitaSheet(b.dataset.id); break;
     case 'hero-add': $('heroFile').click(); break;
     case 'hero-del': heroRemove(+b.dataset.i); break;
     case 'pdf-read': pdfRead(id); break;
@@ -7994,6 +8046,7 @@ function mergePrivate(prev, data) {
   if (data.gcal) next.gcal = data.gcal;
   if (data.money) next.money = { ...(cur.money || {}), ...data.money }; /* two locked files with different keys: money (invest, spend, notes) and money-live (cards, bills, months, updated), refreshed every other day */
   if (data.shop) next.shop = { ...(cur.shop || {}), ...data.shop, stores: { ...((cur.shop || {}).stores || {}), ...(data.shop.stores || {}) } };
+  if (data.gita) next.gita = data.gita; /* v6.59: Bhagavad Gita verses from her Substack emails (locked file gita) */
   if (data.habitTicks) next.habitTicks = data.habitTicks; /* v6.58: habit ticks she asked Claude to make in chat (locked file habit-ticks) */
   if (data.thesisSeq) next.thesisSeq = data.thesisSeq;
   if (data.thesis) next.thesis = { ...(cur.thesis || {}), ...data.thesis }; /* thesis names: never pruned */
