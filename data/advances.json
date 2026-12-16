@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43189071",
+   "doi": "10.1111/anae.70465",
+   "added": "2026-12-16",
+   "date": "2026-12-15",
+   "title": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis.",
+   "journal": "Anaesthesia",
+   "type": "Consensus",
+   "area": "Anaesthesia",
+   "tags": [
+    "Regional",
+    "Perioperative medicine"
+   ],
+   "summary": "A systematic review of 133 studies (38 trials, 95 observational) on hip fracture surgery, with a 71-member Delphi panel turning it into advice. In the pooled trials (about 9,700 patients), spinal-type anaesthesia meant less kidney injury (OR 0.54), pneumonia (OR 0.56), DVT (OR 0.26) and a little less blood loss. The huge observational data pointed the same way, including slightly lower mortality, but with weaker certainty.",
+   "why": "It backs what most Indian centres already do for fragile hip fracture patients, and gives a citable consensus line for vivas: neuraxial preferred when there is no contraindication and resources allow."
+  },
+  {
+   "pmid": "43186684",
+   "doi": "10.1016/S0140-6736(26)02412-8",
+   "added": "2026-12-16",
+   "date": "2026-12-14",
+   "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial.",
+   "journal": "Lancet",
+   "type": "RCT",
+   "area": "Critical care",
+   "tags": [
+    "Haemodynamics",
+    "Resuscitation"
+   ],
+   "summary": "798 adults with intermediate-risk pulmonary embolism (RV strain with raised troponin plus another severity sign) all got anticoagulation, plus either low-dose alteplase (0.6 mg/kg, max 50 mg) or placebo. Death, collapse or recurrent PE within 30 days happened in 14 (4%) vs 20 (5%), not a significant difference. Severe or fatal bleeding was seen in 6 patients on alteplase and none on placebo, also not statistically significant.",
+   "why": "It argues against routine thrombolysis, even at reduced dose, for stable intermediate-risk PE, which matters for ICU and perioperative PE decisions and is a likely exam talking point."
+  },
+  {
+   "pmid": "43186023",
+   "doi": "10.1097/EJA.0000000000002560",
+   "added": "2026-12-16",
+   "date": "2026-12-09",
+   "title": "Programmed intermittent epidural bolus for labour analgesia: Finding the optimal combination of intermittent bolus volume and time interval in nulliparous women using randomised pragmatic sequential optimisation.",
+   "journal": "Eur J Anaesthesiol",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Obstetric",
+    "Analgesia",
+    "Regional"
+   ],
+   "summary": "120 healthy first-time mothers were randomised to different programmed intermittent epidural bolus settings (8 to 12 ml every 30 to 75 minutes) to find the best balance of rescue top-ups and leg weakness. A 10 ml bolus of 0.1% levobupivacaine with fentanyl 2 µg/ml every 40 to 45 minutes, plus patient-controlled boluses, worked best. Longer gaps meant more rescue doses and denser motor block, while shorter gaps also gave denser block.",
+   "why": "It gives a practical starting regimen for programmed bolus pumps in labour epidurals, relevant to obstetric anaesthesia postings and viva questions on PIEB versus continuous infusion."
+  },
+  {
+   "pmid": "43187193",
+   "doi": "10.1136/bmj-2026-101491",
+   "added": "2026-12-16",
+   "date": "2026-12-14",
+   "title": "Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "journal": "BMJ",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "PONV",
+    "Perioperative medicine"
+   ],
+   "summary": "In a Munich recovery unit, 108 days were randomised to offering an ice lolly or not, covering 3,220 patients. Time to the decision to discharge to the ward was the same (median 92 vs 90 minutes). Antiemetic use was lower on ice lolly days (81% vs 85%), but this was exploratory and nausea, vomiting and pain scores did not clearly differ.",
+   "why": "A cheap, low-risk idea that did not speed recovery; useful as an example of a cluster trial and of treating exploratory findings cautiously."
+  },
+  {
+   "pmid": "43191599",
+   "doi": "10.1213/ANE.0000000000008499",
+   "added": "2026-12-16",
+   "date": "2026-12-14",
+   "title": "Effect of Ciprofol-Based Total Intravenous Anesthesia on Visual Evoked Potential Monitoring in Spine Surgery: A Randomized Noninferiority Trial.",
+   "journal": "Anesth Analg",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Neuro",
+    "Pharmacology"
+   ],
+   "summary": "A randomised noninferiority trial of ciprofol-based total intravenous anaesthesia and its effect on visual evoked potential monitoring during spine surgery. PubMed has no abstract yet, so the results are not summarised here; read the paper itself.",
+   "why": "Ciprofol is a newer propofol-like agent, and how it affects neuromonitoring signals is a practical question for spine and neurosurgical anaesthesia."
+  },
   {
    "pmid": "43167173",
    "doi": "10.1016/j.bja.2026.10.028",
