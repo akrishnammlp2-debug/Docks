@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-16",
-  "topic": "cooking",
-  "topicName": "Cooking & nutrition",
+  "date": "2026-12-17",
+  "topic": "houseplants",
+  "topicName": "Houseplants",
   "kind": "fact",
-  "title": "Cooled, reheated rice can ease the sugar spike",
-  "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
+  "title": "Baby Monsteras go looking for the dark",
+  "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
   "source": {
-   "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
+   "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
+   "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
-   "credit": "See file page for author and licence (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
+   "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-16",
+   "topic": "cooking",
+   "topicName": "Cooking & nutrition",
+   "kind": "fact",
+   "title": "Cooled, reheated rice can ease the sugar spike",
+   "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
+   "source": {
+    "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
+    "credit": "See file page for author and licence (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-15",
    "topic": "cats",
@@ -300,23 +317,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacioli.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
     "credit": "Jacopo de' Barbari (c. 1500), public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "cats",
-   "topicName": "Cats",
-   "kind": "fact",
-   "title": "A cat's purr may not need a brain signal",
-   "text": "For about fifty years, textbooks said a cat purrs by twitching its voice-box muscles on and off, with the brain sending a signal for every beat. In 2023, a team led by Christian Herbst at the University of Vienna found that cat larynges can make purring-range sounds, around 20 to 30 cycles per second, without any such repeated nerve signals. The sound works a bit like the human \"creaky voice\" (vocal fry), and a small pad of tissue in the vocal folds is the proposed helper. The researchers say the old idea isn't wiped out, but the story of the purr is clearly incomplete. So when Fudge purrs, he is using a surprisingly clever bit of anatomy.",
-   "source": {
-    "title": "Cats purr differently than previously thought (University of Vienna)",
-    "url": "https://medienportal.univie.ac.at/en/media/recent-press-releases/detailansicht-en/artikel/cats-purr-differently-than-previously-thought"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domestic_cat_2011_G02.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Domestic_cat_2011_G02.jpg",
-    "credit": "George Chernilevsky (Wikimedia Commons)"
    }
   }
  ]
