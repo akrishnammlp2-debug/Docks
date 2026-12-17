@@ -1,53 +1,98 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-16",
-  "title": "The Starry Night",
-  "artist": "Vincent van Gogh",
-  "artistLife": "Dutch, 1853–1890",
-  "year": "1889",
+  "date": "2026-12-17",
+  "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
+  "artist": "José María Velasco",
+  "artistLife": "Mexican, 1840–1912",
+  "year": "1875",
   "medium": "Oil on canvas",
-  "size": "73.7 × 92.1 cm (about the size of a small window)",
-  "where": "Museum of Modern Art (MoMA), New York",
-  "movement": "Post-Impressionism",
-  "fame": "famous",
+  "size": "137.5 × 226 cm (wider than a double bed is long)",
+  "where": "Museo Nacional de Arte (MUNAL), Mexico City",
+  "movement": "19th-century Mexican landscape painting (Romanticism)",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
-   "credit": "Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
-   "focus": "center 40%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
+   "credit": "Museo Nacional de Arte, Mexico City, public domain (image: Wikimedia Commons)"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A huge night sky swirls and glows above a quiet little village. Stars burn like bright halos, a crescent moon shines on the right, and a dark, flame-shaped cypress tree climbs up the left side. The village houses are tiny and still, while the sky is full of movement."
+    "p": "You are standing high on a rocky hillside, looking across a huge valley under a wide, cloudy sky. Far off are Mexico City, the shining remains of Lake Texcoco and two snow-capped volcanoes. Down in front, a mother and two children are walking away from the city, tiny against all that space."
    },
    {
     "h": "The artist",
-    "p": "Vincent van Gogh was a Dutch painter who worked as an artist for only about ten years before he died at 37. In 1889 he was staying at an asylum called Saint-Paul-de-Mausole, in Saint-Rémy in southern France, where he was being cared for. He kept painting through that time, and made this picture there."
+    "p": "José María Velasco was born in Temascalcingo, Mexico, and studied at the Academy of San Carlos under the Italian landscape painter Eugenio Landesio. He was also a keen student of science, including botany, zoology and geology. In 1879 he even described a new salamander, later named Ambystoma velasci after him."
    },
    {
     "h": "The time",
-    "p": "It was painted in June 1889. From his room he could see the hills and the morning star, but not the village, so the village and its church spire were put together from other views and memory. The spire looks like the ones in his native Holland rather than in France. His brother Theo, who worked in Paris, took the painting in the same year. Real fame came only after Vincent's death."
+    "p": "Mexico had won independence from Spain in 1821, and the young country was still working out how to picture itself. Painting its own land, with its history built into it, was one answer. Velasco's landscapes went on to represent Mexico at World's Fairs abroad."
    },
    {
     "h": "What's special",
-    "p": "The paint is laid on in many short, thick strokes, so the surface seems to move. Van Gogh did not copy the night exactly: he changed the shapes in the sky and added a glow. MoMA notes that the swirls resemble observations of gas and dust clouds in space, though he was painting from imagination as much as from sight. It is often read as a mix of calm and restlessness, but that is interpretation, not a fact he spelled out."
+    "p": "He made many sketches outdoors while hiking, then built the final picture in his studio, moving things around where it helped. The rocks and plants are sharp and close, while the distance fades into soft, pale light, so the valley feels enormous. It is a real place and also a portrait of a nation."
    },
    {
     "h": "Look for",
-    "p": "1) The big bright star left of centre: MoMA reads it as Venus, the morning star, which he wrote 'looked very big'. 2) The cypress, much closer and taller than it really was, which links earth to sky. 3) The tiny lit windows in the village, small warm dots against the cold blue."
+    "p": "1) The mother and children in the foreground. 2) The Basilica of Guadalupe beside the hill of Tepeyac, an important pilgrimage site. 3) The volcanoes Popocatépetl and Iztaccíhuatl on the left, and the rain falling on the right that balances them."
    }
   ],
   "source": {
-   "title": "MoMA – Vincent van Gogh, The Starry Night",
-   "url": "https://www.moma.org/collection/works/79802"
+   "title": "Wikimedia Commons – Velasco, The Valley of Mexico from the Santa Isabel Mountain Range",
+   "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-16",
+   "title": "The Starry Night",
+   "artist": "Vincent van Gogh",
+   "artistLife": "Dutch, 1853–1890",
+   "year": "1889",
+   "medium": "Oil on canvas",
+   "size": "73.7 × 92.1 cm (about the size of a small window)",
+   "where": "Museum of Modern Art (MoMA), New York",
+   "movement": "Post-Impressionism",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "credit": "Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
+    "focus": "center 40%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A huge night sky swirls and glows above a quiet little village. Stars burn like bright halos, a crescent moon shines on the right, and a dark, flame-shaped cypress tree climbs up the left side. The village houses are tiny and still, while the sky is full of movement."
+    },
+    {
+     "h": "The artist",
+     "p": "Vincent van Gogh was a Dutch painter who worked as an artist for only about ten years before he died at 37. In 1889 he was staying at an asylum called Saint-Paul-de-Mausole, in Saint-Rémy in southern France, where he was being cared for. He kept painting through that time, and made this picture there."
+    },
+    {
+     "h": "The time",
+     "p": "It was painted in June 1889. From his room he could see the hills and the morning star, but not the village, so the village and its church spire were put together from other views and memory. The spire looks like the ones in his native Holland rather than in France. His brother Theo, who worked in Paris, took the painting in the same year. Real fame came only after Vincent's death."
+    },
+    {
+     "h": "What's special",
+     "p": "The paint is laid on in many short, thick strokes, so the surface seems to move. Van Gogh did not copy the night exactly: he changed the shapes in the sky and added a glow. MoMA notes that the swirls resemble observations of gas and dust clouds in space, though he was painting from imagination as much as from sight. It is often read as a mix of calm and restlessness, but that is interpretation, not a fact he spelled out."
+    },
+    {
+     "h": "Look for",
+     "p": "1) The big bright star left of centre: MoMA reads it as Venus, the morning star, which he wrote 'looked very big'. 2) The cypress, much closer and taller than it really was, which links earth to sky. 3) The tiny lit windows in the village, small warm dots against the cold blue."
+    }
+   ],
+   "source": {
+    "title": "MoMA – Vincent van Gogh, The Starry Night",
+    "url": "https://www.moma.org/collection/works/79802"
+   }
+  },
   {
    "date": "2026-12-15",
    "title": "Raja Balwant Singh Looking at a Painting",
