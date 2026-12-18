@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
  "items": [
+  {
+   "pmid": "43198583",
+   "doi": "10.1016/S0140-6736(26)02249-X",
+   "added": "2026-12-18",
+   "date": "2026-12-16",
+   "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.",
+   "journal": "Lancet",
+   "type": "RCT",
+   "area": "Critical care",
+   "tags": [
+    "Infection",
+    "Sepsis"
+   ],
+   "summary": "442 critically ill influenza patients (age 12 and over, on breathing or circulatory support) got 5 days of oseltamivir, 10 days, or no antiviral. Death by 90 days was 20%, 19% and 14% respectively (adjusted odds ratios about 2.1, favouring no antiviral; about 98% probability of harm). Recruitment to the antiviral arms stopped early; the trial was open-label.",
+   "why": "It directly challenges routine oseltamivir in ventilated H1N1 and other flu patients, common in Indian ICUs, so expect it in journal club while guidelines catch up."
+  },
+  {
+   "pmid": "43202705",
+   "doi": "10.1097/ALN.0000000000006547",
+   "added": "2026-12-18",
+   "date": "2026-12-17",
+   "title": "Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis.",
+   "journal": "Anesthesiology",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Pharmacology",
+    "PONV",
+    "Perioperative medicine"
+   ],
+   "summary": "This pooled 385 randomised trials (62,300 adults) of propofol TIVA against volatile anaesthesia. After non-cardiac surgery 30-day death was 0.9% vs 0.6% (OR 1.52, 95% CI 0.75 to 3.06, not significant, from only 40 deaths), and after cardiac surgery 1.9% in both. TIVA clearly reduced nausea and vomiting (OR 0.44); major complications and delirium did not differ.",
+   "why": "A ready viva answer: choose TIVA for PONV risk, not for a proven survival benefit either way."
+  },
+  {
+   "pmid": "43199739",
+   "doi": "10.1007/s12630-026-03245-w",
+   "added": "2026-12-18",
+   "date": "2026-12-16",
+   "title": "Impact of gut decontamination strategies on the clinical, microbiological, and ecological outcomes of patients with critical illness requiring mechanical ventilation: a systematic review and meta-analysis.",
+   "journal": "Can J Anaesth",
+   "type": "Meta-analysis",
+   "area": "Critical care",
+   "tags": [
+    "VAP",
+    "Infection",
+    "Ventilation"
+   ],
+   "summary": "39 randomised trials (37,449 ventilated patients) plus surveillance cohorts looked at selective digestive or oral decontamination. It probably lowered hospital death (RR 0.92), VAP (RR 0.44) and bloodstream infection (RR 0.68), and shortened ventilation by about a day, with the survival gain mainly in regimens that included IV antibiotics. Resistance did not clearly rise, though that evidence is weak.",
+   "why": "Decontamination is a classic VAP-prevention exam topic, but in high-resistance settings like many Indian ICUs these results may not transfer."
+  },
+  {
+   "pmid": "43202459",
+   "doi": "10.1097/EJA.0000000000002529",
+   "added": "2026-12-18",
+   "date": "2026-12-17",
+   "title": "Pharmacological agents used to attenuate maternal haemodynamic responses to laryngoscopy for caesarean delivery with general anaesthesia: A network meta-analysis.",
+   "journal": "Eur J Anaesthesiol",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Obstetric",
+    "Haemodynamics",
+    "Airway"
+   ],
+   "summary": "44 trials (3,006 women) compared drugs used to blunt the pressor response at caesarean section under general anaesthesia. Remifentanil and landiolol limited the systolic pressure rise better than control, but remifentanil was linked to lower 5-minute Apgar scores. No single drug was best for both mother and baby.",
+   "why": "Very practical for severe pre-eclampsia induction and a likely viva question: whichever opioid or beta-blocker you pick, tell the neonatal team."
+  },
+  {
+   "pmid": "43198072",
+   "doi": "10.1213/ANE.0000000000008502",
+   "added": "2026-12-18",
+   "date": "2026-12-15",
+   "title": "The Optimal Dose of Neostigmine for Reversal of Cisatracurium-Induced Neuromuscular Blockade With Train-of-Four Ratio 0.7 Under Total Intravenous Anesthesia in Adults: A Randomized Controlled Trial.",
+   "journal": "Anesth Analg",
+   "type": "RCT",
+   "area": "Anaesthesia",
+   "tags": [
+    "Neuromuscular block",
+    "Pharmacology"
+   ],
+   "summary": "152 adults on TIVA with cisatracurium got saline or neostigmine 15, 30 or 40 mcg/kg at a train-of-four ratio of 0.7. Time to reach 0.9 was about 9 minutes with saline and about 1 to 2 minutes with any neostigmine dose. 15 mcg/kg was enough and disturbed heart rate least.",
+   "why": "Neostigmine is what most Indian theatres have, and this supports a small dose for shallow block, guided by quantitative monitoring."
+  },
+  {
+   "pmid": "43198069",
+   "doi": "10.1213/ANE.0000000000008508",
+   "added": "2026-12-18",
+   "date": "2026-12-15",
+   "title": "Intraoperative Hypotension and In-Hospital Mortality in Emergency Adult Traumatic Brain Injury Surgery: A Systematic Review and Meta-Analysis.",
+   "journal": "Anesth Analg",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Neuro",
+    "Trauma",
+    "Haemodynamics"
+   ],
+   "summary": "Eight studies (1,018 adults) having emergency craniotomy or decompression for moderate to severe head injury were pooled. Low blood pressure during surgery occurred in 38% and went with much higher in-hospital death (RR 2.76, 95% CI 1.53 to 4.98). The studies varied a lot and were not randomised, so this shows a link rather than proof of cause.",
+   "why": "Head injury craniotomies are frequent emergency cases, and guarding blood pressure from induction onwards is core practice and viva material."
+  },
+  {
+   "pmid": "43193256",
+   "doi": "10.1016/j.bja.2026.11.012",
+   "added": "2026-12-18",
+   "date": "2026-12-15",
+   "title": "Predictive performance of the STUMBL score clinical prediction model: a systematic review and individual participant data meta-analysis.",
+   "journal": "Br J Anaesth",
+   "type": "Meta-analysis",
+   "area": "Critical care",
+   "tags": [
+    "Trauma",
+    "Thoracic"
+   ],
+   "summary": "Patient-level data from 8 studies (3,607 adults with blunt chest wall trauma) tested the STUMBL score for predicting death or later lung complications. It discriminated reasonably (c-statistic 0.78) but tended to overstate risk; at a score of 16, sensitivity was 71% and negative predictive value 90%.",
+   "why": "A free bedside score that can help decide which rib fracture patients need ICU care or a regional block."
+  },
+  {
+   "pmid": "43198070",
+   "doi": "10.1213/ANE.0000000000008506",
+   "added": "2026-12-18",
+   "date": "2026-12-15",
+   "title": "Perioperative Nitric Oxide Administration for Organ Protection in Adults Undergoing Cardiac Surgery With Cardiopulmonary Bypass: A Systematic Review and Meta-analysis With Trial Sequential Analysis.",
+   "journal": "Anesth Analg",
+   "type": "Meta-analysis",
+   "area": "Anaesthesia",
+   "tags": [
+    "Cardiac",
+    "Renal"
+   ],
+   "summary": "15 trials (1,541 adults) compared nitric oxide with standard care during cardiac surgery on bypass. Acute kidney injury was less frequent (RR 0.74), but need for dialysis, ventilation time and mortality did not clearly change. A lower pneumonia rate is only an exploratory finding.",
+   "why": "Nitric oxide is costly and not widely available here, but kidney protection on bypass is a common cardiac anaesthesia discussion."
+  },
   {
    "pmid": "43189071",
    "doi": "10.1111/anae.70465",
