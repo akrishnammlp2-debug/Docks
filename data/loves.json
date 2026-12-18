@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-17",
-  "topic": "houseplants",
-  "topicName": "Houseplants",
+  "date": "2026-12-18",
+  "topic": "mythology",
+  "topicName": "Mythology",
   "kind": "fact",
-  "title": "Baby Monsteras go looking for the dark",
-  "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
+  "title": "When no god would go, a fox went to save the rain",
+  "text": "In a 4,400-year-old Sumerian myth from the city of Nippur, the storm god Ishkur is trapped in the netherworld and drought sets in. The chief god Enlil calls the gods together, but the one who volunteers to fetch him is a lone fox. Down below, the fox is offered food that would trap him there, so he only pretends to accept it and hides it instead. Sumerologist Jana Matuszak, who published a new study of the tablet, estimates that only about a third of it survives, so we don't know if he pulled off the rescue.",
   "source": {
-   "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
-   "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
+   "title": "UChicago Sumerologist translates forgotten 4,400-year-old myth (University of Chicago News)",
+   "url": "https://news.uchicago.edu/story/uchicago-sumerologist-translates-forgotten-4400-year-old-myth"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
-   "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
+   "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "Baby Monsteras go looking for the dark",
+   "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
+   "source": {
+    "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
+    "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
+    "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-16",
    "topic": "cooking",
@@ -300,23 +317,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
     "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "topic": "finance",
-   "topicName": "Personal finance",
-   "kind": "fact",
-   "title": "The \"Rule of 72\" is over 500 years old",
-   "text": "To guess how long money takes to double, people divide 72 by the yearly interest rate, and this shortcut appears in a book printed in Venice in 1494. The friar and mathematician Luca Pacioli wrote it in his Summa de Arithmetica: at 6 per cent a year, 72 divided by 6 gives 12 years. The exact answer is about 11.9 years, so the shortcut is remarkably close. Oddly, 70 is closer to the true maths (100 times the natural log of 2 is about 69.3), but 72 often gives better answers at everyday rates, and later mathematicians such as Tartaglia found Pacioli's reason for choosing it puzzling.",
-   "source": {
-    "title": "A Napierian logarithm before Napier (MacTutor, University of St Andrews)",
-    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Pacioli_logarithm/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacioli.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
-    "credit": "Jacopo de' Barbari (c. 1500), public domain (Wikimedia Commons)"
    }
   }
  ]
