@@ -1,52 +1,97 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-17",
-  "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
-  "artist": "José María Velasco",
-  "artistLife": "Mexican, 1840–1912",
-  "year": "1875",
+  "date": "2026-12-18",
+  "title": "A Sunday on La Grande Jatte – 1884",
+  "artist": "Georges Seurat",
+  "artistLife": "French, 1859–1891",
+  "year": "1884–86 (painted border added 1888–89)",
   "medium": "Oil on canvas",
-  "size": "137.5 × 226 cm (wider than a double bed is long)",
-  "where": "Museo Nacional de Arte (MUNAL), Mexico City",
-  "movement": "19th-century Mexican landscape painting (Romanticism)",
-  "fame": "hidden gem",
+  "size": "207.5 × 308.1 cm (taller than a doorway and about 3 metres wide)",
+  "where": "Art Institute of Chicago, USA",
+  "movement": "Neo-Impressionism (Pointillism), 1880s France",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
-   "credit": "Museo Nacional de Arte, Mexico City, public domain (image: Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+   "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "You are standing high on a rocky hillside, looking across a huge valley under a wide, cloudy sky. Far off are Mexico City, the shining remains of Lake Texcoco and two snow-capped volcanoes. Down in front, a mother and two children are walking away from the city, tiny against all that space."
+    "p": "It is a Sunday on an island in the River Seine, and Parisians are out in the park, sitting on the grass, strolling under parasols and watching the boats. Almost everyone is very still and seen from the side or straight on, so the busy afternoon feels strangely quiet."
    },
    {
     "h": "The artist",
-    "p": "José María Velasco was born in Temascalcingo, Mexico, and studied at the Academy of San Carlos under the Italian landscape painter Eugenio Landesio. He was also a keen student of science, including botany, zoology and geology. In 1879 he even described a new salamander, later named Ambystoma velasci after him."
+    "p": "Georges Seurat was a Paris painter who trained at the École des Beaux-Arts, the official art school. He was fascinated by the science of colour and wanted painting to follow a method. He died suddenly in 1891, aged only 31."
    },
    {
     "h": "The time",
-    "p": "Mexico had won independence from Spain in 1821, and the young country was still working out how to picture itself. Painting its own land, with its history built into it, was one answer. Velasco's landscapes went on to represent Mexico at World's Fairs abroad."
+    "p": "In 1880s Paris, the Grande Jatte was a leafy spot away from the city centre where people went to escape the heat and catch a river breeze. Different social classes shared the park. Artists were also reading new ideas about colour and vision, especially the chemist Michel-Eugène Chevreul's work on how neighbouring colours change each other."
    },
    {
     "h": "What's special",
-    "p": "He made many sketches outdoors while hiking, then built the final picture in his studio, moving things around where it helped. The rocks and plants are sharp and close, while the distance fades into soft, pale light, so the valley feels enormous. It is a real place and also a portrait of a nation."
+    "p": "Seurat built the picture from small dabs and dots of separate colours placed side by side, so that your eye does some of the mixing. This became known as Pointillism. He prepared with dozens of drawings and oil studies, and showed the painting at the last Impressionist exhibition in 1886. A newer yellow paint he used has since turned brownish in places."
    },
    {
     "h": "Look for",
-    "p": "1) The mother and children in the foreground. 2) The Basilica of Guadalupe beside the hill of Tepeyac, an important pilgrimage site. 3) The volcanoes Popocatépetl and Iztaccíhuatl on the left, and the rain falling on the right that balances them."
+    "p": "1) The monkey on a leash beside the woman on the right. 2) The little girl in white near the middle, looking straight out at you. 3) The woman fishing on the left, and the border of coloured dots Seurat added around the edge later."
    }
   ],
   "source": {
-   "title": "Wikimedia Commons – Velasco, The Valley of Mexico from the Santa Isabel Mountain Range",
-   "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+   "title": "Art Institute of Chicago – A Sunday on La Grande Jatte — 1884",
+   "url": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884"
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
+   "artist": "José María Velasco",
+   "artistLife": "Mexican, 1840–1912",
+   "year": "1875",
+   "medium": "Oil on canvas",
+   "size": "137.5 × 226 cm (wider than a double bed is long)",
+   "where": "Museo Nacional de Arte (MUNAL), Mexico City",
+   "movement": "19th-century Mexican landscape painting (Romanticism)",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
+    "credit": "Museo Nacional de Arte, Mexico City, public domain (image: Wikimedia Commons)"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "You are standing high on a rocky hillside, looking across a huge valley under a wide, cloudy sky. Far off are Mexico City, the shining remains of Lake Texcoco and two snow-capped volcanoes. Down in front, a mother and two children are walking away from the city, tiny against all that space."
+    },
+    {
+     "h": "The artist",
+     "p": "José María Velasco was born in Temascalcingo, Mexico, and studied at the Academy of San Carlos under the Italian landscape painter Eugenio Landesio. He was also a keen student of science, including botany, zoology and geology. In 1879 he even described a new salamander, later named Ambystoma velasci after him."
+    },
+    {
+     "h": "The time",
+     "p": "Mexico had won independence from Spain in 1821, and the young country was still working out how to picture itself. Painting its own land, with its history built into it, was one answer. Velasco's landscapes went on to represent Mexico at World's Fairs abroad."
+    },
+    {
+     "h": "What's special",
+     "p": "He made many sketches outdoors while hiking, then built the final picture in his studio, moving things around where it helped. The rocks and plants are sharp and close, while the distance fades into soft, pale light, so the valley feels enormous. It is a real place and also a portrait of a nation."
+    },
+    {
+     "h": "Look for",
+     "p": "1) The mother and children in the foreground. 2) The Basilica of Guadalupe beside the hill of Tepeyac, an important pilgrimage site. 3) The volcanoes Popocatépetl and Iztaccíhuatl on the left, and the rain falling on the right that balances them."
+    }
+   ],
+   "source": {
+    "title": "Wikimedia Commons – Velasco, The Valley of Mexico from the Santa Isabel Mountain Range",
+    "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+   }
+  },
   {
    "date": "2026-12-16",
    "title": "The Starry Night",
