@@ -1,323 +1,340 @@
 {
- "updated": "2026-12-19",
- "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
- "topics": [
-  {
-   "id": "cats",
-   "name": "Cats",
-   "emoji": "🐈"
+  "updated": "2026-12-19",
+  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
+  "topics": [
+    {
+      "id": "cats",
+      "name": "Cats",
+      "emoji": "🐈"
+    },
+    {
+      "id": "dota2",
+      "name": "Dota 2",
+      "emoji": "🎮"
+    },
+    {
+      "id": "houseplants",
+      "name": "Houseplants",
+      "emoji": "🪴"
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking & nutrition",
+      "emoji": "🍳"
+    },
+    {
+      "id": "finance",
+      "name": "Personal finance",
+      "emoji": "💰"
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "emoji": "🏀"
+    },
+    {
+      "id": "fountain-pens",
+      "name": "Fountain pens",
+      "emoji": "🖋️"
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "emoji": "📜"
+    },
+    {
+      "id": "superheroes",
+      "name": "Superheroes (DC & Marvel)",
+      "emoji": "🦸"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "emoji": "🌿"
+    },
+    {
+      "id": "nasa",
+      "name": "NASA & space",
+      "emoji": "🚀"
+    },
+    {
+      "id": "mythology",
+      "name": "Mythology",
+      "emoji": "✨"
+    }
+  ],
+  "today": {
+    "date": "2026-12-19",
+    "topic": "houseplants",
+    "topicName": "Houseplants",
+    "kind": "article",
+    "title": "The NASA houseplant study everyone misread",
+    "text": "The famous idea that houseplants clean your home's air traces back to a 1989 study done for NASA on life support for space stations. The plants were tested in small sealed chambers with very high doses of pollutants such as benzene and formaldehyde. A real home is constantly swapping air with the outside, which dilutes pollutants far faster. A 2019 analysis that included realistic air exchange found you would need roughly 10 to 1,000 plants per square metre to match ordinary ventilation. Keep your plants because they are lovely, and open a window for the air.",
+    "source": {
+      "title": "A NASA Study About Houseplants Has Been Widely Misread, Scientist Says (ScienceAlert)",
+      "url": "https://www.sciencealert.com/a-nasa-study-about-houseplants-has-been-widely-misread-scientist-says"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mimosa_pudica_at_Kadavoor.jpg?width=1200",
+      "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_at_Kadavoor.jpg",
+      "credit": "Jeevan Jose, CC BY-SA 4.0 (Wikimedia Commons)"
+    }
   },
-  {
-   "id": "dota2",
-   "name": "Dota 2",
-   "emoji": "🎮"
-  },
-  {
-   "id": "houseplants",
-   "name": "Houseplants",
-   "emoji": "🪴"
-  },
-  {
-   "id": "cooking",
-   "name": "Cooking & nutrition",
-   "emoji": "🍳"
-  },
-  {
-   "id": "finance",
-   "name": "Personal finance",
-   "emoji": "💰"
-  },
-  {
-   "id": "nba",
-   "name": "NBA",
-   "emoji": "🏀"
-  },
-  {
-   "id": "fountain-pens",
-   "name": "Fountain pens",
-   "emoji": "🖋️"
-  },
-  {
-   "id": "history",
-   "name": "History",
-   "emoji": "📜"
-  },
-  {
-   "id": "superheroes",
-   "name": "Superheroes (DC & Marvel)",
-   "emoji": "🦸"
-  },
-  {
-   "id": "nature",
-   "name": "Nature",
-   "emoji": "🌿"
-  },
-  {
-   "id": "nasa",
-   "name": "NASA & space",
-   "emoji": "🚀"
-  },
-  {
-   "id": "mythology",
-   "name": "Mythology",
-   "emoji": "✨"
-  }
- ],
- "today": {
-  "date": "2026-12-19",
-  "topic": "nature",
-  "topicName": "Nature",
-  "kind": "fact",
-  "title": "An Arctic microbe eats like an animal, feeds on sunlight too",
-  "text": "Scientists working in the icy Beaufort Sea have described a bacterium called Porticoccus arcticus that mixes lifestyles. It takes up carbon dioxide using acetone, a chemical that occurs naturally in seawater, and its genome also carries genes that let it harvest energy from sunlight. In some places it made up as much as 9% of all the bacteria detected. The study, from Concordia University and published in Nature Communications this month, notes that nobody yet knows how this tiny carbon-catcher will cope as the Arctic warms.",
-  "source": {
-   "title": "ScienceDaily: Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
-  },
-  "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg",
-   "credit": "NASA Goddard Photo and Video (Wikimedia Commons)"
-  }
- },
- "history": [
-  {
-   "date": "2026-12-18",
-   "topic": "mythology",
-   "topicName": "Mythology",
-   "kind": "fact",
-   "title": "When no god would go, a fox went to save the rain",
-   "text": "In a 4,400-year-old Sumerian myth from the city of Nippur, the storm god Ishkur is trapped in the netherworld and drought sets in. The chief god Enlil calls the gods together, but the one who volunteers to fetch him is a lone fox. Down below, the fox is offered food that would trap him there, so he only pretends to accept it and hides it instead. Sumerologist Jana Matuszak, who published a new study of the tablet, estimates that only about a third of it survives, so we don't know if he pulled off the rescue.",
-   "source": {
-    "title": "UChicago Sumerologist translates forgotten 4,400-year-old myth (University of Chicago News)",
-    "url": "https://news.uchicago.edu/story/uchicago-sumerologist-translates-forgotten-4400-year-old-myth"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
-    "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "fact",
-   "title": "Baby Monsteras go looking for the dark",
-   "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
-   "source": {
-    "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
-    "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
-    "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "cooking",
-   "topicName": "Cooking & nutrition",
-   "kind": "fact",
-   "title": "Cooled, reheated rice can ease the sugar spike",
-   "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
-   "source": {
-    "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
-    "credit": "See file page for author and licence (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "cats",
-   "topicName": "Cats",
-   "kind": "article",
-   "title": "Your cat's 'cuddle hormone' seems to track yours",
-   "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
-   "source": {
-    "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
-    "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "article",
-   "title": "Your money plant's leaf veins draw a maths map",
-   "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
-   "source": {
-    "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "article",
-   "title": "That 'iridium' nib tip may have no iridium at all",
-   "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
-   "source": {
-    "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
-    "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "Paris's besieged mail flew out by balloon, back by pigeon",
-   "text": "During the 128-day Prussian siege of Paris in 1870-71, about 67 balloons lifted off carrying passengers, roughly 400 pigeons and millions of letters. Balloons can't fly back against the wind, so the pigeons were driven out to the provinces and released to carry news home. In November 1870 the photographer René Dagron was contracted to shrink messages onto microfilm, each piece weighing about 0.05 grams, so one bird could carry up to 20. In Paris the tiny films were projected with a magic lantern onto a wall and copied out by clerks.",
-   "source": {
-    "title": "You've Got (Balloon) Mail, Air & Space Magazine (Smithsonian)",
-    "url": "https://www.smithsonianmag.com/air-space-magazine/youve-got-balloon-mail-145532947/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "topic": "superheroes",
-   "topicName": "Superheroes (DC & Marvel)",
-   "kind": "fact",
-   "title": "Spider-Man got married at a real baseball stadium",
-   "text": "In June 1987, Marvel staged Spider-Man and Mary Jane's wedding live at New York's Shea Stadium before a Mets game, with Stan Lee officiating in front of more than 45,000 fans. Mary Jane's dress was a real designer piece by Willi Smith, and it was his last project before he died. Fans got a free copy of the wedding comic at the gate. Former Marvel editor-in-chief Jim Shooter, who was there, recalls that hardly anyone watched, and many of those comics seemed to end up as paper planes or in the bin.",
-   "source": {
-    "title": "Three Comic Book Weddings (Jim Shooter's blog)",
-    "url": "https://jimshooter.com/2011/09/three-comic-book-weddings-or-holy.html/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "topic": "cats",
-   "topicName": "Cats",
-   "kind": "fact",
-   "title": "Some scaredy-cats are actually shy, like human babies",
-   "text": "A Kyoto University team led by Madoka Hattori adapted a personality questionnaire made for human infants and had owners score 310 cats with it. The cats fell into four types: highly sociable, sociable, fearful and shy. The shy ones are the surprise: they were very frightened of new people or toys, yet still went up to them, a tug-of-war between fear and curiosity. That mix was more common in male cats and cats born stray, though this comes from owners' reports, not from watching the cats directly. The study appeared in PLOS One in November 2026.",
-   "source": {
-    "title": "Some cats are shy, just like human infants (EurekAlert, PLOS)",
-    "url": "https://www.eurekalert.org/news-releases/1149589"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "The 'War of the Bucket' wasn't really about a bucket",
-   "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
-   "source": {
-    "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
-    "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
-    "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "fact",
-   "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
-   "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
-   "source": {
-    "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
-    "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
-    "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "One shot pig, 461 soldiers and a 12-year standoff",
-   "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
-   "source": {
-    "title": "The Pig War - National Park Service (San Juan Island NHP)",
-    "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
-    "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "fact",
-   "title": "The Parker pen made from shipwreck treasure",
-   "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
-   "source": {
-    "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
-    "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
-    "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "topic": "cooking",
-   "topicName": "Cooking & nutrition",
-   "kind": "fact",
-   "title": "Onion tears start with a pressure burst",
-   "text": "Cornell engineers filmed onions being cut with high-speed cameras and found that the knife first squeezes the onion, building up pressure until the skin gives way and a fine mist shoots out. The droplets leave at an estimated 5 to 40 metres per second, while the professional chefs they filmed sliced at only about 1 metre per second. The spray can reach about two-thirds of a metre into the air, carrying the irritant towards your eyes. Their kitchen tip: use a sharp knife and cut slowly.",
-   "source": {
-    "title": "Cornell Chronicle: 'Mist opportunity' reveals how onions make cooks cry (2025)",
-    "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
-    "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
-   }
-  }
- ]
+  "history": [
+    {
+      "date": "2026-12-19",
+      "topic": "nature",
+      "topicName": "Nature",
+      "kind": "fact",
+      "title": "An Arctic microbe eats like an animal, feeds on sunlight too",
+      "text": "Scientists working in the icy Beaufort Sea have described a bacterium called Porticoccus arcticus that mixes lifestyles. It takes up carbon dioxide using acetone, a chemical that occurs naturally in seawater, and its genome also carries genes that let it harvest energy from sunlight. In some places it made up as much as 9% of all the bacteria detected. The study, from Concordia University and published in Nature Communications this month, notes that nobody yet knows how this tiny carbon-catcher will cope as the Arctic warms.",
+      "source": {
+        "title": "ScienceDaily: Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg",
+        "credit": "NASA Goddard Photo and Video (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "mythology",
+      "topicName": "Mythology",
+      "kind": "fact",
+      "title": "When no god would go, a fox went to save the rain",
+      "text": "In a 4,400-year-old Sumerian myth from the city of Nippur, the storm god Ishkur is trapped in the netherworld and drought sets in. The chief god Enlil calls the gods together, but the one who volunteers to fetch him is a lone fox. Down below, the fox is offered food that would trap him there, so he only pretends to accept it and hides it instead. Sumerologist Jana Matuszak, who published a new study of the tablet, estimates that only about a third of it survives, so we don't know if he pulled off the rescue.",
+      "source": {
+        "title": "UChicago Sumerologist translates forgotten 4,400-year-old myth (University of Chicago News)",
+        "url": "https://news.uchicago.edu/story/uchicago-sumerologist-translates-forgotten-4400-year-old-myth"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
+        "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "houseplants",
+      "topicName": "Houseplants",
+      "kind": "fact",
+      "title": "Baby Monsteras go looking for the dark",
+      "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
+      "source": {
+        "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
+        "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
+        "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "cooking",
+      "topicName": "Cooking & nutrition",
+      "kind": "fact",
+      "title": "Cooled, reheated rice can ease the sugar spike",
+      "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
+      "source": {
+        "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
+        "credit": "See file page for author and licence (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "cats",
+      "topicName": "Cats",
+      "kind": "article",
+      "title": "Your cat's 'cuddle hormone' seems to track yours",
+      "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
+      "source": {
+        "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
+        "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "houseplants",
+      "topicName": "Houseplants",
+      "kind": "article",
+      "title": "Your money plant's leaf veins draw a maths map",
+      "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
+      "source": {
+        "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "fountain-pens",
+      "topicName": "Fountain pens",
+      "kind": "article",
+      "title": "That 'iridium' nib tip may have no iridium at all",
+      "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
+      "source": {
+        "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
+        "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "history",
+      "topicName": "History",
+      "kind": "fact",
+      "title": "Paris's besieged mail flew out by balloon, back by pigeon",
+      "text": "During the 128-day Prussian siege of Paris in 1870-71, about 67 balloons lifted off carrying passengers, roughly 400 pigeons and millions of letters. Balloons can't fly back against the wind, so the pigeons were driven out to the provinces and released to carry news home. In November 1870 the photographer René Dagron was contracted to shrink messages onto microfilm, each piece weighing about 0.05 grams, so one bird could carry up to 20. In Paris the tiny films were projected with a magic lantern onto a wall and copied out by clerks.",
+      "source": {
+        "title": "You've Got (Balloon) Mail, Air & Space Magazine (Smithsonian)",
+        "url": "https://www.smithsonianmag.com/air-space-magazine/youve-got-balloon-mail-145532947/"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "superheroes",
+      "topicName": "Superheroes (DC & Marvel)",
+      "kind": "fact",
+      "title": "Spider-Man got married at a real baseball stadium",
+      "text": "In June 1987, Marvel staged Spider-Man and Mary Jane's wedding live at New York's Shea Stadium before a Mets game, with Stan Lee officiating in front of more than 45,000 fans. Mary Jane's dress was a real designer piece by Willi Smith, and it was his last project before he died. Fans got a free copy of the wedding comic at the gate. Former Marvel editor-in-chief Jim Shooter, who was there, recalls that hardly anyone watched, and many of those comics seemed to end up as paper planes or in the bin.",
+      "source": {
+        "title": "Three Comic Book Weddings (Jim Shooter's blog)",
+        "url": "https://jimshooter.com/2011/09/three-comic-book-weddings-or-holy.html/"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "cats",
+      "topicName": "Cats",
+      "kind": "fact",
+      "title": "Some scaredy-cats are actually shy, like human babies",
+      "text": "A Kyoto University team led by Madoka Hattori adapted a personality questionnaire made for human infants and had owners score 310 cats with it. The cats fell into four types: highly sociable, sociable, fearful and shy. The shy ones are the surprise: they were very frightened of new people or toys, yet still went up to them, a tug-of-war between fear and curiosity. That mix was more common in male cats and cats born stray, though this comes from owners' reports, not from watching the cats directly. The study appeared in PLOS One in November 2026.",
+      "source": {
+        "title": "Some cats are shy, just like human infants (EurekAlert, PLOS)",
+        "url": "https://www.eurekalert.org/news-releases/1149589"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
+        "credit": "Author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "history",
+      "topicName": "History",
+      "kind": "fact",
+      "title": "The 'War of the Bucket' wasn't really about a bucket",
+      "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
+      "source": {
+        "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
+        "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
+        "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "fountain-pens",
+      "topicName": "Fountain pens",
+      "kind": "fact",
+      "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
+      "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
+      "source": {
+        "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
+        "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
+        "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "history",
+      "topicName": "History",
+      "kind": "fact",
+      "title": "One shot pig, 461 soldiers and a 12-year standoff",
+      "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
+      "source": {
+        "title": "The Pig War - National Park Service (San Juan Island NHP)",
+        "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
+        "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "fountain-pens",
+      "topicName": "Fountain pens",
+      "kind": "fact",
+      "title": "The Parker pen made from shipwreck treasure",
+      "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
+      "source": {
+        "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
+        "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
+        "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "cooking",
+      "topicName": "Cooking & nutrition",
+      "kind": "fact",
+      "title": "Onion tears start with a pressure burst",
+      "text": "Cornell engineers filmed onions being cut with high-speed cameras and found that the knife first squeezes the onion, building up pressure until the skin gives way and a fine mist shoots out. The droplets leave at an estimated 5 to 40 metres per second, while the professional chefs they filmed sliced at only about 1 metre per second. The spray can reach about two-thirds of a metre into the air, carrying the irritant towards your eyes. Their kitchen tip: use a sharp knife and cut slowly.",
+      "source": {
+        "title": "Cornell Chronicle: 'Mist opportunity' reveals how onions make cooks cry (2025)",
+        "url": "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry"
+      },
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
+        "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
+        "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
+      }
+    }
+  ]
 }
