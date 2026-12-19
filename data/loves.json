@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-18",
-  "topic": "mythology",
-  "topicName": "Mythology",
+  "date": "2026-12-19",
+  "topic": "nature",
+  "topicName": "Nature",
   "kind": "fact",
-  "title": "When no god would go, a fox went to save the rain",
-  "text": "In a 4,400-year-old Sumerian myth from the city of Nippur, the storm god Ishkur is trapped in the netherworld and drought sets in. The chief god Enlil calls the gods together, but the one who volunteers to fetch him is a lone fox. Down below, the fox is offered food that would trap him there, so he only pretends to accept it and hides it instead. Sumerologist Jana Matuszak, who published a new study of the tablet, estimates that only about a third of it survives, so we don't know if he pulled off the rescue.",
+  "title": "An Arctic microbe eats like an animal, feeds on sunlight too",
+  "text": "Scientists working in the icy Beaufort Sea have described a bacterium called Porticoccus arcticus that mixes lifestyles. It takes up carbon dioxide using acetone, a chemical that occurs naturally in seawater, and its genome also carries genes that let it harvest energy from sunlight. In some places it made up as much as 9% of all the bacteria detected. The study, from Concordia University and published in Nature Communications this month, notes that nobody yet knows how this tiny carbon-catcher will cope as the Arctic warms.",
   "source": {
-   "title": "UChicago Sumerologist translates forgotten 4,400-year-old myth (University of Chicago News)",
-   "url": "https://news.uchicago.edu/story/uchicago-sumerologist-translates-forgotten-4400-year-old-myth"
+   "title": "ScienceDaily: Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
-   "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Sea_Ice_Retreat_in_the_Beaufort_Sea_-_Flickr_-_NASA_Goddard_Photo_and_Video.jpg",
+   "credit": "NASA Goddard Photo and Video (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-18",
+   "topic": "mythology",
+   "topicName": "Mythology",
+   "kind": "fact",
+   "title": "When no god would go, a fox went to save the rain",
+   "text": "In a 4,400-year-old Sumerian myth from the city of Nippur, the storm god Ishkur is trapped in the netherworld and drought sets in. The chief god Enlil calls the gods together, but the one who volunteers to fetch him is a lone fox. Down below, the fox is offered food that would trap him there, so he only pretends to accept it and hides it instead. Sumerologist Jana Matuszak, who published a new study of the tablet, estimates that only about a third of it survives, so we don't know if he pulled off the rescue.",
+   "source": {
+    "title": "UChicago Sumerologist translates forgotten 4,400-year-old myth (University of Chicago News)",
+    "url": "https://news.uchicago.edu/story/uchicago-sumerologist-translates-forgotten-4400-year-old-myth"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
+    "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-17",
    "topic": "houseplants",
@@ -300,23 +317,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Onions_(Allium_cepa)_-_geograph.org.uk_-_935444.jpg",
     "credit": "geograph.org.uk contributor, CC BY-SA 2.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "nba",
-   "topicName": "NBA",
-   "kind": "fact",
-   "title": "The 'no hot hand' proof had a hidden maths trap",
-   "text": "In 1985, psychologists studied shooting data, including the Philadelphia 76ers' 1980-81 field goals, and concluded that the basketball \"hot hand\" is an illusion. About three decades later, economists Joshua Miller and Adam Sanjurjo found a sneaky bias in how streaks had been counted. Flip a fair coin just three times, work out the share of heads that follow a head, and the average across all possible runs is 5 in 12, not one half. Correcting for this in the original study's controlled shooting test turned a tiny edge after three hits into roughly 13 percentage points, though statisticians still argue about how hot a hand really gets.",
-   "source": {
-    "title": "Miller & Sanjurjo, Surprised by the Hot Hand Fallacy? (Econometrica 2018, open copy)",
-    "url": "https://ar5iv.labs.arxiv.org/html/1902.01265"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-06-07_Basketball_in_hoop_still_shot.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:2011-06-07_Basketball_in_hoop_still_shot.jpg",
-    "credit": "Ildar Sagdejev (Specious), CC BY-SA 4.0 (Wikimedia Commons)"
    }
   }
  ]

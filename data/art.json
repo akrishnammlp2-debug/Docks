@@ -639,52 +639,6 @@
     "title": "National Museum of Korea",
     "url": "https://www.museum.go.kr/ENG/contents/E0401000000.do?schM=view&relicRecommendId=1818797"
    }
-  },
-  {
-   "date": "2026-12-04",
-   "title": "The Arnolfini Portrait",
-   "artist": "Jan van Eyck",
-   "artistLife": "Netherlandish, c. 1390–1441",
-   "year": "1434",
-   "medium": "Oil on oak panel",
-   "size": "82.2 × 60 cm (surprisingly small for such a famous picture, with tiny details that reward a very close look)",
-   "where": "The National Gallery, London",
-   "movement": "Early Netherlandish painting (Northern Renaissance)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Eyck_-_Arnolfini_Portrait.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg",
-    "credit": "The National Gallery, London, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A man in a big hat and fur-trimmed robe and a woman in a rich green gown stand hand in hand in a room, with a little dog at their feet. Behind them hang a brass chandelier and a round, bulging mirror. She may look pregnant, but she is not: she is holding up the heavy folds of her dress, as ladies often did."
-    },
-    {
-     "h": "The artist",
-     "p": "Jan van Eyck was a painter from the Low Countries who worked as court painter to Philip the Good, the powerful Duke of Burgundy. He lived in Bruges in his later years and died there in 1441. He is famous for making oil paint do things that had rarely been seen before: glints of metal, soft fur, light through a window."
-    },
-    {
-     "h": "The time",
-     "p": "In the 1430s Bruges, now in Belgium, was a busy trading city under the Dukes of Burgundy, full of foreign merchants. The man is probably Giovanni di Nicolao Arnolfini, an Italian merchant from Lucca who lived there; who the woman is remains unknown. The fur, the fine cloth, the brass and even the oranges (a costly fruit then) quietly say that this household had money."
-    },
-    {
-     "h": "What's special",
-     "p": "Van Eyck built the picture in thin, see-through layers of oil paint, which dries slowly and lets colours blend and glow. Daylight from one window ties everything together, from the shine on the chandelier to the dog's hair. It is a private room and two ordinary (if wealthy) people, painted with a closeness that still feels startling almost 600 years later. Scholars still debate exactly what moment it records."
-    },
-    {
-     "h": "Look for",
-     "p": "Peer into the mirror: it shows the couple from behind and two people coming in at the door, one of whom may be the painter himself. Just above it, in fancy Latin lettering, is \"Johannes de Eyck fuit hic 1434\" (Jan van Eyck was here). Also find the muddy overshoes lying on the floor."
-    }
-   ],
-   "source": {
-    "title": "The National Gallery, London",
-    "url": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait"
-   }
   }
  ]
 }
