@@ -1425,6 +1425,11 @@ body::before{will-change:transform;transform:translateZ(0)}
 .cat-amz{display:flex;align-items:center;justify-content:center;text-align:center;margin-top:6px;text-decoration:none}
 
 /* things I've ordered v5.20 */
+.fd-row{gap:10px;align-items:center}.fd-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--st-done,#6B9E7F)}.fd-dot.late{background:var(--st-over,#C9574A)}.fd-dot.none{background:var(--sep)}
+.fd-st{margin-left:auto;font-size:13px;font-weight:600;flex:none}
+.yr-sw{display:flex;gap:6px;margin:0 0 10px}.yr-sw button{flex:0 0 auto;border:1px solid var(--sep);background:transparent;color:inherit;border-radius:999px;padding:5px 12px;font:inherit;font-size:13.5px;font-weight:600;min-height:32px}
+#page .yr-sw button.on{background:#2B6448!important;border-color:#2B6448!important;color:#fff!important}
+@media (prefers-color-scheme:dark){#page .yr-sw button.on{background:#9FD0B2!important;border-color:#9FD0B2!important;color:#0E1F17!important}}
 .shop-tabs{display:flex;gap:6px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.shop-tabs button{flex:0 0 auto}.shop-oth{margin:-4px 0 10px}
 .shop-tabs button{padding:7px 14px;border-radius:999px;font-weight:600;font-size:14px;background:rgba(255,255,255,.55);color:#1C2621!important;border:1px solid rgba(28,38,33,.18)}
 .shop-tabs button.on{background:#2B6448;color:#FFFFFF!important;border-color:#2B6448}
@@ -2541,8 +2546,13 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.61 · Gita from 1.1';
+const APP_VERSION = '6.62 · year switch, faster start, update check';
 const KEY = 'studydesk.v1';
+/* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
+   pull down (or Sync now) still checks every file. */
+const DATA_SLOW = new Set(['books', 'festivals', 'icons', 'caseprep', 'ecg', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes']);
+const DATA_SLOW_MS = 12 * 36e5;
+const dataFresh = (f, manual, newDay) => !manual && !newDay && DATA_SLOW.has(f) && D[f] && DATA_AT[f] && Date.now() - new Date(DATA_AT[f]).getTime() < DATA_SLOW_MS;
 const DATA_FILES = ['cases', 'schedule', 'ot', 'nba', 'advances', 'books', 'topics', 'music', 'bites', 'loves', 'art', 'festivals', 'icons', 'upcoming', 'dota', 'articles', 'caseprep', 'ecg', 'thesis', 'thesis-rol', 'pens', 'history', 'stations', 'examplan', 'heroes', 'osce', 'blocks', 'drugs', 'dotaheroes', 'recipes', 'posting'];
 
 /* ---------- icons ---------- */
@@ -2723,6 +2733,7 @@ async function loadData(manual) {
   let failed = 0, changed = 0; const newDay = dataTrimDay !== today(); dataTrimDay = today();
   await dataReady.catch(() => {});
   await Promise.all(DATA_FILES.map(async f => {
+    if (dataFresh(f, manual, newDay)) { if (dataStatus[f] && dataStatus[f].from !== 'network') dataStatus[f] = { from: 'network', at: DATA_AT[f] }; return; }
     try {
       const r = await fetch('data/' + f + '.json', { cache: 'no-cache' });
       if (!r.ok) throw new Error(r.status);
@@ -3402,6 +3413,7 @@ function pageToday() {
   add(goalsCard(), by({ morning: 74, all: 52 }), 1);
   add(doneWallToday(), 80);
   add(upHTML, upSoon === 0 ? by({ morning: 97, night: 60, all: 75 }) : upSoon === 1 ? by({ evening: 88, night: 80, all: 62 }) : 45);
+  add(feedsCard(), 20, 1); /* v6.62: quiet, only when a scheduled update is late */
   add(attCard(), 99); /* v6.47: top of Today from 8 AM until ticked, just under a running study timer */
   add(habitCard(), by({ morning: 92, evening: 86, night: 84, day: 40 }));
   add(biteRevCard(), by({ evening: 89, night: 70, day: 66, morning: 46 }));
@@ -4742,6 +4754,30 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('money', '💳 Money', ['Card bills come from your CRED emails and the Wi-Fi bill from Airtel, checked every other day. Each card shows how much is due, the minimum and the due date; tap it to flip. The ring counts the days left to pay.', 'A bill turns Paid when a CRED payment email arrives. You also pay outside CRED, so once the due date passes the bill counts as paid unless you tell Claude it wasn\'t (switch this off in Settings).', 'The year view adds up your card bills and Wi-Fi by bill month. Tap a month to see each card. CRED emails start in May 2026.', 'Investments are your Coin SIP allotments. Where the money went groups your order emails by kind; those purchases are mostly inside the card bills, so they are not added on top. Swiggy, Instamart and Amazon are not in that total yet.', 'Card points: tap a card and type the points from your statement or bank app whenever you like. It shows what they are worth on each route (bill, travel, vouchers), takes off ICICI\'s ₹99 + GST redemption fee, and says if you are short of the minimum. The numbers stay on your devices and sync like the rest.', 'Everything here is locked so only your paired devices can open it. The app only shows money; it never moves it.']),
     it('ord', '🛍️ My orders', ['Orders come from your order emails, kept locked so only your paired devices can open them. Refreshed every Sunday evening.'])]; const body = howGroups(items);
   return `<div class="sec"><details class="set-more sec-fold" data-fold="how"${foldOpen.has('how') ? ' open' : ''}><summary><span class="sm-c">How things work</span><span class="sm-o">Hide how things work</span></summary><div class="card how-c">${body}</div></details></div>`; }
+/* Scheduled updates health check (v6.62, 21 Dec 2026): each auto-filled section, when it last updated, and whether that is
+   later than its schedule allows (+ a day of grace). Only tasks that save every run can be checked this way: orders, money and
+   the personal calendar save only when something changed, so a quiet week there is normal. */
+const FEEDS = [
+  { k: 'loves', n: 'Fact of the day', where: 'Off duty', every: 'daily', at: () => D.loves && D.loves.today && D.loves.today.date, late: 1 },
+  { k: 'art', n: 'Painting of the day', where: 'Off duty', every: 'daily', at: () => D.art && D.art.today && D.art.today.date, late: 1 },
+  { k: 'advances', n: 'New advances', where: 'Academics', every: 'Mon, Wed, Fri', at: () => D.advances && D.advances.updated, late: 3 },
+  { k: 'music', n: 'Music charts', where: 'Off duty', every: 'weekly (Sun)', at: () => D.music && D.music.updated, late: 7 },
+  { k: 'upcoming', n: 'Upcoming releases', where: 'Off duty', every: 'weekly (Sat)', at: () => D.upcoming && D.upcoming.updated, late: 7 },
+  { k: 'schedule', n: 'Academic program', where: 'Calendar', every: 'monthly (by the 5th)', at: () => { const it = SCHED(); return it.length ? it.map(x => x.date).sort().pop() : ''; }, month: true }
+];
+function feedState(f) { const d = f.at() || ''; const t = today();
+  if (!d) return { d, late: false, none: true };
+  if (f.month) { const m = t.slice(0, 7); const late = +t.slice(8, 10) > 6 && d.slice(0, 7) < m && true; return { d, late, month: true }; }
+  const age = -daysUntil(d); const hr = new Date().getHours(); /* daily tasks run early morning: give them until 10 AM */
+  return { d, age, late: age > f.late + (hr < 10 ? 1 : 0) }; }
+function feedsLate() { return state.settings.feedCheckOn === false ? [] : FEEDS.filter(f => feedState(f).late); }
+function feedsCard() { const L = feedsLate(); if (!L.length) return '';
+  return `<div class="sec"><button type="button" class="card fd-late" data-act="feeds-open"><span class="cat-due-i" aria-hidden="true">🛠️</span><span class="cat-tx"><b>${L.length === 1 ? esc(L[0].n) + " hasn't updated" : L.length + " updates haven't come"}</b><span>${L.map(f => esc(f.n) + ' since ' + dShort(feedState(f).d)).join(' · ')}. The scheduled task may have stopped: tell Claude.</span></span></button></div>`; }
+function feedsSection() {
+  return `<div class="sec" id="feeds"><h2 class="sh">Scheduled updates</h2><div class="group">${FEEDS.map(f => { const x = feedState(f);
+    const when = x.none ? 'not yet' : x.month ? 'latest session ' + dShort(x.d) : x.age === 0 ? 'today' : x.age === 1 ? 'yesterday' : dShort(x.d) + ' (' + x.age + ' days ago)';
+    return `<div class="row fd-row"><span class="fd-dot ${x.late ? 'late' : x.none ? 'none' : 'ok'}" aria-hidden="true"></span><span class="cat-tx"><b>${esc(f.n)}</b><span>${esc(f.where)} · ${esc(f.every)} · ${when}</span></span><span class="fd-st">${x.late ? 'Late' : x.none ? '–' : 'On time'}</span></div>`; }).join('')}</div>
+    <p class="foot">Late means later than its schedule plus a day of grace: tell Claude and the task gets checked. Orders, Money and the Personal calendar save only when something changed, so they aren't listed.</p></div>`; }
 function pageBackup() {
   const S = state.settings; const le = state.meta.lastExport; const P = state.private;
   const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
@@ -4751,6 +4787,7 @@ function pageBackup() {
     <div class="btns" style="margin-top:8px"><button class="btn" type="button" data-act="export">Export backup</button><button class="btn ghost" type="button" data-act="import">Restore from a backup file</button></div></div></div>`;
   h += `<div class="sec"><h2 class="sh">iPhone ↔ iPad sync</h2><div class="card">${devSyncCard()}</div></div>`;
   h += `<div class="sec"><h2 class="sh">Phone notifications</h2>${notifCard()}</div>`;
+  h += feedsSection();
   h += `<div class="sec"><h2 class="sh">Settings</h2><div class="group">
     <label class="row toggle"><span>Weather on Today (uses your location)</span><input type="checkbox" data-setting="weatherOn" ${S.weatherOn ? 'checked' : ''}></label>
     <label class="row field"><span class="f-l">Cards on Today</span><select data-setting="homeCap">${[3, 4, 5, 6, 7, 8].map(n => `<option value="${n}"${(+S.homeCap || 5) === n ? ' selected' : ''}>${n}${n === 5 ? ' (default)' : ''}</option>`).join('')}</select></label>
@@ -4801,7 +4838,8 @@ function pageBackup() {
      <label class="row toggle"><span>Ticks from chat (habits you tell Claude you did)</span><input type="checkbox" data-setting="chatTickOn" ${S.chatTickOn !== false ? 'checked' : ''}></label>
     <button type="button" class="row" data-act="icon-sheet"><span>Icon style</span><span class="r-v">${iconPackId() === 'classic' ? 'Original' : (D.icons && D.icons[iconPackId()] ? D.icons[iconPackId()].name : '')}</span>${CHEV}</button>
     <label class="row toggle"><span>Hospital attendance reminder on Today (from 8 AM)</span><input type="checkbox" data-setting="attOn" ${S.attOn !== false ? 'checked' : ''}></label>
-    ${fold('settings', 'More settings', `<label class="row toggle"><span>Send books, films, series & games from Brain dump to Off duty</span><input type="checkbox" data-setting="mediaOn" ${S.mediaOn !== false ? 'checked' : ''}></label>
+    ${fold('settings', 'More settings', `<label class="row toggle"><span>Tell me on Today when a scheduled update is late</span><input type="checkbox" data-setting="feedCheckOn" ${S.feedCheckOn !== false ? 'checked' : ''}></label>
+    <label class="row toggle"><span>Send books, films, series & games from Brain dump to Off duty</span><input type="checkbox" data-setting="mediaOn" ${S.mediaOn !== false ? 'checked' : ''}></label>
     
     <label class="row toggle"><span>Festive look (10 days before a festival) and season look</span><input type="checkbox" data-setting="festOn" ${S.festOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Suggested reading before classes</span><input type="checkbox" data-setting="readOn" ${S.readOn !== false ? 'checked' : ''}></label>
@@ -5043,11 +5081,12 @@ function upSheet(id) { const u = ((D.upcoming && D.upcoming.items) || []).find(x
     ${u.blurb ? `<p class="up-blurb">${esc(u.blurb)}</p>` : ''}
     <div class="md-btns"><button type="button" class="btn${on ? '' : ' ghost'}" data-act="up-watch" data-id="${esc(u.id)}">${on ? '🔔 I’ll remind you' : 'Remind me when it’s out'}</button></div>
     <p class="foot">${u.date && u.date.length === 10 ? 'With reminders on, you get a notification at 9:30 AM on release day.' : 'Once a release date is announced, the weekly refresh adds it here.'}</p></div>`); }
+const mediaYears = () => yrList(MEDIA().flatMap(m => [m.added, m.done]));
 function mediaShelf() {
-  const y = today().slice(0, 4); const L = mediaYear(y); const counts = Object.fromEntries(MEDIA_TYPES.map(t => [t[0], L.filter(m => m.type === t[0]).length]));
+  const y = yrOf('media', mediaYears()); const L = mediaYear(y); const counts = Object.fromEntries(MEDIA_TYPES.map(t => [t[0], L.filter(m => m.type === t[0]).length]));
   if (!mediaKindTouched && !counts[mediaKind] && L.length) mediaKind = (MEDIA_TYPES.find(t => counts[t[0]]) || MEDIA_TYPES[0])[0];
   const items = L.filter(m => m.type === mediaKind);
-  let h = `<div class="sec"><div class="cf-head"><h2 class="sh">My ${y} in stories</h2><button type="button" class="link" data-act="media-add">＋ Add</button></div>
+  let h = `<div class="sec"><div class="cf-head"><h2 class="sh">My ${y} in stories</h2><button type="button" class="link" data-act="media-add">＋ Add</button></div>${yrChips('media', mediaYears())}
     <div class="cf-tabs" role="tablist">${MEDIA_TYPES.map(t => `<button type="button" role="tab" data-act="media-kind" data-id="${t[0]}" class="${t[0] === mediaKind ? 'on' : ''}" aria-selected="${t[0] === mediaKind}">${t[1]} ${t[2]}${counts[t[0]] ? ` <b>${counts[t[0]]}</b>` : ''}</button>`).join('')}</div>`;
   h += `<h3 class="cf-sub">${MT(mediaKind)[4]}${mediaKind === 'book' ? ' & reading' : mediaKind === 'game' ? ' & playing' : ' & watching'}</h3>`;
   if (!items.length) return h + `<div class="card cf-empty"><span class="cf-empty-e" aria-hidden="true">${MT(mediaKind)[1]}</span><span class="c-t">No ${MT(mediaKind)[2].toLowerCase()} yet this year</span><span class="c-s">Type it in Brain dump, like “${{ book: 'reading Circe', movie: 'watched Dune Part Two', series: 'watching Severance', game: 'playing Hades' }[mediaKind]}”, and it lands here with its cover.</span></div>` + upList(mediaKind) + `</div>`;
@@ -5107,7 +5146,30 @@ function mediaAddSheet() { openSheet(`<form data-form="media" class="sheet-in" a
 /* ---------- Off duty: things I've ordered this year (locked) ---------- */
 const SHOP = () => ((state.private && state.private.shop) || {});
 const inr = n => '₹' + Math.round(n).toLocaleString('en-IN');
-function shopYear(st) { const y = today().slice(0, 4); return (st.orders || []).filter(o => (o.date || '').startsWith(y)).sort((a, b) => b.date.localeCompare(a.date)); }
+/* Year switch (v6.62, 21 Dec 2026): sections that show "this year" get a 2027 · 2026 chip row once there's more than one year.
+   The pick lasts until the app is closed, then it's back to the current year. */
+const yrPick = {};
+const thisYear = () => today().slice(0, 4);
+const yrList = dates => { const Y = new Set([thisYear()]); dates.forEach(d => { if (/^\d{4}/.test(d || '')) Y.add(d.slice(0, 4)); }); return [...Y].filter(y => y <= thisYear()).sort().reverse(); };
+const yrOf = (k, years) => (yrPick[k] && years.includes(yrPick[k])) ? yrPick[k] : thisYear();
+function yrChips(k, years) { if (years.length < 2) return ''; const cur = yrOf(k, years);
+  return `<div class="yr-sw" role="group" aria-label="Year">${years.map(y => `<button type="button" data-act="yr-pick" data-k="${k}" data-y="${y}" class="${y === cur ? 'on' : ''}" aria-pressed="${y === cur}">${y}</button>`).join('')}</div>`; }
+/* The order tasks only read "this year" from email, so on 1 Jan last year's orders leave the locked files. This phone keeps
+   its own copy of every order it has seen (localStorage, this device only, never synced or exported) and adds back the
+   ones from earlier years that are no longer in the files. */
+const SHOP_PAST_KEY = 'studydesk.shopPast';
+let shopPast = (() => { try { return JSON.parse(localStorage.getItem(SHOP_PAST_KEY) || '{}') || {}; } catch (_) { return {}; } })();
+const oKey = o => (o.no || '') + '|' + (o.date || '');
+function shopKeep() { const S = SHOP().stores || {}; let ch = false;
+  Object.values(S).forEach(st => { const nm = st.name || '?'; const A = shopPast[nm] || (shopPast[nm] = {});
+    (st.orders || []).forEach(o => { if (!o.date) return; const k = oKey(o); const j = JSON.stringify(o); if (A[k] !== j) { A[k] = j; ch = true; } }); });
+  if (ch) try { localStorage.setItem(SHOP_PAST_KEY, JSON.stringify(shopPast)); } catch (_) {} }
+function shopOrders(st) { const cur = st.orders || []; const have = new Set(cur.map(oKey)); const y = thisYear();
+  const old = Object.entries(shopPast[st.name || '?'] || {}).filter(([k]) => !have.has(k)).map(([, j]) => { try { return JSON.parse(j); } catch (_) { return null; } }).filter(o => o && o.date && o.date.slice(0, 4) < y);
+  return cur.concat(old); }
+const shopYears = () => { try { shopKeep(); } catch (_) {} return yrList(Object.values(SHOP().stores || {}).flatMap(st => shopOrders(st).map(o => o.date))); };
+const shopY = () => yrOf('shop', shopYears());
+function shopYear(st) { const y = shopY(); return shopOrders(st).filter(o => (o.date || '').startsWith(y)).sort((a, b) => b.date.localeCompare(a.date)); }
 /* v6.56 (7 Dec 2026): every store. A store with 3+ orders this year (SHOP_OWN), or pinned (Amazon, Nykaa), gets its own block;
    rarer stores share one "Other stores" block. Store data: orders-amazon (website), orders (Nykaa), orders-mail (Gmail scan, every other day). */
 const SHOP_OWN = 3, SHOP_PIN = ['amazon', 'nykaa'];
@@ -5118,18 +5180,18 @@ function shopGroups() { const S = SHOP().stores || {}; const own = [], other = [
 function shopTile() { const S = SHOP().stores || {}; const keys = Object.keys(S); if (!keys.length) return '';
   let orders = 0, items = 0; keys.forEach(k => shopYear(S[k]).forEach(o => { orders++; o.items.forEach(i => items += i.q || 1); }));
   const G = shopGroups(); const names = G.own.map(k => esc(S[k].name)).concat(G.other.length ? [plural(G.other.length, 'other store')] : []);
-  return `<div class="sec"><button type="button" class="card lv-tile" data-act="shop-open" data-id="${esc(G.own[0] || '_other')}"><span class="lv-ic" aria-hidden="true">🛍️</span><span class="lv-tx"><span class="lv-eb">Things I've ordered in ${today().slice(0, 4)}</span><b>${plural(orders, 'order')} · ${plural(items, 'item')}</b><span class="lv-sub">${names.join(' · ')}</span></span><span class="lv-chev" aria-hidden="true">›</span></button></div>`; }
+  return `<div class="sec"><button type="button" class="card lv-tile" data-act="shop-open" data-id="${esc(G.own[0] || '_other')}"><span class="lv-ic" aria-hidden="true">🛍️</span><span class="lv-tx"><span class="lv-eb">Things I've ordered in ${shopY()}</span><b>${plural(orders, 'order')} · ${plural(items, 'item')}</b><span class="lv-sub">${names.join(' · ')}</span></span><span class="lv-chev" aria-hidden="true">›</span></button></div>`; }
 function shopBody(key) { const S = SHOP().stores || {}; const keys = Object.keys(S);
   if (!keys.length) return `<div class="card tb-empty"><span class="tb-empty-i" aria-hidden="true">🛍️</span><span class="c-t">No orders yet</span><span class="c-s">Your orders from Amazon, Nykaa, Myntra and other stores appear here once they're synced to this device.</span></div>`;
   const G = shopGroups(); const tabs = G.own.slice(); if (G.other.length) tabs.push('_other');
   let k = key === '_other' || G.other.includes(key) ? (G.other.length ? '_other' : tabs[0]) : (S[key] ? key : tabs[0]);
-  const isOther = k === '_other'; const y = today().slice(0, 4);
+  const isOther = k === '_other'; const y = shopY();
   const O = isOther ? G.other.flatMap(x => shopYear(S[x]).map(o => ({ ...o, _st: S[x].name }))).sort((a, b) => b.date.localeCompare(a.date)) : shopYear(S[k] || {});
   const units = O.reduce((n, o) => n + o.items.reduce((m, i) => m + (i.q || 1), 0), 0); const spent = O.reduce((n, o) => n + (+o.total || 0), 0);
   const cnt = {}; O.forEach(o => o.items.forEach(i => { if (!i.p) return; const nm = i.n.replace(/\s*\(free\)/i, ''); cnt[nm] = (cnt[nm] || 0) + 1; }));
   const again = Object.entries(cnt).filter(([, c]) => c > 1).sort((a, b) => b[1] - a[1]);
   const tabName = x => x === '_other' ? 'Other stores' : esc(S[x].name);
-  return `<div class="shop-tabs">${tabs.map(x => `<button type="button" data-act="shop-open" data-id="${esc(x)}"${x === k ? ' aria-pressed="true" class="on"' : ''}>${tabName(x)}</button>`).join('')}</div>
+  return `${yrChips('shop', shopYears())}<div class="shop-tabs">${tabs.map(x => `<button type="button" data-act="shop-open" data-id="${esc(x)}"${x === k ? ' aria-pressed="true" class="on"' : ''}>${tabName(x)}</button>`).join('')}</div>
     <div class="shop-stats"><div><b>${O.length}</b><span>orders</span></div><div><b>${units}</b><span>items</span></div><div><b>${inr(spent)}</b><span>spent</span></div></div>
     ${isOther ? `<p class="foot shop-oth">${G.other.map(x => esc(S[x].name)).join(' · ')}. A store moves to its own tab at ${SHOP_OWN} orders in ${y}.</p>` : ''}
     ${again.length ? `<div class="card shop-again"><span class="cat-hh">Bought more than once</span>${again.map(([n, c]) => `<span>${esc(n)} <b>×${c}</b></span>`).join('')}</div>` : ''}
@@ -5388,7 +5450,7 @@ function whichCardSec() {
 function mnPickFilter(q) { const box = $('mn-picks'); if (!box) return; q = q.trim().toLowerCase();
   if (!q) { box.innerHTML = (() => { const rows = CARD_PICKS.map(pickRow); return moreCut('mnpick', rows, 6).join('') + moreBtn('mnpick', rows.length, 6, 'place'); })(); $('mn-pick-none').hidden = true; return; }
   const hits = CARD_PICKS.filter(p => (p[0] + ' ' + (CARD_GUIDE[p[1]] || {}).name + ' ' + p[3]).toLowerCase().includes(q)); box.innerHTML = hits.map(pickRow).join(''); $('mn-pick-none').hidden = !!hits.length; }
-function pageOrders() { return head('My orders', 'Ordered in ' + today().slice(0, 4), 'Personal') + `<div class="sec shop-page">${shopBody(shopKey)}</div>`; }
+function pageOrders() { return head('My orders', 'Ordered in ' + shopY(), 'Personal') + `<div class="sec shop-page">${shopBody(shopKey)}</div>`; }
 
 
 /* ---------- Off duty: painting of the day ---------- */
@@ -5603,9 +5665,9 @@ function renderBanner() {
   $('banner').innerHTML = h;
 }
 let toastTimer = null;
-function toast(msg, undo) {
+function toast(msg, undo, label) {
   const el = $('toast');
-  el.innerHTML = esc(msg) + (undo ? '<button type="button" id="undoBtn">Undo</button>' : '');
+  el.innerHTML = esc(msg) + (undo ? '<button type="button" id="undoBtn">' + esc(label || 'Undo') + '</button>' : '');
   el.classList.add('show'); clearTimeout(toastTimer);
   if (undo) $('undoBtn').onclick = () => { undo(); el.classList.remove('show'); };
   toastTimer = setTimeout(() => el.classList.remove('show'), undo ? 5000 : 1800);
@@ -7474,6 +7536,8 @@ document.addEventListener('click', e => {
     case 'cat-open': goTab('fudge'); break;
     case 'ig-open': igSheet(); break;
     case 'ig-badge': igSheet(+id); break;
+    case 'feeds-open': goTab('backup'); setTimeout(() => { const el = $('feeds'); if (el) el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 120); break;
+    case 'yr-pick': yrPick[b.dataset.k] = b.dataset.y; render(); break;
     case 'shop-open': shopKey = id; if (tab === 'orders') render(); else goTab('orders'); break;
     case 'icon-sheet': openSheet(iconSheet()); break;
     case 'icon-pack': state.settings.iconPack = b.dataset.id; if (b.dataset.id === 'classic') state.settings.sketchOn = false; commit('Icon style changed'); openSheet(iconSheet()); break;
@@ -8502,6 +8566,8 @@ setInterval(() => { const a = state.active; if (!a || a.pausedAt) return; if (a.
 window.addEventListener('hashchange', () => { const k = location.hash.slice(1); if (SECS[k] && k !== tab) { tab = k; closeDrawer(); render(); window.scrollTo(0, 0); } });
 let fgLast = Date.now(); /* v6.31: coming back to the app within a minute doesn't re-check GitHub (pull down still does) */
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { liveAuto(); if (tab === 'today' && !sheetOpen()) render(); igCheck(); if (Date.now() - fgLast > 60e3) { fgLast = Date.now(); loadData(false); privateSync(false); deviceSync(false); batteryPull(); } if (state.settings.weatherOn) fetchWeather(false); } });
+/* v6.62: the saved page opens at once; sw.js fetches the newest one in the background and says so here */
+if ('serviceWorker' in navigator) navigator.serviceWorker.addEventListener('message', e => { if (e.data && e.data.type === 'page-new') setTimeout(() => toast('A new version of Inemuri is ready', () => location.reload(), 'Reload'), 1200); });
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {}));
 </script>
 </body>

@@ -1,6 +1,6 @@
 // Inemuri (formerly Study Desk / Docks) offline support. Bump CACHE whenever index.html, icons or manifest change.
 // The data folder is NOT cached here: the app keeps its own saved copy of each data file.
-const CACHE = 'study-desk-v238';
+const CACHE = 'study-desk-v239';
 const FONTS = 'inemuri-fonts'; // Google fonts, kept so the app looks right offline and doesn't wait for them (v6.31)
 const PICS = 'study-desk-pics'; // Off duty pictures (Wikimedia), kept a few days so they open instantly
 const PIC_DAYS = 3, PIC_MAX = 80;
@@ -53,6 +53,33 @@ async function font(req) {
   return net;
 }
 
+// v6.62 (21 Dec 2026) faster start on weak signal: the saved page opens straight away (no 1.5 s wait); the newest page is
+// fetched in the background ('no-cache' = a tiny "not changed" answer when nothing changed). If it is new, it is saved for
+// next time and the open app is told, so it can offer "Reload". Only a good page replaces the saved copy, so a GitHub error
+// page never becomes the offline app. The very first open (nothing saved yet) waits for the network as before.
+const tag = r => r ? (r.headers.get('etag') || r.headers.get('last-modified') || r.headers.get('content-length') || '') : '';
+async function page(req, e) {
+  const saved = await caches.match('./index.html');
+  const net = fetch(req, { cache: 'no-cache' }).then(async res => {
+    if (res.ok && (res.headers.get('content-type') || '').includes('text/html')) {
+      const fresh = !saved || tag(res) !== tag(saved) || !tag(res);
+      if (fresh) {
+        const body = await res.clone().text();
+        if (/APP_VERSION/.test(body)) {
+          const old = saved ? await saved.clone().text() : '';
+          if (body !== old) {
+            await (await caches.open(CACHE)).put('./index.html', res.clone());
+            if (saved) (await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).forEach(c => c.postMessage({ type: 'page-new' }));
+          }
+        }
+      }
+    }
+    return res;
+  });
+  if (saved) { e.waitUntil(net.catch(() => {})); return saved; }
+  return net.catch(() => caches.match('./') .then(h => h || Response.error()));
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -62,16 +89,7 @@ self.addEventListener('fetch', e => {
   if (isPic(url)) { e.respondWith(picture(req)); return; }
   if (url.origin !== location.origin) return;
   if (url.pathname.includes('/data/')) return; // always straight to the network
-  if (req.mode === 'navigate') {
-    // newest page from GitHub, but don't keep you waiting on weak Wi-Fi: after 1.5 s use the saved copy (v6.31; was 3 s).
-    // 'no-cache' asks GitHub "has it changed?" and gets a tiny answer when it hasn't, instead of the whole 1 MB page every time.
-    // Only a good page replaces the saved copy, so a GitHub error page never becomes the offline app.
-    const net = fetch(req, { cache: 'no-cache' }).then(res => { if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put('./index.html', copy)); } return res; });
-    net.catch(() => {});
-    const saved = () => caches.match('./index.html');
-    e.respondWith(Promise.race([net.then(res => res.ok ? res : saved().then(h => h || res)), new Promise(r => setTimeout(r, 1500)).then(saved).then(h => h || net)]).catch(() => saved()));
-    return;
-  }
+  if (req.mode === 'navigate') { e.respondWith(page(req, e)); return; }
   e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
 });
 

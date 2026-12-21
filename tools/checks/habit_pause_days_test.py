@@ -47,7 +47,10 @@ async def main():
             r = await pg.evaluate("""(() => { const back = __b; state.habitDone = {}; const c = state.habits.find(h => h.id === 'm-creatine'); delete c.off; delete c.offFix; delete c.paused;
               [0, 3, 4, 5].forEach(n => state.habitDone[back(n) + '|m-creatine'] = nowISO()); const f = habFix(); const h = state.habits.find(h => h.id === 'm-creatine');
               return { f, off: h.off, again: habFix() }; })()""")
-            ok(r['f'] and r['off'] == [await pg.evaluate("__b(2)"), d1] and not r['again'], 'one-time fix marks the earlier 2-day gap once ' + str(r))
+            if await pg.evaluate("today() > '2026-12-20'"):
+                ok(not r['f'], 'one-time fix has expired (it only ran until 20 Dec 2026)')
+            else:
+                ok(r['f'] and r['off'] == [await pg.evaluate("__b(2)"), d1] and not r['again'], 'one-time fix marks the earlier 2-day gap once ' + str(r))
             await b.close()
     finally:
         srv.terminate()
