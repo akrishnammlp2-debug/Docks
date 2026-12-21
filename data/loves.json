@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-20",
-  "topic": "nba",
-  "topicName": "NBA",
+  "date": "2026-12-21",
+  "topic": "houseplants",
+  "topicName": "Houseplants",
   "kind": "fact",
-  "title": "The 3-point shot began in a league that lasted 15 months",
-  "text": "The NBA only adopted the three-point line in 1979-80, but a rival league got there first. Harlem Globetrotters boss Abe Saperstein started the American Basketball League in 1961 after he felt he'd been promised an NBA team in Los Angeles and didn't get it. His ABL used a three-point shot, a 30-second shot clock and a lane 18 feet wide instead of 12. George Steinbrenner, later of the Yankees, owned its Cleveland Pipers, who won the only title. The league folded on 31 December 1962.",
+  "title": "A Venus flytrap counts touches with a calcium clock",
+  "text": "A Venus flytrap won't snap shut on a single touch: a trigger hair must be brushed twice within about 30 seconds, which stops it wasting energy on raindrops and debris. Researchers at the University of Würzburg and a Japanese team showed in 2020 that each touch sets off an electrical signal and a wave of calcium inside the trap. The wave fades within about a minute, so two touches close together push calcium over a threshold and the trap shuts. From around the fifth signal it also starts making digestive enzymes, so the plant is effectively counting its way to a meal.",
   "source": {
-   "title": "Northeastern University: Take 5, a lesser-known era of basketball history",
-   "url": "https://news.northeastern.edu/2014/04/02/take-5-basketball-history/"
+   "title": "University of Würzburg: How the Venus flytrap counts",
+   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1961_Chicago_Packers_vs._Boston_Celtics.jpeg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:1961_Chicago_Packers_vs._Boston_Celtics.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing_of_Venus_Flytrap.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_Venus_Flytrap.jpg",
    "credit": "See file page for author and licence (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-20",
+   "topic": "nba",
+   "topicName": "NBA",
+   "kind": "fact",
+   "title": "The 3-point shot began in a league that lasted 15 months",
+   "text": "The NBA only adopted the three-point line in 1979-80, but a rival league got there first. Harlem Globetrotters boss Abe Saperstein started the American Basketball League in 1961 after he felt he'd been promised an NBA team in Los Angeles and didn't get it. His ABL used a three-point shot, a 30-second shot clock and a lane 18 feet wide instead of 12. George Steinbrenner, later of the Yankees, owned its Cleveland Pipers, who won the only title. The league folded on 31 December 1962.",
+   "source": {
+    "title": "Northeastern University: Take 5, a lesser-known era of basketball history",
+    "url": "https://news.northeastern.edu/2014/04/02/take-5-basketball-history/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1961_Chicago_Packers_vs._Boston_Celtics.jpeg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:1961_Chicago_Packers_vs._Boston_Celtics.jpeg",
+    "credit": "See file page for author and licence (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-19",
    "topic": "houseplants",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
     "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "fact",
-   "title": "The Parker pen made from shipwreck treasure",
-   "text": "In 1965 Parker released a fountain pen made with silver from a Spanish treasure fleet that a hurricane had wrecked off Florida in 1715. The salvagers supplied about 4,000 ounces of silver, melted down from worn \"pieces of eight\" coins. The Parker 75 Spanish Treasure fountain pen was limited to 4,821 pieces and cost $75, three times the price of a regular Parker 75. It came in a box with a map on the lid and a certificate vouching for its sunken-treasure origins.",
-   "source": {
-    "title": "Sedwick Coins auction lot: Parker 75 pen made in 1965 from 1715 Fleet silver",
-    "url": "https://auction.sedwickcoins.com/Parker-75-fountain-pen-made-in-1965-from-1715-Fleet-silver-in-a-presentation-box_i8480387"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:17th_Century_Spanish_Treasure_Silver_8_Reales_Cob_Coin.jpg",
-    "credit": "A 17th-century Spanish 8 reales cob; author and licence on the file page (Wikimedia Commons)"
    }
   }
  ]
