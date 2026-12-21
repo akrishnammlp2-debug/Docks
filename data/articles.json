@@ -1,5 +1,19 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-21",
  "note": "One good article (PubMed, BJA and similar) for each academic question Apoorva asks Claude. Kept for 7 days, then removed.",
- "items": []
+ "items": [
+  {
+   "id": "19245695",
+   "added": "2026-12-21",
+   "topic": "HELLP syndrome",
+   "title": "The HELLP syndrome: clinical issues and management. A Review.",
+   "journal": "BMC Pregnancy Childbirth",
+   "year": 2009,
+   "type": "Review",
+   "why": "Explains why HELLP causes microangiopathic haemolytic anaemia, how to confirm the haemolysis, and the Tennessee and Mississippi criteria.",
+   "doi": "10.1186/1471-2393-9-8",
+   "pmid": "19245695",
+   "url": "https://doi.org/10.1186/1471-2393-9-8"
+  }
+ ]
 }
