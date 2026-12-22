@@ -122,15 +122,35 @@
    "date": "2026-12-23",
    "order": 3,
    "ot": "Uro OT B",
+   "procedure": "TURP + Circumcision (SA)",
+   "unit": "URO 2",
+   "surgeon": "Dr. Sachin Sogal P / Shreya S",
+   "notes": "BPE (46 cc) + Phimosis · Ward MM4 · Case 3"
+  },
+  {
+   "id": "th-2026-12-23-04",
+   "date": "2026-12-23",
+   "order": 4,
+   "ot": "Uro OT B",
+   "procedure": "CLT + TURP (SA)",
+   "unit": "URO 2",
+   "surgeon": "Dr. Sachin Sogal P / Shreya S",
+   "notes": "BPE (40 cc) + Vesical calculus (1.2 cm) · Ward MM5 · Case 4"
+  },
+  {
+   "id": "th-2026-12-23-05",
+   "date": "2026-12-23",
+   "order": 5,
+   "ot": "Uro OT B",
    "procedure": "TURP (SA)",
    "unit": "URO 2",
    "surgeon": "Dr. Sachin Sogal P / Shreya S",
    "notes": "BPE (100 cc) · Ward MM4 · Case 5 · AK"
   },
   {
-   "id": "th-2026-12-23-04",
+   "id": "th-2026-12-23-06",
    "date": "2026-12-23",
-   "order": 4,
+   "order": 6,
    "ot": "Uro OT B",
    "procedure": "TURP (SA)",
    "unit": "URO 2",
