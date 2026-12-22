@@ -2303,6 +2303,25 @@ body{background:var(--bg)!important}
   .dump-add{background:#F2A6BE!important;color:#160F1E!important}
   .btn:not(.ghost):not(.danger),.btn:not(.ghost):not(.danger) *,.btn.danger{color:#160F1E!important}
 }
+/* ===== v6.65 street cat palette (Apoorva, 22 Dec 2026): sampled from her photo of the black and white cat: fur black, cream, concrete, red soil, warm skin, petal, watch-strap blue.
+   A choice in Settings (settings.palette 'cat'); sunset stays the default. :where() keeps the same weight as the sunset rules above, so the order of rules is unchanged. Tab bar untouched. ===== */
+:root:where([data-pal="cat"]){
+  --bg:#F4F1ED;--surface:#E9E4DE;--surface-2:#DDD6CE;--blk:#E9E4DE;--blk-2:#DDD6CE;--line:#D2CAC1;--sep:rgba(11,9,10,.10);--bar:rgba(244,241,237,.88);--card-soft:#FAF8F5;
+  --fg:#0B090A;--fg-2:#463830;--fg-3:#5C4E45;--scrim:rgba(11,9,10,.38);
+  --accent:#143D8A;--accent-soft:#DEE6F4;--accent-t:#143D8A;--label:#143D8A;--on-label:#FFFFFF;--ring:#143D8A;--on-ring:#FFFFFF;
+  --t-sage:#E6E1DB;--t-sage-i:#54483F;--t-peach:#F9DED4;--t-peach-i:#8F3D27;--t-sky:#DCE5F5;--t-sky-i:#143D8A;
+  --t-lav:#EADFD5;--t-lav-i:#593C2D;--t-butter:#FAE8CB;--t-butter-i:#7A4D0C;--t-rose:#F4DACF;--t-rose-i:#863822;
+  --sh-bg:#EFEBE6;--sh-blk:#E3DDD6;--sh-in:#F9F7F4;--sh-line:#D2CAC1}:where([data-pal="cat"]) body{background:var(--bg)!important}
+@media (prefers-color-scheme:light){:where([data-pal="cat"]) .lt{color:#0B090A!important}:root:where([data-pal="cat"]){--fg-3:#5C4E45}}:where([data-pal="cat"]) #page .card.hero,:where([data-pal="cat"]) #page .card.cat-due{background:#F9DED4!important;box-shadow:0 12px 28px -16px rgba(89,60,45,.45)!important}:where([data-pal="cat"]) #page .card.cat-due{border:1.5px solid var(--st-soon)!important}:where([data-pal="cat"]) .hero .c-lab,:where([data-pal="cat"]) .hero .c-m,:where([data-pal="cat"]) #page .hero .c-lab,:where([data-pal="cat"]) #page .hero .c-m{color:#78321F!important}:where([data-pal="cat"]) .drawer .prof.tinted .prof-top span,:where([data-pal="cat"]) .drawer .prof.tinted .prof-top>div>span{color:#463830!important}:where([data-pal="cat"]) .drawer .prof.tinted>.prof-bg::after{background:linear-gradient(180deg,rgba(233,228,222,0) 50%,rgba(233,228,222,.95))!important}:where([data-pal="cat"]) .drawer .prof.tinted .prof-l,:where([data-pal="cat"]) .hab-e{background:#DDD6CE!important}:where([data-pal="cat"]) #sheet .link,:where([data-pal="cat"]) #sheet .link.strong{color:#143D8A!important}:where([data-pal="cat"]) .drawer{border-right:1px solid var(--line)!important}:where([data-pal="cat"]) .prof .av{background:#E2967F!important;color:#0B090A!important}:where([data-pal="cat"]) .drawer .prof.tinted.none>.prof-bg{background:radial-gradient(circle at 20% 20%,#B7AEA4,transparent 60%),radial-gradient(circle at 85% 30%,#F0C4B4,transparent 55%),radial-gradient(circle at 60% 90%,#C3D0EA,transparent 60%),#F4F1ED!important}:where([data-pal="cat"]) .prof .btn.ghost,:where([data-pal="cat"]) .drawer .prof.tinted .btn.ghost{color:#143D8A!important}:where([data-pal="cat"]) .dump-add{background:#143D8A!important;color:#FFFFFF!important}
+@media (prefers-color-scheme:dark){
+  :root:where([data-pal="cat"]){
+    --bg:#0F0C0B;--surface:#1E1916;--surface-2:#2B2420;--blk:#1E1916;--blk-2:#2B2420;--line:#40352E;--sep:rgba(241,236,231,.12);--bar:rgba(15,12,11,.88);
+    --fg:#F1ECE7;--fg-2:#D6D2CE;--fg-3:#B7AEA4;--scrim:rgba(0,0,0,.55);
+    --accent:#9DBAF2;--accent-soft:#1B2A48;--accent-t:#9DBAF2;--label:#9DBAF2;--on-label:#0F0C0B;--ring:#9DBAF2;--on-ring:#0F0C0B;
+    --t-sage:#2C2622;--t-sage-i:#CFC4B8;--t-peach:#3B261F;--t-peach-i:#F0B09C;--t-sky:#19264A;--t-sky-i:#A9C2F5;
+    --t-lav:#33261D;--t-lav-i:#DDBFA6;--t-butter:#392812;--t-butter-i:#F0B862;--t-rose:#3B221B;--t-rose-i:#EFA48E;
+    --sh-bg:#DDD7D0;--sh-blk:#CFC7BE;--sh-in:#EBE6E0;--sh-line:#B7AEA4}:where([data-pal="cat"]) body{background:#0F0C0B!important}:where([data-pal="cat"]) .navbar{background:rgba(15,12,11,.88)!important}:where([data-pal="cat"]) .strip button,:where([data-pal="cat"]) .seg button,:where([data-pal="cat"]) #page .seg button,:where([data-pal="cat"]) #page .strip button{background:#2B2420!important;color:#F1ECE7!important}:where([data-pal="cat"]) .strip button[aria-pressed="true"],:where([data-pal="cat"]) .seg button[aria-pressed="true"],:where([data-pal="cat"]) #page .seg button[aria-pressed="true"],:where([data-pal="cat"]) #page .strip button[aria-pressed="true"]{background:#9DBAF2!important;color:#0F0C0B!important}:where([data-pal="cat"]) .card,:where([data-pal="cat"]) .gt,:where([data-pal="cat"]) .ht,:where([data-pal="cat"]) .stats .stat,:where([data-pal="cat"]) .stats .stat:nth-child(n),:where([data-pal="cat"]) .group,:where([data-pal="cat"]) .bk,:where([data-pal="cat"]) .bite{color:#F1ECE7!important}:where([data-pal="cat"]) .card .c-lab,:where([data-pal="cat"]) .card .c-m,:where([data-pal="cat"]) .gt .gt-l,:where([data-pal="cat"]) .group .r-s,:where([data-pal="cat"]) .stats .s-l,:where([data-pal="cat"]) .bite small,:where([data-pal="cat"]) .card .c-s,:where([data-pal="cat"]) .card small{color:#B7AEA4!important}:where([data-pal="cat"]) .card .c-big,:where([data-pal="cat"]) .card .c-t,:where([data-pal="cat"]) .gt .gt-v,:where([data-pal="cat"]) .group .r-t,:where([data-pal="cat"]) .stats .s-n,:where([data-pal="cat"]) .bite b,:where([data-pal="cat"]) .card b{color:#FAF7F4!important}:where([data-pal="cat"]) #page .card.hero,:where([data-pal="cat"]) #page .card.cat-due{background:#3B261F!important;box-shadow:0 12px 28px -16px rgba(0,0,0,.6)!important}:where([data-pal="cat"]) .hero .c-lab,:where([data-pal="cat"]) .hero .c-m,:where([data-pal="cat"]) #page .hero .c-lab,:where([data-pal="cat"]) #page .hero .c-m{color:#F3BBA9!important}:where([data-pal="cat"]) #page .hero .c-s{color:#E4DDD6!important}:where([data-pal="cat"]) .gt-i,:where([data-pal="cat"]) .hab-e{background:#2B2420!important;color:#F1ECE7}:where([data-pal="cat"]) .hab.on .hab-e{background:#9DBAF2!important;color:#0F0C0B!important}:where([data-pal="cat"]) .ditem[aria-current="page"],:where([data-pal="cat"]) .ditem[aria-current="page"][data-tab]{background:#1E1916!important;color:#FAF7F4!important}:where([data-pal="cat"]) .prof,:where([data-pal="cat"]) .drawer .prof.tinted{background:#1E1916!important}:where([data-pal="cat"]) .drawer .prof.tinted>.prof-bg::after{background:linear-gradient(180deg,rgba(30,25,22,0) 45%,rgba(30,25,22,.96))!important}:where([data-pal="cat"]) .drawer .prof.tinted .prof-top b,:where([data-pal="cat"]) .drawer .prof.tinted .prof-top>div>b{color:#FAF7F4!important}:where([data-pal="cat"]) .drawer .prof.tinted .prof-top span,:where([data-pal="cat"]) .drawer .prof.tinted .prof-top>div>span{color:#B7AEA4!important}:where([data-pal="cat"]) .drawer .prof.tinted .prof-l,:where([data-pal="cat"]) .drawer .prof.tinted .btn.ghost,:where([data-pal="cat"]) #page .btn.ghost,:where([data-pal="cat"]) #page .hab-done{background:#2B2420!important;color:#F1ECE7!important}:where([data-pal="cat"]) #page .otbl th,:where([data-pal="cat"]) #page .otbl td{background:#1E1916!important;border-color:#40352E!important}:where([data-pal="cat"]) #page .otbl tr.done td{background:#171311!important;color:#A69D93!important}:where([data-pal="cat"]) .igp{background:#3B261F!important;color:#F1ECE7!important}:where([data-pal="cat"]) .lt-wrap .lt-sub,:where([data-pal="cat"]) .lt-wrap .eyebrow{color:#D6D2CE!important}:where([data-pal="cat"]) #page .appver,:where([data-pal="cat"]) .drawer .appver{color:#B7AEA4!important}:where([data-pal="cat"]) #page .badge,:where([data-pal="cat"]) .drawer .ditem small{background:#D6D2CE!important;color:#0B090A!important}:where([data-pal="cat"]) .ring circle:first-child{stroke:rgba(241,236,231,.18)}:where([data-pal="cat"]) #page a,:where([data-pal="cat"]) #page .link{color:var(--accent-t)!important}:where([data-pal="cat"]) #page .dc.sel.today .n{color:#0F0C0B!important}:where([data-pal="cat"]) .drawer{border-right-color:rgba(241,236,231,.08)!important}:where([data-pal="cat"]) .prof .av{background:#9DBAF2!important;color:#0F0C0B!important}:where([data-pal="cat"]) .drawer .prof.tinted.none>.prof-bg{background:radial-gradient(circle at 20% 20%,#1B3566,transparent 60%),radial-gradient(circle at 85% 30%,#7A4A3B,transparent 55%),radial-gradient(circle at 60% 90%,#593C2D,transparent 60%),#1E1916!important}:where([data-pal="cat"]) .prof .btn.ghost,:where([data-pal="cat"]) .drawer .prof.tinted .btn.ghost{color:#F1ECE7!important}:where([data-pal="cat"]) .dump-add{background:#9DBAF2!important;color:#0F0C0B!important}:where([data-pal="cat"]) .btn:not(.ghost):not(.danger),:where([data-pal="cat"]) .btn:not(.ghost):not(.danger) *,:where([data-pal="cat"]) .btn.danger{color:#0F0C0B!important}
+}
 /* v5.97: post-call card, Fudge care, pen shelf */
 .pc-card{display:flex;flex-direction:column;gap:10px}
 .pc-top{display:flex;align-items:center;gap:12px}.pc-top .nap-cat{width:54px;height:34px;flex:none}
@@ -2542,6 +2561,14 @@ body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
 #page .c-top .link,#page .sh .link{font-size:15px;font-weight:600}
 #page .more-row,#page .more-row *{color:var(--accent)!important}
 #page .strip button[aria-pressed="true"],#page .cf-tabs button.on,#page .cf-tabs button.on *{color:var(--on-label)!important}#page .cf-tabs button.on{border-color:var(--accent)!important;background:var(--accent)!important;color:var(--on-label)!important}
+/* v6.65 street cat palette, second part: the same later rules in its colours */
+:root:where([data-pal="cat"]){--card-q:#FBF9F6}
+@media (prefers-color-scheme:dark){:root:where([data-pal="cat"]):not([data-theme="light"]){--card-q:#1A1513}}
+[data-pal="cat"] .drawer::before{background:linear-gradient(180deg,rgba(244,241,237,.76) 0%,rgba(244,241,237,.81) 55%,rgba(244,241,237,.88) 100%),url("img/side-sky.jpg") center/cover no-repeat;background-color:#B7AEA4;background-blend-mode:normal,luminosity}
+@media (prefers-color-scheme:dark){[data-pal="cat"] .drawer{background:#0F0C0B!important}[data-pal="cat"] .drawer::before{background:linear-gradient(180deg,rgba(15,12,11,.50) 0%,rgba(15,12,11,.60) 50%,rgba(15,12,11,.72) 100%),url("img/side-sky.jpg") center/cover no-repeat;background-color:#593C2D;background-blend-mode:normal,luminosity}}
+[data-pal="cat"] #sheet .pc-chips button[aria-pressed="true"]{color:#143D8A!important;border-color:#143D8A}
+[data-pal="cat"] #sheet :is(.bd-c,.bd-c2){fill:#143D8A}[data-pal="cat"] #sheet .bd-c2{stroke:#143D8A}[data-pal="cat"] #sheet .bd-key1{background:#143D8A}[data-pal="cat"] #sheet .bd-key2{border-color:#143D8A}
+.pal-dots{display:inline-flex;gap:4px;margin-left:auto;margin-right:8px}.pal-dots i{width:14px;height:14px;border-radius:50%;border:1px solid var(--line)}
 </style>
 </head>
 <body data-sec="today">
@@ -2574,7 +2601,7 @@ body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.64 · Tidier cards and headings';
+const APP_VERSION = '6.65 · Street cat colours';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -4864,6 +4891,7 @@ function pageBackup() {
     <label class="row toggle"><span>Gentle habit reminders on Today</span><input type="checkbox" data-setting="habitsOn" ${S.habitsOn !== false ? 'checked' : ''}></label>
     <label class="row toggle"><span>Skip the night routine on duty days (not counted in the month ring or sunflower)</span><input type="checkbox" data-setting="dutySkipOn" ${S.dutySkipOn !== false ? 'checked' : ''}></label>
      <label class="row toggle"><span>Ticks from chat (habits you tell Claude you did)</span><input type="checkbox" data-setting="chatTickOn" ${S.chatTickOn !== false ? 'checked' : ''}></label>
+    <label class="row field"><span class="f-l">App colours</span><span class="pal-dots" aria-hidden="true">${PALS[palId()].dots.map(c => `<i style="background:${c}"></i>`).join('')}</span><select data-setting="palette" aria-label="App colours">${Object.keys(PALS).map(k => `<option value="${k}"${palId() === k ? ' selected' : ''}>${PALS[k].name}</option>`).join('')}</select></label>
     <button type="button" class="row" data-act="icon-sheet"><span>Icon style</span><span class="r-v">${iconPackId() === 'classic' ? 'Original' : (D.icons && D.icons[iconPackId()] ? D.icons[iconPackId()].name : '')}</span>${CHEV}</button>
     <label class="row toggle"><span>Hospital attendance reminder on Today (from 8 AM)</span><input type="checkbox" data-setting="attOn" ${S.attOn !== false ? 'checked' : ''}></label>
     ${fold('settings', 'More settings', `<label class="row toggle"><span>Tell me on Today when a scheduled update is late</span><input type="checkbox" data-setting="feedCheckOn" ${S.feedCheckOn !== false ? 'checked' : ''}></label>
@@ -5560,6 +5588,9 @@ function loveAddSheet() { openSheet(`<form data-form="love" class="sheet-in" aut
 /* v5.91 wide layout (Apoorva, 25 Nov 2026): on a laptop (≥1180 px) the page widens, the bottom tab bar hides (the side menu has it all),
    some pages go two columns and sheets open as a centred panel. Settings › Wide layout on big screens switches it off. */
 const WIDE_MQ = matchMedia('(min-width:1180px)');
+/* v6.65 app colours: settings.palette 'sunset' (default) or 'cat' (from her street cat photo); syncs with the other settings */
+const PALS = { sunset: { name: 'Sunset', dots: ['#6B3F8F', '#E0647A', '#FDCDB8'] }, cat: { name: 'Street cat', dots: ['#0B090A', '#143D8A', '#E09C35', '#E2967F'] } };
+const palId = () => PALS[state.settings.palette] ? state.settings.palette : 'sunset';
 const isWide = () => state.settings.wideOn !== false && WIDE_MQ.matches;
 try { WIDE_MQ.addEventListener('change', () => render()); } catch (_) {}
 /* v6.04 iPhone Shortcut / Action button: open …/Docks/?add=<text> and it goes through the same capture box as Brain dump (buy …, todo …, ideas) */
@@ -5594,6 +5625,7 @@ function render() { try { fudgeCheck(); } catch (_) {} try { addParam(); } catch
   render.lastTab = tab;
   if (false) $('dock').innerHTML = DOCK.map(k => `<button type="button" data-act="tab" data-tab="${k}" style="--c:var(--f-${k})" aria-label="${SECS[k]}"${k === tab ? ' aria-current="page"' : ''}>${svg(k)}<span>${DOCK_LABEL[k]}</span></button>`).join('');
   renderTabbar(); festFx(); cartBadge(); nbtCheck(); popApply(); try { heatPaint(pg); } catch (_) {} try { gitaFit(); } catch (_) {}
+  document.documentElement.dataset.pal = palId();
   { const hr = new Date().getHours(); document.body.classList.toggle('night-tint', state.settings.nightTintOn !== false && (hr >= 22 || hr < 6 || !!quietNow())); }
   if (drawerShown()) renderDrawer(); else render.drawerStale = true;
   if (tab === 'nba') { const s = $('nba-strip'), on = s && s.querySelector('[aria-pressed="true"]'); if (on) s.scrollLeft = on.offsetLeft - s.clientWidth / 2; }

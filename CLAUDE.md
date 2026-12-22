@@ -252,3 +252,8 @@ It is built only for her and will never be monetised.
 - Cards and lists on a page share one surface (`--card-q`); on Today only the first `.hero` in `.now-stack` is tinted, later ones are quiet; Christmas snow is about half as strong (`--snow`); active chips and More buttons use the accent, not green.
 - `polish()` (end of `lineIcons`) wraps a heading's loose text in a span so name stays left and note right, shortens a cut-off "… in N days" note to "Next in N days", and on phones puts Post-call beside the Instagram pill.
 - Test: `tools/checks/polish_test.py`.
+
+## App colours (v6.65, 22 Dec 2026)
+- Settings › App colours: **Sunset** (default) or **Street cat** (`settings.palette`, synced; `PALS`, `palId()`, `html[data-pal]`). Street cat comes from her photo of a black and white cat: fur black #0B090A, white fur #D6D2CE, cream #B7AEA4, concrete #7B6E64, red soil #593C2D, petal #E09C35, warm skin #E2967F, watch-strap blue #143D8A (the accent; #9DBAF2 in dark).
+- Its rules sit right after the sunset block and use `:where([data-pal="cat"])`, so they weigh the same as the sunset rules. When a sunset colour is added or changed, add the street cat version too. Tab bar, banner and status colours are the same in both.
+- Test: `tools/checks/palette_test.py` (readable text in light and dark, tab bar unchanged).
