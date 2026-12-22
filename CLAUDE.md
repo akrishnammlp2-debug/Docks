@@ -246,3 +246,9 @@ It is built only for her and will never be monetised.
 - Until CRED bills it, it comes from the locked file `money-cards` (`money.newCards: [{id, bank, last, kind, look, cut, fee}]`) and shows as "New" (`mnNewCard`): never counted in dues, rings or the wallet dot. `MONEY()` gives any ICICI card without a kind in money-live the kind `amazon-pay`, so the first bill replaces the waiting copy by itself (`mnWaiting`). If she ever gets a third ICICI card, change that rule.
 - Rates checked 22 Dec 2026 on ICICI's page and FAQ, plus Business Standard for the 11 Oct 2025 exclusions (education, international, utilities outside Amazon). Cashback goes to the Amazon account the card is linked to, and arrives by itself, so there is no `PTS_RULES` entry.
 - Test: `tools/checks/amazon_card_test.py`.
+
+## Polish (v6.64, 22 Dec 2026)
+- From an "unslop" design review, previewed first. Her choices: **keep the sunset palette** (she looked at Kanagawa, Flexoki, Nord and Catppuccin and stayed) and **keep the emojis**: never swap an emoji for a line icon unless she asks (the section-heading icons in `SH_ICO` were there before and stay).
+- Cards and lists on a page share one surface (`--card-q`); on Today only the first `.hero` in `.now-stack` is tinted, later ones are quiet; Christmas snow is about half as strong (`--snow`); active chips and More buttons use the accent, not green.
+- `polish()` (end of `lineIcons`) wraps a heading's loose text in a span so name stays left and note right, shortens a cut-off "… in N days" note to "Next in N days", and on phones puts Post-call beside the Instagram pill.
+- Test: `tools/checks/polish_test.py`.

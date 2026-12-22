@@ -2515,6 +2515,33 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 .ft-chip.on{border-color:var(--sec,#b07);font-weight:700;background:rgba(127,127,127,.1)}
 .fun-lock .nap{align-items:center}
 .fun-lock .btn{margin-top:10px}
+
+/* v6.64 polish (22 Dec 2026): sunset palette, tab bar, banner, emojis and features untouched */
+:root{--card-q:#FFF9F6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card-q:#1F162B}}
+:root[data-theme="dark"]{--card-q:#1F162B}
+/* one card surface: lists and cards on a page match */
+#page .card:not(.hero):not(.cat-due):not(.calc-link):not(.art-hero):not(.lv-hero):not(.viva-card):not(.ig-party):not(.love-c),#page .group,#page .calbox{background:var(--card-q)!important;border:1px solid var(--sep)!important;box-shadow:none!important}
+/* only the first "do this now" card is tinted; the ones after it are quiet */
+#page .now-stack>.hero~.hero{background:var(--card-q)!important;border:1px solid var(--sep)!important;box-shadow:none!important}
+#page .now-stack>.hero~.hero .c-big{font-size:20px}
+/* snow stays, behind the reading */
+body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body[data-fest="christmas"]{--snow:rgba(255,255,255,.17)}}
+:root[data-theme="dark"] body[data-fest="christmas"]{--snow:rgba(255,255,255,.17)}
+/* rhythm */
+.page{gap:20px}#page .now-stack{gap:16px}
+#page .igp-w{margin:0;gap:8px;flex-wrap:wrap}
+#page .igp-w button{min-height:32px;font-size:13.5px}
+#page .dumpc{padding-bottom:16px}
+/* headings: name on the left, note on the right, never squeezed */
+#page .sh>span:first-child{flex:none;max-width:100%}
+#page .sh>span+span{font-weight:500;font-size:13.5px;color:var(--fg-3);text-align:right;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#page .sh{text-transform:none;letter-spacing:0}
+/* secondary links and buttons share the accent */
+#page .c-top .link,#page .sh .link{font-size:15px;font-weight:600}
+#page .more-row,#page .more-row *{color:var(--accent)!important}
+#page .strip button[aria-pressed="true"],#page .cf-tabs button.on,#page .cf-tabs button.on *{color:var(--on-label)!important}#page .cf-tabs button.on{border-color:var(--accent)!important;background:var(--accent)!important;color:var(--on-label)!important}
 </style>
 </head>
 <body data-sec="today">
@@ -2547,7 +2574,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.63 · Amazon Pay ICICI card in Money';
+const APP_VERSION = '6.64 · Tidier cards and headings';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -6966,9 +6993,14 @@ const SH_ICO = { '🫀': '<path d="M3 12h4l2-5 3 10 2-5h7"/>', '🧠': '<path d=
   '🔋': '<rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M6 11v3"/>', '📅': '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',
   '🗓️': '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>', '📝': '<path d="M5 4h10l4 4v12H5z"/><path d="M8.5 12h7M8.5 16h5"/>',
   '💡': '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.8.6 1.1 1.3 1.1 2.2h5c0-.9.3-1.6 1.1-2.2A6 6 0 0012 3z"/>', '🏀': '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5v17"/>' };
+/* v6.64: tidy headings and the two Today pills (called at the end of lineIcons) */
+function polish(root) { if (!root) return;
+  root.querySelectorAll('.sh').forEach(el => { if (![...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) return; const w = document.createElement('span'); while (el.firstChild && !(el.firstChild.nodeType === 1 && el.firstChild.matches('button,a,span'))) w.append(el.firstChild); el.prepend(w); });
+  root.querySelectorAll('.sh>span+span').forEach(el => { const m = /^.{12,} (in \d+ days?)$/.exec(el.textContent.trim()); if (m && el.scrollWidth > el.clientWidth) el.textContent = 'Next ' + m[1]; });
+  const a = root.querySelector('.igp'), pc = root.querySelector('.igp-w>[data-act="quiet-on"]'); if (a && pc && a.parentNode !== pc.parentNode && !document.body.classList.contains('wide')) { const old = pc.parentNode; a.parentNode.append(pc); old.remove(); } }
 function lineIcons(root) { if (!root) return; root.querySelectorAll('.sh, .c-lab').forEach(el => { const host = el.querySelector(':scope > span') || el; const n = host.firstChild; if (!n || n.nodeType !== 3) return;
   const m = /^\s*(\p{Extended_Pictographic}️?)\s*/u.exec(n.textContent); if (!m || !SH_ICO[m[1]]) return;
-  n.textContent = n.textContent.slice(m[0].length); host.insertAdjacentHTML('afterbegin', `<svg class="sh-i" viewBox="0 0 24 24" aria-hidden="true">${SH_ICO[m[1]]}</svg>`); }); }
+  n.textContent = n.textContent.slice(m[0].length); host.insertAdjacentHTML('afterbegin', `<svg class="sh-i" viewBox="0 0 24 24" aria-hidden="true">${SH_ICO[m[1]]}</svg>`); }); polish(root); }
 /* 4: show the top-bar title only once the big heading has scrolled away */
 function nbtCheck() { const w = document.querySelector('#page .lt-wrap h1'); const show = !w || w.getBoundingClientRect().bottom < 56; document.body.classList.toggle('nbt-show', show); }
 window.addEventListener('scroll', nbtCheck, { passive: true });
