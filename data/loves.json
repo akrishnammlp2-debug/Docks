@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22T01:05:47Z",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-21",
-  "topic": "houseplants",
-  "topicName": "Houseplants",
+  "date": "2026-12-22",
+  "topic": "dota2",
+  "topicName": "Dota 2",
   "kind": "fact",
-  "title": "A Venus flytrap counts touches with a calcium clock",
-  "text": "A Venus flytrap won't snap shut on a single touch: a trigger hair must be brushed twice within about 30 seconds, which stops it wasting energy on raindrops and debris. Researchers at the University of Würzburg and a Japanese team showed in 2020 that each touch sets off an electrical signal and a wave of calcium inside the trap. The wave fades within about a minute, so two touches close together push calcium over a threshold and the trap shuts. From around the fifth signal it also starts making digestive enzymes, so the plant is effectively counting its way to a meal.",
+  "title": "Dota 2 fans paid for its prize pool, $2.50 at a time",
+  "text": "The first International in 2011 was a $1.6 million tournament Valve funded itself, held at Gamescom in Cologne to unveil Dota 2 before the game was even released. For the third edition in 2013, Valve tried something new: an interactive digital book called the Compendium, where every purchase added $2.50 to the prize pool. The base pool stayed at $1.6 million, and fans pushed it to $2,874,381. Alliance, a Swedish team, took home $1,437,190 for winning that year, and the same idea later grew into the Battle Pass, which pushed pools past $40 million.",
   "source": {
-   "title": "University of Würzburg: How the Venus flytrap counts",
-   "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1"
+   "title": "ONE Esports: How the prize pools for The International became the biggest in esports",
+   "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing_of_Venus_Flytrap.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_Venus_Flytrap.jpg",
-   "credit": "See file page for author and licence (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_International_Dota_2_video_game_tournament.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:The_International_Dota_2_video_game_tournament.jpg",
+   "credit": "Wikimedia Commons contributor, free licence (see file page) (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-21",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "A Venus flytrap counts touches with a calcium clock",
+   "text": "A Venus flytrap won't snap shut on a single touch: a trigger hair must be brushed twice within about 30 seconds, which stops it wasting energy on raindrops and debris. Researchers at the University of Würzburg and a Japanese team showed in 2020 that each touch sets off an electrical signal and a wave of calcium inside the trap. The wave fades within about a minute, so two touches close together push calcium over a threshold and the trap shuts. From around the fifth signal it also starts making digestive enzymes, so the plant is effectively counting its way to a meal.",
+   "source": {
+    "title": "University of Würzburg: How the Venus flytrap counts",
+    "url": "https://www.biologie.uni-wuerzburg.de/en/aktuelles/detail/news/how-the-venus-flytrap-counts-1"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Drawing_of_Venus_Flytrap.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Drawing_of_Venus_Flytrap.jpg",
+    "credit": "See file page for author and licence (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-20",
    "topic": "nba",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
     "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "One shot pig, 461 soldiers and a 12-year standoff",
-   "text": "On 15 June 1859 an American settler, Lyman Cutlar, shot a pig that was rooting in his garden on San Juan Island. The pig belonged to the British Hudson's Bay Company, and both countries claimed the island. Within weeks the US had landed troops under Captain George Pickett, and by the end of August 461 American soldiers and 14 field cannons faced British warships in the bay. Nobody was killed except the pig. The two sides agreed to share the island, and it stayed under joint military occupation for 12 years, until a German-led commission ruled for the US on 21 October 1872.",
-   "source": {
-    "title": "The Pig War - National Park Service (San Juan Island NHP)",
-    "url": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872.JPG",
-    "credit": "Historic 1872 photograph of British troops leaving San Juan Island, public domain (Wikimedia Commons)"
    }
   }
  ]
