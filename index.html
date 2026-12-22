@@ -1476,6 +1476,7 @@ body::before{will-change:transform;transform:translateZ(0)}
 .mn-l1 .mn-face{background:radial-gradient(120% 140% at 100% 0%,#c9674f,transparent 55%),linear-gradient(135deg,#5e3787,#a3456c)}
 .mn-l2 .mn-face{background:radial-gradient(120% 140% at 0% 100%,#a8577a,transparent 50%),linear-gradient(140deg,#2f2056,#4f3680 60%,#764380)}
 .mn-l3 .mn-face{background:radial-gradient(130% 120% at 100% 100%,#b8663e,transparent 50%),linear-gradient(135deg,#9a3b45,#b5523f)}
+.mn-l5 .mn-face{background:radial-gradient(120% 130% at 100% 0%,#2f7480,transparent 55%),linear-gradient(140deg,#173a4c,#24596a)}
 .mn-l4 .mn-face{background:linear-gradient(150deg,#1f2a4f,#3c3474 55%,#6d4c8f)}
 .mn-row{display:flex;justify-content:space-between;align-items:center;position:relative}
 .mn-bank{font-weight:700;font-size:15px;letter-spacing:.5px}
@@ -1540,7 +1541,7 @@ body.no-anim .mn-card,body.no-anim .mn-in{transition:none}
 .mn-pick .mn-pt span{font-size:14px;color:var(--fg);font-weight:600}
 .mn-pick .mn-pt em{font-style:normal;font-size:12.5px;color:var(--fg-2);line-height:1.35}
 .mn-chip{flex:none;font-size:11.5px;font-weight:700;padding:5px 9px;border-radius:8px;color:#fff!important;white-space:nowrap;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
-.mn-chip.mn-l1{background:linear-gradient(135deg,#5e3787,#a3456c)}.mn-chip.mn-l2{background:linear-gradient(140deg,#2f2056,#4f3680)}.mn-chip.mn-l3{background:linear-gradient(135deg,#9a3b45,#b5523f)}
+.mn-chip.mn-l1{background:linear-gradient(135deg,#5e3787,#a3456c)}.mn-chip.mn-l2{background:linear-gradient(140deg,#2f2056,#4f3680)}.mn-chip.mn-l3{background:linear-gradient(135deg,#9a3b45,#b5523f)}.mn-chip.mn-l5{background:linear-gradient(140deg,#173a4c,#24596a)}
 #page .mn-chip{color:#fff!important}
 .mn-q{width:100%}
 .mn-cgb{padding:2px 14px 12px}
@@ -2546,7 +2547,7 @@ body.wide .bp-zs img{max-width:1100px;margin:0 auto}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.62 · year switch, faster start, update check';
+const APP_VERSION = '6.63 · Amazon Pay ICICI card in Money';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -4751,7 +4752,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('recipe', '🍳 Weekend recipe', ['On Saturdays and Sundays a simple home recipe shows in Off duty and on Today: time, servings, Veg / Egg / Non-veg, what you’ll need and the steps. The same recipe stays all weekend; next weekend brings a new one.', 'Open it to see the other recipes too. Tell Claude if you’d like more, or only vegetarian ones.']),
     it('pens', '🖋️ Fountain pens', ['Off duty has a pen shelf. Send Claude a photo of your pens and each one is drawn there, with its ink once you say which.', 'Each pen shows its ink as a colour dot, with Inked or Empty. Tap Inks (next to the pen count) to rename an ink, pick its colour, or mark a pen empty.', 'When you change a pen’s ink name, the old ink moves to the Ink log with the date it came out, so you can see every ink you’ve used.']),
     it('bkn', '☁️ Backup reminder', ['If your last backup is over 30 days old, Today shows a small reminder with a Back up button. Later hides it for 3 days.']),
-    it('money', '💳 Money', ['Card bills come from your CRED emails and the Wi-Fi bill from Airtel, checked every other day. Each card shows how much is due, the minimum and the due date; tap it to flip. The ring counts the days left to pay.', 'A bill turns Paid when a CRED payment email arrives. You also pay outside CRED, so once the due date passes the bill counts as paid unless you tell Claude it wasn\'t (switch this off in Settings).', 'The year view adds up your card bills and Wi-Fi by bill month. Tap a month to see each card. CRED emails start in May 2026.', 'Investments are your Coin SIP allotments. Where the money went groups your order emails by kind; those purchases are mostly inside the card bills, so they are not added on top. Swiggy, Instamart and Amazon are not in that total yet.', 'Card points: tap a card and type the points from your statement or bank app whenever you like. It shows what they are worth on each route (bill, travel, vouchers), takes off ICICI\'s ₹99 + GST redemption fee, and says if you are short of the minimum. The numbers stay on your devices and sync like the rest.', 'Everything here is locked so only your paired devices can open it. The app only shows money; it never moves it.']),
+    it('money', '💳 Money', ['Card bills come from your CRED emails and the Wi-Fi bill from Airtel, checked every other day. Each card shows how much is due, the minimum and the due date; tap it to flip. The ring counts the days left to pay.', 'A bill turns Paid when a CRED payment email arrives. You also pay outside CRED, so once the due date passes the bill counts as paid unless you tell Claude it wasn\'t (switch this off in Settings).', 'The year view adds up your card bills and Wi-Fi by bill month. Tap a month to see each card. CRED emails start in May 2026.', 'Investments are your Coin SIP allotments. Where the money went groups your order emails by kind; those purchases are mostly inside the card bills, so they are not added on top. Swiggy, Instamart and Amazon are not in that total yet.', 'Card points: tap a card and type the points from your statement or bank app whenever you like. It shows what they are worth on each route (bill, travel, vouchers), takes off ICICI\'s ₹99 + GST redemption fee, and says if you are short of the minimum. The numbers stay on your devices and sync like the rest.', 'A new card shows in the wallet as New until its first bill arrives, then turns into a normal card by itself.', 'Everything here is locked so only your paired devices can open it. The app only shows money; it never moves it.']),
     it('ord', '🛍️ My orders', ['Orders come from your order emails, kept locked so only your paired devices can open them. Refreshed every Sunday evening.'])]; const body = howGroups(items);
   return `<div class="sec"><details class="set-more sec-fold" data-fold="how"${foldOpen.has('how') ? ' open' : ''}><summary><span class="sm-c">How things work</span><span class="sm-o">Hide how things work</span></summary><div class="card how-c">${body}</div></details></div>`; }
 /* Scheduled updates health check (v6.62, 21 Dec 2026): each auto-filled section, when it last updated, and whether that is
@@ -5204,12 +5205,21 @@ let shopKey = null;
    where the money went (purchase emails). Refreshed every other day by a scheduled task. The app only shows money; it never moves it.
    A bill counts as paid when a payment email was found (paid), when she says it wasn't (notPaid wins), or, with
    settings.moneyAssume (default on), once its due date has passed. */
-const MONEY = () => (state.private && state.private.money) || null;
+/* v6.63 (22 Dec 2026): a card without a bill yet comes from its own locked file (money-cards → money.newCards: id, bank, last, kind, look, cut).
+   money-live gives a card no kind the first time CRED bills it; an ICICI card that isn't the Coral is her Amazon Pay ICICI. Once it has a bill, the waiting copy steps aside. */
+const MONEY = () => { const M = state.private && state.private.money; if (!M) return null;
+  return { ...M, cards: (M.cards || []).map(c => !c.kind && /^icici-/.test(c.id || '') ? { ...c, kind: 'amazon-pay', look: 5 } : c) }; };
+const mnWaiting = M => ((M && M.newCards) || []).filter(n => !(M.cards || []).some(c => c.kind === n.kind));
+const last4 = c => c && c.last ? ' ••' + c.last : '';
+/* next statement: the cut day of this month, or of next month once it has passed */
+function mnNextBill(cut) { const n = dt(today()), d = new Date(n.getFullYear(), n.getMonth() + (n.getDate() > cut ? 1 : 0), cut); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const MN_COL = { 'ICICI ••7006': '#e5795d', 'HDFC ••7396': '#5b3f8c', 'HDFC ••0264': '#c0577f', 'Airtel Wi-Fi': '#6d8fd0' };
 const MN_CAT = ['#9b6fc7', '#e58fb0', '#e5795d', '#6d8fd0', '#d9a445', '#5aa98a', '#c0577f', '#8a8fb0', '#b9845a', '#7aa7c7'];
 const MN_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 let mnOpen = null, mnMonth = null; const mnFolds = new Set();
 const inr2 = n => '₹' + (+n).toLocaleString('en-IN', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+const mnCol = n => MN_COL[n] || (/^ICICI/.test(n) ? '#2f8f9d' : '#8a8fb0');
 const mnLabel = b => b.last ? b.bank.split(' ')[0] + ' ••' + b.last : b.name;
 function mnStatus(b) {
   const d = daysUntil(b.due);
@@ -5240,6 +5250,12 @@ function mnCard(b, i, wifi) {
   return `<div class="mn-card mn-l${wifi ? 4 : b.look || (i % 3) + 1}${mnOpen === b.id ? ' open' : ''}${!wifi && b.kind && CARD_GUIDE[b.kind] ? ' tall' : ''}" style="--i:${i}" role="button" tabindex="0" data-act="mn-card" data-id="${esc(b.id)}" aria-pressed="${mnOpen === b.id}" aria-label="${esc(mnLabel(b))}. Tap to flip for the amount due">
     <div class="mn-in">${front}<div class="mn-face mn-back"><div class="mn-stripe"></div><div class="mn-bc">${mnRing(b, 66)}<div class="mn-blab">${st.paid ? 'Last bill' : wifi ? 'Bill amount' : 'Total due'}</div><div class="mn-amt">${inr2(b.total)}</div><div class="mn-grid">${grid}</div></div>${!wifi && b.kind && CARD_GUIDE[b.kind] ? `<div class="mn-use"><div class="mn-uh">Use it for</div>${CARD_GUIDE[b.kind].use.map(u => `<div class="mn-ur"><b>${esc(u[0])}</b><span>${esc(u[1])}</span></div>`).join('')}</div>` : `<div class="mn-foot">${foot}</div>`}</div></div></div>`;
 }
+function mnNewCard(b, i) {
+  const g = CARD_GUIDE[b.kind] || { name: b.bank, best: '', use: [] }, nb = mnNextBill(b.cut);
+  return `<div class="mn-card mn-l${b.look || 5}${mnOpen === b.id ? ' open' : ''} tall" style="--i:${i}" role="button" tabindex="0" data-act="mn-card" data-id="${esc(b.id)}" aria-pressed="${mnOpen === b.id}" aria-label="${esc(g.name)}. New card, no bill yet. Tap to flip">
+    <div class="mn-in"><div class="mn-face mn-front"><div class="mn-row"><span class="mn-bank">${esc(b.bank)}</span><span class="mn-tag">New</span></div><div class="mn-chiprow"><div class="mn-emv"></div></div><div class="mn-num">•••• &nbsp;•••• &nbsp;•••• &nbsp;${esc(b.last || '••••')}</div><div class="mn-name">${esc((profile().name || 'Apoorva').split(' ')[0].toUpperCase())}</div><span class="mn-best">${esc(g.name)} · best for ${esc(g.best)}</span></div>
+    <div class="mn-face mn-back"><div class="mn-stripe"></div><div class="mn-bc"><div class="mn-blab">First bill</div><div class="mn-amt">Not out yet</div><div class="mn-grid"><div>Billing cycle<b>${nth(b.cut + 1)} – ${nth(b.cut)}</b></div><div>Next statement<b>about ${mnDay(nb)}</b></div><div>Pay by<b>on the bill</b></div><div>Yearly fee<b>${esc(b.fee || 'None')}</b></div></div></div><div class="mn-use"><div class="mn-uh">Use it for</div>${g.use.map(u => `<div class="mn-ur"><b>${esc(u[0])}</b><span>${esc(u[1])}</span></div>`).join('')}</div></div></div></div>`;
+}
 function mnWalletPos(n, open) {
   /* stacked: each card peeks 60px; open: that card at the top, the rest tucked below it */
   const H = 204, PEEK = 60;
@@ -5260,7 +5276,10 @@ function mnDonut(parts, size, label, sub) {
 }
 /* Card cycles (v6.12): HDFC statements are made on the 20th (spends 21st → 20th), ICICI on the 15th (16th → 15th).
    A purchase belongs to the bill of the month its cycle ends in; unknown cards follow the HDFC dates. */
-const MN_CUT = c => /^icici/.test(c || '') ? 15 : 20;
+const MN_CUT = c => cardKind(c) === 'amazon-pay' ? AP_CUT : /^icici/.test(c || '') ? 15 : 20;
+const AP_CUT = 25; /* Amazon Pay ICICI: cycle 26th → 25th (she said it runs from the 26th, 22 Dec 2026) */
+const apCyc = key => cardFor('amazon-pay') ? `, ${mnCycleText(key, AP_CUT)} on Amazon Pay ICICI` : '';
+const mnIc = () => cardFor('amazon-pay') ? 'ICICI Coral' : 'ICICI';
 function mnBillKey(d, c) { const y = +d.slice(0, 4), m = +d.slice(5, 7), day = +d.slice(8, 10); const nx = day > MN_CUT(c) ? new Date(y, m, 1) : new Date(y, m - 1, 1); return nx.getFullYear() + '-' + String(nx.getMonth() + 1).padStart(2, '0'); }
 function mnCycleText(key, cut) { const [y, m] = key.split('-').map(Number); const f = new Date(y, m - 2, cut + 1), t = new Date(y, m - 1, cut); const o = { day: 'numeric', month: 'short' }; return f.toLocaleDateString('en-IN', o) + ' – ' + t.toLocaleDateString('en-IN', o); }
 const MN_CARDN = { 'hdfc-0264': 'HDFC ••0264', 'hdfc-7396': 'HDFC ••7396', 'icici-7006': 'ICICI ••7006', 'mc-7723': 'Mastercard ••7723' };
@@ -5270,8 +5289,8 @@ function mnMonthDetail(M, key) {
   const t = o ? Object.values(o).reduce((a, b) => a + b, 0) : 0;
   const keys = Object.keys(M.months).sort(), pk = keys[keys.indexOf(key) - 1], po = pk && M.months[pk];
   const cmp = po && Object.keys(po).length > 1 && Object.keys(o).length > 1 ? (() => { const pt = Object.values(po).reduce((a, b) => a + b, 0); return `<div class="mn-note" style="margin:0 0 4px">${t >= pt ? '▲' : '▼'} ${inr(Math.abs(t - pt))} compared with ${new Date(+y, +pk.slice(5) - 1, 1).toLocaleDateString('en-IN', { month: 'long' })}</div>`; })() : '';
-  let h = !o ? `<div class="mn-r" style="padding-top:0"><b style="font-size:15px">${name} bill</b><b style="font-size:13px;font-weight:600;color:var(--fg-2)">Cycle still running</b></div><div class="mn-note" style="margin:0 0 4px">Spending ${mnCycleText(key, 20)} on HDFC, ${mnCycleText(key, 15)} on ICICI · paid in ${due}. The bills arrive between the 15th and the 20th of ${name}.</div>` : `<div class="mn-r" style="padding-top:0"><b style="font-size:15px">${name} bill</b><b style="font-size:15px">${inr2(Math.round(t * 100) / 100)}</b></div><div class="mn-note" style="margin:0 0 4px">Spent ${mnCycleText(key, 20)} on HDFC, ${mnCycleText(key, 15)} on ICICI · paid in ${due}</div>${cmp}`
-    + Object.entries(o || {}).sort((a, b) => b[1] - a[1]).map(([n, v]) => `<div class="mn-r"><span><span class="mn-dot" style="background:${MN_COL[n] || '#8a8fb0'}"></span>${esc(n)}</span><b>${inr2(v)}</b></div>`).join('')
+  let h = !o ? `<div class="mn-r" style="padding-top:0"><b style="font-size:15px">${name} bill</b><b style="font-size:13px;font-weight:600;color:var(--fg-2)">Cycle still running</b></div><div class="mn-note" style="margin:0 0 4px">Spending ${mnCycleText(key, 20)} on HDFC, ${mnCycleText(key, 15)} on ${mnIc()}${apCyc(key)} · paid in ${due}. The bills arrive between the 15th and the ${cardFor('amazon-pay') ? '25th' : '20th'} of ${name}.</div>` : `<div class="mn-r" style="padding-top:0"><b style="font-size:15px">${name} bill</b><b style="font-size:15px">${inr2(Math.round(t * 100) / 100)}</b></div><div class="mn-note" style="margin:0 0 4px">Spent ${mnCycleText(key, 20)} on HDFC, ${mnCycleText(key, 15)} on ${mnIc()}${apCyc(key)} · paid in ${due}</div>${cmp}`
+    + Object.entries(o || {}).sort((a, b) => b[1] - a[1]).map(([n, v]) => `<div class="mn-r"><span><span class="mn-dot" style="background:${mnCol(n)}"></span>${esc(n)}</span><b>${inr2(v)}</b></div>`).join('')
     + (o && Object.keys(o).length === 1 && o['Airtel Wi-Fi'] ? '<div class="mn-note" style="margin:4px 0 0">Card bills before May aren\'t in your emails (CRED emails start in May 2026), so only Wi-Fi shows here.</div>' : '');
   /* where it went in this cycle */
   const S = M.spend || {};
@@ -5286,7 +5305,7 @@ function mnMonthDetail(M, key) {
     const cats = (S.cats || []).map(c => c.name);
     Object.entries(groups).sort((a, b) => b[1].reduce((s, i) => s + i.a, 0) - a[1].reduce((s, i) => s + i.a, 0)).forEach(([c, L]) => {
       const ci = cats.indexOf(c), col = MN_CAT[(ci < 0 ? 0 : ci) % MN_CAT.length];
-      h += `<details class="mn-wd"><summary class="mn-wc"><span><span class="mn-dot" style="background:${col}"></span>${esc(c)} <em class="mn-wn">${L.filter(i => i.a > 0).length}</em></span><b>${inr2(Math.round(L.reduce((s, i) => s + i.a, 0) * 100) / 100)}</b></summary>` + L.map(i => `<div class="mn-wi"><span>${esc(mnDay(i.d))} · ${esc(i.n)}${i.card ? ` <em>${esc(MN_CARDN[i.card] || i.card)}</em>` : ''}</span><b>${i.a < 0 ? '−' + inr2(-i.a) : inr2(i.a)}</b></div>`).join('') + '</details>';
+      h += `<details class="mn-wd"><summary class="mn-wc"><span><span class="mn-dot" style="background:${col}"></span>${esc(c)} <em class="mn-wn">${L.filter(i => i.a > 0).length}</em></span><b>${inr2(Math.round(L.reduce((s, i) => s + i.a, 0) * 100) / 100)}</b></summary>` + L.map(i => `<div class="mn-wi"><span>${esc(mnDay(i.d))} · ${esc(i.n)}${i.card ? ` <em>${esc(MN_CARDN[i.card] || i.card.replace(/^icici-/, 'ICICI ••').replace(/^hdfc-/, 'HDFC ••'))}</em>` : ''}</span><b>${i.a < 0 ? '−' + inr2(-i.a) : inr2(i.a)}</b></div>`).join('') + '</details>';
     });
     if (ord.length) h += `<div class="mn-wc"><span><span class="mn-dot" style="background:#5aa98a"></span>Food & groceries</span><b>${ord.map(([n, k]) => plural(k, n + ' order').replace(n + ' orders', n + ' orders')).join(' · ')}</b></div><div class="mn-note" style="margin:2px 0 0">Swiggy and Instamart emails don't show the amount, so these are counted, not added up.</div>`;
     const rest = t - known; if (o && rest > 1) h += `<div class="mn-note" style="margin-top:8px">The other ${inr(rest)} of this bill went on things without an email receipt: Swiggy, Instamart, Amazon, UPI payments and shops.</div>`;
@@ -5304,7 +5323,7 @@ function pageMoney() {
   h += `<div class="sec"><div class="card mn-sum"><div class="mn-top"><div><span class="mn-lab">Due this cycle</span><div class="mn-big">${inr(due)}</div></div><div class="mn-next">${nx ? 'Next due<b>' + esc(mnLabel(nx)) + ' · ' + mnDay(nx.due) + '</b>' : '<b>All clear 🎉</b>'}</div></div>
     <div class="mn-rings">${all.map(b => `<button type="button" class="mn-rg" data-act="mn-card" data-id="${esc(b.id)}">${mnRing(b, 54)}<b>${esc(b.wifi ? 'Wi-Fi' : b.bank.split(' ')[0])}</b><span>${b.wifi ? inr(b.total) : '••' + esc(b.last)}</span></button>`).join('')}</div></div></div>`;
   /* 2. wallet */
-  h += `<div class="sec"><h2 class="sh">Wallet</h2><div class="mn-wallet" id="mn-wallet">${all.map((b, i) => mnCard(b, i, b.wifi)).join('')}</div><p class="mn-note">Tap a card to flip it: the bill and what it's best for.</p></div>`;
+  h += `<div class="sec"><h2 class="sh">Wallet</h2><div class="mn-wallet" id="mn-wallet">${all.map((b, i) => mnCard(b, i, b.wifi)).join('')}${mnWaiting(M).map((b, i) => mnNewCard(b, all.length + i)).join('')}</div><p class="mn-note">Tap a card to flip it: the bill and what it's best for.</p></div>`;
   h += pointsSec();
   /* 3. the year, month by month */
   const yr = M.year || +today().slice(0, 4), keys = Array.from({ length: 12 }, (_, i) => yr + '-' + String(i + 1).padStart(2, '0'));
@@ -5314,9 +5333,9 @@ function pageMoney() {
   const yTot = Object.values(tots).reduce((a, b) => a + b, 0);
   h += `<div class="sec"><h2 class="sh" style="display:flex;justify-content:space-between;align-items:baseline"><span>${yr} at a glance</span><span style="font-size:14px;font-weight:700">${inr(yTot)}</span></h2>
     <div class="mn-months">${keys.map(k => { const o = M.months[k], t = tots[k], n = o ? Object.keys(o).length : 0;
-      const bar = o ? Object.entries(o).map(([nm, v]) => `<i style="width:${(v / t * 100).toFixed(1)}%;background:${MN_COL[nm] || '#8a8fb0'}"></i>`).join('') : '';
+      const bar = o ? Object.entries(o).map(([nm, v]) => `<i style="width:${(v / t * 100).toFixed(1)}%;background:${mnCol(nm)}"></i>`).join('') : '';
       return `<button type="button" class="mn-m${k === sel ? ' sel' : ''}" style="--h:${(t / mx).toFixed(2)}" data-act="mn-month" data-id="${k}"><span class="mn-mn">${MN_MON[+k.slice(5) - 1]}</span><span class="mn-mv${o ? '' : ' none'}">${o ? inr(t) : 'Coming up'}</span>${o && n === 1 ? '<span class="mn-mn" style="font-size:11px">Wi-Fi only</span>' : ''}<span class="mn-bar">${bar}</span></button>`; }).join('')}</div>
-    <div class="mn-keys">${Object.entries(MN_COL).map(([n, c]) => `<span><span class="mn-dot" style="background:${c}"></span>${esc(n)}</span>`).join('')}</div>
+    <div class="mn-keys">${[...new Set([...Object.keys(MN_COL), ...keys.flatMap(k => Object.keys(M.months[k] || {}))])].map(n => `<span><span class="mn-dot" style="background:${mnCol(n)}"></span>${esc(n)}</span>`).join('')}</div>
     <div class="card mn-det" id="mn-det">${sel ? mnMonthDetail(M, sel) : ''}</div></div>`;
   /* 4. investments */
   const I = M.invest || { months: {} }, im = I.months || {}, ik = Object.keys(im).sort();
@@ -5347,10 +5366,10 @@ function pageMoney() {
 }
 /* Which card where (v6.11, 27 Nov 2026). Benefits checked on the banks' own pages on 27 Nov 2026 (links in CARD_GUIDE.src).
    Picks go by real value: Millennia CashPoint = ₹1; HDFC UPI RuPay CashPoint = ₹0.25; ICICI Reward Point ≈ ₹0.25.
-   A card's `kind` comes from the locked money-live file (millennia / upi-rupay / coral). */
+   A card's `kind` comes from the locked money-live file (millennia / upi-rupay / coral / amazon-pay; see MONEY). */
 const CARD_GUIDE = {
-  millennia: { name: 'HDFC Millennia', net: 'Visa', look: 2, best: 'Amazon · Swiggy · Myntra',
-    use: [['5%', 'Amazon, Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow'], ['1%', 'Nykaa, Steam, subscriptions, Wi-Fi bill, other shops'], ['Cap', '5% stops after about ₹20,000 a month there'], ['Fee', 'waived if you spend ₹1 lakh a year']],
+  millennia: { name: 'HDFC Millennia', net: 'Visa', look: 2, best: 'Swiggy · Myntra · Flipkart',
+    use: [['5%', 'Flipkart, Myntra, Swiggy, Zomato, Uber, BookMyShow (Amazon too)'], ['1%', 'Nykaa, Steam, subscriptions, other shops'], ['Cap', '5% stops after about ₹20,000 a month there'], ['Fee', 'waived if you spend ₹1 lakh a year']],
     rates: [['5%', 'Amazon, Flipkart, Myntra, Tata CLiQ, Swiggy, Zomato, Uber rides, BookMyShow, Sony LIV, Cult.fit (up to 1,000 CashPoints a month, so about ₹20,000 of spending there)'], ['1%', 'everything else (another 1,000 CashPoints a month)'], ['0', 'wallet loads, Easy EMI, education fees']],
     perks: ['1 CashPoint = ₹1 off your bill (redeem up to 3,000 a month, minimum 500)', '₹1,000 voucher or a lounge visit when you spend ₹1 lakh in a quarter', 'Fuel surcharge waived at any pump (₹400–5,000, up to ₹250 a cycle)', '10% extra off Swiggy Dineout with code HDFCCARDS', 'Fee ₹1,000 + GST, waived if you spend ₹1 lakh in the year'],
     src: [['HDFC Millennia page', 'https://hdfc.bank.in/credit-cards/millennia-credit-card'], ['HDFC Millennia FAQ (caps)', 'https://hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/ef2bb403-39aa-46ae-aa45-bcd1ac8a538b']] },
@@ -5360,18 +5379,24 @@ const CARD_GUIDE = {
     perks: ['Works on UPI: link it in GPay, PhonePe or PayZapp and pay any QR code', '1 CashPoint = only ₹0.25, so 3% is really about 0.75% (500 CashPoints a month in each group)', 'Minimum ₹100 a payment to earn', 'Fee ₹99 + GST, waived if you spend ₹25,000 in the year'],
     src: [['HDFC UPI RuPay page', 'https://hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card']] },
   coral: { name: 'ICICI Coral', net: 'Visa', look: 3, best: 'HPCL fuel · movie offer',
-    use: [['Fuel', 'HPCL pumps: 1% surcharge waived'], ['~0.5%', 'backup once Millennia hits its 5% cap'], ['Movies', '25% off only after ₹25,000 a quarter on Coral'], ['Fee', 'waived if you spend ₹1.5 lakh a year']],
+    use: [['Fuel', 'HPCL pumps: 1% surcharge waived'], ['~0.5%', 'most other shops; your other cards give more'], ['Movies', '25% off only after ₹25,000 a quarter on Coral'], ['Fee', 'waived if you spend ₹1.5 lakh a year']],
     rates: [['2 pts', 'per ₹100 on most spends (about 0.5%)'], ['1 pt', 'per ₹100 on utilities and insurance'], ['0', 'fuel']],
     perks: ['25% off BookMyShow and INOX tickets (up to ₹100, twice a month) only if you spent ₹25,000 on Coral last quarter', 'One airport lounge visit a quarter if you spent ₹75,000 last quarter', '1% fuel surcharge waived at HPCL pumps on ICICI machines (₹400–4,000)', 'Bonus 2,000 points at ₹2 lakh a year, then 1,000 per extra ₹1 lakh', 'Fee ₹500 + GST, waived if you spend ₹1.5 lakh in the year'],
-    src: [['ICICI Coral page', 'https://www.icici.bank.in/personal-banking/cards/credit-card/coral-card']] }
+    src: [['ICICI Coral page', 'https://www.icici.bank.in/personal-banking/cards/credit-card/coral-card']] },
+  'amazon-pay': { name: 'Amazon Pay ICICI', net: 'Visa', look: 5, best: 'Amazon · bills on Amazon', on: '22 Dec 2026',
+    use: [['5%', 'Amazon, if the linked account has Prime (else 3%)'], ['2%', 'bills & recharges paid inside the Amazon app'], ['1%', 'most other shops, no monthly cap'], ['Skip', 'utility sites, fuel, rent, tax, EMI, gold, abroad']],
+    rates: [['5%', 'Amazon.in with Prime (3% without Prime), no cap'], ['2%', 'bills, recharges, gift cards and e-books on Amazon, and shops where you pay with Amazon Pay'], ['1%', 'other shops and sites'], ['0', 'fuel, rent, tax, education, EMI, gold and silver, international spends, utilities paid outside Amazon']],
+    perks: ['Cashback arrives by itself as Amazon Pay balance after each bill, in the Amazon account the card is linked to', 'No joining or yearly fee', '1% fuel surcharge waived, but no cashback on fuel', '1.99% fee on foreign currency spends', 'No lounge visits or movie offers'],
+    src: [['ICICI Amazon Pay page', 'https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card'], ['ICICI FAQ (rates, exclusions)', 'https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faq'], ['Business Standard (Oct 2025 changes)', 'https://www.business-standard.com/amp/finance/personal-finance/your-everyday-credit-card-just-got-better-amazon-pay-icici-bank-revamp-125091100510_1.html']] }
 };
 const CARD_PICKS = [
-  ['Amazon, Flipkart, Myntra, Tata CLiQ', 'millennia', '5% back', 'shop online shopping'],
+  ['Amazon', 'amazon-pay', '5% back with Prime, no cap, and it saves your Millennia cap for other shops. No Prime on the linked account: 3%, so use Millennia', 'shop online shopping'],
+  ['Flipkart, Myntra, Tata CLiQ', 'millennia', '5% back', 'shop online shopping'],
   ['Swiggy & Zomato food delivery', 'millennia', '5% back (also 10% extra on Swiggy Dineout with HDFCCARDS)', 'food dining'],
   ['Local shops, canteen, autos (UPI QR)', 'upi-rupay', 'the only card that works on UPI; about 0.75% on food & groceries, 0.25% on the rest', 'upi scan pay grocery'],
-  ['Nykaa', 'millennia', '1% back, the best of your three', 'shop beauty'],
+  ['Nykaa', 'millennia', '1% back, the same as Amazon Pay ICICI; counts towards the Millennia fee waiver', 'shop beauty'],
   ['HPCL petrol pump', 'coral', '1% surcharge waived on ICICI machines; no points on fuel', 'fuel petrol'],
-  ['After ₹20,000 a month on the 5% shops', 'coral', 'Millennia stops paying on those once its 1,000 CashPoints are used; Coral still gives about 0.5%', 'tip cap limit'],
+  ['After ₹20,000 a month on the 5% shops', 'amazon-pay', 'Millennia stops paying on those once its 1,000 CashPoints are used; this card still gives 1%', 'tip cap limit'],
   ['Swiggy Instamart', 'millennia', 'at least 1%; 5% only if HDFC counts it as Swiggy (check your statement)', 'food grocery'],
   ['Uber rides', 'millennia', '5% back (rides only)', 'travel cab'],
   ['BookMyShow', 'millennia', "5% back; Coral's 25% off only if you spent ₹25,000 on Coral last quarter", 'fun movie'],
@@ -5379,7 +5404,7 @@ const CARD_PICKS = [
   ['Other online shops (DailyObjects, Knya, The Stack…)', 'millennia', '1% back', 'shop'],
   ['Steam / Dota 2', 'millennia', '1% back', 'fun games'],
   ['Apple, Google & YouTube subscriptions', 'millennia', '1% back', 'subs'],
-  ['Airtel Wi-Fi bill', 'millennia', '1% back (RuPay gives about 0.5%)', 'bills utility'],
+  ['Airtel Wi-Fi, electricity, recharges', 'amazon-pay', '2% back if you pay inside the Amazon app; nothing for utility bills paid elsewhere', 'bills utility mobile dth broadband'],
   ['Restaurants and supermarkets that take cards', 'millennia', "1% back (RuPay's 3% is really about 0.75%)", 'food dining grocery'],
   ['Small restaurants & tea stalls (UPI QR)', 'upi-rupay', 'about 0.75% back on UPI', 'upi food'],
   ['Pharmacy', 'millennia', '1% back', 'health medicine'],
@@ -5435,14 +5460,14 @@ function ptsSheet(k, keep) { const R = PTS_RULES[k], g = CARD_GUIDE[k] || {}, c 
     <p class="foot">Checked on 30 Nov 2026: ${R.src.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}. The bank's page has the final word.</p></div>`, keep);
   if (!keep) focusFirst();
 }
-const cardKind = id => { const M = MONEY(); const c = M && (M.cards || []).find(x => x.id === id); return c && c.kind; };
-const cardFor = kind => { const M = MONEY(); return M && (M.cards || []).find(c => c.kind === kind); };
-function cardChip(kind) { const g = CARD_GUIDE[kind] || {}; const c = cardFor(kind); return `<span class="mn-chip mn-l${g.look || 1}">${esc(g.name || kind)}${c ? ' ••' + esc(c.last) : ''}</span>`; }
+const cardKind = id => { const M = MONEY(); const c = M && (M.cards.find(x => x.id === id) || mnWaiting(M).find(x => x.id === id)); return c && c.kind; };
+const cardFor = kind => { const M = MONEY(); return M && (M.cards.find(c => c.kind === kind) || mnWaiting(M).find(c => c.kind === kind)); };
+function cardChip(kind) { const g = CARD_GUIDE[kind] || {}; const c = cardFor(kind); return `<span class="mn-chip mn-l${g.look || 1}">${esc(g.name || kind)}${esc(last4(c))}</span>`; }
 function pickRow(p) { return `<div class="mn-pick" data-q="${esc((p[0] + ' ' + (CARD_GUIDE[p[1]] || {}).name + ' ' + p[3]).toLowerCase())}"><div class="mn-pt"><span>${esc(p[0])}</span><em>${esc(p[2])}</em></div>${cardChip(p[1])}</div>`; }
 function whichCardSec() {
   const M = MONEY(); if (!M || !(M.cards || []).some(c => c.kind)) return '';
   const rows = CARD_PICKS.map(pickRow);
-  const guide = Object.entries(CARD_GUIDE).filter(([k]) => cardFor(k)).map(([k, g]) => `<details class="mn-cg"><summary class="mn-pick" style="cursor:pointer;list-style:none"><div class="mn-pt"><span>${esc(g.name)} ••${esc(cardFor(k).last)}</span><em>${esc(g.net)} · best for ${esc(g.best)}</em></div><span class="lv-chev" aria-hidden="true">›</span></summary><div class="mn-cgb">${g.rates.map(r => `<div class="mn-rate"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}<ul>${g.perks.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="mn-note" style="margin:6px 0 0">Checked on the bank's site, 27 Nov 2026: ${g.src.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}</p></div></details>`).join('');
+  const guide = Object.entries(CARD_GUIDE).filter(([k]) => cardFor(k)).map(([k, g]) => `<details class="mn-cg"><summary class="mn-pick" style="cursor:pointer;list-style:none"><div class="mn-pt"><span>${esc(g.name + last4(cardFor(k)))}</span><em>${esc(g.net)} · best for ${esc(g.best)}</em></div><span class="lv-chev" aria-hidden="true">›</span></summary><div class="mn-cgb">${g.rates.map(r => `<div class="mn-rate"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}<ul>${g.perks.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="mn-note" style="margin:6px 0 0">Checked on the bank's site, ${g.on || '27 Nov 2026'}: ${g.src.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' · ')}</p></div></details>`).join('');
   return `<div class="sec"><h2 class="sh">Which card?</h2><input class="tin mn-q" type="search" id="mn-q" enterkeyhint="search" placeholder="Swiggy, Nykaa, petrol…" autocomplete="off" aria-label="Which card for a shop">
     <div class="group" id="mn-picks" style="margin-top:8px">${moreCut('mnpick', rows, 6).join('')}${moreBtn('mnpick', rows.length, 6, 'place')}</div><p class="mn-note" id="mn-pick-none" hidden>Not in the list. Online: HDFC Millennia (1%). Paying by UPI QR: HDFC UPI RuPay.</p>
     <div class="group" style="margin-top:10px">${guide}</div><p class="mn-note">Cashback rules change; the bank's page has the final word.</p></div>`;
@@ -7357,7 +7382,7 @@ function renderSearch(q) {
   const chap = []; BOOKS().forEach(b => b.chapters.forEach(c => { if (hit(c.title, c.part, b.title)) chap.push(row(`data-act="book-open" data-id="${esc(b.id)}"`, c.n + '. ' + c.title, [b.title, state.bookDone[b.id + '|' + c.n] ? 'Done ✓' : ''].filter(Boolean).join(' · '))); }));
   add('Textbook chapters', chap);
   add('My cases', MC_LIST().filter(c => hit(c.procedure, c.diagnosis, c.dept, c.loc, c.mgmt, c.faculty, c.uhid, c.details)).map(c => row(`data-act="mc-open" data-id="${esc(c.id)}"`, c.procedure, [c.mgmt, c.faculty, mcStatus(c).t].filter(Boolean).join(' · '), dShort(c.date))));
-  { const M = MONEY(); if (M && (M.cards || []).some(c => c.kind)) add('Which card?', CARD_PICKS.filter(p => hit(p[0], p[3])).map(p => row(`data-act="tab" data-tab="money"`, p[0], 'Pay with ' + (CARD_GUIDE[p[1]] || {}).name + (cardFor(p[1]) ? ' ••' + cardFor(p[1]).last : '') + ' · ' + p[2]))); }
+  { const M = MONEY(); if (M && (M.cards || []).some(c => c.kind)) add('Which card?', CARD_PICKS.filter(p => hit(p[0], p[3])).map(p => row(`data-act="tab" data-tab="money"`, p[0], 'Pay with ' + (CARD_GUIDE[p[1]] || {}).name + last4(cardFor(p[1])) + ' · ' + p[2]))); }
   add('Reminders', state.reminders.filter(r => hit(r.title, remRule(r))).map(r => row(`data-act="rem-edit" data-id="${r.id}"`, r.title, remRule(r))));
   add('New advances', ADV().filter(a => hit(a.title, a.summary, a.why, a.journal, ...(a.tags || []))).map(a => row(`data-act="goto" data-tab="advances"`, a.title, [a.journal, a.type].filter(Boolean).join(' · '))));
   add('To-do', state.todos.filter(t => hit(t.text)).map(t => row(`data-act="goto" data-tab="todos"`, t.text, t.done ? 'Done' : 'Open')));

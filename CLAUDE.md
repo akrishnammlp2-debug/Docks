@@ -240,3 +240,9 @@ It is built only for her and will never be monetised.
 - **Faster start (weak signal):** sw.js serves the saved page at once and fetches the newest in the background (`page()`); when it changed, the open app gets `page-new` and shows "A new version of Inemuri is ready · Reload" (`toast(msg, fn, label)`). Rarely-changing data files (`DATA_SLOW`) are checked at most every 12 h; pull down checks them all. A new file that rarely changes goes in `DATA_SLOW`.
 - **Scheduled updates health check:** `FEEDS` (fact, painting, advances, music, upcoming, academic program) with `late` days; `feedsSection()` in Settings (`#feeds`) and a quiet Today card (`feedsCard`, score 20) when one is late. Switch `settings.feedCheckOn`. Only tasks that save every run belong in `FEEDS` (orders, money, personal calendar save only on change). A new scheduled task that saves every run gets a `FEEDS` entry.
 - Test: `tools/checks/year_feeds_test.py`. `habit_pause_days_test.py` now expects `habFix` to have expired after 20 Dec 2026.
+
+## Amazon Pay ICICI card (v6.63, 22 Dec 2026)
+- Fourth card: kind `amazon-pay`, look 5 (teal), cycle 26th → 25th (`AP_CUT`; she said the cycle runs "from 26"). Its last 4 digits are kept only in the locked files.
+- Until CRED bills it, it comes from the locked file `money-cards` (`money.newCards: [{id, bank, last, kind, look, cut, fee}]`) and shows as "New" (`mnNewCard`): never counted in dues, rings or the wallet dot. `MONEY()` gives any ICICI card without a kind in money-live the kind `amazon-pay`, so the first bill replaces the waiting copy by itself (`mnWaiting`). If she ever gets a third ICICI card, change that rule.
+- Rates checked 22 Dec 2026 on ICICI's page and FAQ, plus Business Standard for the 11 Oct 2025 exclusions (education, international, utilities outside Amazon). Cashback goes to the Amazon account the card is linked to, and arrives by itself, so there is no `PTS_RULES` entry.
+- Test: `tools/checks/amazon_card_test.py`.
