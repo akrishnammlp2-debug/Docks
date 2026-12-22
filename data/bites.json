@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-22",
  "note": "Revision notes from Apoorva's academic questions, written in plain words by Claude, in the same detail as the Topics notes (summary, sections, exam points, references). One entry per topic; repeated questions update the same entry. ECG notes may have `figs` (pictures shown under the summary): {case: <data/ecg.json id>, strip?: true} draws that card, {draw: {leads, twelve?}} draws a custom strip or 12-lead, {img: {file, by, what}} shows a real tracing from Wikimedia Commons (only files that exist there with a matching description).",
  "cats": [
   "Drugs",
@@ -6849,6 +6849,117 @@
    ],
    "created": "2026-12-05",
    "updated": "2026-12-05",
+   "seen": 1
+  },
+  {
+   "id": "roizen-dyspnoea-classification",
+   "cat": "Preop & scoring",
+   "title": "Roizen's classification of dyspnoea",
+   "aliases": [
+    "Roizen",
+    "Roizen grading",
+    "dyspnoea grading",
+    "dyspnea grading",
+    "mMRC",
+    "MRC dyspnoea scale"
+   ],
+   "summary": "A five-step bedside grading (0 to IV) of breathlessness from respiratory problems, used at the pre-anaesthetic visit. It is judged by how the patient copes with walking on the level at a normal pace. It is a separate scale from the MRC and mMRC scales used in COPD, so always name the scale along with the grade.",
+   "sections": [
+    {
+     "h": "Roizen's grades",
+     "rows": [
+      [
+       "Grade 0",
+       "No breathlessness walking on the level at a normal pace"
+      ],
+      [
+       "Grade I",
+       "Can walk any distance, as long as they take their time"
+      ],
+      [
+       "Grade II",
+       "A fixed limit in street blocks: has to stop after one or two"
+      ],
+      [
+       "Grade III",
+       "Breathless on mild exertion: has to rest between kitchen and bathroom"
+      ],
+      [
+       "Grade IV",
+       "Breathless at rest"
+      ]
+     ]
+    },
+    {
+     "h": "mMRC scale (0 to 4), for comparison",
+     "rows": [
+      [
+       "0",
+       "Breathless only with strenuous exercise"
+      ],
+      [
+       "1",
+       "Breathless when hurrying on the level or going up a slight hill"
+      ],
+      [
+       "2",
+       "Slower than people of the same age on the level, or stops at own pace"
+      ],
+      [
+       "3",
+       "Stops after about 100 yards or a few minutes on the level"
+      ],
+      [
+       "4",
+       "Too breathless to leave the house, or breathless when dressing"
+      ]
+     ]
+    },
+    {
+     "h": "Telling the scales apart",
+     "items": [
+      "Roizen: 0 to IV, a pre-anaesthetic grading.",
+      "mMRC: 0 to 4. GOLD uses it (or the CAT score) for COPD symptoms; 2 or more means more symptoms.",
+      "Original MRC: 1 to 5, described by Fletcher in 1952. Same statements as mMRC, so MRC grade = mMRC grade + 1.",
+      "The top grades differ: Roizen IV is breathlessness at rest; mMRC 4 is being housebound or breathless when dressing."
+     ]
+    },
+    {
+     "h": "Using it before anaesthesia",
+     "items": [
+      "Unexplained dyspnoea of grade II or worse may need further investigation.",
+      "Ask in distances and daily tasks (blocks, stairs, kitchen to bathroom), not just 'are you breathless?'.",
+      "It grades severity, not cause: still look for respiratory, cardiac and other causes.",
+      "A 2018 review says the grade is linked to survival after surgery but gives no figures, so do not lean on this."
+     ]
+    },
+    {
+     "h": "Points for the exam / viva",
+     "items": [
+      "One-liner: Roizen's grades run 0 to IV, from no dyspnoea on level walking to dyspnoea at rest; unexplained grade II or worse needs investigation.",
+      "The name is Roizen (not Ryzen).",
+      "Common trap: quoting mMRC descriptions when asked for Roizen.",
+      "The original Roizen publication was not traced, so do not quote a year for it."
+     ]
+    }
+   ],
+   "pearl": "Roizen in five steps: normal, own pace, blocks, bathroom, rest.",
+   "refs": [
+    {
+     "title": "Bagchi et al. Evaluation and management of the dyspnoeic patient. J Evol Med Dent Sci 2018",
+     "url": "https://doi.org/10.14260/jemds/2018/210"
+    },
+    {
+     "title": "Anaesthesia UK: Roizen's classification of dyspnoea",
+     "url": "https://www.frca.co.uk/article.aspx?articleid=100320"
+    },
+    {
+     "title": "mMRC scale table. BMC Pulm Med 2012",
+     "url": "https://doi.org/10.1186/1471-2466-12-61"
+    }
+   ],
+   "created": "2026-12-22",
+   "updated": "2026-12-22",
    "seen": 1
   }
  ]
