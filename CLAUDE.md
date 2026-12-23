@@ -259,8 +259,8 @@ It is built only for her and will never be monetised.
 - Test: `tools/checks/palette_test.py` (readable text in light and dark, tab bar unchanged).
 
 ## Colours from her photos (v6.66, 23 Dec 2026)
-- Five more choices in Settings › App colours, sampled from her own photos: **Window light** (`window`), **Wing at dusk** (`wing`), **Corner booth** (`booth`), **City neon** (`neon`), **Palm shade** (`palm`). Sunset stays the default.
-- She found the pale one-accent themes "basic", so these use tinted pages, solid-colour urgent cards (dark text on them), a coloured header band and a coloured night page instead of black. Keep new palettes that strong.
+- Five more choices in Settings › App colours, sampled from her own photos: **Window light** (`window`), **Wing at dusk** (`wing`), **Corner booth** (`booth`), **City evening** (`neon`, first called City neon), **Palm shade** (`palm`). Sunset stays the default.
+- **Soft, like Sunset (v6.67, 23 Dec 2026, her ask):** the first version (solid bright cards, coloured header bands, strongly coloured pages) looked "too much like the Japanese book". She wants soft, individual palettes that keep the subtlety of the photo and the look of her current app: lightly tinted page, a pale wash on urgent cards, soft page headers that vary by section, one muted accent, near-black tinted nights. Never make them bold or saturated again.
 - Never edit their CSS by hand: it sits between the `PALETTES` markers and is written by `python3 tools/palettes.py` from the `PAL` table, using the street cat rules as the template (so a change to the street cat rules needs a re-run). A new palette = one line in `PAL`, a re-run, and its key in `PALETTES` in `tools/checks/palette_test.py`.
 - That test covers every palette on 19 pages, 8 sheets, light and dark, plus 7 pages at laptop size.
-- She is also choosing from 15 palettes based on Sanzo Wada's A Dictionary of Color Combinations; none are in the app until she picks.
+- 15 previews based on Sanzo Wada's A Dictionary of Color Combinations were made and not added; that bold look is not what she wants.
