@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:05:47Z",
+ "updated": "2026-12-23T06:35:32+05:30",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-22",
-  "topic": "dota2",
-  "topicName": "Dota 2",
+  "date": "2026-12-23",
+  "topic": "fountain-pens",
+  "topicName": "Fountain pens",
   "kind": "fact",
-  "title": "Dota 2 fans paid for its prize pool, $2.50 at a time",
-  "text": "The first International in 2011 was a $1.6 million tournament Valve funded itself, held at Gamescom in Cologne to unveil Dota 2 before the game was even released. For the third edition in 2013, Valve tried something new: an interactive digital book called the Compendium, where every purchase added $2.50 to the prize pool. The base pool stayed at $1.6 million, and fans pushed it to $2,874,381. Alliance, a Swedish team, took home $1,437,190 for winning that year, and the same idea later grew into the Battle Pass, which pushed pools past $40 million.",
+  "title": "Japan's surrender was signed with a bright red Parker",
+  "text": "When Japan surrendered aboard the USS Missouri on 2 September 1945, several pens were needed because there were multiple copies of the document. According to The National WWII Museum, all of them were plain black pens except one: a red Parker Duofold from 1928, which General MacArthur used. The Duofold design dates to 1921, when it cost about $7, which is over $100 in today's money. The museum notes that other pens from that morning ended up at West Point and with two generals, Wainwright and Percival, while MacArthur reportedly gave the red one to his wife, though some writers doubt that detail.",
   "source": {
-   "title": "ONE Esports: How the prize pools for The International became the biggest in esports",
-   "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
+   "title": "Mightier Than the Sword: The Parker Pens That Ended World War II (The National WWII Museum)",
+   "url": "https://www.nationalww2museum.org/war/articles/parker-pens-ended-world-war-ii"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_International_Dota_2_video_game_tournament.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:The_International_Dota_2_video_game_tournament.jpg",
-   "credit": "Wikimedia Commons contributor, free licence (see file page) (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Surrender_of_Japan_-_USS_Missouri.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg",
+   "credit": "U.S. Navy photograph, public domain (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-22",
+   "topic": "dota2",
+   "topicName": "Dota 2",
+   "kind": "fact",
+   "title": "Dota 2 fans paid for its prize pool, $2.50 at a time",
+   "text": "The first International in 2011 was a $1.6 million tournament Valve funded itself, held at Gamescom in Cologne to unveil Dota 2 before the game was even released. For the third edition in 2013, Valve tried something new: an interactive digital book called the Compendium, where every purchase added $2.50 to the prize pool. The base pool stayed at $1.6 million, and fans pushed it to $2,874,381. Alliance, a Swedish team, took home $1,437,190 for winning that year, and the same idea later grew into the Battle Pass, which pushed pools past $40 million.",
+   "source": {
+    "title": "ONE Esports: How the prize pools for The International became the biggest in esports",
+    "url": "https://www.oneesports.gg/dota2/dota-2-how-the-prize-pools-for-the-international-became-the-biggest-in-esports/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_International_Dota_2_video_game_tournament.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:The_International_Dota_2_video_game_tournament.jpg",
+    "credit": "Wikimedia Commons contributor, free licence (see file page) (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-21",
    "topic": "houseplants",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
     "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "fact",
-   "title": "The 1827 'first fountain pen' had a barrel made of swan quill",
-   "text": "Romanian engineer Petrache Poenaru, then studying at the École Polytechnique in Paris, received French patent no. 3208 on 25 May 1827 for a \"never-ending portable pen that feeds itself with ink\". He is often called the inventor of the fountain pen, but the patent itself presents his design as an improvement on reservoir pens that already existed. Its twist was the barrel: a hollow swan quill that held the ink and pushed it to the nib when squeezed, lighter and less breakable than the metal or glass barrels of the day. Pen historians who read the original patent found no sign it was ever made in numbers or shaped later pen design. Poenaru went on to help build Romania's school system and founded Bucharest's botanical garden and museum of antiquities.",
-   "source": {
-    "title": "Petrache Poenaru's Fountain Pen Mystery (Vintage Pen News)",
-    "url": "https://vintagepensblog.blogspot.com/2013/08/petrache-poenarus-fountain-pen-mystery.html"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pen_and_nibs,_quill_(AM_1965.105-10).jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Pen_and_nibs,_quill_(AM_1965.105-10).jpg",
-    "credit": "Auckland War Memorial Museum, CC BY 4.0 (Wikimedia Commons)"
    }
   }
  ]
