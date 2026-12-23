@@ -2718,7 +2718,7 @@ body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.67 · Softer photo colours';
+const APP_VERSION = '6.68 · Same flashcards on every device';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -6274,12 +6274,23 @@ function fcPick(k, ids) { const t = today();
   const seen = id => { const r = fcRec(k, id); return [r.last || '', r.ex || ''].sort()[1]; }; /* extra practice counts as seen */
   return ids.slice().sort((a, b) => seen(a).localeCompare(seen(b)))[0]; }
 /* v5.87: today's pick is shared across devices (state.fcPicks[date], synced) so phone and iPad show the same ECG/ABG of the day */
-function fcDay() { const t = today(); const P = state.fcPicks || (state.fcPicks = {}); let d = state.fcDay;
-  const sh = P[t]; if (sh && (sh.ecg || !ECGS().length)) { if (!d || d.date !== t || d.ecg !== sh.ecg || d.abg !== sh.abg) { d = state.fcDay = { date: t, ecg: sh.ecg, abg: sh.abg, seed: t }; save(); } return d; }
-  if (!d || d.date !== t || (!d.ecg && ECGS().length)) { const E = ECGS().map(c => c.id);
-    d = state.fcDay = { date: t, ecg: E.length ? fcPick('ecg', E) : null, abg: fcPick('abg', ABG_SC.map(s => s.id)), seed: t }; }
-  const old = addDays(t, -7); Object.keys(P).forEach(k => { if (k < old) delete P[k]; });
-  P[t] = { ecg: d.ecg, abg: d.abg }; if (save()) syncSoon();
+/* v6.68 (23 Dec 2026): the laptop chose the day's cards before pulling the phone's answers, re-served cards finished the night before
+   (so Hard / Good / Easy all said "keeps <date>") and pushed that choice to every device. Now: (1) with device sync on, a pick is shared
+   only after this device has pulled today (devPullDay); (2) a pick not done today that isn't due (fcStale) is swapped for a due or unseen
+   card, after every sync, so a wrong pick repairs itself; (3) a card already done here isn't replaced by an undone shared one. */
+let devPullDay = '';
+const fcIds = k => k === 'ecg' ? ECGS().map(c => c.id) : ABG_SC.map(s => s.id);
+const fcFresh = (k, id) => { const r = fcRec(k, id); return !r || (r.due <= today() && r.last !== today()); };
+function fcSettle(k, id) { const ids = fcIds(k); if (!ids.length) return id || null;
+  if (id && ids.includes(id) && (fcDone(k, id) || fcFresh(k, id))) return id;
+  return ids.find(x => { const r = fcRec(k, x); return r && r.last === today(); }) || (id && ids.includes(id) && !ids.some(x => fcFresh(k, x)) ? id : fcPick(k, ids)); }
+function fcDay() { const t = today(); const P = state.fcPicks || (state.fcPicks = {}); const old = state.fcDay && state.fcDay.date === t ? state.fcDay : null, sh = P[t] || null;
+  const one = k => { const mine = old && old[k], theirs = sh && sh[k]; return fcSettle(k, mine && fcDone(k, mine) && !(theirs && fcDone(k, theirs)) ? mine : theirs || mine); };
+  const d = { date: t, ecg: one('ecg'), abg: one('abg'), seed: t };
+  const moved = !old || old.ecg !== d.ecg || old.abg !== d.abg; state.fcDay = d;
+  const share = ECGS().length && (!syncCfg().token || devPullDay === t) && (!sh || sh.ecg !== d.ecg || sh.abg !== d.abg);
+  if (share) { const cut = addDays(t, -7); Object.keys(P).forEach(k => { if (k < cut) delete P[k]; }); P[t] = { ecg: d.ecg, abg: d.abg }; }
+  if (moved || share) { if (save() && share) syncSoon(); }
   return d; }
 const fcDone = (k, id) => { const r = fcRec(k, id); return !!(r && (r.last === today() || r.ex === today())); };
 function flashCard() { if (state.settings.flashOn === false) return ''; const d = fcDay();
@@ -8229,7 +8240,7 @@ async function deviceSync(manual) {
       }
     }
     for (const k in gone) { const st = S.stamps[k]; if (st && gone[k] > st.t) { removeRecord(k); delete S.stamps[k]; S.deleted[k] = gone[k]; changed++; } }
-    S.joined = true; save(); try { localStorage.setItem('studydesk.syncsha', JSON.stringify(shaNow)); } catch (_) {}
+    S.joined = true; devPullDay = today(); save(); try { localStorage.setItem('studydesk.syncsha', JSON.stringify(shaNow)); } catch (_) {}
     // push: this device's full snapshot (only if it changed since the last push)
     const records = {}; const cur = syncRecords(); for (const k in cur) records[k] = { t: (S.stamps[k] || {}).t || Date.now(), v: cur[k] };
     const me = pairedDevices.find(d => d.kid === device.kid);
@@ -8770,6 +8781,13 @@ let attHr = new Date().getHours(); setInterval(() => { const hr = new Date().get
 /* v6.32: the study timer's minutes tick in place; the page isn't redrawn every minute (that could jump while scrolling) */
 setInterval(() => { const a = state.active; if (!a || a.pausedAt) return; if (a.goal && !a.goalHit && activeMins() >= a.goal) { a.goalHit = 1; save(); toast(a.goal + ' minutes done ✓ Keep going, or Finish & log'); if (tab === 'nba' || tab === 'dota' || tab === 'others') render(); } const txt = '⏱ ' + fmtMins(activeMins()); document.querySelectorAll('.t-min').forEach(el => { if (el.textContent !== txt) el.textContent = txt; }); }, 20e3);
 window.addEventListener('hashchange', () => { const k = location.hash.slice(1); if (SECS[k] && k !== tab) { tab = k; closeDrawer(); render(); window.scrollTo(0, 0); } });
+/* v6.68: a laptop window left open never "comes back to the front", so it missed the phone's changes. While Inemuri is on screen
+   (and nothing is being typed or open) it checks the other devices every 3 minutes, and when its window is clicked into. */
+let peerLast = Date.now();
+function peerCheck(gap) { if (document.hidden || !navigator.onLine || !syncCfg().token || sheetOpen() || Date.now() - peerLast < gap) return;
+  const ae = document.activeElement; if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)) return; peerLast = Date.now(); deviceSync(false); }
+setInterval(() => peerCheck(170e3), 60e3);
+window.addEventListener('focus', () => peerCheck(60e3));
 let fgLast = Date.now(); /* v6.31: coming back to the app within a minute doesn't re-check GitHub (pull down still does) */
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { liveAuto(); if (tab === 'today' && !sheetOpen()) render(); igCheck(); if (Date.now() - fgLast > 60e3) { fgLast = Date.now(); loadData(false); privateSync(false); deviceSync(false); batteryPull(); } if (state.settings.weatherOn) fetchWeather(false); } });
 /* v6.62: the saved page opens at once; sw.js fetches the newest one in the background and says so here */

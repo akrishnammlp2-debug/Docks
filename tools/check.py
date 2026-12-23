@@ -89,6 +89,7 @@ if not QUICK:
                       ('Gita banner flip', ['gita_banner_test.py']),
                       ('Year switch, faster start, update check', ['year_feeds_test.py']),
                       ('Money: Amazon Pay ICICI card', ['amazon_card_test.py']),
+                       ('Same ECG/ABG of the day on every device', ['same_cards_test.py']),
                        ('Polish: cards, headings, emojis kept', ['polish_test.py']),
                        ('App colours: every palette, light and dark, phone and laptop', ['palette_test.py'])]:
         r = run([sys.executable, str(C / args[0])] + args[1:], timeout=900)

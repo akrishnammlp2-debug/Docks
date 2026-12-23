@@ -265,3 +265,9 @@ It is built only for her and will never be monetised.
 - That test covers every palette on 19 pages, 8 sheets, light and dark, plus 7 pages at laptop size.
 - **Her chosen two: Wing at dusk and Corner booth (23 Dec 2026).** She picked these to keep and to be ready for every future change. Never remove or rename them. Anything new (page, card, sheet, chart, icon) must look right in Sunset, Wing at dusk and Corner booth, light and dark: use the colour variables (`--bg`, `--accent`, `--t-*`, `--card-q` …), never fixed hex colours. If a new rule needs its own fixed colour in the sunset block, add it to the street cat rules too and re-run `tools/palettes.py`. Look at both by eye before pushing a design change.
 - 15 previews based on Sanzo Wada's A Dictionary of Color Combinations were made and not added; that bold look is not what she wants.
+
+## Same flashcards on every device (v6.68, 23 Dec 2026)
+
+- The laptop picked the day's ECG/ABG before pulling the phone's answers, so finished cards came back everywhere with the same date on Hard / Good / Easy. `fcDay()` now shares its pick only after a pull today (`devPullDay`) and swaps a pick that isn't due and isn't done today (`fcSettle`). "Keeps <date>" on all three is still right for a card she opens early herself (v6.53).
+- A window left open checks the other devices every 3 min and on focus (`peerCheck`), never while a sheet is open or she is typing.
+- Test: `tools/checks/same_cards_test.py`.
