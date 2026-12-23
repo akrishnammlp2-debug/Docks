@@ -1,7 +1,88 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
   "items": [
+    {
+      "pmid": "43219347",
+      "doi": "10.1111/anae.70469",
+      "added": "2026-12-23",
+      "date": "2026-12-21",
+      "title": "Effects of subanaesthetic S-ketamine on postoperative delirium in older patients undergoing thoracic surgery: a randomised, double-blind, active-controlled non-inferiority trial.",
+      "journal": "Anaesthesia",
+      "type": "RCT",
+      "area": "Anaesthesia",
+      "tags": [
+        "Delirium",
+        "Pharmacology",
+        "Thoracic"
+      ],
+      "summary": "About 500 older adults having thoracic surgery at a Chinese cancer centre got either a low-dose S-ketamine infusion or dexmedetomidine to prevent delirium. Delirium in the first 4 days was almost the same: 23.2% with S-ketamine vs 22.6% with dexmedetomidine, which met the non-inferiority margin. S-ketamine caused slightly less intra-operative hypotension and bradycardia, and a little less cough pain on day 1.",
+      "why": "Dexmedetomidine is costly and often unavailable in smaller Indian centres, so a cheaper ketamine-based option for delirium prevention is useful, though this was a single-centre trial of S-ketamine specifically."
+    },
+    {
+      "pmid": "43224613",
+      "doi": "10.1002/pan.70378",
+      "added": "2026-12-23",
+      "date": "2026-12-21",
+      "title": "Preoperative Oral Carbohydrate Loading to Prevent Intraoperative Hypothermia in Children: A Prospective Randomized Controlled Trial.",
+      "journal": "Paediatr Anaesth",
+      "type": "RCT",
+      "area": "Anaesthesia",
+      "tags": [
+        "Paediatric",
+        "Perioperative medicine"
+      ],
+      "summary": "In 116 children aged 2-10 years having elective urogenital surgery in Indian centres, a sugar drink (5 mL/kg of 12.6% glucose) 2 hours before induction was compared with plain water, all with standard active warming. Hypothermia (below 36°C) occurred in 55.2% vs 75.9%, and shivering in 1.7% vs 19.0%. The average temperature difference was small and most treated children were still hypothermic.",
+      "why": "An Indian multicentre trial on a cheap, easy step that fits with shorter fasting practice in children; it supports carbohydrate loading as an add-on to, not a replacement for, active warming."
+    },
+    {
+      "pmid": "43223641",
+      "doi": "10.1136/rapm-2026-108404",
+      "added": "2026-12-23",
+      "date": "2026-12-21",
+      "title": "Quadratus lumborum block for postoperative analgesia after liver resection: a systematic review and meta-analysis of randomized controlled trials.",
+      "journal": "Reg Anesth Pain Med",
+      "type": "Meta-analysis",
+      "area": "Anaesthesia",
+      "tags": [
+        "Regional",
+        "Analgesia",
+        "Hepatobiliary"
+      ],
+      "summary": "Eight randomised trials (533 patients) of quadratus lumborum block after liver resection were pooled. Compared with no regional block, resting pain at 24 hours fell by about 0.7 points on a 10-point scale and cough pain by about 0.8 to 0.9 points, but the differences were below the usual clinically important size of 1.3 points. Opioid sparing varied with the comparator and no clear safety signal appeared.",
+      "why": "Shows that QL block gives only a modest benefit in hepatectomy, a good example for discussing how to judge regional block evidence against a minimal clinically important difference."
+    },
+    {
+      "pmid": "43223755",
+      "doi": "10.1016/j.bja.2026.11.015",
+      "added": "2026-12-23",
+      "date": "2026-12-21",
+      "title": "Consensus-based recommendations for patient selection, baseline assessment, intervention components, adherence strategies, and safety in home-based prehabilitation.",
+      "journal": "Br J Anaesth",
+      "type": "Consensus",
+      "area": "Anaesthesia",
+      "tags": [
+        "Perioperative medicine"
+      ],
+      "summary": "A 15-expert panel used the RAND/UCLA method, informed by a review of 35 RCTs, to rate 139 statements on home-based prehabilitation before surgery. They backed it for selected stable patients, starting early and lasting at least 2 weeks, with aerobic plus resistance exercise (20-40 minutes, at least 3 times a week), nutrition and psychological support. Weekly remote follow-up and tailored, gradually progressed exercise were advised for safety.",
+      "why": "Home-based prehab needs little equipment, so it suits Indian settings where patients live far from hospital; useful for pre-op optimisation discussions and perioperative medicine viva."
+    },
+    {
+      "pmid": "43224421",
+      "doi": "10.1186/s13054-026-06339-5",
+      "added": "2026-12-23",
+      "date": "2026-10-01",
+      "title": "What is the impact of mechanical circulatory support on outcomes in post-infarction ventricular septal rupture with cardiogenic shock? A systematic review.",
+      "journal": "Crit Care",
+      "type": "Systematic review",
+      "area": "Critical care",
+      "tags": [
+        "Cardiac",
+        "Haemodynamics"
+      ],
+      "summary": "This review pooled 14 mostly observational studies (24,916 patients) on mechanical circulatory support for ventricular septal rupture after heart attack with cardiogenic shock. In-hospital death ranged from 33.8% to 87%. An intra-aortic balloon pump seemed helpful only in early shock stages, and early surgery helped patients in shock but harmed stable ones. The authors call their stage-based approach hypothesis-generating only.",
+      "why": "A rare but high-mortality emergency that comes up in cardiac anaesthesia and ICU vivas; the evidence is weak, so read it for the reasoning on timing of surgery and support devices."
+    },
     {
       "pmid": "43214519",
       "doi": "10.1016/j.aicoj.2026.100208",
