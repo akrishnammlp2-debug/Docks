@@ -257,3 +257,10 @@ It is built only for her and will never be monetised.
 - Settings › App colours: **Sunset** (default) or **Street cat** (`settings.palette`, synced; `PALS`, `palId()`, `html[data-pal]`). Street cat comes from her photo of a black and white cat: fur black #0B090A, white fur #D6D2CE, cream #B7AEA4, concrete #7B6E64, red soil #593C2D, petal #E09C35, warm skin #E2967F, watch-strap blue #143D8A (the accent; #9DBAF2 in dark).
 - Its rules sit right after the sunset block and use `:where([data-pal="cat"])`, so they weigh the same as the sunset rules. When a sunset colour is added or changed, add the street cat version too. Tab bar, banner and status colours are the same in both.
 - Test: `tools/checks/palette_test.py` (readable text in light and dark, tab bar unchanged).
+
+## Colours from her photos (v6.66, 23 Dec 2026)
+- Five more choices in Settings › App colours, sampled from her own photos: **Window light** (`window`), **Wing at dusk** (`wing`), **Corner booth** (`booth`), **City neon** (`neon`), **Palm shade** (`palm`). Sunset stays the default.
+- She found the pale one-accent themes "basic", so these use tinted pages, solid-colour urgent cards (dark text on them), a coloured header band and a coloured night page instead of black. Keep new palettes that strong.
+- Never edit their CSS by hand: it sits between the `PALETTES` markers and is written by `python3 tools/palettes.py` from the `PAL` table, using the street cat rules as the template (so a change to the street cat rules needs a re-run). A new palette = one line in `PAL`, a re-run, and its key in `PALETTES` in `tools/checks/palette_test.py`.
+- That test covers every palette on 19 pages, 8 sheets, light and dark, plus 7 pages at laptop size.
+- She is also choosing from 15 palettes based on Sanzo Wada's A Dictionary of Color Combinations; none are in the app until she picks.
