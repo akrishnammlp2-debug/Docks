@@ -1,645 +1,691 @@
 {
- "updated": "2026-12-23",
- "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
- "today": {
-  "date": "2026-12-23",
-  "title": "The Tortoise Trainer",
-  "artist": "Osman Hamdi Bey",
-  "artistLife": "Ottoman, 1842–1910",
-  "year": "1906",
-  "medium": "Oil on canvas",
-  "size": "221.5 × 120 cm, taller than a door and about as wide as one",
-  "where": "Pera Museum, Istanbul",
-  "movement": "Orientalist-era Ottoman painting (Academic realism)",
-  "fame": "hidden gem",
-  "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
-   "credit": "Pera Museum, public domain (image: Wikimedia Commons)",
-   "focus": "center 40%"
-  },
-  "sections": [
-   {
-    "h": "The painting",
-    "p": "An old man in a long red robe and a turban stands in a worn, bare room, leaning slightly forward. A small drum hangs at his waist and he holds a reed flute. Around his feet, a handful of tortoises crawl across the floor, and he seems to be patiently waiting for them to follow his music."
-   },
-   {
-    "h": "The artist",
-    "p": "Osman Hamdi Bey was born in Istanbul in 1842 and studied painting in Paris with Jean-Léon Gérôme. Back home he became far more than a painter: he was the Ottoman Empire's first archaeologist, directed the Imperial Museum, helped found what is now the Istanbul Archaeology Museums, and set up the Academy of Fine Arts in 1882."
-   },
-   {
-    "h": "The time",
-    "p": "The Ottoman Empire in 1906 was in the middle of a long, argued-over effort to modernise, with new schools and laws but a lot of resistance and delay. Within two years, in 1908, the Young Turk Revolution would change the government. The painting was shown in Paris at the Salon, where European audiences loved scenes from the Ottoman world."
-   },
-   {
-    "h": "What's special",
-    "p": "It is painted with the smooth, careful finish Osman Hamdi learned in Paris, yet the subject is entirely his own. Nobody is sure what it means. Many people read it as a gentle joke about how slowly reform moved, others see a self-portrait of an artist teaching patient pupils, and some historians say he never claimed any hidden message at all."
-   },
-   {
-    "h": "Look for",
-    "p": "Count the tortoises at his feet and notice how each one is walking in a slightly different direction. Then look at the wall above the window: there is a line of Arabic writing, about the healing of hearts through meeting the beloved. The room is said to be in the Green Mosque in Bursa."
-   }
-  ],
-  "source": {
-   "title": "Pera Museum, Istanbul (image page on Wikimedia Commons)",
-   "url": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
-  }
- },
- "history": [
-  {
-   "date": "2026-12-22",
-   "title": "The Birth of Venus",
-   "artist": "Sandro Botticelli",
-   "artistLife": "Italian (Florentine), 1445–1510",
-   "year": "c. 1485",
-   "medium": "Tempera on canvas",
-   "size": "172.5 × 278.5 cm, wider than a double bed",
-   "where": "Uffizi Gallery, Florence",
-   "movement": "Italian Early Renaissance",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
-    "credit": "Uffizi Gallery, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "Venus, the goddess of love and beauty, stands on a giant scallop shell that has just drifted to shore. On the left, two figures wrapped in each other's arms blow her along with the wind. On the right, a young woman hurries forward to cover her with a cloak decorated with flowers."
+  "updated": "2026-12-24",
+  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
+  "today": {
+    "date": "2026-12-24",
+    "title": "A Galaxy of Musicians",
+    "artist": "Raja Ravi Varma",
+    "artistLife": "Indian (Travancore), 1848–1906",
+    "year": "1889",
+    "medium": "Oil on canvas",
+    "size": "About 49 × 43 inches (roughly 125 × 110 cm), about the size of a small tabletop",
+    "where": "Sri Jayachamarajendra Art Gallery, Jaganmohan Palace, Mysuru (Mysore)",
+    "movement": "Indian realism, colonial-era India (British Raj)",
+    "fame": "famous",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Ravi_Varma,_Galaxy_of_Musicians.jpg?width=1200",
+      "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Ravi_Varma,_Galaxy_of_Musicians.jpg?width=300",
+      "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Ravi_Varma,_Galaxy_of_Musicians.jpg?width=2400",
+      "page": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Galaxy_of_Musicians.jpg",
+      "credit": "Sri Jayachamarajendra Art Gallery, Mysuru, public domain (image: Wikimedia Commons)",
+      "focus": "center 40%"
     },
-    {
-     "h": "The artist",
-     "p": "Sandro Botticelli was born in Florence in 1445 and spent almost his whole life there. He was one of the city's most admired painters, known for graceful, flowing lines and figures that seem to float rather than stand."
-    },
-    {
-     "h": "The time",
-     "p": "Florence in the 1480s was rich and full of new ideas, and the powerful Medici family were its great patrons. The Uffizi says it is highly probable that a member of the Medici family ordered this picture, and the poet Agnolo Poliziano may have suggested the subject. Artists and thinkers of the time were rediscovering the stories and statues of ancient Greece and Rome."
-    },
-    {
-     "h": "What's special",
-     "p": "Most paintings of this period were made on wooden panels, but this one is on canvas, a lighter material often used for decorative works for noble homes. Venus's pose echoes ancient statues, and her hair was highlighted with gold so that it catches the light. It is one of the best-loved images from the Renaissance, because it shows a story from classical myth as a whole large painting rather than as a small detail."
-    },
-    {
-     "h": "Look for",
-     "p": "Notice the two winds on the left, and how their cloaks and the roses blowing past seem to ripple in the same direction. Then look at Venus's hair, which flows out and is held modestly across her body."
+    "sections": [
+      {
+        "h": "The painting",
+        "p": "Eleven women have gathered to make music together. Some sit on the floor with instruments, some stand behind them, and a few simply listen. Look at their clothes: each one is dressed in the style of a different region or community of India."
+      },
+      {
+        "h": "The artist",
+        "p": "Ravi Varma was born in 1848 into a royal family connected to Travancore, in present-day Kerala. As a boy he showed such talent that the Maharaja of Travancore took him under his patronage. He later became one of India's best-loved painters, and his pictures of gods and heroes from the epics reached ordinary homes as cheap printed copies."
+      },
+      {
+        "h": "The time",
+        "p": "In 1889 India was under British rule, and the idea of India as one nation was only beginning to take shape. Oil painting itself had arrived with Europeans, and art schools taught European ways of showing light and depth. Ravi Varma took these tools and used them for Indian subjects. This painting is often said to have been made for the Maharaja of Mysore."
+      },
+      {
+        "h": "What's special",
+        "p": "Older paintings of women musicians in India tended to show similar, interchangeable faces. Here Ravi Varma gives each woman her own look, dress and jewellery, so the group reads as a picture of many communities in one room. Oil paint lets him show the shine of silk, gold and instruments in a way water-based paints could not. Art historians still argue about whether to call him a modern master or a maker of popular art, and both views are taken seriously."
+      },
+      {
+        "h": "Look for",
+        "p": "Find the woman at the back wearing a feathered hat, which suggests a British or Anglo-Indian lady. Then spot the Parsi-style saree with an embroidered border, and the woman at the left playing a veena in Nair-style dress. Notice how few of the eleven look straight at you."
+      }
+    ],
+    "source": {
+      "title": "Smarthistory: Raja Ravi Varma, A Galaxy of Musicians",
+      "url": "https://smarthistory.org/varma-galaxy-of-musicians/"
     }
-   ],
-   "source": {
-    "title": "Uffizi Galleries: The birth of Venus",
-    "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
-   }
   },
-  {
-   "date": "2026-12-21",
-   "title": "Dust Motes Dancing in the Sunbeams",
-   "artist": "Vilhelm Hammershøi",
-   "artistLife": "Danish, 1864–1916",
-   "year": "1900",
-   "medium": "Oil on canvas",
-   "size": "71 × 61 cm, about the size of a small window pane",
-   "where": "Ordrupgaard, near Copenhagen",
-   "movement": "Danish interior painting, late 19th and early 20th century",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Hammershøi_Dust_motes_dancing.jpg",
-    "credit": "Ordrupgaard, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
+  "history": [
     {
-     "h": "The painting",
-     "p": "An almost empty room, painted in soft greys. Winter sunlight comes in through a window and falls in slanting beams across the floor and a bare wall, and you can see tiny specks of dust floating in the light. There is hardly any furniture and no people at all."
+      "date": "2026-12-23",
+      "title": "The Tortoise Trainer",
+      "artist": "Osman Hamdi Bey",
+      "artistLife": "Ottoman, 1842–1910",
+      "year": "1906",
+      "medium": "Oil on canvas",
+      "size": "221.5 × 120 cm, taller than a door and about as wide as one",
+      "where": "Pera Museum, Istanbul",
+      "movement": "Orientalist-era Ottoman painting (Academic realism)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+        "credit": "Pera Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "An old man in a long red robe and a turban stands in a worn, bare room, leaning slightly forward. A small drum hangs at his waist and he holds a reed flute. Around his feet, a handful of tortoises crawl across the floor, and he seems to be patiently waiting for them to follow his music."
+        },
+        {
+          "h": "The artist",
+          "p": "Osman Hamdi Bey was born in Istanbul in 1842 and studied painting in Paris with Jean-Léon Gérôme. Back home he became far more than a painter: he was the Ottoman Empire's first archaeologist, directed the Imperial Museum, helped found what is now the Istanbul Archaeology Museums, and set up the Academy of Fine Arts in 1882."
+        },
+        {
+          "h": "The time",
+          "p": "The Ottoman Empire in 1906 was in the middle of a long, argued-over effort to modernise, with new schools and laws but a lot of resistance and delay. Within two years, in 1908, the Young Turk Revolution would change the government. The painting was shown in Paris at the Salon, where European audiences loved scenes from the Ottoman world."
+        },
+        {
+          "h": "What's special",
+          "p": "It is painted with the smooth, careful finish Osman Hamdi learned in Paris, yet the subject is entirely his own. Nobody is sure what it means. Many people read it as a gentle joke about how slowly reform moved, others see a self-portrait of an artist teaching patient pupils, and some historians say he never claimed any hidden message at all."
+        },
+        {
+          "h": "Look for",
+          "p": "Count the tortoises at his feet and notice how each one is walking in a slightly different direction. Then look at the wall above the window: there is a line of Arabic writing, about the healing of hearts through meeting the beloved. The room is said to be in the Green Mosque in Bursa."
+        }
+      ],
+      "source": {
+        "title": "Pera Museum, Istanbul (image page on Wikimedia Commons)",
+        "url": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
+      }
     },
     {
-     "h": "The artist",
-     "p": "Vilhelm Hammershøi was a Danish painter who lived from 1864 to 1916. He spent much of his career painting quiet rooms, often the home he shared with his wife Ida. His colours are muted and his palette is mostly greys, which makes his work instantly recognisable."
+      "date": "2026-12-22",
+      "title": "The Birth of Venus",
+      "artist": "Sandro Botticelli",
+      "artistLife": "Italian (Florentine), 1445–1510",
+      "year": "c. 1485",
+      "medium": "Tempera on canvas",
+      "size": "172.5 × 278.5 cm, wider than a double bed",
+      "where": "Uffizi Gallery, Florence",
+      "movement": "Italian Early Renaissance",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+        "credit": "Uffizi Gallery, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Venus, the goddess of love and beauty, stands on a giant scallop shell that has just drifted to shore. On the left, two figures wrapped in each other's arms blow her along with the wind. On the right, a young woman hurries forward to cover her with a cloak decorated with flowers."
+        },
+        {
+          "h": "The artist",
+          "p": "Sandro Botticelli was born in Florence in 1445 and spent almost his whole life there. He was one of the city's most admired painters, known for graceful, flowing lines and figures that seem to float rather than stand."
+        },
+        {
+          "h": "The time",
+          "p": "Florence in the 1480s was rich and full of new ideas, and the powerful Medici family were its great patrons. The Uffizi says it is highly probable that a member of the Medici family ordered this picture, and the poet Agnolo Poliziano may have suggested the subject. Artists and thinkers of the time were rediscovering the stories and statues of ancient Greece and Rome."
+        },
+        {
+          "h": "What's special",
+          "p": "Most paintings of this period were made on wooden panels, but this one is on canvas, a lighter material often used for decorative works for noble homes. Venus's pose echoes ancient statues, and her hair was highlighted with gold so that it catches the light. It is one of the best-loved images from the Renaissance, because it shows a story from classical myth as a whole large painting rather than as a small detail."
+        },
+        {
+          "h": "Look for",
+          "p": "Notice the two winds on the left, and how their cloaks and the roses blowing past seem to ripple in the same direction. Then look at Venus's hair, which flows out and is held modestly across her body."
+        }
+      ],
+      "source": {
+        "title": "Uffizi Galleries: The birth of Venus",
+        "url": "https://www.uffizi.it/en/artworks/birth-of-venus"
+      }
     },
     {
-     "h": "The time",
-     "p": "Around 1900 Hammershøi and Ida lived in an old apartment at Strandgade 30 in the Christianshavn district of Copenhagen. This painting shows one of its rooms. The street outside was busy, yet the painting feels completely hushed, as if the noise stopped at the window."
+      "date": "2026-12-21",
+      "title": "Dust Motes Dancing in the Sunbeams",
+      "artist": "Vilhelm Hammershøi",
+      "artistLife": "Danish, 1864–1916",
+      "year": "1900",
+      "medium": "Oil on canvas",
+      "size": "71 × 61 cm, about the size of a small window pane",
+      "where": "Ordrupgaard, near Copenhagen",
+      "movement": "Danish interior painting, late 19th and early 20th century",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Hammershøi_Dust_motes_dancing.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Hammershøi_Dust_motes_dancing.jpg",
+        "credit": "Ordrupgaard, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "An almost empty room, painted in soft greys. Winter sunlight comes in through a window and falls in slanting beams across the floor and a bare wall, and you can see tiny specks of dust floating in the light. There is hardly any furniture and no people at all."
+        },
+        {
+          "h": "The artist",
+          "p": "Vilhelm Hammershøi was a Danish painter who lived from 1864 to 1916. He spent much of his career painting quiet rooms, often the home he shared with his wife Ida. His colours are muted and his palette is mostly greys, which makes his work instantly recognisable."
+        },
+        {
+          "h": "The time",
+          "p": "Around 1900 Hammershøi and Ida lived in an old apartment at Strandgade 30 in the Christianshavn district of Copenhagen. This painting shows one of its rooms. The street outside was busy, yet the painting feels completely hushed, as if the noise stopped at the window."
+        },
+        {
+          "h": "What's special",
+          "p": "The painting is a study in light and stillness, and the empty room almost becomes a feeling you can sit inside. The poetic name came later; the museum records it as 'Sunbeams or Sunshine'. The Hammershøi archive calls it probably his most reproduced and best-known work around the world, even though most people have never heard of him."
+        },
+        {
+          "h": "Look for",
+          "p": "Follow the sunbeams from the window down to the floor and see how the light shapes the room. Notice the tiny floating specks, and how few colours the painter needed."
+        }
+      ],
+      "source": {
+        "title": "Hammershøi Digital Archive (SMK): Sunbeams or Sunshine",
+        "url": "https://hammershoi.smk.dk/artwork/sunbeams-or-sunshine-dust-motes-dancing-in-the-sunbeams/"
+      }
     },
     {
-     "h": "What's special",
-     "p": "The painting is a study in light and stillness, and the empty room almost becomes a feeling you can sit inside. The poetic name came later; the museum records it as 'Sunbeams or Sunshine'. The Hammershøi archive calls it probably his most reproduced and best-known work around the world, even though most people have never heard of him."
+      "date": "2026-12-20",
+      "title": "The Gulf Stream",
+      "artist": "Winslow Homer",
+      "artistLife": "American, 1836–1910",
+      "year": "1899 (reworked 1900–1906)",
+      "medium": "Oil on canvas",
+      "size": "About 71 × 125 cm (28 × 49 in), roughly the width of a small doorway",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "American realism (late 19th century)",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
+        "focus": "center 55%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A man lies stretched out on the deck of a small, battered fishing boat. The mast is broken, the sail is torn, and the sea around him is rough and dark. Sharks circle the boat, a waterspout (a twisting column of water) rises in the distance, and far away on the horizon you can just see a ship."
+        },
+        {
+          "h": "The artist",
+          "p": "Winslow Homer was born in Boston and began as a magazine illustrator, even drawing scenes from the American Civil War. He later became one of America's greatest painters of the sea. He spent his last decades on the rocky coast of Prouts Neck, Maine, and travelled to warm places like Florida, Cuba and the Bahamas to paint in watercolour."
+        },
+        {
+          "h": "The time",
+          "p": "Homer made watercolour studies in Nassau in the winter of 1898–99, then built this large oil from them. At the turn of the century, many American viewers wanted pictures that told a comforting story, and this one did not. When it was shown in Philadelphia, some people laughed, and one reviewer joked about 'Smiling Sharks'. The Met bought it in 1906 after the members of a jury of fellow artists urged the museum to do so."
+        },
+        {
+          "h": "What's special",
+          "p": "Homer did not simply paint the scene once and leave it. After the first showing he kept working on it, changing the water, adding the distant ship and making the boat's name readable. The sharks look like real sharks, drawn from careful observation. When people asked him to explain the story, he was annoyed that a picture should need explaining. He said he had crossed the Gulf Stream many times, and that the man would be rescued."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the tiny ship on the far left horizon: does it change how hopeless the scene feels? Then look at the man himself. His body is calm, even resting, while everything around him is wild. Notice, too, the boat's name painted on the stern and the black cross-shape near the bow."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/11122"
+      }
     },
     {
-     "h": "Look for",
-     "p": "Follow the sunbeams from the window down to the floor and see how the light shapes the room. Notice the tiny floating specks, and how few colours the painter needed."
+      "date": "2026-12-19",
+      "title": "Dwelling in the Qingbian Mountains",
+      "artist": "Wang Meng",
+      "artistLife": "Chinese, c. 1308–1385",
+      "year": "1366",
+      "medium": "Ink on paper",
+      "size": "About 141 × 42 cm (a tall, narrow hanging scroll, taller than most people are wide)",
+      "where": "Shanghai Museum, Shanghai, China",
+      "movement": "Yuan dynasty literati landscape painting (one of the Four Great Masters of Yuan)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg",
+        "credit": "Shanghai Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "This is a tall, narrow scroll painted in black ink on paper, with mountain scenery rising up the length of it. Chinese landscape paintings like this are read slowly, almost like a journey: your eye climbs from the bottom up through the hills rather than taking it all in at once."
+        },
+        {
+          "h": "The artist",
+          "p": "Wang Meng (about 1308–1385) came from Wuxing, now Huzhou, in Zhejiang. He was the maternal grandson of Zhao Mengfu, one of the most celebrated artists of his age. Wang held a short official post, then spent much of his life among poets and artists in Hangzhou and Suzhou. When rebellions began in the 1360s he withdrew to the mountains north of Hangzhou and called himself the Woodcutter of Yellow Crane Mountain. Early in the Ming dynasty he was caught up in a purge and died in prison."
+        },
+        {
+          "h": "The time",
+          "p": "Wang Meng painted this in 1366, near the end of Mongol rule in China. The Yuan dynasty (1271–1368) was nearly over, and the Red Turban rebellions were unsettling the country. Many educated men chose not to serve the foreign rulers and turned to painting and poetry, often picturing mountain retreats as a place of calm."
+        },
+        {
+          "h": "What's special",
+          "p": "Wang Meng is known for his dense, restless style, with many different kinds of brushstrokes packed close together to give a sense of nervous energy. He is famous for texture strokes called 'ox-hair' and 'loosened rope', which build up rock and hillside with fine, curling lines instead of flat outlines. He is counted with Huang Gongwang, Wu Zhen and Ni Zan as one of the Four Great Masters of the Yuan."
+        },
+        {
+          "h": "Look for",
+          "p": "1) How many different strokes you can find in one hillside, and how closely they are packed. 2) How the scroll leads your eye upward, from the foot of the picture to the peaks. 3) The calligraphy and seals on the scroll, which are part of the artwork, not an afterthought."
+        }
+      ],
+      "source": {
+        "title": "Art History Project – Dwelling in the Qingbian Mountains by Wang Meng (Shanghai Museum)",
+        "url": "https://arthistoryproject.com/artists/wang-meng/dwelling-in-the-qingbian-mountains/"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "A Sunday on La Grande Jatte – 1884",
+      "artist": "Georges Seurat",
+      "artistLife": "French, 1859–1891",
+      "year": "1884–86 (painted border added 1888–89)",
+      "medium": "Oil on canvas",
+      "size": "207.5 × 308.1 cm (taller than a doorway and about 3 metres wide)",
+      "where": "Art Institute of Chicago, USA",
+      "movement": "Neo-Impressionism (Pointillism), 1880s France",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
+        "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "It is a Sunday on an island in the River Seine, and Parisians are out in the park, sitting on the grass, strolling under parasols and watching the boats. Almost everyone is very still and seen from the side or straight on, so the busy afternoon feels strangely quiet."
+        },
+        {
+          "h": "The artist",
+          "p": "Georges Seurat was a Paris painter who trained at the École des Beaux-Arts, the official art school. He was fascinated by the science of colour and wanted painting to follow a method. He died suddenly in 1891, aged only 31."
+        },
+        {
+          "h": "The time",
+          "p": "In 1880s Paris, the Grande Jatte was a leafy spot away from the city centre where people went to escape the heat and catch a river breeze. Different social classes shared the park. Artists were also reading new ideas about colour and vision, especially the chemist Michel-Eugène Chevreul's work on how neighbouring colours change each other."
+        },
+        {
+          "h": "What's special",
+          "p": "Seurat built the picture from small dabs and dots of separate colours placed side by side, so that your eye does some of the mixing. This became known as Pointillism. He prepared with dozens of drawings and oil studies, and showed the painting at the last Impressionist exhibition in 1886. A newer yellow paint he used has since turned brownish in places."
+        },
+        {
+          "h": "Look for",
+          "p": "1) The monkey on a leash beside the woman on the right. 2) The little girl in white near the middle, looking straight out at you. 3) The woman fishing on the left, and the border of coloured dots Seurat added around the edge later."
+        }
+      ],
+      "source": {
+        "title": "Art Institute of Chicago – A Sunday on La Grande Jatte — 1884",
+        "url": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
+      "artist": "José María Velasco",
+      "artistLife": "Mexican, 1840–1912",
+      "year": "1875",
+      "medium": "Oil on canvas",
+      "size": "137.5 × 226 cm (wider than a double bed is long)",
+      "where": "Museo Nacional de Arte (MUNAL), Mexico City",
+      "movement": "19th-century Mexican landscape painting (Romanticism)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
+        "credit": "Museo Nacional de Arte, Mexico City, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "You are standing high on a rocky hillside, looking across a huge valley under a wide, cloudy sky. Far off are Mexico City, the shining remains of Lake Texcoco and two snow-capped volcanoes. Down in front, a mother and two children are walking away from the city, tiny against all that space."
+        },
+        {
+          "h": "The artist",
+          "p": "José María Velasco was born in Temascalcingo, Mexico, and studied at the Academy of San Carlos under the Italian landscape painter Eugenio Landesio. He was also a keen student of science, including botany, zoology and geology. In 1879 he even described a new salamander, later named Ambystoma velasci after him."
+        },
+        {
+          "h": "The time",
+          "p": "Mexico had won independence from Spain in 1821, and the young country was still working out how to picture itself. Painting its own land, with its history built into it, was one answer. Velasco's landscapes went on to represent Mexico at World's Fairs abroad."
+        },
+        {
+          "h": "What's special",
+          "p": "He made many sketches outdoors while hiking, then built the final picture in his studio, moving things around where it helped. The rocks and plants are sharp and close, while the distance fades into soft, pale light, so the valley feels enormous. It is a real place and also a portrait of a nation."
+        },
+        {
+          "h": "Look for",
+          "p": "1) The mother and children in the foreground. 2) The Basilica of Guadalupe beside the hill of Tepeyac, an important pilgrimage site. 3) The volcanoes Popocatépetl and Iztaccíhuatl on the left, and the rain falling on the right that balances them."
+        }
+      ],
+      "source": {
+        "title": "Wikimedia Commons – Velasco, The Valley of Mexico from the Santa Isabel Mountain Range",
+        "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "title": "The Starry Night",
+      "artist": "Vincent van Gogh",
+      "artistLife": "Dutch, 1853–1890",
+      "year": "1889",
+      "medium": "Oil on canvas",
+      "size": "73.7 × 92.1 cm (about the size of a small window)",
+      "where": "Museum of Modern Art (MoMA), New York",
+      "movement": "Post-Impressionism",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+        "credit": "Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A huge night sky swirls and glows above a quiet little village. Stars burn like bright halos, a crescent moon shines on the right, and a dark, flame-shaped cypress tree climbs up the left side. The village houses are tiny and still, while the sky is full of movement."
+        },
+        {
+          "h": "The artist",
+          "p": "Vincent van Gogh was a Dutch painter who worked as an artist for only about ten years before he died at 37. In 1889 he was staying at an asylum called Saint-Paul-de-Mausole, in Saint-Rémy in southern France, where he was being cared for. He kept painting through that time, and made this picture there."
+        },
+        {
+          "h": "The time",
+          "p": "It was painted in June 1889. From his room he could see the hills and the morning star, but not the village, so the village and its church spire were put together from other views and memory. The spire looks like the ones in his native Holland rather than in France. His brother Theo, who worked in Paris, took the painting in the same year. Real fame came only after Vincent's death."
+        },
+        {
+          "h": "What's special",
+          "p": "The paint is laid on in many short, thick strokes, so the surface seems to move. Van Gogh did not copy the night exactly: he changed the shapes in the sky and added a glow. MoMA notes that the swirls resemble observations of gas and dust clouds in space, though he was painting from imagination as much as from sight. It is often read as a mix of calm and restlessness, but that is interpretation, not a fact he spelled out."
+        },
+        {
+          "h": "Look for",
+          "p": "1) The big bright star left of centre: MoMA reads it as Venus, the morning star, which he wrote 'looked very big'. 2) The cypress, much closer and taller than it really was, which links earth to sky. 3) The tiny lit windows in the village, small warm dots against the cold blue."
+        }
+      ],
+      "source": {
+        "title": "MoMA – Vincent van Gogh, The Starry Night",
+        "url": "https://www.moma.org/collection/works/79802"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Raja Balwant Singh Looking at a Painting",
+      "artist": "Nainsukh",
+      "artistLife": "Indian (from Guler, Himachal Pradesh), about 1710-1778",
+      "year": "about 1745-1750",
+      "medium": "Opaque watercolour and gold on paper",
+      "size": "21 × 30 cm (about the size of a sheet of A4 paper)",
+      "where": "Museum Rietberg, Zurich, Switzerland",
+      "movement": "Pahari miniature painting (the Indian hill courts), 18th century",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg",
+        "credit": "Museum Rietberg, Zurich, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A small hill ruler, Balwant Singh of Jasrota, studies a picture of Krishna with great attention while his hookah stands by and musicians play. Behind him the painter himself leans forward politely, waiting to hear what his patron thinks. It is a painting about the moment of showing someone your painting."
+        },
+        {
+          "h": "The artist",
+          "p": "Nainsukh was born in Guler, the younger son of the painter Pandit Seu, and learnt the craft in the family workshop alongside his brother Manaku. Around 1740 he moved to Jasrota, where he worked for Balwant Singh for many years and even went with him into exile. After his patron died in 1763, he moved on to the court of Basohli."
+        },
+        {
+          "h": "The time",
+          "p": "Mughal power was weakening, and artists and ideas from the imperial style were finding homes in the small kingdoms of the Himalayan foothills. After Nadir Shah of Persia took Delhi in 1739, trade shifted through the hills and helped those states prosper. Balwant Singh was a very minor prince, so life around him was less formal, and Nainsukh could paint everyday moments."
+        },
+        {
+          "h": "What's special",
+          "p": "Nainsukh blended the careful, lifelike observation of Mughal painting with the hill tradition he grew up in. Instead of gods or grand court ceremony, he gives us a quiet, personal scene that feels almost like a snapshot. It is also rare and charming to see an artist put himself into the picture, face to face with the worry of being judged."
+        },
+        {
+          "h": "Look for",
+          "p": "Find Nainsukh bowing slightly behind his patron, and the little picture of Krishna that has all of Balwant Singh's attention. Then notice the hookah wrapped in cloth and the leafy trees beyond the porch."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art (record of the Museum Rietberg's painting, once on loan)",
+        "url": "https://www.metmuseum.org/art/collection/search/76038"
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Hunters in the Snow (Winter)",
+      "artist": "Pieter Bruegel the Elder",
+      "artistLife": "Netherlandish, about 1525/30-1569",
+      "year": "1565",
+      "medium": "Oil on oak panel",
+      "size": "116.5 × 162 cm (wide, about the size of a large dining tabletop)",
+      "where": "Kunsthistorisches Museum, Vienna, Austria",
+      "movement": "Northern Renaissance, 16th century",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+        "credit": "Kunsthistorisches Museum, Vienna, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Three tired hunters trudge home through deep snow with their thin, weary dogs, and all they have to show for the day is one fox. Below them a whole valley opens up: villagers skating and playing on frozen ponds, a fire blazing outside an inn, and sharp mountains far away."
+        },
+        {
+          "h": "The artist",
+          "p": "Bruegel worked in Antwerp and later Brussels, and became famous for landscapes and scenes of peasant life. As a young man he travelled to Italy, and the Alps he saw on that journey seem to have stayed with him: flat Flanders has no mountains like these."
+        },
+        {
+          "h": "The time",
+          "p": "The Low Countries were ruled by the Spanish Habsburgs, and quarrels over religion were heating up towards open revolt. Antwerp was a rich trading city where merchants bought art; one of them, Niclaes Jonghelinck, ordered this as part of a series on the seasons of the year. It was also the Little Ice Age, and the winter of 1564-65 was bitterly cold."
+        },
+        {
+          "h": "What's special",
+          "p": "Instead of saints or heroes, the main subject is the season itself and how ordinary people live through it. A slope of dark trees and figures leads your eye diagonally down into the distance, while cool whites, greys and blue-greens make you feel the cold. Five paintings from the series survive, and this is the best loved."
+        },
+        {
+          "h": "Look for",
+          "p": "Spot the inn sign that has nearly come loose, and the small fire where people are getting ready to singe a pig. Then follow the bird gliding across the sky and find the tiny skaters below it."
+        }
+      ],
+      "source": {
+        "title": "Kunsthistorisches Museum, Vienna",
+        "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Saudade (Longing)",
+      "artist": "José Ferraz de Almeida Júnior",
+      "artistLife": "Brazilian, 1850-1899",
+      "year": "1899",
+      "medium": "Oil on canvas",
+      "size": "197 × 101 cm (tall and narrow, about the size of a door)",
+      "where": "Pinacoteca de São Paulo, Brazil",
+      "movement": "Brazilian Realism, late 19th century",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
+        "credit": "Pinacoteca de São Paulo, public domain (image: Wikimedia Commons)",
+        "focus": "center 30%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A young woman in dark clothes leans by an open window, looking down at a photograph. She presses a black shawl to her mouth and a tear runs down her face, while a straw hat hangs on the worn wall as if its owner is not coming back. 'Saudade' is a Portuguese word for the aching longing for someone or something that is gone."
+        },
+        {
+          "h": "The artist",
+          "p": "Almeida Júnior was born in the small town of Itu, in São Paulo state. He studied at the art academy in Rio, and Emperor Pedro II then paid for him to train in Paris, where he studied with the academic painter Alexandre Cabanel. He came home in 1882 and became known for painting caipiras, the country people of inland São Paulo."
+        },
+        {
+          "h": "The time",
+          "p": "Brazil had just changed enormously: slavery was abolished in 1888, and in 1889 the monarchy that had funded his studies gave way to a republic. São Paulo was growing rich on coffee. Against that rush of change, he kept turning to quiet rural rooms and ordinary people."
+        },
+        {
+          "h": "What's special",
+          "p": "He used his careful Paris training on an everyday woman, not a queen or goddess, and let a few plain objects tell the story. The cool light from the window picks her out against the warm, earthy browns. It was painted in 1899, the last year of his life: he was murdered that November by the husband of a woman he had long been in love with."
+        },
+        {
+          "h": "Look for",
+          "p": "Find the straw hat in the upper left. Then look at how the shawl hides her mouth, so her eyes and that single tear have to say everything."
+        }
+      ],
+      "source": {
+        "title": "Pinacoteca de São Paulo (Google Arts & Culture)",
+        "url": "https://artsandculture.google.com/asset/saudade-longing/7gHV1kRVIzKC2w"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Under the Wave off Kanagawa (The Great Wave)",
+      "artist": "Katsushika Hokusai",
+      "artistLife": "Japanese, 1760-1849",
+      "year": "about 1830-33",
+      "medium": "Colour woodblock print (oban size), from the series Thirty-Six Views of Mount Fuji",
+      "size": "25.4 × 37.6 cm (about the size of a sheet of A4 paper folded in half and a bit more, small enough to hold in two hands)",
+      "where": "Art Institute of Chicago, USA (this print; other impressions are in many museums)",
+      "movement": "Ukiyo-e, Edo period Japan",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+        "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)",
+        "focus": "center 40%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "A huge wave curls over like a claw, its fingertips of foam reaching down towards two small boats. Far away, under the crest, sits tiny Mount Fuji. It is really a print, not a painted picture, but it is one of the most recognised images in the world."
+        },
+        {
+          "h": "The artist",
+          "p": "Hokusai was already 70 when he began this series, and he kept saying he would only truly become a good artist as he got older. He changed his name many times in his life. On this print he signs as Hokusai aratame Iitsu, which means 'Hokusai, now called Iitsu'."
+        },
+        {
+          "h": "The time",
+          "p": "Japan was in the Edo period, ruled by the Tokugawa shoguns, and city people were buying affordable colour prints of actors, beautiful places and travel. A publisher, Nishimura-ya Yohachi, ordered the Fuji series because views of famous places sold well. A new, cheaper blue pigment (called Berlin blue) had also just arrived."
+        },
+        {
+          "h": "What's special",
+          "p": "Many copies were printed from carved wooden blocks, one block for each colour, so ordinary people could own it. The Art Institute notes that Hokusai made generous use of the new blue for sky and water. The big surprise is the view: instead of making Fuji grand, he makes it small and puts the sea in charge."
+        },
+        {
+          "h": "Look for",
+          "p": "Spot Fuji, small and white inside the wave's curve. Then notice how the foam on the top of the wave looks like fingers. Also see how the boats sit low in the trough, tiny against the water."
+        }
+      ],
+      "source": {
+        "title": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Morning Glories",
+      "artist": "Suzuki Kiitsu",
+      "artistLife": "Japanese, 1796-1858",
+      "year": "early 19th century",
+      "medium": "Pair of six-panel folding screens; ink, colour and gold leaf on paper",
+      "size": "each screen about 178 × 380 cm (taller than most people, and over 7 metres wide side by side)",
+      "where": "The Metropolitan Museum of Art, New York",
+      "movement": "Edo Rinpa school (Japan, Edo period)",
+      "fame": "hidden gem",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg",
+        "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "Big blue morning glories with pale centres and fresh green leaves wind across a field of pure gold. On the right-hand screen they climb up from the ground; on the left they tumble down, as if from a trellis you can't see. There is no sky, soil or fence, just the plants and the glow."
+        },
+        {
+          "h": "The artist",
+          "p": "Kiitsu is said to have come from a family of dyers, and he trained in textile dyeing. In 1813 he became a pupil of the painter Sakai Hōitsu and grew into his leading assistant. After Hōitsu died in 1828, he gradually found a bolder, more graphic style of his own."
+        },
+        {
+          "h": "The time",
+          "p": "This was Japan's Edo period, when the Tokugawa shoguns ruled and Edo (today's Tokyo) was their capital. The official taste of the government favoured the Kano school of painters. The Rinpa style, born in Kyoto about two centuries earlier, was carried to Edo and given new life by Hōitsu and Kiitsu."
+        },
+        {
+          "h": "What's special",
+          "p": "Thick mineral colours sit on gold leaf, so the flowers look almost raised and the screens could bounce light back into a dim room. Each bloom is closely observed, yet together they make a rhythm like a textile pattern. That pull between real and decorative is a hallmark of Kiitsu, and it looks surprisingly modern."
+        },
+        {
+          "h": "Look for",
+          "p": "Read it from right to left, as it was meant to be seen. Notice how the vines change direction between the two screens, and how the empty gold gives your eye places to rest. Then zoom in on the pale heart of a single flower."
+        }
+      ],
+      "source": {
+        "title": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/48982"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The Banjo Lesson",
+      "artist": "Henry Ossawa Tanner",
+      "artistLife": "American, 1859-1937",
+      "year": "1893",
+      "medium": "Oil on canvas",
+      "size": "About 124 × 90 cm: a tall canvas, big enough that the two figures feel like people in the room with you",
+      "where": "Hampton University Museum, Hampton, Virginia",
+      "movement": "American realism (genre painting), late 19th century",
+      "fame": "famous",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=1200",
+        "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=300",
+        "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=2400",
+        "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
+        "credit": "Hampton University Museum, public domain (image: Wikimedia Commons)",
+        "focus": "center 35%"
+      },
+      "sections": [
+        {
+          "h": "The painting",
+          "p": "In a bare, simple room an old man sits with a young boy standing between his knees, helping him hold a banjo that is nearly too big for him. The boy picks at the strings while the man steadies the weight and watches. Behind them are a few plates and a loaf of bread, and cooking pots rest on the floorboards."
+        },
+        {
+          "h": "The artist",
+          "p": "Tanner grew up in Philadelphia, the son of a bishop of the African Methodist Episcopal Church, and studied with the realist painter Thomas Eakins at the Pennsylvania Academy. In 1891 he went to Paris to study at the Académie Julian and made France his home. He became the first African American painter to win wide international fame, later mostly for religious scenes."
+        },
+        {
+          "h": "The time",
+          "p": "This was America a generation after slavery ended, with segregation hardening into law. Popular pictures and blackface minstrel shows often turned Black people, and the banjo itself, into a joke. Tanner answered with a quiet scene of patience and skill passed from one generation to the next; the same year, 1893, he spoke in Chicago on Black Americans in art."
+        },
+        {
+          "h": "What's special",
+          "p": "Look how the light works: a cool glow from one side and a warm firelight from the other, both from sources we never see, wrap the pair in their own private world. The faces and hands are painted with great care, while much of the room is looser and softer. In 1894 it became his first painting accepted at the Paris Salon, the big yearly exhibition."
+        },
+        {
+          "h": "Look for",
+          "p": "The two pairs of hands sharing the work of one instrument; the bright touch of light on the boy's forehead; and his look of total concentration."
+        }
+      ],
+      "source": {
+        "title": "Hampton University Museum (Commons record of the painting)",
+        "url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg"
+      }
     }
-   ],
-   "source": {
-    "title": "Hammershøi Digital Archive (SMK): Sunbeams or Sunshine",
-    "url": "https://hammershoi.smk.dk/artwork/sunbeams-or-sunshine-dust-motes-dancing-in-the-sunbeams/"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "title": "The Gulf Stream",
-   "artist": "Winslow Homer",
-   "artistLife": "American, 1836–1910",
-   "year": "1899 (reworked 1900–1906)",
-   "medium": "Oil on canvas",
-   "size": "About 71 × 125 cm (28 × 49 in), roughly the width of a small doorway",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "American realism (late 19th century)",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)",
-    "focus": "center 55%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A man lies stretched out on the deck of a small, battered fishing boat. The mast is broken, the sail is torn, and the sea around him is rough and dark. Sharks circle the boat, a waterspout (a twisting column of water) rises in the distance, and far away on the horizon you can just see a ship."
-    },
-    {
-     "h": "The artist",
-     "p": "Winslow Homer was born in Boston and began as a magazine illustrator, even drawing scenes from the American Civil War. He later became one of America's greatest painters of the sea. He spent his last decades on the rocky coast of Prouts Neck, Maine, and travelled to warm places like Florida, Cuba and the Bahamas to paint in watercolour."
-    },
-    {
-     "h": "The time",
-     "p": "Homer made watercolour studies in Nassau in the winter of 1898–99, then built this large oil from them. At the turn of the century, many American viewers wanted pictures that told a comforting story, and this one did not. When it was shown in Philadelphia, some people laughed, and one reviewer joked about 'Smiling Sharks'. The Met bought it in 1906 after the members of a jury of fellow artists urged the museum to do so."
-    },
-    {
-     "h": "What's special",
-     "p": "Homer did not simply paint the scene once and leave it. After the first showing he kept working on it, changing the water, adding the distant ship and making the boat's name readable. The sharks look like real sharks, drawn from careful observation. When people asked him to explain the story, he was annoyed that a picture should need explaining. He said he had crossed the Gulf Stream many times, and that the man would be rescued."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the tiny ship on the far left horizon: does it change how hopeless the scene feels? Then look at the man himself. His body is calm, even resting, while everything around him is wild. Notice, too, the boat's name painted on the stern and the black cross-shape near the bow."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/art/collection/search/11122"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Dwelling in the Qingbian Mountains",
-   "artist": "Wang Meng",
-   "artistLife": "Chinese, c. 1308–1385",
-   "year": "1366",
-   "medium": "Ink on paper",
-   "size": "About 141 × 42 cm (a tall, narrow hanging scroll, taller than most people are wide)",
-   "where": "Shanghai Museum, Shanghai, China",
-   "movement": "Yuan dynasty literati landscape painting (one of the Four Great Masters of Yuan)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Wang_Meng_Dwelling_in_the_Qingbian_Mountains._ink_on_paper._1366._141x42,2_cm._Shanghai_Museum.jpg",
-    "credit": "Shanghai Museum, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "This is a tall, narrow scroll painted in black ink on paper, with mountain scenery rising up the length of it. Chinese landscape paintings like this are read slowly, almost like a journey: your eye climbs from the bottom up through the hills rather than taking it all in at once."
-    },
-    {
-     "h": "The artist",
-     "p": "Wang Meng (about 1308–1385) came from Wuxing, now Huzhou, in Zhejiang. He was the maternal grandson of Zhao Mengfu, one of the most celebrated artists of his age. Wang held a short official post, then spent much of his life among poets and artists in Hangzhou and Suzhou. When rebellions began in the 1360s he withdrew to the mountains north of Hangzhou and called himself the Woodcutter of Yellow Crane Mountain. Early in the Ming dynasty he was caught up in a purge and died in prison."
-    },
-    {
-     "h": "The time",
-     "p": "Wang Meng painted this in 1366, near the end of Mongol rule in China. The Yuan dynasty (1271–1368) was nearly over, and the Red Turban rebellions were unsettling the country. Many educated men chose not to serve the foreign rulers and turned to painting and poetry, often picturing mountain retreats as a place of calm."
-    },
-    {
-     "h": "What's special",
-     "p": "Wang Meng is known for his dense, restless style, with many different kinds of brushstrokes packed close together to give a sense of nervous energy. He is famous for texture strokes called 'ox-hair' and 'loosened rope', which build up rock and hillside with fine, curling lines instead of flat outlines. He is counted with Huang Gongwang, Wu Zhen and Ni Zan as one of the Four Great Masters of the Yuan."
-    },
-    {
-     "h": "Look for",
-     "p": "1) How many different strokes you can find in one hillside, and how closely they are packed. 2) How the scroll leads your eye upward, from the foot of the picture to the peaks. 3) The calligraphy and seals on the scroll, which are part of the artwork, not an afterthought."
-    }
-   ],
-   "source": {
-    "title": "Art History Project – Dwelling in the Qingbian Mountains by Wang Meng (Shanghai Museum)",
-    "url": "https://arthistoryproject.com/artists/wang-meng/dwelling-in-the-qingbian-mountains/"
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "title": "A Sunday on La Grande Jatte – 1884",
-   "artist": "Georges Seurat",
-   "artistLife": "French, 1859–1891",
-   "year": "1884–86 (painted border added 1888–89)",
-   "medium": "Oil on canvas",
-   "size": "207.5 × 308.1 cm (taller than a doorway and about 3 metres wide)",
-   "where": "Art Institute of Chicago, USA",
-   "movement": "Neo-Impressionism (Pointillism), 1880s France",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_A_Sunday_on_La_Grande_Jatte_--_1884_-_Google_Art_Project.jpg",
-    "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "It is a Sunday on an island in the River Seine, and Parisians are out in the park, sitting on the grass, strolling under parasols and watching the boats. Almost everyone is very still and seen from the side or straight on, so the busy afternoon feels strangely quiet."
-    },
-    {
-     "h": "The artist",
-     "p": "Georges Seurat was a Paris painter who trained at the École des Beaux-Arts, the official art school. He was fascinated by the science of colour and wanted painting to follow a method. He died suddenly in 1891, aged only 31."
-    },
-    {
-     "h": "The time",
-     "p": "In 1880s Paris, the Grande Jatte was a leafy spot away from the city centre where people went to escape the heat and catch a river breeze. Different social classes shared the park. Artists were also reading new ideas about colour and vision, especially the chemist Michel-Eugène Chevreul's work on how neighbouring colours change each other."
-    },
-    {
-     "h": "What's special",
-     "p": "Seurat built the picture from small dabs and dots of separate colours placed side by side, so that your eye does some of the mixing. This became known as Pointillism. He prepared with dozens of drawings and oil studies, and showed the painting at the last Impressionist exhibition in 1886. A newer yellow paint he used has since turned brownish in places."
-    },
-    {
-     "h": "Look for",
-     "p": "1) The monkey on a leash beside the woman on the right. 2) The little girl in white near the middle, looking straight out at you. 3) The woman fishing on the left, and the border of coloured dots Seurat added around the edge later."
-    }
-   ],
-   "source": {
-    "title": "Art Institute of Chicago – A Sunday on La Grande Jatte — 1884",
-    "url": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "title": "The Valley of Mexico from the Santa Isabel Mountain Range",
-   "artist": "José María Velasco",
-   "artistLife": "Mexican, 1840–1912",
-   "year": "1875",
-   "medium": "Oil on canvas",
-   "size": "137.5 × 226 cm (wider than a double bed is long)",
-   "where": "Museo Nacional de Arte (MUNAL), Mexico City",
-   "movement": "19th-century Mexican landscape painting (Romanticism)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
-    "credit": "Museo Nacional de Arte, Mexico City, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "You are standing high on a rocky hillside, looking across a huge valley under a wide, cloudy sky. Far off are Mexico City, the shining remains of Lake Texcoco and two snow-capped volcanoes. Down in front, a mother and two children are walking away from the city, tiny against all that space."
-    },
-    {
-     "h": "The artist",
-     "p": "José María Velasco was born in Temascalcingo, Mexico, and studied at the Academy of San Carlos under the Italian landscape painter Eugenio Landesio. He was also a keen student of science, including botany, zoology and geology. In 1879 he even described a new salamander, later named Ambystoma velasci after him."
-    },
-    {
-     "h": "The time",
-     "p": "Mexico had won independence from Spain in 1821, and the young country was still working out how to picture itself. Painting its own land, with its history built into it, was one answer. Velasco's landscapes went on to represent Mexico at World's Fairs abroad."
-    },
-    {
-     "h": "What's special",
-     "p": "He made many sketches outdoors while hiking, then built the final picture in his studio, moving things around where it helped. The rocks and plants are sharp and close, while the distance fades into soft, pale light, so the valley feels enormous. It is a real place and also a portrait of a nation."
-    },
-    {
-     "h": "Look for",
-     "p": "1) The mother and children in the foreground. 2) The Basilica of Guadalupe beside the hill of Tepeyac, an important pilgrimage site. 3) The volcanoes Popocatépetl and Iztaccíhuatl on the left, and the rain falling on the right that balances them."
-    }
-   ],
-   "source": {
-    "title": "Wikimedia Commons – Velasco, The Valley of Mexico from the Santa Isabel Mountain Range",
-    "url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "title": "The Starry Night",
-   "artist": "Vincent van Gogh",
-   "artistLife": "Dutch, 1853–1890",
-   "year": "1889",
-   "medium": "Oil on canvas",
-   "size": "73.7 × 92.1 cm (about the size of a small window)",
-   "where": "Museum of Modern Art (MoMA), New York",
-   "movement": "Post-Impressionism",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
-    "credit": "Museum of Modern Art, New York, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A huge night sky swirls and glows above a quiet little village. Stars burn like bright halos, a crescent moon shines on the right, and a dark, flame-shaped cypress tree climbs up the left side. The village houses are tiny and still, while the sky is full of movement."
-    },
-    {
-     "h": "The artist",
-     "p": "Vincent van Gogh was a Dutch painter who worked as an artist for only about ten years before he died at 37. In 1889 he was staying at an asylum called Saint-Paul-de-Mausole, in Saint-Rémy in southern France, where he was being cared for. He kept painting through that time, and made this picture there."
-    },
-    {
-     "h": "The time",
-     "p": "It was painted in June 1889. From his room he could see the hills and the morning star, but not the village, so the village and its church spire were put together from other views and memory. The spire looks like the ones in his native Holland rather than in France. His brother Theo, who worked in Paris, took the painting in the same year. Real fame came only after Vincent's death."
-    },
-    {
-     "h": "What's special",
-     "p": "The paint is laid on in many short, thick strokes, so the surface seems to move. Van Gogh did not copy the night exactly: he changed the shapes in the sky and added a glow. MoMA notes that the swirls resemble observations of gas and dust clouds in space, though he was painting from imagination as much as from sight. It is often read as a mix of calm and restlessness, but that is interpretation, not a fact he spelled out."
-    },
-    {
-     "h": "Look for",
-     "p": "1) The big bright star left of centre: MoMA reads it as Venus, the morning star, which he wrote 'looked very big'. 2) The cypress, much closer and taller than it really was, which links earth to sky. 3) The tiny lit windows in the village, small warm dots against the cold blue."
-    }
-   ],
-   "source": {
-    "title": "MoMA – Vincent van Gogh, The Starry Night",
-    "url": "https://www.moma.org/collection/works/79802"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Raja Balwant Singh Looking at a Painting",
-   "artist": "Nainsukh",
-   "artistLife": "Indian (from Guler, Himachal Pradesh), about 1710-1778",
-   "year": "about 1745-1750",
-   "medium": "Opaque watercolour and gold on paper",
-   "size": "21 × 30 cm (about the size of a sheet of A4 paper)",
-   "where": "Museum Rietberg, Zurich, Switzerland",
-   "movement": "Pahari miniature painting (the Indian hill courts), 18th century",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Raja_Balwant_Singh_of_Jasrota_examining_a_painting_with_Nainsukh.jpg",
-    "credit": "Museum Rietberg, Zurich, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A small hill ruler, Balwant Singh of Jasrota, studies a picture of Krishna with great attention while his hookah stands by and musicians play. Behind him the painter himself leans forward politely, waiting to hear what his patron thinks. It is a painting about the moment of showing someone your painting."
-    },
-    {
-     "h": "The artist",
-     "p": "Nainsukh was born in Guler, the younger son of the painter Pandit Seu, and learnt the craft in the family workshop alongside his brother Manaku. Around 1740 he moved to Jasrota, where he worked for Balwant Singh for many years and even went with him into exile. After his patron died in 1763, he moved on to the court of Basohli."
-    },
-    {
-     "h": "The time",
-     "p": "Mughal power was weakening, and artists and ideas from the imperial style were finding homes in the small kingdoms of the Himalayan foothills. After Nadir Shah of Persia took Delhi in 1739, trade shifted through the hills and helped those states prosper. Balwant Singh was a very minor prince, so life around him was less formal, and Nainsukh could paint everyday moments."
-    },
-    {
-     "h": "What's special",
-     "p": "Nainsukh blended the careful, lifelike observation of Mughal painting with the hill tradition he grew up in. Instead of gods or grand court ceremony, he gives us a quiet, personal scene that feels almost like a snapshot. It is also rare and charming to see an artist put himself into the picture, face to face with the worry of being judged."
-    },
-    {
-     "h": "Look for",
-     "p": "Find Nainsukh bowing slightly behind his patron, and the little picture of Krishna that has all of Balwant Singh's attention. Then notice the hookah wrapped in cloth and the leafy trees beyond the porch."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art (record of the Museum Rietberg's painting, once on loan)",
-    "url": "https://www.metmuseum.org/art/collection/search/76038"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Hunters in the Snow (Winter)",
-   "artist": "Pieter Bruegel the Elder",
-   "artistLife": "Netherlandish, about 1525/30-1569",
-   "year": "1565",
-   "medium": "Oil on oak panel",
-   "size": "116.5 × 162 cm (wide, about the size of a large dining tabletop)",
-   "where": "Kunsthistorisches Museum, Vienna, Austria",
-   "movement": "Northern Renaissance, 16th century",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
-    "credit": "Kunsthistorisches Museum, Vienna, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "Three tired hunters trudge home through deep snow with their thin, weary dogs, and all they have to show for the day is one fox. Below them a whole valley opens up: villagers skating and playing on frozen ponds, a fire blazing outside an inn, and sharp mountains far away."
-    },
-    {
-     "h": "The artist",
-     "p": "Bruegel worked in Antwerp and later Brussels, and became famous for landscapes and scenes of peasant life. As a young man he travelled to Italy, and the Alps he saw on that journey seem to have stayed with him: flat Flanders has no mountains like these."
-    },
-    {
-     "h": "The time",
-     "p": "The Low Countries were ruled by the Spanish Habsburgs, and quarrels over religion were heating up towards open revolt. Antwerp was a rich trading city where merchants bought art; one of them, Niclaes Jonghelinck, ordered this as part of a series on the seasons of the year. It was also the Little Ice Age, and the winter of 1564-65 was bitterly cold."
-    },
-    {
-     "h": "What's special",
-     "p": "Instead of saints or heroes, the main subject is the season itself and how ordinary people live through it. A slope of dark trees and figures leads your eye diagonally down into the distance, while cool whites, greys and blue-greens make you feel the cold. Five paintings from the series survive, and this is the best loved."
-    },
-    {
-     "h": "Look for",
-     "p": "Spot the inn sign that has nearly come loose, and the small fire where people are getting ready to singe a pig. Then follow the bird gliding across the sky and find the tiny skaters below it."
-    }
-   ],
-   "source": {
-    "title": "Kunsthistorisches Museum, Vienna",
-    "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Saudade (Longing)",
-   "artist": "José Ferraz de Almeida Júnior",
-   "artistLife": "Brazilian, 1850-1899",
-   "year": "1899",
-   "medium": "Oil on canvas",
-   "size": "197 × 101 cm (tall and narrow, about the size of a door)",
-   "where": "Pinacoteca de São Paulo, Brazil",
-   "movement": "Brazilian Realism, late 19th century",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
-    "credit": "Pinacoteca de São Paulo, public domain (image: Wikimedia Commons)",
-    "focus": "center 30%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A young woman in dark clothes leans by an open window, looking down at a photograph. She presses a black shawl to her mouth and a tear runs down her face, while a straw hat hangs on the worn wall as if its owner is not coming back. 'Saudade' is a Portuguese word for the aching longing for someone or something that is gone."
-    },
-    {
-     "h": "The artist",
-     "p": "Almeida Júnior was born in the small town of Itu, in São Paulo state. He studied at the art academy in Rio, and Emperor Pedro II then paid for him to train in Paris, where he studied with the academic painter Alexandre Cabanel. He came home in 1882 and became known for painting caipiras, the country people of inland São Paulo."
-    },
-    {
-     "h": "The time",
-     "p": "Brazil had just changed enormously: slavery was abolished in 1888, and in 1889 the monarchy that had funded his studies gave way to a republic. São Paulo was growing rich on coffee. Against that rush of change, he kept turning to quiet rural rooms and ordinary people."
-    },
-    {
-     "h": "What's special",
-     "p": "He used his careful Paris training on an everyday woman, not a queen or goddess, and let a few plain objects tell the story. The cool light from the window picks her out against the warm, earthy browns. It was painted in 1899, the last year of his life: he was murdered that November by the husband of a woman he had long been in love with."
-    },
-    {
-     "h": "Look for",
-     "p": "Find the straw hat in the upper left. Then look at how the shawl hides her mouth, so her eyes and that single tear have to say everything."
-    }
-   ],
-   "source": {
-    "title": "Pinacoteca de São Paulo (Google Arts & Culture)",
-    "url": "https://artsandculture.google.com/asset/saudade-longing/7gHV1kRVIzKC2w"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Under the Wave off Kanagawa (The Great Wave)",
-   "artist": "Katsushika Hokusai",
-   "artistLife": "Japanese, 1760-1849",
-   "year": "about 1830-33",
-   "medium": "Colour woodblock print (oban size), from the series Thirty-Six Views of Mount Fuji",
-   "size": "25.4 × 37.6 cm (about the size of a sheet of A4 paper folded in half and a bit more, small enough to hold in two hands)",
-   "where": "Art Institute of Chicago, USA (this print; other impressions are in many museums)",
-   "movement": "Ukiyo-e, Edo period Japan",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami_by_hokusai_19th_century.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
-    "credit": "Art Institute of Chicago, public domain (image: Wikimedia Commons)",
-    "focus": "center 40%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "A huge wave curls over like a claw, its fingertips of foam reaching down towards two small boats. Far away, under the crest, sits tiny Mount Fuji. It is really a print, not a painted picture, but it is one of the most recognised images in the world."
-    },
-    {
-     "h": "The artist",
-     "p": "Hokusai was already 70 when he began this series, and he kept saying he would only truly become a good artist as he got older. He changed his name many times in his life. On this print he signs as Hokusai aratame Iitsu, which means 'Hokusai, now called Iitsu'."
-    },
-    {
-     "h": "The time",
-     "p": "Japan was in the Edo period, ruled by the Tokugawa shoguns, and city people were buying affordable colour prints of actors, beautiful places and travel. A publisher, Nishimura-ya Yohachi, ordered the Fuji series because views of famous places sold well. A new, cheaper blue pigment (called Berlin blue) had also just arrived."
-    },
-    {
-     "h": "What's special",
-     "p": "Many copies were printed from carved wooden blocks, one block for each colour, so ordinary people could own it. The Art Institute notes that Hokusai made generous use of the new blue for sky and water. The big surprise is the view: instead of making Fuji grand, he makes it small and puts the sea in charge."
-    },
-    {
-     "h": "Look for",
-     "p": "Spot Fuji, small and white inside the wave's curve. Then notice how the foam on the top of the wave looks like fingers. Also see how the boats sit low in the trough, tiny against the water."
-    }
-   ],
-   "source": {
-    "title": "Art Institute of Chicago",
-    "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Morning Glories",
-   "artist": "Suzuki Kiitsu",
-   "artistLife": "Japanese, 1796-1858",
-   "year": "early 19th century",
-   "medium": "Pair of six-panel folding screens; ink, colour and gold leaf on paper",
-   "size": "each screen about 178 × 380 cm (taller than most people, and over 7 metres wide side by side)",
-   "where": "The Metropolitan Museum of Art, New York",
-   "movement": "Edo Rinpa school (Japan, Edo period)",
-   "fame": "hidden gem",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Asagao-zu_By%C5%8Dbu_by_Kiitsu_Suzuki.jpg",
-    "credit": "The Metropolitan Museum of Art, public domain (image: Wikimedia Commons)"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "Big blue morning glories with pale centres and fresh green leaves wind across a field of pure gold. On the right-hand screen they climb up from the ground; on the left they tumble down, as if from a trellis you can't see. There is no sky, soil or fence, just the plants and the glow."
-    },
-    {
-     "h": "The artist",
-     "p": "Kiitsu is said to have come from a family of dyers, and he trained in textile dyeing. In 1813 he became a pupil of the painter Sakai Hōitsu and grew into his leading assistant. After Hōitsu died in 1828, he gradually found a bolder, more graphic style of his own."
-    },
-    {
-     "h": "The time",
-     "p": "This was Japan's Edo period, when the Tokugawa shoguns ruled and Edo (today's Tokyo) was their capital. The official taste of the government favoured the Kano school of painters. The Rinpa style, born in Kyoto about two centuries earlier, was carried to Edo and given new life by Hōitsu and Kiitsu."
-    },
-    {
-     "h": "What's special",
-     "p": "Thick mineral colours sit on gold leaf, so the flowers look almost raised and the screens could bounce light back into a dim room. Each bloom is closely observed, yet together they make a rhythm like a textile pattern. That pull between real and decorative is a hallmark of Kiitsu, and it looks surprisingly modern."
-    },
-    {
-     "h": "Look for",
-     "p": "Read it from right to left, as it was meant to be seen. Notice how the vines change direction between the two screens, and how the empty gold gives your eye places to rest. Then zoom in on the pale heart of a single flower."
-    }
-   ],
-   "source": {
-    "title": "The Metropolitan Museum of Art",
-    "url": "https://www.metmuseum.org/art/collection/search/48982"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "title": "The Banjo Lesson",
-   "artist": "Henry Ossawa Tanner",
-   "artistLife": "American, 1859-1937",
-   "year": "1893",
-   "medium": "Oil on canvas",
-   "size": "About 124 × 90 cm: a tall canvas, big enough that the two figures feel like people in the room with you",
-   "where": "Hampton University Museum, Hampton, Virginia",
-   "movement": "American realism (genre painting), late 19th century",
-   "fame": "famous",
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=1200",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=300",
-    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg?width=2400",
-    "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg",
-    "credit": "Hampton University Museum, public domain (image: Wikimedia Commons)",
-    "focus": "center 35%"
-   },
-   "sections": [
-    {
-     "h": "The painting",
-     "p": "In a bare, simple room an old man sits with a young boy standing between his knees, helping him hold a banjo that is nearly too big for him. The boy picks at the strings while the man steadies the weight and watches. Behind them are a few plates and a loaf of bread, and cooking pots rest on the floorboards."
-    },
-    {
-     "h": "The artist",
-     "p": "Tanner grew up in Philadelphia, the son of a bishop of the African Methodist Episcopal Church, and studied with the realist painter Thomas Eakins at the Pennsylvania Academy. In 1891 he went to Paris to study at the Académie Julian and made France his home. He became the first African American painter to win wide international fame, later mostly for religious scenes."
-    },
-    {
-     "h": "The time",
-     "p": "This was America a generation after slavery ended, with segregation hardening into law. Popular pictures and blackface minstrel shows often turned Black people, and the banjo itself, into a joke. Tanner answered with a quiet scene of patience and skill passed from one generation to the next; the same year, 1893, he spoke in Chicago on Black Americans in art."
-    },
-    {
-     "h": "What's special",
-     "p": "Look how the light works: a cool glow from one side and a warm firelight from the other, both from sources we never see, wrap the pair in their own private world. The faces and hands are painted with great care, while much of the room is looser and softer. In 1894 it became his first painting accepted at the Paris Salon, the big yearly exhibition."
-    },
-    {
-     "h": "Look for",
-     "p": "The two pairs of hands sharing the work of one instrument; the bright touch of light on the boy's forehead; and his look of total concentration."
-    }
-   ],
-   "source": {
-    "title": "Hampton University Museum (Commons record of the painting)",
-    "url": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_The_Banjo_Lesson.jpg"
-   }
-  }
- ]
+  ]
 }
