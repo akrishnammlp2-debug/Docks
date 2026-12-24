@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:35:32+05:30",
+ "updated": "2026-12-24",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-23",
-  "topic": "fountain-pens",
-  "topicName": "Fountain pens",
+  "date": "2026-12-24",
+  "topic": "superheroes",
+  "topicName": "Superheroes (DC & Marvel)",
   "kind": "fact",
-  "title": "Japan's surrender was signed with a bright red Parker",
-  "text": "When Japan surrendered aboard the USS Missouri on 2 September 1945, several pens were needed because there were multiple copies of the document. According to The National WWII Museum, all of them were plain black pens except one: a red Parker Duofold from 1928, which General MacArthur used. The Duofold design dates to 1921, when it cost about $7, which is over $100 in today's money. The museum notes that other pens from that morning ended up at West Point and with two generals, Wainwright and Percival, while MacArthur reportedly gave the red one to his wife, though some writers doubt that detail.",
+  "title": "Wonder Woman's creator studied blood pressure and lying",
+  "text": "William Moulton Marston, the psychologist behind Wonder Woman, earned a Harvard PhD in 1921. With his wife Elizabeth Holloway Marston, he did some of the first research linking systolic blood pressure to emotion, an idea that became a key part of the modern polygraph. Years later, in 1941, DC's parent company hired him as an educational consultant, and his heroine arrived carrying a golden lasso that forces anyone caught in it to tell the truth. Historians still argue over how much of the lie detector was really his, but the link between his lab work and her lasso is hard to miss.",
   "source": {
-   "title": "Mightier Than the Sword: The Parker Pens That Ended World War II (The National WWII Museum)",
-   "url": "https://www.nationalww2museum.org/war/articles/parker-pens-ended-world-war-ii"
+   "title": "APA Monitor: Wonder Woman's psychology roots",
+   "url": "https://www.apa.org/monitor/2016/10/superhero"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Surrender_of_Japan_-_USS_Missouri.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg",
-   "credit": "U.S. Navy photograph, public domain (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Baumanometer%22;_instrument_for_measuring_blood_pressure._Wellcome_L0011955.jpg",
+   "credit": "Wellcome Collection, CC licence (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-23",
+   "topic": "fountain-pens",
+   "topicName": "Fountain pens",
+   "kind": "fact",
+   "title": "Japan's surrender was signed with a bright red Parker",
+   "text": "When Japan surrendered aboard the USS Missouri on 2 September 1945, several pens were needed because there were multiple copies of the document. According to The National WWII Museum, all of them were plain black pens except one: a red Parker Duofold from 1928, which General MacArthur used. The Duofold design dates to 1921, when it cost about $7, which is over $100 in today's money. The museum notes that other pens from that morning ended up at West Point and with two generals, Wainwright and Percival, while MacArthur reportedly gave the red one to his wife, though some writers doubt that detail.",
+   "source": {
+    "title": "Mightier Than the Sword: The Parker Pens That Ended World War II (The National WWII Museum)",
+    "url": "https://www.nationalww2museum.org/war/articles/parker-pens-ended-world-war-ii"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Surrender_of_Japan_-_USS_Missouri.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg",
+    "credit": "U.S. Navy photograph, public domain (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-22",
    "topic": "dota2",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-03_Young_cat_hiding_01.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:2016-03_Young_cat_hiding_01.jpg",
     "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "The 'War of the Bucket' wasn't really about a bucket",
-   "text": "On 15 November 1325, about 5,000 to 7,000 Modenese troops routed a Bolognese army of around 30,000 at Zappolino, one of the largest battles of medieval Italy. Legend says the fight started because Modenese soldiers stole a wooden well bucket from Bologna. In fact the war was a Guelph–Ghibelline power struggle over towns like Monteveglio, and the bucket was only grabbed afterwards, from a well outside Bologna's Porta San Felice, as a cheeky trophy. The 'bucket war' story stuck thanks to Alessandro Tassoni's satirical poem La secchia rapita (The Stolen Bucket), published in 1622. Modena still keeps the original pail in the Palazzo Comunale.",
-   "source": {
-    "title": "The Absurd Medieval Legend of the War of the Bucket Is Mostly False (TheCollector)",
-    "url": "https://www.thecollector.com/medieval-legend-war-bucket/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Secchia_esposta_in_Palazzo_Comunale_(Modena).tif?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Secchia_esposta_in_Palazzo_Comunale_(Modena).tif",
-    "credit": "Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0 (Wikimedia Commons)"
    }
   }
  ]
