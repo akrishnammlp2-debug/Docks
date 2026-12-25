@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
   "items": [
+    {
+      "pmid": "43230715",
+      "doi": "10.1111/anae.70510",
+      "added": "2026-12-25",
+      "date": "2026-12-23",
+      "title": "Ultrasound assessment of residual gastric content in fasted patients prescribed glucagon-like peptide-1 receptor agonists: a systematic review and meta-analysis.",
+      "journal": "Anaesthesia",
+      "type": "Meta-analysis",
+      "area": "Anaesthesia",
+      "tags": [
+        "Airway",
+        "Pharmacology",
+        "Perioperative medicine"
+      ],
+      "summary": "Eleven observational studies (1738 patients) looked at stomach ultrasound after routine fasting in people taking GLP-1 receptor agonists. These patients were about three times as likely to have residual gastric content (RR 3.03), mostly solid food, and their anaesthetic plan was changed far more often (RR 3.49). Clear fluid volume and total gastric volume did not differ significantly. The evidence is observational only.",
+      "why": "Semaglutide and tirzepatide use is rising in India, and this supports a quick bedside gastric scan before induction in these patients, a common viva topic on aspiration risk."
+    },
+    {
+      "pmid": "43228260",
+      "doi": "10.1016/j.chest.2026.12.016",
+      "added": "2026-12-25",
+      "date": "2026-12-22",
+      "title": "Catheter-Directed Thrombolysis for Acute Intermediate-Risk Pulmonary Embolism: An Evidence-Stratified Meta-analysis.",
+      "journal": "Chest",
+      "type": "Meta-analysis",
+      "area": "Critical care",
+      "tags": [
+        "Haemodynamics",
+        "Cardiac"
+      ],
+      "summary": "This review pooled 7 randomised trials (1476 patients) and 21 observational studies of catheter-directed clot lysis plus anticoagulation versus anticoagulation alone in intermediate-risk pulmonary embolism. The randomised data showed less deterioration of heart or lung function with the catheter (OR 0.30), but bleeding results were imprecise and no survival benefit was shown. Including observational data pointed to more bleeding, so the authors do not support routine use.",
+      "why": "Catheter-directed therapy is rarely available outside big Indian centres, so this helps you explain why systemic anticoagulation with close monitoring remains the standard for most intermediate-risk PE."
+    },
+    {
+      "pmid": "43228259",
+      "doi": "10.1016/j.chest.2026.11.048",
+      "added": "2026-12-25",
+      "date": "2026-12-22",
+      "title": "Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline.",
+      "journal": "Chest",
+      "type": "Guideline",
+      "area": "Anaesthesia",
+      "tags": [
+        "Transfusion",
+        "Pharmacology",
+        "Perioperative medicine"
+      ],
+      "summary": "This CHEST guideline answers 8 questions on reversing warfarin-type and direct oral anticoagulants in major bleeding or urgent surgery. It gives 7 recommendations, all conditional and none strong. For warfarin with major bleeding it suggests prothrombin complex concentrate over plasma, and for DOAC bleeding it suggests reversal when it may help stop the bleeding. It also suggests restarting anticoagulation after the bleed.",
+      "why": "Emergency surgery in patients on warfarin or DOACs is common on call, and the weak evidence behind these recommendations is itself a useful viva point."
+    },
+    {
+      "pmid": "43229271",
+      "doi": "10.1186/s13054-026-06438-3",
+      "added": "2026-12-25",
+      "date": "2026-11-09",
+      "title": "Comparison of cefepime versus piperacillin-tazobactam or meropenem for risk for delirium and neurotoxicity among patients hospitalized for acute infection: two target trial emulation studies.",
+      "journal": "Crit Care",
+      "type": "Trial emulation",
+      "area": "Critical care",
+      "tags": [
+        "Infection",
+        "Delirium",
+        "Pharmacology"
+      ],
+      "summary": "Using hospital records from 14 US hospitals, the authors matched adults with acute infection who started cefepime to similar patients given piperacillin-tazobactam (4447 pairs) or meropenem (1262 pairs). Delirium or other neurotoxicity was no more frequent with cefepime (RR 0.99 and 1.09), and 30-day death and hospital stay were similar. Diagnosis codes were used to find outcomes, which may miss milder cases.",
+      "why": "Cefepime is widely used in Indian ICUs, and this suggests fear of neurotoxicity alone should not stop you choosing it, though renal dose adjustment still matters."
+    },
     {
       "pmid": "43219347",
       "doi": "10.1111/anae.70469",
