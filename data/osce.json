@@ -359,6 +359,365 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2026-12",
+   "title": "December 2026",
+   "exam": "2026-12-30",
+   "topics": [
+    {
+     "d": "2026-12-02",
+     "s": "Guest Lecture",
+     "t": "Perioperative management of a patient with a pacemaker and ICD",
+     "src": "HRS/ASA 2011 consensus (check within 12 months pacemaker, 6 months ICD); AHA 2024 CIED statement (Circulation); ERC 2021 ALS (pads ≥ 8 cm or alternative position); Korean J Anesthesiol 2024 CIED review.",
+     "qa": [
+      {
+       "q": "What do the five letters of the NBG (NASPE/BPEG) pacemaker code stand for?",
+       "a": "I chamber paced (O, A, V, D)\nII chamber sensed (O, A, V, D)\nIII response to sensing (O none, T triggered, I inhibited, D dual)\nIV rate modulation (O none, R rate-responsive)\nV multisite pacing (O, A, V, D).\nExample: DDDR = paces and senses both chambers, triggered and inhibited, rate-responsive."
+      },
+      {
+       "q": "What does a magnet do to a pacemaker and to an ICD?",
+       "a": "Pacemaker: usually switches to asynchronous pacing (VOO/DOO) at a manufacturer-specific magnet rate; the response can be programmed off.\nICD: suspends tachyarrhythmia detection and shocks; it does NOT make bradycardia pacing asynchronous, so a pacing-dependent ICD patient still needs reprogramming if EMI is likely.\nRemoving the magnet restores the programmed settings."
+      },
+      {
+       "q": "What do you need to know about the device before surgery?",
+       "a": "Type (pacemaker, ICD, CRT), manufacturer and model, why it was put in, whether the patient is pacing-dependent, programmed mode and magnet response, battery and lead status, and date of last check. Usual expected check: pacemaker within 12 months, ICD within 6 months (HRS/ASA 2011 consensus). Ask the device team whether to reprogramme."
+      },
+      {
+       "q": "How do you reduce electromagnetic interference from diathermy?",
+       "a": "Bipolar diathermy where possible. If monopolar: short bursts, cutting rather than blended/coag mode, lowest power, return pad placed so the current path does not cross the generator or leads. Risk is highest for surgery above the umbilicus. Pacing-dependent patient: asynchronous mode (reprogramming or magnet). ICD: suspend tachy-therapies (magnet or reprogramming) and have external pads on with a defibrillator ready."
+      },
+      {
+       "q": "A patient with an ICD develops VF during surgery with therapies suspended. What do you do?",
+       "a": "Remove the magnet (therapies resume and the ICD should treat) or, if reprogrammed, defibrillate externally at once. Pads at least 8 cm from the generator, or an alternative position such as anteroposterior (ERC 2021). After any external shock, have the device interrogated."
+      },
+      {
+       "q": "What is needed after surgery?",
+       "a": "Continuous ECG monitoring and a defibrillator at hand until tachy-therapies are restored. Interrogate and restore settings if the device was reprogrammed, or after significant EMI, cardioversion, major fluid shifts or haemodynamic instability, before the patient leaves a monitored area."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-04",
+     "s": "Case Presentation",
+     "t": "65-year-old chronic smoker with persistent cough, known COPD, for laparoscopic cholecystectomy",
+     "src": "GOLD report (spirometric grades); Wong 2012 Can J Anaesth meta-analysis (smoking cessation); BJA Education 'Smoking and anaesthesia'; Canet 2010 (ARISCAT); BJA 2017 'Postoperative pulmonary complications'.",
+     "qa": [
+      {
+       "q": "How is COPD diagnosed on spirometry and how is airflow limitation graded?",
+       "a": "Post-bronchodilator FEV1/FVC < 0.70 (GOLD).\nGOLD 1 mild FEV1 ≥ 80% predicted; GOLD 2 moderate 50–79%; GOLD 3 severe 30–49%; GOLD 4 very severe < 30%."
+      },
+      {
+       "q": "When should he stop smoking before surgery, and what does each interval achieve?",
+       "a": "Any time is worth it. Within 12–24 h carboxyhaemoglobin falls (CO half-life about 4 h on air) and nicotine clears. At least 4 weeks: fewer respiratory and wound complications; 8 weeks or more gives a bigger benefit (Wong 2012 meta-analysis). Stopping shortly before surgery does not increase complications."
+      },
+      {
+       "q": "Which factors make up the ARISCAT score and what are the risk bands?",
+       "a": "Age, pre-op SpO₂, respiratory infection in the last month, pre-op anaemia (Hb ≤ 10 g/dL), upper abdominal or intrathoracic incision, duration of surgery (>2 h, >3 h), emergency surgery.\nLow < 26, intermediate 26–44, high ≥ 45 points (Canet 2010)."
+      },
+      {
+       "q": "What are the respiratory effects of the pneumoperitoneum in COPD?",
+       "a": "Usual pressure 12–15 mmHg. Diaphragm pushed up: ↓FRC and compliance, ↑airway pressures, atelectasis and V/Q mismatch. CO₂ absorption raises PaCO₂ and EtCO₂, so minute ventilation must rise; in COPD the EtCO₂–PaCO₂ gap widens, so check an ABG. Watch for dynamic hyperinflation, capnothorax/pneumothorax and CO₂ embolism. Reverse Trendelenburg helps ventilation."
+      },
+      {
+       "q": "How do you ventilate him?",
+       "a": "Tidal volume 6–8 mL/kg predicted body weight, low rate, long expiratory time (I:E 1:3 or longer), modest PEEP, accept mild hypercapnia. Watch the flow–time curve: expiratory flow not returning to zero means auto-PEEP. If BP falls with high airway pressure, disconnect briefly to let trapped gas out."
+      },
+      {
+       "q": "He develops severe bronchospasm after intubation. How do you manage it?",
+       "a": "Call for help, 100% O₂, hand-ventilate. Exclude mechanical causes (tube position, kinks, secretions, pneumothorax) and anaphylaxis. Deepen anaesthesia with volatile or propofol. Salbutamol via the circuit (MDI with adaptor) or IV; magnesium sulphate 2 g IV over 20 min; ketamine; adrenaline in small IV boluses if life-threatening; consider aminophylline. Ventilate with a long expiratory time."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-07",
+     "s": "Group Discussion",
+     "t": "Paediatric crisis management: stridor, perioperative anaphylaxis, local anaesthetic systemic toxicity",
+     "src": "RCUK peri-operative anaphylaxis guidance (Dodd, Anaesthesia 2024); NAP6; RCoA Quick Reference Handbook; ASRA LAST checklist 2020 / advisory 2017; croup dexamethasone RCT data.",
+     "qa": [
+      {
+       "q": "What does the phase of stridor tell you about the level of obstruction?",
+       "a": "Inspiratory: extrathoracic airway above the cords (supraglottis), e.g. laryngomalacia.\nBiphasic: glottis or subglottis, e.g. subglottic stenosis, bilateral cord palsy, croup.\nExpiratory: intrathoracic trachea or bronchi, e.g. tracheomalacia, foreign body.\nLaryngomalacia is the commonest cause of stridor in infants."
+      },
+      {
+       "q": "How do croup and epiglottitis differ, and how do you manage each?",
+       "a": "Croup: parainfluenza virus, 6 months–3 years, barking cough, gradual onset, steeple sign. Dexamethasone 0.15–0.6 mg/kg; nebulised adrenaline for severe cases.\nEpiglottitis: H. influenzae type b, toxic child, drooling, tripod position, thumb sign. Keep calm, no throat examination or cannula; inhalational induction in theatre with ENT ready for a surgical airway, then antibiotics."
+      },
+      {
+       "q": "What adrenaline doses do you give a child with anaphylaxis under anaesthesia?",
+       "a": "IV (monitored, anaesthetised): 1 microgram/kg, titrated and repeated.\nIM (no IV access): 10 micrograms/kg (0.01 mL/kg of 1 mg/mL), maximum 500 micrograms.\nFluid bolus 20 mL/kg crystalloid. Start an adrenaline infusion if anaphylaxis persists despite boluses (RCoA QRH: consider after 3 boluses)."
+      },
+      {
+       "q": "When do you take tryptase samples and what are the commonest perioperative triggers?",
+       "a": "First sample as soon as the patient is stable, without delaying resuscitation; second within 1–4 h of onset (ideally 1–2 h, when tryptase peaks); third (baseline) at least 24 h later. A rise above (1.2 × baseline) + 2 µg/L supports mast cell activation.\nNAP6 commonest triggers: antibiotics (teicoplanin, co-amoxiclav), neuromuscular blockers, chlorhexidine, patent blue."
+      },
+      {
+       "q": "Give the lipid emulsion regimen for LAST.",
+       "a": "20% lipid emulsion: bolus 1.5 mL/kg over 2–3 min (100 mL if > 70 kg), then infusion 0.25 mL/kg/min (about 200–250 mL over 15–20 min if > 70 kg). If still unstable: repeat the bolus once or twice and double the infusion to 0.5 mL/kg/min. Continue for at least 15 min after stability; maximum about 12 mL/kg (ASRA 2020 checklist)."
+      },
+      {
+       "q": "How is CPR modified for LAST, and why are infants at higher risk?",
+       "a": "Small adrenaline doses (≤ 1 microgram/kg); avoid vasopressin, calcium channel blockers, beta blockers and more local anaesthetic; amiodarone for arrhythmias; prolonged CPR, consider bypass/ECMO.\nInfants: low alpha-1 acid glycoprotein (more free drug), immature clearance; under GA the first signs are often cardiac (ECG changes, arrhythmia, hypotension) rather than seizures."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-08",
+     "s": "Case Presentation",
+     "t": "70-year-old with CKD on twice-weekly dialysis and bowel obstruction for emergency laparotomy",
+     "src": "BJA Education 2022 CKD and anaesthesia; KDIGO; UK Kidney Association hyperkalaemia guideline; Bridion (sugammadex) SmPC; NELA key standards; O'Malley, Anesth Analg 2005.",
+     "qa": [
+      {
+       "q": "Give the KDIGO GFR categories of CKD.",
+       "a": "G1 ≥ 90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 < 15 mL/min/1.73 m² (kidney failure). Albuminuria categories A1–A3 are added (A1 < 3, A2 3–30, A3 > 30 mg/mmol ACR)."
+      },
+      {
+       "q": "When should he be dialysed before surgery and what do you check after?",
+       "a": "Ideally within 24 h before surgery (often the day before) to correct potassium, fluid overload and acidosis, while avoiding the hypovolaemia and residual heparin seen straight after a run. Check post-dialysis weight against dry weight, potassium, haemoglobin and coagulation. In an emergency, discuss with the renal team whether the delay is justified."
+      },
+      {
+       "q": "Potassium is 6.8 mmol/L with peaked T waves. Treatment?",
+       "a": "Protect the heart: 10% calcium gluconate 30 mL IV over 10 min (or 10% calcium chloride 10 mL over 5 min, preferred peri-arrest), repeat if ECG changes persist.\nShift: insulin 10 units soluble insulin with 25 g glucose IV; nebulised salbutamol 10–20 mg; watch for hypoglycaemia.\nRemove: dialysis is definitive. Avoid suxamethonium (raises K⁺ by about 0.5 mmol/L)."
+      },
+      {
+       "q": "Which drugs do you choose and avoid?",
+       "a": "Relaxant: atracurium or cisatracurium (Hofmann elimination). Rocuronium lasts longer; sugammadex is not recommended in severe renal impairment (CrCl < 30 mL/min). Opioids: fentanyl, alfentanil, remifentanil; avoid morphine (M6G accumulates) and pethidine (norpethidine). Avoid NSAIDs. Reduce doses of renally cleared drugs."
+      },
+      {
+       "q": "How do you assess and plan for an emergency laparotomy?",
+       "a": "Calculate predicted mortality (NELA risk model or P-POSSUM). High risk (≥ 5%): consultant surgeon and anaesthetist present, cardiac output–guided fluids, arterial line, post-op critical care. Timely surgery matched to urgency, early antibiotics if sepsis, RSI (consider NG decompression first)."
+      },
+      {
+       "q": "How do you protect his fistula and manage fluids?",
+       "a": "Fistula arm: no BP cuff, cannula or tourniquet; pad it, keep it visible and check the thrill during and after surgery. Fluids: small goal-directed boluses; he has little urine output, so overload is easy. Balanced crystalloids are acceptable (Hartmann's/Plasma-Lyte do not raise potassium more than 0.9% saline, which causes hyperchloraemic acidosis)."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-10",
+     "s": "Postgraduate Seminar",
+     "t": "Scavenging systems",
+     "src": "HSE EH40 workplace exposure limits; NIOSH 1977 (via OSHA waste anaesthetic gas guidance); NHS HTM 03-01 Part A 2021; IPCC AR6 GWP (EPA); Rowland, NEJM 1992.",
+     "qa": [
+      {
+       "q": "What are the parts of an anaesthetic gas scavenging system?",
+       "a": "Collecting system (APL valve and ventilator exhaust shrouds), transfer system (wide-bore tubing with 30 mm connectors so it cannot be connected to the 22/15 mm breathing system), receiving system (reservoir with positive and negative pressure relief), and disposal system (passive vent or active pump to the outside)."
+      },
+      {
+       "q": "Compare passive and active scavenging.",
+       "a": "Passive: the patient's expiration drives gas through tubing to the outside; cheap, but adds resistance, tube length is limited, and wind at the outlet affects it.\nActive: a fan or pump produces a low negative pressure, high-flow low-pressure; an open (air-break) receiving system avoids suction on the patient. Active systems are standard in modern theatres."
+      },
+      {
+       "q": "What occupational exposure limits for anaesthetic gases do you know?",
+       "a": "UK (HSE workplace exposure limits, 8-h TWA): nitrous oxide 100 ppm, isoflurane 50 ppm, enflurane 50 ppm, halothane 10 ppm; none set for sevoflurane or desflurane.\nUS NIOSH recommended limits: nitrous oxide 25 ppm (TWA during use); halogenated agents 2 ppm ceiling (0.5 ppm when used with N₂O)."
+      },
+      {
+       "q": "What are the hazards of the scavenging system itself?",
+       "a": "Excess negative pressure can pull gas out of the breathing system (bag collapses, hypoventilation, rebreathing changes). Obstruction or a kinked tube can cause high pressure in the breathing system and barotrauma. Misconnection to the breathing system. Positive and negative pressure relief valves guard against these."
+      },
+      {
+       "q": "Where does theatre pollution come from and how do you reduce it?",
+       "a": "Leaks around masks, LMAs and uncuffed tubes, high fresh gas flows, filling vaporisers, turning gases on before the mask is on, flushing the circuit, disconnections, and exhaled gas in recovery. Reduce: low-flow anaesthesia, leak-checked machine, gases off before disconnection, cuffed tubes, TIVA, room ventilation (UK HTM 03-01: about 22 air changes per hour in a conventional theatre, 15 in the anaesthetic room)."
+      },
+      {
+       "q": "Why does long-term nitrous oxide exposure matter?",
+       "a": "N₂O oxidises the cobalt of vitamin B12, inactivating methionine synthase: megaloblastic anaemia and subacute combined degeneration of the cord with heavy exposure. Reduced fertility was seen in dental assistants exposed to unscavenged N₂O (Rowland 1992). It is also a greenhouse gas (GWP about 273 over 100 years) and ozone-depleting."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-11",
+     "s": "Case Presentation",
+     "t": "45-year-old man with 40% thermal burns for tangential excision",
+     "src": "BJA Education 2022 Major burns parts 1 and 2; ABA burn resuscitation guideline 2024; Budny, Burns 1993 (blood loss); Weaver, Chest 2000 (COHb half-life); Cyanokit SmPC; OpenAnesthesia (suxamethonium).",
+     "qa": [
+      {
+       "q": "How do you estimate burn size and fluid needs for a 70 kg man with 40% TBSA burns?",
+       "a": "Rule of nines: head 9, each arm 9, front of trunk 18, back 18, each leg 18, perineum 1. Palm with fingers ≈ 1%. Count partial and full thickness only, not erythema.\nParkland: 4 mL/kg/%TBSA = 11,200 mL Hartmann's in 24 h from the time of burn, half in the first 8 h. ABA (2 mL/kg/%TBSA) = 5,600 mL. Titrate to urine output 0.5–1 mL/kg/h in adults."
+      },
+      {
+       "q": "When can you give suxamethonium in burns?",
+       "a": "Safe in the first 24–48 h (BJA Education: up to 48 h); the risk peaks at 7–10 days. After that, extrajunctional acetylcholine receptors spread, and suxamethonium can cause dangerous hyperkalaemia; avoid it until the burns have healed (often quoted up to a year or more). Burns also cause resistance to non-depolarising relaxants, so higher doses are needed."
+      },
+      {
+       "q": "What suggests inhalation injury and carbon monoxide poisoning?",
+       "a": "Enclosed-space fire, facial burns, singed nasal hair, soot in the mouth or sputum, hoarse voice, stridor: secure the airway early with an uncut tube.\nCO: SpO₂ reads falsely normal; measure COHb by co-oximetry. Half-life about 4–6 h on air, about 74 min (range 26–148) on 100% oxygen (Weaver 2000). Cyanide: lactic acidosis; hydroxocobalamin 5 g IV."
+      },
+      {
+       "q": "How much blood is lost during excision and how do you limit it?",
+       "a": "About 2.6% of blood volume per 1% TBSA excised in adults (about 117 mL per 1%), 3.4% in children (Budny 1993). Limit: staged excisions, limb tourniquets, topical adrenaline-soaked dressings, compression, viscoelastic (TEG/ROTEM)-guided products. Cross-match early and use a major haemorrhage plan."
+      },
+      {
+       "q": "Why are burns patients prone to hypothermia and how do you prevent it?",
+       "a": "Loss of skin barrier increases evaporative and radiant heat loss, and the hypermetabolic state raises heat production needs. Warm the theatre (28–33°C), warm all fluids and blood, forced-air warming on unexposed areas, warm the skin prep solutions, minimise exposed area, measure core temperature."
+      },
+      {
+       "q": "How do burns change drug handling and how do you give analgesia?",
+       "a": "First 48 h (ebb phase): low cardiac output, reduced organ blood flow and drug clearance. After that (hypermetabolic phase): high cardiac output and faster clearance. Albumin falls (more free acidic drugs), alpha-1 acid glycoprotein rises (more binding of basic drugs). Analgesia: multimodal: opioids, paracetamol, ketamine, gabapentinoids, regional blocks for donor sites, plus non-drug methods for dressing changes."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-15",
+     "s": "Regional Anaesthesia",
+     "t": "Regional innervation and analgesia strategies for shoulder surgery",
+     "src": "BJA Education 2019 Regional anaesthesia for shoulder surgery; Urmey 1991 and Urmey & McDonald 1992; Riazi, BJA 2008 (5 mL ISB); NYSORA interscalene; OpenAnesthesia (sitting-position BP).",
+     "qa": [
+      {
+       "q": "Which nerves supply the shoulder joint and the skin over it?",
+       "a": "Joint: suprascapular nerve (C5–6; the main supply, posterior and superior capsule), axillary nerve (anterior and inferior capsule), lateral pectoral nerve (anterior), and subscapular nerves.\nSkin over the top of the shoulder: supraclavicular nerves (C3–4, superficial cervical plexus); over the deltoid: superior lateral cutaneous nerve of arm (axillary)."
+      },
+      {
+       "q": "Where is the interscalene block done and what does it miss?",
+       "a": "At the level of C5–C6 roots or upper trunk between the anterior and middle scalene muscles, usually at the level of the cricoid (C6). It often spares C8–T1 (ulnar territory), so it is not used for hand surgery."
+      },
+      {
+       "q": "What happens to the diaphragm after an interscalene block?",
+       "a": "Phrenic nerve (C3–5) runs on the anterior scalene, so standard volumes cause ipsilateral hemidiaphragmatic paresis in nearly 100% (Urmey 1991), with FVC falling about 27% (Urmey & McDonald 1992). 5 mL reduces it (45% vs 100% with 20 mL; Riazi 2008) but does not abolish it. Avoid in severe respiratory disease or contralateral phrenic palsy."
+      },
+      {
+       "q": "What diaphragm-sparing options are there?",
+       "a": "Superior trunk block, suprascapular nerve block (anterior or posterior approach), combined suprascapular and axillary nerve blocks, low-volume or extrafascial interscalene injection. They spare the diaphragm more often, but analgesia may be slightly less complete. Supraclavicular block is not reliably diaphragm-sparing (phrenic risk close to interscalene)."
+      },
+      {
+       "q": "List the complications of interscalene block.",
+       "a": "Phrenic palsy, Horner's syndrome, hoarseness (recurrent laryngeal nerve), vertebral artery injection (seizures with tiny doses), epidural or intrathecal spread (high spinal), pneumothorax (rare), nerve injury, and rebound pain when the block wears off."
+      },
+      {
+       "q": "What are the risks of the beach chair position?",
+       "a": "Cerebral hypoperfusion: BP measured on the arm overestimates brain perfusion pressure; correct about 0.75 mmHg for each cm of height above the cuff (to the external auditory meatus). Hypotension–bradycardia episodes (Bezold–Jarisch reflex) after interscalene block. Also venous air embolism, and eye/neck pressure. Keep MAP near baseline."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-17",
+     "s": "Faculty Lecture",
+     "t": "Anaesthesia for organ donors",
+     "src": "NHSBT adult donor optimisation bundle; BJA Education 2021 organ donor after DNC; AoMRC Code of Practice 2025 (FICM DNC form); India THOT Rules 2014 (Form 10).",
+     "qa": [
+      {
+       "q": "What happens physiologically after brainstem death?",
+       "a": "Raised ICP causes the Cushing response and a catecholamine (autonomic) storm: hypertension, tachycardia, arrhythmia, myocardial injury, neurogenic pulmonary oedema. Then loss of sympathetic tone: vasodilatation and hypotension. Also diabetes insipidus, hypothermia, hyperglycaemia, coagulopathy, and a systemic inflammatory response."
+      },
+      {
+       "q": "What targets do you aim for when managing a DBD donor?",
+       "a": "NHSBT adult donor optimisation bundle: MAP 60–80 mmHg, cardiac index > 2.1 L/min/m² if measured, urine 0.5–2 mL/kg/h, PaO₂ ≥ 10 kPa with FiO₂ < 0.4 if possible, lung-protective ventilation (4–8 mL/kg ideal body weight; BJA Education says 6–8) with PEEP 5–10 cmH₂O, Na⁺ < 150 mmol/L, glucose 4–10 mmol/L, temperature 36–37.5°C."
+      },
+      {
+       "q": "Which drugs are part of donor optimisation?",
+       "a": "Vasopressin first-line for vasoplegia, 0.5–4 units/h (NHSBT). Desmopressin 1–4 µg IV for diabetes insipidus. Methylprednisolone 15 mg/kg (max 1 g) once consent/authorisation for donation is confirmed. Insulin to keep glucose in range. Noradrenaline added if needed; avoid high doses."
+      },
+      {
+       "q": "State the UK preconditions and tests for diagnosing death by neurological criteria.",
+       "a": "AoMRC Code 2025 (in use from 1 Jan 2025).\nPreconditions: known cause of irreversible brain damage; exclude sedatives and neuromuscular block; core temperature ≥ 36°C (2008 Code: > 34°C); Na⁺ 125–160, K⁺ > 2.0, PO₄ and Mg 0.5–3.0, glucose 3.0–20.0 mmol/L.\nTests: no pupil response, no corneal reflex, no oculovestibular response (at least 50 mL ice-cold water over 1 min each ear), no motor response in cranial nerve territory, no gag or cough. Apnoea test: start PaCO₂ ≥ 5.3 kPa, rise ≥ 2.7 kPa to ≥ 8.0 kPa with pH < 7.30, at least 5 min with no breathing (2008: PaCO₂ > 6.0 kPa, pH < 7.40).\nTwo doctors (full GMC registration > 5 years, at least one a consultant), two full sets of tests."
+      },
+      {
+       "q": "How does India certify brainstem death?",
+       "a": "Transplantation of Human Organs Act 1994 (amended 2011, THOTA; Rules 2014, Form 10): a board of four: the doctor in charge of the hospital, an independent doctor from a panel approved by the Appropriate Authority, a neurologist or neurosurgeon (if none, a surgeon, physician, anaesthetist or intensivist nominated by the hospital), and the doctor treating the patient. Tests are done twice, at least 6 hours apart in adults."
+      },
+      {
+       "q": "Why do you give anaesthetic drugs to a brainstem-dead donor during retrieval?",
+       "a": "Spinal reflexes remain: movements (neuromuscular blocker), and hypertension and tachycardia from surgical stimulation (opioid or volatile). Volatiles may also give some organ preconditioning. Heparin 300 units/kg before cannulation/cross-clamp. Continue lung-protective ventilation; disconnect during sternotomy, then restart for lung perfusion as the thoracic team directs."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-18",
+     "s": "Postgraduate Seminar",
+     "t": "Management of a patient with an intercostal drain",
+     "src": "BTS Clinical Statement on pleural procedures 2023 (Asciak, Thorax); BTS pleural procedures guideline 2010 (Havelock); ATLS 10th edition (via secondary sources).",
+     "qa": [
+      {
+       "q": "Define the safe triangle for chest drain insertion.",
+       "a": "Bounded by the anterior border of latissimus dorsi, the lateral border of pectoralis major, a line at the level of the nipple (5th intercostal space), with the apex below the axilla. Insert just above the upper border of the rib to avoid the neurovascular bundle running in the groove under the rib."
+      },
+      {
+       "q": "What does the BTS 2023 clinical statement on pleural procedures say about drain insertion?",
+       "a": "Ultrasound guidance is mandatory before pleural fluid procedures (except emergencies), done in the position the procedure will be performed. Small-bore (< 14 F) drains, usually by Seldinger technique, suit most indications including empyema; larger-bore drains for unstable trauma patients and pneumothorax on mechanical ventilation; consider > 14 F if pleurodesis is planned. Insertion only by trained staff, with consent and checks."
+      },
+      {
+       "q": "How does an underwater seal drain work and what do swinging and bubbling mean?",
+       "a": "The tube ends about 3 cm under water: air leaves on expiration but water stops it returning. Keep the bottle below the chest (well below) to prevent back-siphoning.\nSwinging with breathing = tube is patent and in the pleural space.\nBubbling = continuing air leak (bronchopleural fistula or leak in the system). Never clamp a bubbling drain (BTS 2010; BTS 2023: only under specialist pleural supervision)."
+      },
+      {
+       "q": "How fast do you drain a large effusion?",
+       "a": "To avoid re-expansion pulmonary oedema: no more than 1.5 L in the first hour after drain insertion, then slowly at a set rate (e.g. 500 mL/h); therapeutic aspiration at most 1.5 L at one go. Clamp the drain and stop if she gets chest tightness, pain, persistent cough or worsening breathlessness (BTS)."
+      },
+      {
+       "q": "He needs a general anaesthetic with a drain in situ. What precautions?",
+       "a": "Keep the drain unclamped and the bottle below the chest during transfer and positioning. Positive pressure ventilation can turn a small pneumothorax into a tension pneumothorax; a drain should be in place before PPV for a known pneumothorax. Avoid nitrous oxide (it diffuses into air spaces). Check for an air leak and adjust ventilation."
+      },
+      {
+       "q": "How do you recognise and treat a tension pneumothorax in a ventilated patient?",
+       "a": "Rising airway pressure, falling SpO₂ and BP, tachycardia, absent breath sounds, distended neck veins, tracheal deviation (late). Treat immediately: needle decompression (ATLS 10th edition: 4th–5th intercostal space just anterior to the mid-axillary line in adults) or finger thoracostomy, followed by a chest drain."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-23",
+     "s": "Case Presentation",
+     "t": "37-year-old primigravida with pregnancy-induced hypertension",
+     "src": "NICE NG133; ISSHP 2021; ACOG Committee Opinion 767; MAGPIE (Lancet 2002); SOAP thrombocytopenia consensus (Bauer 2021); StatPearls magnesium sulfate; Haram 2009 HELLP review.",
+     "qa": [
+      {
+       "q": "Define gestational hypertension, pre-eclampsia and severe hypertension.",
+       "a": "Gestational hypertension: new BP ≥ 140/90 mmHg after 20 weeks without features of pre-eclampsia.\nPre-eclampsia: gestational hypertension plus proteinuria (urine PCR ≥ 30 mg/mmol) or maternal organ dysfunction (kidney, liver, neurological, haematological) or uteroplacental dysfunction (ISSHP, NICE).\nSevere hypertension: ≥ 160/110 mmHg."
+      },
+      {
+       "q": "How do you treat severe hypertension acutely?",
+       "a": "Labetalol IV 20 mg over 2 min, then 40 mg, then 80 mg at 10 min intervals (max 300 mg); or oral immediate-release nifedipine 10 mg; or hydralazine 5–10 mg IV. Aim below 160/110 promptly; NICE target 135/85. Avoid labetalol in asthma."
+      },
+      {
+       "q": "Give a magnesium sulphate regimen and the signs of toxicity.",
+       "a": "Zuspan (IV): 4 g IV over 5–15 min, then 1 g/h for 24 h; if she fits, continue for 24 h after the last fit, and give 2–4 g IV over 5–15 min for a further fit (NICE). Pritchard (IM): 4 g IV + 10 g IM (5 g each buttock), then 5 g IM every 4 h.\nTherapeutic level about 2–3.5 mmol/L (some units up to 4). Patellar reflexes lost at about 4–5 mmol/L, respiratory depression at 5–7.5, cardiac arrest at 12.5–15 mmol/L. Monitor reflexes, respiratory rate and urine output. Antidote: 10% calcium gluconate 10 mL IV over 10 min. MAGPIE (Lancet 2002, 10,141 women): 58% lower risk of eclampsia."
+      },
+      {
+       "q": "Is neuraxial safe? What platelet count do you accept?",
+       "a": "Early epidural is encouraged: it helps BP control and avoids GA. A platelet count ≥ 70 × 10⁹/L, stable, with no other coagulopathy or antiplatelet drug, is generally acceptable for spinal or epidural (SOAP 2021 consensus). Check the trend; in HELLP check again close to the procedure."
+      },
+      {
+       "q": "If she needs a GA for caesarean section, what are the problems?",
+       "a": "Airway oedema (smaller tube, difficult airway plan). Hypertensive response to laryngoscopy and extubation, which can cause stroke: blunt it with remifentanil, alfentanil, labetalol or magnesium. Magnesium potentiates non-depolarising relaxants (use neuromuscular monitoring); suxamethonium dose unchanged. Aspiration prophylaxis."
+      },
+      {
+       "q": "What is HELLP and how are fluids managed in pre-eclampsia?",
+       "a": "Haemolysis (LDH ≥ 600 IU/L, schistocytes), elevated liver enzymes (AST ≥ 70 IU/L), low platelets (< 100 × 10⁹/L) (Tennessee criteria). Delivery is the treatment.\nFluids in severe pre-eclampsia: limit maintenance fluids to 80 mL/h unless there are ongoing losses such as haemorrhage, and do not preload with IV fluid before low-dose epidural or CSE (NICE). Pulmonary oedema is a major cause of harm."
+      }
+     ]
+    },
+    {
+     "d": "2026-12-29",
+     "s": "Regional Anaesthesia",
+     "t": "Regional innervation and analgesia strategies for total hip and knee replacement",
+     "src": "Girón-Arango, RAPM 2018 (PENG); ASRA PENG review; REGAIN (Neuman, NEJM 2021); RAGA (Li, JAMA 2022); Association of Anaesthetists hip fracture guideline 2020; PROSPECT TKA (Lavand'homme, EJA 2022); Kerr & Kohan 2008; Donaldson, BJA 2009.",
+     "qa": [
+      {
+       "q": "Which nerves supply the hip joint?",
+       "a": "Anterior capsule (most richly innervated): femoral nerve, obturator nerve and accessory obturator nerve. Posterior capsule: nerve to quadratus femoris, sciatic branches, superior gluteal nerve. This is why femoral-only blocks give incomplete analgesia."
+      },
+      {
+       "q": "What is the PENG block and how does it compare with a fascia iliaca block?",
+       "a": "PENG (pericapsular nerve group, Girón-Arango 2018): local anaesthetic in the plane between the psoas tendon and the ilium at the iliopubic eminence (between AIIS and IPE), targeting articular branches of the femoral and accessory obturator nerves (obturator branches variably). Mostly motor-sparing.\nSuprainguinal fascia iliaca: larger volume under the fascia iliaca; covers femoral and lateral femoral cutaneous nerves, obturator variably; can weaken the quadriceps."
+      },
+      {
+       "q": "Which nerves supply the knee and what do adductor canal and iPACK blocks cover?",
+       "a": "Anterior: femoral branches (saphenous, nerves to vasti), plus genicular nerves; posterior: popliteal plexus from tibial and obturator nerves; common peroneal laterally.\nAdductor canal block: saphenous nerve and nerve to vastus medialis; keeps quadriceps strength better than a femoral block.\niPACK: infiltration between the popliteal artery and the posterior capsule, for posterior knee pain without foot drop."
+      },
+      {
+       "q": "Spinal or GA for hip fracture? What did REGAIN show?",
+       "a": "REGAIN (Neuman, NEJM 2021, 1600 patients ≥ 50 years): spinal was not superior to GA for death or inability to walk at 60 days, and delirium rates were similar. RAGA (Li, JAMA 2022, 950 patients ≥ 65): delirium 6.2% vs 5.1%, no significant difference. Either is reasonable; choose on patient factors. The Association of Anaesthetists hip fracture guideline 2020 recommends a peripheral nerve block in addition."
+      },
+      {
+       "q": "What is local infiltration analgesia and what does PROSPECT recommend for TKA?",
+       "a": "LIA (Kerr and Kohan 2008): large volumes of dilute local anaesthetic (e.g. ropivacaine) with ketorolac and adrenaline infiltrated around the joint by the surgeon.\nPROSPECT TKA (Lavand'homme, EJA 2022): paracetamol and NSAID/COX-2; IV dexamethasone; single-shot adductor canal block combined with peri-articular LIA; intrathecal morphine 100 µg only if neither ACB nor LIA is possible; femoral nerve block not recommended (harms functional recovery)."
+      },
+      {
+       "q": "Define bone cement implantation syndrome and its grades.",
+       "a": "Hypoxia and/or hypotension and/or unexpected loss of consciousness around cementing, prosthesis insertion or joint reduction.\nGrade 1: SpO₂ < 94% or SBP fall > 20%. Grade 2: SpO₂ < 88% or SBP fall > 40% or loss of consciousness. Grade 3: cardiovascular collapse needing CPR (Donaldson 2009).\nManagement: 100% O₂, fluids, vasopressors (e.g. adrenaline), CPR if needed; the team says aloud when cementing starts."
+      }
+     ]
+    }
+   ]
   }
  ]
 }
