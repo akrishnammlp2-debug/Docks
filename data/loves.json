@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-25",
-  "topic": "houseplants",
-  "topicName": "Houseplants",
+  "date": "2026-12-26",
+  "topic": "history",
+  "topicName": "History",
   "kind": "fact",
-  "title": "A forgotten moth and a bottle started the terrarium",
-  "text": "In 1829 London doctor Nathaniel Ward buried a moth chrysalis in a sealed bottle of soil, hoping to watch it hatch. The moth never appeared, but a fern and some grass sprouted and lived for about three years without a drop of watering. Ward turned the idea into glass cases, and in 1833 a case of ferns sailed to Sydney and back, surviving heat above 30°C and cold near -7°C off Cape Horn. Before that, a surgeon had guessed that only about one in a thousand plants survived the voyage from China to London. By 1848, Robert Fortune used these cases to carry nearly 20,000 tea plants to India.",
+  "title": "One 'no' aboard a Soviet submarine kept 1962 from going nuclear",
+  "text": "On 27 October 1962, with eleven US Navy ships circling the Soviet submarine B-59 near Cuba, its captain Valentin Savitsky ordered a nuclear torpedo readied, one with roughly the power of the Hiroshima bomb. Firing it needed the agreement of all three senior officers aboard. Two are described as going along, but Vasili Arkhipov, the flotilla commander riding on board, refused. The sub surfaced instead, and the torpedo was never launched.",
   "source": {
-   "title": "The Wardian Case: How a Simple Box Moved the Plant Kingdom (Arnoldia, Arnold Arboretum)",
-   "url": "https://arboretum.harvard.edu/stories/the-wardian-case-how-a-simple-box-moved-the-plant-kingdom"
+   "title": "You (and almost everyone you know) owe your life to this man, National Geographic (Robert Krulwich, 2016)",
+   "url": "https://www.nationalgeographic.com/news/2016/03/you-and-almost-everyone-you-know-owe-your-life-to-this-man/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
-   "credit": "Michael Berry, CC BY-SA 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soviet_b-59_submarine.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+   "credit": "Soviet submarine B-59 (Wikimedia Commons; see file page for author and licence)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-25",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "A forgotten moth and a bottle started the terrarium",
+   "text": "In 1829 London doctor Nathaniel Ward buried a moth chrysalis in a sealed bottle of soil, hoping to watch it hatch. The moth never appeared, but a fern and some grass sprouted and lived for about three years without a drop of watering. Ward turned the idea into glass cases, and in 1833 a case of ferns sailed to Sydney and back, surviving heat above 30°C and cold near -7°C off Cape Horn. Before that, a surgeon had guessed that only about one in a thousand plants survived the voyage from China to London. By 1848, Robert Fortune used these cases to carry nearly 20,000 tea plants to India.",
+   "source": {
+    "title": "The Wardian Case: How a Simple Box Moved the Plant Kingdom (Arnoldia, Arnold Arboretum)",
+    "url": "https://arboretum.harvard.edu/stories/the-wardian-case-how-a-simple-box-moved-the-plant-kingdom"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Wardian_Case_-_Hortus_Botanicus_Amsterdam_-_July_2011.jpg",
+    "credit": "Michael Berry, CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-24",
    "topic": "superheroes",
@@ -316,23 +333,6 @@
    "image": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "topic": "superheroes",
-   "topicName": "Superheroes (DC & Marvel)",
-   "kind": "fact",
-   "title": "Spider-Man got married at a real baseball stadium",
-   "text": "In June 1987, Marvel staged Spider-Man and Mary Jane's wedding live at New York's Shea Stadium before a Mets game, with Stan Lee officiating in front of more than 45,000 fans. Mary Jane's dress was a real designer piece by Willi Smith, and it was his last project before he died. Fans got a free copy of the wedding comic at the gate. Former Marvel editor-in-chief Jim Shooter, who was there, recalls that hardly anyone watched, and many of those comics seemed to end up as paper planes or in the bin.",
-   "source": {
-    "title": "Three Comic Book Weddings (Jim Shooter's blog)",
-    "url": "https://jimshooter.com/2011/09/three-comic-book-weddings-or-holy.html/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg",
     "credit": "Author and licence on the file page (Wikimedia Commons)"
    }
   }
