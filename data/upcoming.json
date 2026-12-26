@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "note": "Picked from the things you love. Refreshed every week.",
  "items": [
-  {
-   "id": "avengers-doomsday",
-   "type": "movie",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-17",
-   "why": "Marvel",
-   "where": "In cinemas",
-   "blurb": "The Avengers, X-Men and Fantastic Four face Doctor Doom.",
-   "search": "Avengers: Doomsday film"
-  },
   {
    "id": "spider-verse-beyond",
    "type": "movie",
@@ -111,16 +101,6 @@
    "where": "BBC / PBS",
    "blurb": "David Attenborough returns to the hidden lives of plants, a five-part series.",
    "search": "The Green Planet TV series"
-  },
-  {
-   "id": "nova-universe-in-motion",
-   "type": "series",
-   "title": "Nova: Universe in Motion",
-   "date": "2026-12-16",
-   "why": "NASA & space",
-   "where": "PBS (US date)",
-   "blurb": "A look at the first year of data from the Vera Rubin Observatory.",
-   "search": "Nova TV series"
   },
   {
    "id": "animal-oddballs",
@@ -306,7 +286,7 @@
    "id": "god-of-war-laufey",
    "type": "game",
    "title": "God of War Laufey",
-   "date": "2027",
+   "date": "2027-05-20",
    "why": "Mythology",
    "where": "PS5",
    "blurb": "A new Norse-myth adventure that puts Faye at the centre.",
@@ -431,6 +411,56 @@
    "where": "Hardcover",
    "blurb": "The marriage of Charles Dickens, told by his overlooked wife.",
    "search": "Catherine Dickens"
+  },
+  {
+   "id": "squadron-42",
+   "type": "game",
+   "title": "Squadron 42",
+   "date": "2027-06-30",
+   "why": "NASA & space",
+   "where": "PC",
+   "blurb": "A story-driven sci-fi first-person shooter set in the Star Citizen universe.",
+   "search": "Squadron 42 video game"
+  },
+  {
+   "id": "measure-of-everything-harford",
+   "type": "book",
+   "title": "The Measure of Everything · Tim Harford",
+   "date": "2027-03-25",
+   "why": "History",
+   "where": "Hardcover",
+   "blurb": "A history of the world told through counting, measuring and data.",
+   "search": "The Measure of Everything Tim Harford novel"
+  },
+  {
+   "id": "confidantes-brower",
+   "type": "book",
+   "title": "The Confidantes · Kate Andersen Brower",
+   "date": "2027-03-02",
+   "why": "History",
+   "where": "Hardcover",
+   "blurb": "The personal secretaries who worked closely with American presidents.",
+   "search": "The Confidantes Kate Andersen Brower book"
+  },
+  {
+   "id": "birds-of-war-deon",
+   "type": "book",
+   "title": "Birds of War · Natashia Deón",
+   "date": "2027-02-02",
+   "why": "History",
+   "where": "Hardcover",
+   "blurb": "A novel about a Black American regiment in the Second World War landings at Normandy.",
+   "search": "Birds of War Natashia Deón novel"
+  },
+  {
+   "id": "xmen-marvel-2028",
+   "type": "movie",
+   "title": "X-Men",
+   "date": "2028-05-05",
+   "why": "Marvel",
+   "where": "In cinemas",
+   "blurb": "Marvel Studios' first X-Men film, with its cast announced at D23 2026.",
+   "search": "X-Men Marvel Studios film 2028"
   }
  ]
 }
