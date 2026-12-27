@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27T06:35:44+05:30",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-26",
-  "topic": "history",
-  "topicName": "History",
+  "date": "2026-12-27",
+  "topic": "nba",
+  "topicName": "NBA",
   "kind": "fact",
-  "title": "One 'no' aboard a Soviet submarine kept 1962 from going nuclear",
-  "text": "On 27 October 1962, with eleven US Navy ships circling the Soviet submarine B-59 near Cuba, its captain Valentin Savitsky ordered a nuclear torpedo readied, one with roughly the power of the Hiroshima bomb. Firing it needed the agreement of all three senior officers aboard. Two are described as going along, but Vasili Arkhipov, the flotilla commander riding on board, refused. The sub surfaced instead, and the torpedo was never launched.",
+  "title": "The 24-second clock was tested in a tattered school gym",
+  "text": "In November 1950 the Fort Wayne Pistons beat the Minneapolis Lakers 19-18, still the lowest-scoring game in NBA history, because teams simply stalled and fouled. Four years later, league people worked out a cure from box scores: the best games had about 60 shots per team, so 120 shots across 2,880 seconds of play meant one shot every 24 seconds. On 10 August 1954 they tried it in a small high school gym on Syracuse's west side, with Dolph Schayes and local college stars playing. Once it arrived in every arena for 1954-55, scoring jumped by about 14 points per game, which many say rescued the league.",
   "source": {
-   "title": "You (and almost everyone you know) owe your life to this man, National Geographic (Robert Krulwich, 2016)",
-   "url": "https://www.nationalgeographic.com/news/2016/03/you-and-almost-everyone-you-know-owe-your-life-to-this-man/"
+   "title": "How the NBA Was Saved on the Back of a Napkin (Sports Illustrated)",
+   "url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soviet_b-59_submarine.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
-   "credit": "Soviet submarine B-59 (Wikimedia Commons; see file page for author and licence)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG",
+   "credit": "Wikimedia Commons contributor (see file page for author and licence)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-26",
+   "topic": "history",
+   "topicName": "History",
+   "kind": "fact",
+   "title": "One 'no' aboard a Soviet submarine kept 1962 from going nuclear",
+   "text": "On 27 October 1962, with eleven US Navy ships circling the Soviet submarine B-59 near Cuba, its captain Valentin Savitsky ordered a nuclear torpedo readied, one with roughly the power of the Hiroshima bomb. Firing it needed the agreement of all three senior officers aboard. Two are described as going along, but Vasili Arkhipov, the flotilla commander riding on board, refused. The sub surfaced instead, and the torpedo was never launched.",
+   "source": {
+    "title": "You (and almost everyone you know) owe your life to this man, National Geographic (Robert Krulwich, 2016)",
+    "url": "https://www.nationalgeographic.com/news/2016/03/you-and-almost-everyone-you-know-owe-your-life-to-this-man/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soviet_b-59_submarine.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Soviet_b-59_submarine.jpg",
+    "credit": "Soviet submarine B-59 (Wikimedia Commons; see file page for author and licence)"
+   }
+  },
   {
    "date": "2026-12-25",
    "topic": "houseplants",
@@ -316,23 +333,6 @@
    "image": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "topic": "history",
-   "topicName": "History",
-   "kind": "fact",
-   "title": "Paris's besieged mail flew out by balloon, back by pigeon",
-   "text": "During the 128-day Prussian siege of Paris in 1870-71, about 67 balloons lifted off carrying passengers, roughly 400 pigeons and millions of letters. Balloons can't fly back against the wind, so the pigeons were driven out to the provinces and released to carry news home. In November 1870 the photographer René Dagron was contracted to shrink messages onto microfilm, each piece weighing about 0.05 grams, so one bird could carry up to 20. In Paris the tiny films were projected with a magic lantern onto a wall and copied out by clerks.",
-   "source": {
-    "title": "You've Got (Balloon) Mail, Air & Space Magazine (Smithsonian)",
-    "url": "https://www.smithsonianmag.com/air-space-magazine/youve-got-balloon-mail-145532947/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Les_ballons_sortis_pendant_le_Siege_de_Paris,_1870-1871.jpg",
     "credit": "Author and licence on the file page (Wikimedia Commons)"
    }
   }
