@@ -271,3 +271,9 @@ It is built only for her and will never be monetised.
 - The laptop picked the day's ECG/ABG before pulling the phone's answers, so finished cards came back everywhere with the same date on Hard / Good / Easy. `fcDay()` now shares its pick only after a pull today (`devPullDay`) and swaps a pick that isn't due and isn't done today (`fcSettle`). "Keeps <date>" on all three is still right for a card she opens early herself (v6.53).
 - A window left open checks the other devices every 3 min and on focus (`peerCheck`), never while a sheet is open or she is typing.
 - Test: `tools/checks/same_cards_test.py`.
+
+## Habits page (v6.69, 27 Dec 2026)
+
+- Side menu › Daily › **Habits** (`pageHabits`, tab `habits`): every active habit, tickable at any hour, for Today or Yesterday (`habPageDay`, `hab-day`). She was missing the Today card's hours on busy days. The Today card keeps its hours (morning 6 AM–3 PM, night 9 PM–3 AM): don't change that.
+- Rows send `data-day`, so a tick lands on the day shown. Before 3 AM "Today" is the evening's date (`habBase`). `habCounts(h, day)` = counted in the ring (duty nights, paused days and every-N habits not yet due are left out unless ticked). Menu count = `habLeft()`, only routines that have started.
+- Test: `tools/checks/habits_page_test.py`.

@@ -8,7 +8,7 @@ ROOT = str(Path(__file__).resolve().parents[2])
 JS = re.search(r'JS=r"""(.*?)"""', Path(ROOT, 'tools/contrast_check.py').read_text(), re.S).group(1)
 SEED = Path(__file__).with_name('seed.js').read_text()
 SHOTS = Path(sys.argv[1]) if len(sys.argv) > 1 else None
-TABS = ['today', 'reminders', 'study', 'todos', 'calendar', 'advances', 'ot', 'roster', 'cases', 'music', 'nba', 'dota', 'backup', 'others', 'thesis', 'calc', 'orders', 'money', 'fudge']
+TABS = ['today', 'reminders', 'study', 'todos', 'calendar', 'advances', 'ot', 'roster', 'cases', 'music', 'nba', 'dota', 'backup', 'others', 'thesis', 'calc', 'orders', 'money', 'fudge', 'habits']
 SHEETS = [('habits', 'habitMonthSheet()'), ('bite', "biteSheet('psv')"), ('search', "searchSheet();document.querySelector('[data-search]').value='a';renderSearch('a')"),
           ('ecg', "fc={k:'ecg',id:'brugada',step:1};fcShow()"), ('abg', "fc={k:'abg',id:'aoc',step:99,seed:'x'};fcShow()"), ('block', "blockSheet(BLK()[0].id)"),
           ('drug', "drugSheet(DRG()[0].id)"), ('drawer', 'openDrawer()')]

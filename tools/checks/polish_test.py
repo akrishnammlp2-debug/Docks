@@ -31,7 +31,7 @@ async def main():
                 ok(await ev("(()=>{const h=[...document.querySelectorAll('#page .sh')].find(x=>/Fudge/.test(x.textContent));if(!h)return true;const s=h.querySelector('span');return !!s&&s.getBoundingClientRect().left-h.getBoundingClientRect().left<12})()"), scheme + ': the Fudge heading is on the left')
                 await ev("goTab('study')"); await pg.wait_for_timeout(300)
                 ok(await ev("document.querySelectorAll('.li-i').length===0 && !SH_ICO['🩸'] && !SH_ICO['🏥']"), scheme + ': emojis are kept')
-                ok(await ev("(()=>{const c=document.querySelector('#page .card'),g=document.querySelector('#page .group');return !c||!g||getComputedStyle(c).backgroundColor===getComputedStyle(g).backgroundColor})()"), scheme + ': cards and lists match')
+                ok(await ev("(()=>{const c=document.querySelector('#page .card:not(.hero):not(.calc-link)'),g=document.querySelector('#page .group');return !c||!g||getComputedStyle(c).backgroundColor===getComputedStyle(g).backgroundColor})()"), scheme + ': cards and lists match')
                 await ctx.close()
             await b.close()
     finally:

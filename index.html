@@ -1047,6 +1047,13 @@ body.no-anim .tban.gb .tban-f,body.no-anim .tban.gb .tban-b{transition:none!impo
 .gs-dec{display:flex;flex-direction:column;gap:5px;margin:0;padding:0;list-style:none;font-size:14px}.gs-dec b{font-weight:600}
 .gs-nav{display:flex;justify-content:space-between;gap:8px;margin:14px 0 4px}
 /* habits */
+.hbp-sum{flex-direction:row!important;align-items:center;gap:14px}
+.row.hbp{width:100%;text-align:left;gap:12px;min-height:54px}
+.hbp-e{flex:none;width:28px;font-size:21px;text-align:center}
+.hbp-c{flex:none;margin-left:auto;width:28px;height:28px;border-radius:999px;border:2px solid var(--fg-3);display:grid;place-items:center;font-size:15px;font-weight:700}
+.hbp.on .hbp-c{background:var(--accent);border-color:var(--accent);color:var(--bg)!important}
+.hbp.soft .hbp-c{border-style:dashed}
+.hbp-n{margin-left:auto;font-size:13px;font-weight:600}
 .habc{gap:8px}
 .hab-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -2px;padding:2px}
 .hab-row::-webkit-scrollbar{display:none}
@@ -2048,7 +2055,7 @@ a.dota-n .r-main{gap:3px}
 /* 2: each section carries its colour from the side menu */
 body{--sec:var(--t-sage);--sec-i:var(--t-sage-i)}
 body[data-sec="today"]{--sec:var(--t-butter);--sec-i:var(--t-butter-i)}
-body[data-sec="study"],body[data-sec="todos"],body[data-sec="thesis"],body[data-sec="fudge"]{--sec:var(--t-peach);--sec-i:var(--t-peach-i)}
+body[data-sec="study"],body[data-sec="todos"],body[data-sec="thesis"],body[data-sec="fudge"],body[data-sec="habits"]{--sec:var(--t-peach);--sec-i:var(--t-peach-i)}
 body[data-sec="calendar"],body[data-sec="advances"],body[data-sec="others"],body[data-sec="music"],body[data-sec="nba"],body[data-sec="dota"]{--sec:var(--t-lav);--sec-i:var(--t-lav-i)}
 body[data-sec="ot"],body[data-sec="roster"],body[data-sec="cases"],body[data-sec="calc"]{--sec:var(--t-sky);--sec-i:var(--t-sky-i)}
 body[data-sec="reminders"],body[data-sec="backup"],body[data-sec="orders"],body[data-sec="money"]{--sec:var(--t-rose);--sec-i:var(--t-rose-i)}
@@ -2718,7 +2725,7 @@ body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.68 · Same flashcards on every device';
+const APP_VERSION = '6.69 · Habits page';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -2747,7 +2754,7 @@ const svg = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}
 const CHEV = '<svg class="chev" viewBox="0 0 8 13" aria-hidden="true"><path d="M1.5 1.5l5 5-5 5"/></svg>';
 const SECS = {
   calc: 'OT calculators', today: 'Today', study: 'Academics', todos: 'To-do', calendar: 'Calendar', ot: 'OT list',
-  roster: 'Duty roster', cases: 'SLCM cases', nba: 'NBA', dota: 'Dota 2', music: 'Music', advances: 'New advances', reminders: 'Reminders', backup: 'Backup & settings', others: 'Off duty', orders: 'My orders', money: 'Money', thesis: 'Thesis', fudge: 'Fudge', read: 'Reading'
+  roster: 'Duty roster', cases: 'SLCM cases', nba: 'NBA', dota: 'Dota 2', music: 'Music', advances: 'New advances', reminders: 'Reminders', backup: 'Backup & settings', others: 'Off duty', orders: 'My orders', money: 'Money', thesis: 'Thesis', fudge: 'Fudge', habits: 'Habits', read: 'Reading'
 };
 const DOCK = ['today', 'study', 'todos', 'calendar', 'ot'];
 const DOCK_LABEL = { today: 'Today', study: 'Study', todos: 'To-do', calendar: 'Acad', ot: 'OT' };
@@ -3409,6 +3416,33 @@ const lateNow = (h, hr) => h.late && !inWin(h, hr) && (hr >= h.late || hr < 3);
 const inWin = (h, hr) => h.from <= h.to ? hr >= h.from && hr < h.to : hr >= h.from || hr < h.to;
 function habitDay(h) { const n = new Date(); const hr = n.getHours(); if (h.from > h.to && hr < h.to) return addDays(today(), -1); return today(); }
 const habitKey = (h, day) => day + '|' + h.id;
+/* v6.69 (27 Dec 2026): Habits page (side menu > Daily). Every habit can be ticked at any hour, for today or yesterday; the Today card keeps its hours.
+   Before 3 AM "today" is still the evening's date, like the night routine. habPageDay is this visit only ('yest' or ''). */
+let habPageDay = '';
+const habBase = () => new Date().getHours() < 3 ? addDays(today(), -1) : today();
+const habViewDay = () => habPageDay === 'yest' ? addDays(habBase(), -1) : habBase();
+/* an every-N-days habit seen from a given day: how many days until it is due (0 = due) */
+function habDueIn(h, day) { if (!(h.every > 1)) return 0; let best = ''; for (const k in state.habitDone) if (state.habitDone[k] && k.endsWith('|' + h.id)) { const d = k.slice(0, 10); if (d < day && d > best) best = d; }
+  return best ? Math.max(0, h.every - Math.round((new Date(day + 'T12:00') - new Date(best + 'T12:00')) / 864e5)) : 0; }
+const habCounts = (h, day) => !!state.habitDone[habitKey(h, day)] || (!habFree(h, day) && !habDueIn(h, day));
+/* menu count: habits whose time has started today and aren't ticked yet */
+function habLeft() { if (state.settings.habitsOn === false) return 0; const day = habBase(), hr = new Date().getHours(); return HABITS().filter(h => (hr < 3 || hr >= h.from) && habCounts(h, day) && !state.habitDone[habitKey(h, day)]).length; }
+function pageHabits() {
+  const day = habViewDay(), H = HABITS(), isOn = h => !!state.habitDone[habitKey(h, day)];
+  const cnt = H.filter(h => habCounts(h, day)), done = cnt.filter(isOn).length;
+  let h = head('Habits', esc(fmtShort(day)), 'Daily');
+  h += `<div class="sec cal-mode"><div class="seg">${[['', 'Today'], ['yest', 'Yesterday']].map(([k, l]) => `<button type="button" data-act="hab-day" data-m="${k}" aria-pressed="${habPageDay === k}">${l}</button>`).join('')}</div></div>`;
+  if (!H.length) return h + `<div class="sec"><div class="card"><span class="c-t">No habits yet</span><div class="btns"><button type="button" class="btn small" data-act="hab-edit">Add a habit</button></div></div></div>`;
+  h += `<div class="sec"><div class="card hbp-sum">${ring(done, cnt.length, 64, 'hbp-' + day)}<span class="cat-tx"><b>${done} of ${cnt.length} done</b><span>${done >= cnt.length ? 'Everything is ticked 🐾' : 'Tick them whenever you get a minute'}</span></span></div></div>`;
+  const row = x => { const on = isOn(x), due = habDueIn(x, day);
+    const note = on ? '' : habSkip(x, day) ? 'Duty night, not counted' : habOffDay(x, day) ? 'Paused that day, not counted' : due ? 'Next due in ' + plural(due, 'day') : '';
+    return `<button type="button" class="row hbp${on ? ' on' : ''}${note ? ' soft' : ''}" data-act="hab-tick" data-id="${esc(x.id)}" data-day="${day}" aria-pressed="${on}"><span class="hbp-e" aria-hidden="true">${esc(x.emoji)}</span><span class="r-main"><span class="r-t">${esc(x.name)}</span>${note ? `<span class="r-s">${note}</span>` : ''}</span><span class="hbp-c" aria-hidden="true">${on ? '✓' : ''}</span></button>`; };
+  const part = (t, L) => L.length ? `<div class="sec"><h2 class="sh">${t}<span class="hbp-n">${L.filter(isOn).length}/${L.filter(x => habCounts(x, day)).length}</span></h2><div class="group">${L.map(row).join('')}</div></div>` : '';
+  const night = H.filter(x => isNightHab(x) || x.from >= 17), morn = H.filter(x => !night.includes(x) && x.from < 12), mid = H.filter(x => !night.includes(x) && !morn.includes(x));
+  h += `<div class="w2 w2-even">${part('Morning routine', morn)}${part('Daytime', mid)}${part('Night routine', night)}</div>`;
+  const pl = plantBlock(false); if (pl) h += `<div class="sec"><div class="card">${pl}</div></div>`;
+  return h + `<div class="sec"><div class="btns"><button type="button" class="btn ghost" data-act="hab-month">This month</button><button type="button" class="btn ghost" data-act="hab-edit">Edit habits</button></div></div>`;
+}
 function habitCard() {
   if (state.settings.habitsOn === false) return '';
   const hr = new Date().getHours(); const lateDay = hr < 3 ? addDays(today(), -1) : today();
@@ -4858,7 +4892,7 @@ function syncCard() {
     <div class="btns" style="margin-top:6px"><button class="btn" type="button" data-act="sync-copy">Copy code</button><button class="btn ghost" type="button" data-act="sync-now">Sync now</button><button class="btn danger" type="button" data-act="sync-off">Turn off on this phone</button></div>`;
 }
 /* v6.30: the long how-it-works list is grouped into folds (Daily, Academics, Hospital, Life, App) */
-const HOW_GROUPS = [['📅 Daily', ['lowday', 'gita', 'home', 'dump', 'nldate', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'chattick', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'srs', 'brev', 'heat', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
+const HOW_GROUPS = [['📅 Daily', ['lowday', 'gita', 'home', 'dump', 'nldate', 'cart', 'rem', 'cal', 'quiet', 'pc', 'week', 'plant', 'chattick', 'habpg', 'siri', 'cread', 'bkn']], ['📚 Academics', ['study', 'reading', 'bites', 'blocks', 'drugs', 'flash', 'viva', 'srs', 'brev', 'heat', 'emap', 'emwarm', 'plan', 'stn', 'hist', 'vs', 'pres', 'pf', 'adv', 'thesis', 'thfin']],
   ['🏥 Hospital', ['posting', 'ot', 'prep', 'calc', 'dose']], ['🌿 Life', ['leis', 'ig', 'dota', 'sixers', 'hero', 'fudge', 'fudgec', 'gal', 'pack', 'pens', 'penp', 'recipe', 'money', 'ord', 'wrap']], ['⚙️ App', ['batt', 'fest', 'icon']]];
 function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const m = h.match(/data-how="([^"]+)"/); if (m) by[m[1]] = h; else rest.push(h); });
   const used = new Set(); let out = HOW_GROUPS.map(([t, ks]) => { const hs = ks.filter(k => by[k]).map(k => { used.add(k); return by[k]; }); return hs.length ? `<details class="how-g"><summary>${t}<span class="af-m">${hs.length}</span></summary><div class="how-gb">${hs.join('')}</div></details>` : ''; }).join('');
@@ -4868,6 +4902,7 @@ function howGroups(items) { const by = {}, rest = []; items.forEach(h => { const
 function howSection() { const P = state.private || {}; const it = (k, t, lines) => `<details class="in-how" data-how="${k}"><summary>${t}</summary><div class="in-how-b">${lines.map(x => `<p class="c-s">${x}</p>`).join('')}</div></details>`;
   const items = [battHow(),
     it('thesis', '🧪 Thesis tracker', ['Send Claude your urology list in chat (say “urology list”, separate from the OT list). Claude picks every case with TURP in it (not TURBT) and adds it here with the date and all its details.', 'Each case gets the next number from your random sequence (dashed box = waiting). The Group column shows whether that number is Group 1 (Column 1 of your sheet) or Group 2 (Column 2). Mark it Recruited or Not recruited; once recruited, mark Done or Not done in OT.', 'A number is used up only when the case is recruited and done (green box). Recruited but not done in OT: the case comes off the list (kept under the Not done filter, tap again to undo) and its number passes to the next patient. Not recruited cases get no number.', 'The ring counts patients recruited and done out of the whole sequence, including the ones before the tracker. The sequence and names stay locked to your paired devices. Thesis cases are never removed.', 'Marking Not recruited or Not done asks for a reason (you can skip it and add it later from the Reason column). The reasons feed the CONSORT counts under the list. Export list for Excel saves every case with its number, outcome and reason as a file Excel opens.', 'Recruitment calendar: each month shows your TURP cases as coloured dots (green = recruited and done, blue = recruited and still to mark, amber = not decided, red = not done in OT, grey = not recruited). Days with a recruited patient get a soft green circle. Tap a day to see that day\'s patients just below the calendar.', 'Thesis card (bottom of the Cases tab): your name, thesis title and guides. Tap it to flip for the IEC number, CTRI numbers, approval dates and the next IEC continuation date. ⧉ copies a single number; Copy all thesis details copies everything.', 'Review of literature (second tab): papers checked on PubMed, grouped by topic, each with what it found and where to use it in your thesis. Mark papers read and tick the writing steps as you go. A reminder on Today shows when a TURP case today or tomorrow still needs marking (switch it off in Settings).']),
+    it('habpg', '☑️ Habits page', ['Side menu › Habits shows every habit all day, so you can tick a morning habit in the evening. The Today card still shows each routine only during its hours.', 'Forgot last night? Switch to Yesterday at the top. Until 3 AM, Today still means the evening you are finishing.', 'The menu shows how many are left from the routines that have started. Late ticks count the same in This month and for the sunflower.']),
     it('chattick', '💬 Ticks from chat', ['Forgot to tick a habit? Tell Claude in chat what you did. Claude sends the ticks in a locked file only your devices can open.', 'They land at your next sync (open the app or pull down), with a note and an Undo button. Each tick is used once, so if you untick it, it stays unticked.', 'Only the last 7 days can be ticked this way. Turn it off in More settings.']),
     it('plant', '🌻 Habit sunflower', ['A day counts when you do at least 75% of that day\u2019s habits. Every-few-days habits (like watering plants) only count when you do them, never against you.', 'Each good day grows your sunflower: seed, sprout, leaves, a bushy plant, a sunflower bud, and a full sunflower after 21 good days. Then a new seed starts. Missed days never make it wilt; it just waits.', 'The plant grows in a glass cup. Around it, the inner ring is your morning routine and the outer ring your night routine: one piece per habit, filled when you tick it today (tap a piece to tick it). Striped means a duty night, faint means not due yet. The dots around the edge are the days of this month; green ones were good days. When you finish every habit for the day, the cup smiles. Switch the rings off in Settings to see just the plant.', 'Not doing a habit for a while (like creatine)? Tick pause next to it in Edit habits. It leaves Today and the reminders and stops counting in the month ring and the sunflower. Resume it from This month or untick pause. The paused days stay out of the count after you resume (light brown stripes in This month). Missed a day because it was paused? Tap that square in This month to mark it paused; tap again to count it.', 'On your duty days (posting duties and the roster) the night routine is skipped by itself: it leaves Today and the 9 PM note, and that night doesn\u2019t count in the month ring or the sunflower. Striped squares in This month are duty nights. Did it anyway? It still counts as a bonus. Switch it off in Settings.']),
     it('prep', '📖 Prep for these cases', ['Under the OT list, cases are grouped by type (laparoscopy, TURP, shoulder, IR and so on). Tap one for the key anaesthetic points, your matching bite-size notes and a verified article.', 'The points are short revision notes, not a protocol.']),
@@ -5055,7 +5090,7 @@ function pageBackup() {
 }
 
 /* ---------- render ---------- */
-const PAGES0 = { calc: pageCalc, advances: pageAdvances, reminders: pageReminders, today: pageToday, study: pageStudy, todos: pageTodos, calendar: pageCalendar, ot: pageOt, roster: pageRoster, cases: pageCases, nba: pageNba, dota: pageDota, music: pageMusic, backup: pageBackup, others: pageOthers, orders: pageOrders, money: pageMoney, thesis: pageThesis, fudge: pageFudge, read: pageRead };
+const PAGES0 = { calc: pageCalc, advances: pageAdvances, reminders: pageReminders, today: pageToday, study: pageStudy, todos: pageTodos, calendar: pageCalendar, ot: pageOt, roster: pageRoster, cases: pageCases, nba: pageNba, dota: pageDota, music: pageMusic, backup: pageBackup, others: pageOthers, orders: pageOrders, money: pageMoney, thesis: pageThesis, fudge: pageFudge, habits: pageHabits, read: pageRead };
 /* v6.55: NBA and Dota 2 open after 10 minutes of study today (funLocked) */
 const PAGES = { ...PAGES0, nba: () => funLocked() ? head('NBA', '', 'Off duty') + offSeg() + funLockCard('NBA') : pageNba(), dota: () => funLocked() ? head('Dota 2', '', 'Off duty') + offSeg() + funLockCard('Dota 2') : pageDota() };
 /* ---------- Off duty: things I love (daily fact) ---------- */
@@ -5657,7 +5692,7 @@ function artTile() { if (funLocked()) return funLockTile('Painting of the day');
   return `<div class="sec"><button type="button" class="art-hero" data-act="art-open" aria-label="Painting of the day: ${esc(a.title)} by ${esc(a.artist)}"><img class="art-bg" src="${esc(bannerSrc(a.image.url))}" alt="" decoding="async" fetchpriority="high" style="object-position:${esc(a.image.focus || 'center 45%')}" onerror="this.remove()"><span class="art-shade" aria-hidden="true"></span><span class="art-cap"><span class="art-eb">🖼️ Painting of the day</span><b>${esc(a.title)}</b><span>${esc(a.artist)}${a.year ? ' · ' + esc(a.year) : ''}</span></span><span class="art-go" aria-hidden="true">›</span></button></div>`; }
 function artBody(a) { if (!a) return '';
   const kv = [['Artist', a.artist + (a.artistLife ? ' (' + a.artistLife + ')' : '')], ['Year', a.year], ['Medium', a.medium], ['Size', a.size], ['Movement', a.movement], ['Where', a.where]].filter(x => x[1]);
-  return `<div class="art-wrap">${a.image ? `<a class="art-img" href="${esc(a.image.full || a.image.url)}" target="_blank" rel="noopener"><img src="${esc(a.image.url)}" alt="${esc(a.title + ' by ' + a.artist)}" decoding="async" onerror="this.parentNode.outerHTML='<a class=&quot;art-miss&quot; href=&quot;${esc(a.source && a.source.url || '#')}&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>🖼️ The picture could not load here. See it at the museum ↗</a>'"></a><span class="art-cr"${a.image.credit ? '' : ` data-cc="${esc(a.image.page || '')}"`}>${esc(a.image.credit || 'Image: Wikimedia Commons')}</span>` : ''}
+  return `<div class="art-wrap">${a.image ? `<a class="art-img" href="${esc(a.image.full || a.image.url)}" target="_blank" rel="noopener"><img src="${esc(a.image.url)}" alt="${esc(a.title + ' by ' + a.artist)}" decoding="async" onerror="this.parentNode.outerHTML='<a class=&quot;art-miss&quot; href=&quot;${esc((a.source && a.source.url || '#').replace(/'/g, '%27'))}&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>🖼️ The picture could not load here. See it at the museum ↗</a>'"></a><span class="art-cr"${a.image.credit ? '' : ` data-cc="${esc(a.image.page || '')}"`}>${esc(a.image.credit || 'Image: Wikimedia Commons')}</span>` : ''}
     <h3 class="art-t">${esc(a.title)}</h3><span class="art-by">${esc(a.artist)}${a.year ? ' · ' + esc(a.year) : ''}</span>
     ${a.date && state.settings.galOn !== false ? `<button type="button" class="art-fav${(state.artFav || {})[a.date] ? ' on' : ''}" data-act="art-fav" data-id="${esc(a.date)}" aria-pressed="${!!(state.artFav || {})[a.date]}">${(state.artFav || {})[a.date] ? '♥ In my gallery' : '♡ Save to my gallery'}</button>` : ''}
     <div class="group art-kv">${kv.map(([l, v]) => `<div class="row kv"><span class="r-l">${l}</span><span class="r-v">${esc(v)}</span></div>`).join('')}</div>
@@ -5815,6 +5850,7 @@ function renderTabbar() {
 })();
 let tbSwiped = 0;
 const MENU_LINE = {
+  habits: '<circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.6 2.6 4.9-5.4"/>',
   thesis: '<path d="M9.5 3.5h5M10.5 3.5v6L5.2 18.4A1.4 1.4 0 006.4 20.5h11.2a1.4 1.4 0 001.2-2.1L13.5 9.5v-6"/><path d="M7.8 14.5h8.4"/>',
   today: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>',
   reminders: '<path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/>',
@@ -5853,7 +5889,7 @@ function renderDrawer() {
     ${profWeather()}
     ${lines.length ? `<div class="prof-l">${lines.map(l => `<div class="pl">${l[0]}<span>${esc(l[1])}</span></div>`).join('')}</div>` : ''}
     <button class="btn ghost" type="button" data-act="prof-edit">Edit profile</button></div>
-    <nav class="dnav"><p class="sh">Daily</p>${item('today')}${item('todos', open ? open + ' open' : '')}
+    <nav class="dnav"><p class="sh">Daily</p>${item('today')}${item('habits', habLeft() ? habLeft() + ' left' : '')}${item('todos', open ? open + ' open' : '')}
     <p class="sh">Learning</p>${item('study', due ? due + ' due' : '')}${item('thesis', thToDo() ? thToDo() + ' to do' : '')}${item('calendar', delAsk().length ? '📦 ' + delAsk().length : '')}${item('advances', advNew() ? advNew() + ' new' : '')}
     <p class="sh">Hospital</p>${postPaused('ot') ? '' : item('ot', OTL().length ? String(otRows(otDefaultDay() || '').length) : '')}${postPaused('slcm') ? '' : item('cases', toSyncCount() ? toSyncCount() + ' to sync' : '')}${item('roster', POSTING() ? (postNext() === today() ? 'duty today' : postNext() ? 'next ' + dShort(postNext()) : '') : '')}${item('calc')}
     <p class="sh">Life</p>${item('others', dotaLive().length ? 'live' : '')}${item('reminders', remAttention().length ? remAttention().length + ' due' : '')}${item('fudge', fudgeDueN() ? fudgeDueN() + ' due' : '')}${item('orders')}${item('money', (() => { const M = MONEY(); if (!M) return ''; const n = [...(M.cards || []), ...(M.bills || [])].filter(b => { const st = mnStatus(b); return !st.paid && st.d <= 3; }).length; return n ? n + ' due' : ''; })())}
@@ -5873,7 +5909,7 @@ function toast(msg, undo, label) {
   if (undo) $('undoBtn').onclick = () => { undo(); el.classList.remove('show'); };
   toastTimer = setTimeout(() => el.classList.remove('show'), undo ? 5000 : 1800);
 }
-function goTab(k) { if (k === 'today' && tab !== 'today' && heroPics.length > 1) heroIdx = (heroIdx + 1) % heroPics.length; if (tab === 'advances' && k !== 'advances' && ADV().length) { state.advSeen = ADV().reduce((m, a) => a.added > m ? a.added : m, state.advSeen || ''); save(); } tab = k; history.replaceState(null, '', '#' + k); closeDrawer(); render(); window.scrollTo(0, 0); liveAuto(); }
+function goTab(k) { if (k === 'today' && tab !== 'today' && heroPics.length > 1) heroIdx = (heroIdx + 1) % heroPics.length; if (tab === 'advances' && k !== 'advances' && ADV().length) { state.advSeen = ADV().reduce((m, a) => a.added > m ? a.added : m, state.advSeen || ''); save(); } if (k === 'habits') habPageDay = ''; tab = k; history.replaceState(null, '', '#' + k); closeDrawer(); render(); window.scrollTo(0, 0); liveAuto(); }
 
 function liveAuto() { /* off: NBA and Dota refresh only when you pull down (Apoorva, 20 Nov 2026) */ }
 const drawerShown = () => $('drawer').classList.contains('open') || matchMedia('(min-width:900px)').matches;
@@ -7558,6 +7594,7 @@ function renderSearch(q) {
   const add = (title, rows) => { if (rows.length) groups.push({ title, rows }); };
   const row = (attrs, title, sub, side) => `<button class="row" type="button" ${attrs}><span class="r-main"><span class="r-t">${hl(title, terms)}</span>${sub ? `<span class="r-s">${hl(sub, terms)}</span>` : ''}</span>${side ? `<span class="r-k" style="--c:var(--fg-3)">${esc(side)}</span>` : ''}${CHEV}</button>`;
 
+  if (hit('Habits habit tracker routine')) add('Pages', [row('data-act="tab" data-tab="habits"', 'Habits', 'Tick today\u2019s or yesterday\u2019s habits')]);
   add('Calculators', CALC_INDEX.map((c, i) => [c, i]).filter(([c]) => hit(c[0], c[3], CALC_TAB[c[1]])).map(([c, i]) => row(`data-act="calc-go" data-i="${i}"`, c[0], 'OT calculators · ' + CALC_TAB[c[1]])));
   add('Study topics', state.topics.filter(t => { const s = byId(state.subjects, t.subjectId); return hit(t.name, t.pointer, s && s.name, ...state.log.filter(l => l.topicId === t.id).map(l => l.note)); })
     .map(t => { const s = byId(state.subjects, t.subjectId); const notes = state.log.filter(l => l.topicId === t.id && l.note && hit(l.note)).map(l => l.note);
@@ -7650,8 +7687,9 @@ document.addEventListener('click', e => {
     case 'hero-add': $('heroFile').click(); break;
     case 'hero-del': heroRemove(+b.dataset.i); break;
     case 'pdf-read': pdfRead(id); break;
-    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x) && !habSkip(x, habitDay(x))); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.length ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); if (b.closest('#sheet') && b.closest('.pdial')) habitMonthSheet(null, true); } break; }
+    case 'hab-tick': { const h = HABITS().find(x => x.id === id); if (h) { const day = b.dataset.day || habitDay(h); const k = habitKey(h, day); if (state.habitDone[k]) delete state.habitDone[k]; else state.habitDone[k] = nowISO(); const hr = new Date().getHours(); const now = HABITS().filter(x => inWin(x, hr) && habitDue(x) && !habSkip(x, habitDay(x))); const all = now.every(x => state.habitDone[habitKey(x, habitDay(x))]); commit(all && now.some(x => x.id === h.id && habitDay(x) === day) && state.habitDone[k] ? (hr >= 17 || hr < 4 ? 'All done for tonight 🐾' : 'Morning routine done 🐾') : null); if (b.closest('#sheet') && b.closest('.pdial')) habitMonthSheet(null, true); } break; }
     case 'hab-offday': { const day = b.dataset.day; if (!day || day >= today()) break; const base = Array.isArray(state.habits) && state.habits.length ? state.habits.slice() : HABIT_DEFAULTS.map(x => ({ ...x })); const h0 = HABITS_ALL().find(x => x.id === id); if (!h0) break; let i = base.findIndex(x => x.id === id); if (i < 0) { base.push({ ...h0 }); i = base.length - 1; } const nx = { ...base[i] }; const was = habOffDay(nx, day); if (was) nx.off = nx.off.filter(x => x !== day); else offAdd(nx, [day]); if (!nx.off.length) delete nx.off; base[i] = nx; state.habits = base; commit(was ? 'Counted again' : 'Marked paused · not counted'); habitMonthSheet(day.slice(0, 7), true); break; }
+    case 'hab-day': habPageDay = b.dataset.m || ''; render(); break;
     case 'hab-month': habitMonthSheet(); break;
     case 'hab-m': habitMonthSheet(b.dataset.ym); break;
     case 'hab-edit': habitEditSheet(); break;
