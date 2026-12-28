@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:35:44+05:30",
+ "updated": "2026-12-28",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-27",
-  "topic": "nba",
-  "topicName": "NBA",
+  "date": "2026-12-28",
+  "topic": "houseplants",
+  "topicName": "Houseplants",
   "kind": "fact",
-  "title": "The 24-second clock was tested in a tattered school gym",
-  "text": "In November 1950 the Fort Wayne Pistons beat the Minneapolis Lakers 19-18, still the lowest-scoring game in NBA history, because teams simply stalled and fouled. Four years later, league people worked out a cure from box scores: the best games had about 60 shots per team, so 120 shots across 2,880 seconds of play meant one shot every 24 seconds. On 10 August 1954 they tried it in a small high school gym on Syracuse's west side, with Dolph Schayes and local college stars playing. Once it arrived in every arena for 1954-55, scoring jumped by about 14 points per game, which many say rescued the league.",
+  "title": "A touch-me-not plant learned to ignore drops, and kept it up for a month",
+  "text": "Researchers in Western Australia dropped potted sensitive plants (Mimosa pudica) 15 cm onto foam, over and over. Normally the leaves snap shut at once, but after only four to six drops the plants stopped bothering, even though the fall hadn't changed. Tested 28 days later, they still ignored the drops. The lead researcher, Monica Gagliano, described it as remembering one day's lesson a month on. Plants kept in lower light learned faster and held on to the lesson longer, as if saving energy where it mattered most.",
   "source": {
-   "title": "How the NBA Was Saved on the Back of a Napkin (Sports Illustrated)",
-   "url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
+   "title": "Phys.org: Greenhouse study shows plants have long-term memory (2014, on Gagliano et al., Oecologia)",
+   "url": "https://phys.org/news/2014-03-greenhouse-long-term-memory.pdf"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG",
-   "credit": "Wikimedia Commons contributor (see file page for author and licence)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mimosa_pudica_at_Kadavoor.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_at_Kadavoor.jpg",
+   "credit": "Jeevan Jose, CC BY-SA 4.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-27",
+   "topic": "nba",
+   "topicName": "NBA",
+   "kind": "fact",
+   "title": "The 24-second clock was tested in a tattered school gym",
+   "text": "In November 1950 the Fort Wayne Pistons beat the Minneapolis Lakers 19-18, still the lowest-scoring game in NBA history, because teams simply stalled and fouled. Four years later, league people worked out a cure from box scores: the best games had about 60 shots per team, so 120 shots across 2,880 seconds of play meant one shot every 24 seconds. On 10 August 1954 they tried it in a small high school gym on Syracuse's west side, with Dolph Schayes and local college stars playing. Once it arrived in every arena for 1954-55, scoring jumped by about 14 points per game, which many say rescued the league.",
+   "source": {
+    "title": "How the NBA Was Saved on the Back of a Napkin (Sports Illustrated)",
+    "url": "https://www.si.com/nba/2017/08/28/nba-shot-clock-history-invention-leo-ferris-george-mikan"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Shot_clock_(red)_and_game_clock_(white)_in_a_basketball_game.JPG",
+    "credit": "Wikimedia Commons contributor (see file page for author and licence)"
+   }
+  },
   {
    "date": "2026-12-26",
    "topic": "history",
@@ -316,23 +333,6 @@
    "image": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-13",
-   "topic": "fountain-pens",
-   "topicName": "Fountain pens",
-   "kind": "article",
-   "title": "That 'iridium' nib tip may have no iridium at all",
-   "text": "Nib tips are still widely called iridium, but most brands stopped using it long ago and the name simply stuck. A 2023 article on The Pelikan's Perch reports that Pelikan confirmed by email that its tips are actually a tungsten and ruthenium alloy. Cost is a clue: the article puts ruthenium at about $465 a troy ounce against roughly $4,500 for iridium. The real thing was pioneered by John Isaac Hawkins, who began experimenting around 1804 and was selling iridium-tipped pens by 1834. Iridium itself is named after Iris, the Greek rainbow goddess, for its many-coloured salts.",
-   "source": {
-    "title": "Pelikan's Wolfram-Iridium Alloy: Subterfuge Or A Forgivable Case Of Genericization, The Pelikan's Perch",
-    "url": "https://thepelikansperch.com/2023/09/13/pelikan-wolfram-iridium-nib-tipping/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Two-Tone_Fountain_Pen_Nib-Plum.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Two-Tone_Fountain_Pen_Nib-Plum.jpg",
     "credit": "Author and licence on the file page (Wikimedia Commons)"
    }
   }
