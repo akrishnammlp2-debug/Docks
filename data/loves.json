@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-28",
-  "topic": "houseplants",
-  "topicName": "Houseplants",
+  "date": "2026-12-29",
+  "topic": "nasa",
+  "topicName": "NASA & space",
   "kind": "fact",
-  "title": "A touch-me-not plant learned to ignore drops, and kept it up for a month",
-  "text": "Researchers in Western Australia dropped potted sensitive plants (Mimosa pudica) 15 cm onto foam, over and over. Normally the leaves snap shut at once, but after only four to six drops the plants stopped bothering, even though the fall hadn't changed. Tested 28 days later, they still ignored the drops. The lead researcher, Monica Gagliano, described it as remembering one day's lesson a month on. Plants kept in lower light learned faster and held on to the lesson longer, as if saving energy where it mattered most.",
+  "title": "Webb's last picture of 2026 is a star nursery in a neighbour galaxy",
+  "text": "The James Webb Space Telescope's final Picture of the Month for 2026 (18 December) looks at NGC 602, a young star cluster sitting inside a glowing bubble of gas called N90. It lies in the Small Magellanic Cloud, a small satellite galaxy of our Milky Way about 200,000 light-years away. Star formation there is thought to have begun roughly 8 million years ago, when two shells of hydrogen gas crashed into each other. The cluster's hot young stars are now eroding the nebula from the inside with their radiation. The place has been photographed before, by Hubble and by Webb in 2024, so this is a fresh look at an old favourite.",
   "source": {
-   "title": "Phys.org: Greenhouse study shows plants have long-term memory (2014, on Gagliano et al., Oecologia)",
-   "url": "https://phys.org/news/2014-03-greenhouse-long-term-memory.pdf"
+   "title": "ESA/Webb Picture of the Month archive 2026 (potm2612: Bringing hidden stars to light)",
+   "url": "https://esawebb.org/images/potm/archive/year/2026/"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mimosa_pudica_at_Kadavoor.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_at_Kadavoor.jpg",
-   "credit": "Jeevan Jose, CC BY-SA 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NGC_602_(Webb_image)_(weic2425c).jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:NGC_602_(Webb_image)_(weic2425c).jpg",
+   "credit": "ESA/Webb, NASA, ESA, CSA, CC BY 4.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-28",
+   "topic": "houseplants",
+   "topicName": "Houseplants",
+   "kind": "fact",
+   "title": "A touch-me-not plant learned to ignore drops, and kept it up for a month",
+   "text": "Researchers in Western Australia dropped potted sensitive plants (Mimosa pudica) 15 cm onto foam, over and over. Normally the leaves snap shut at once, but after only four to six drops the plants stopped bothering, even though the fall hadn't changed. Tested 28 days later, they still ignored the drops. The lead researcher, Monica Gagliano, described it as remembering one day's lesson a month on. Plants kept in lower light learned faster and held on to the lesson longer, as if saving energy where it mattered most.",
+   "source": {
+    "title": "Phys.org: Greenhouse study shows plants have long-term memory (2014, on Gagliano et al., Oecologia)",
+    "url": "https://phys.org/news/2014-03-greenhouse-long-term-memory.pdf"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mimosa_pudica_at_Kadavoor.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Mimosa_pudica_at_Kadavoor.jpg",
+    "credit": "Jeevan Jose, CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-27",
    "topic": "nba",
@@ -316,23 +333,6 @@
    "image": {
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-14",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "article",
-   "title": "Your money plant's leaf veins draw a maths map",
-   "text": "Those round Chinese money plant leaves (Pilea peperomioides) are dotted with tiny pores called hydathodes, each ringed by a loop of veins. In May 2026, Saket Navlakha, Cici Zheng and colleagues at Cold Spring Harbor Laboratory and elsewhere reported in Nature Communications that these loops form a Voronoi diagram: every spot inside a loop is closer to its own pore than to any other. It is the same logic as drawing school districts so that each child lives nearest their own school. A leaf has no ruler to measure distances, so it gets there through nothing but local biological signals between neighbouring parts.",
-   "source": {
-    "title": "Scientists discover hidden math secret inside Chinese money plant leaves, ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/05/260513221754.htm"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Pilea_peperomioides_Kilp-piilea_C_IMG_5317.JPG",
     "credit": "Author and licence on the file page (Wikimedia Commons)"
    }
   }
