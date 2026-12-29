@@ -78,7 +78,7 @@ if not QUICK:
                        ('Duty nights skip the night routine', ['duty_night_test.py']),
                        ('Plant dial', ['plant_dial_test.py']),
                        ('Habits page: late ticks, yesterday', ['habits_page_test.py']),
-                       ('Thesis groups', ['thesis_group_test.py']),
+                       ('Thesis groups', ['thesis_group_test.py', 'thesis_change_group_test.py']),
                        ('ARISCAT', ['ariscat_test.py']),
                       ('Attendance at 8 AM', ['attendance_test.py']),
                       ('Fudge order button', ['cat_order_test.py']),
