@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-29",
-  "title": "The Seduction of Yusuf (Yusuf fleeing the Advances of Zulaikha)",
-  "artist": "Kamāl ud-Dīn Bihzād (Behzād)",
-  "artistLife": "Persian, born c. 1455–60, died 1535",
-  "year": "1488",
-  "medium": "Ink and watercolour on paper (a page from a manuscript)",
-  "size": "A single manuscript page, small enough to hold in your hands and read like a book",
-  "where": "Egyptian National Library and Archives (Dar al-Kutub), Cairo",
-  "movement": "Timurid Persian miniature painting",
-  "fame": "hidden gem",
+  "date": "2026-12-30",
+  "title": "Wanderer above the Sea of Fog (Der Wanderer über dem Nebelmeer)",
+  "artist": "Caspar David Friedrich",
+  "artistLife": "German, born 1774, died 1840",
+  "year": "c. 1818",
+  "medium": "Oil on canvas",
+  "size": "About 95 × 75 cm, a tall portrait canvas, roughly the height of a kitchen counter",
+  "where": "Hamburger Kunsthalle, Hamburg",
+  "movement": "German Romanticism",
+  "fame": "famous",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Yusuf_fleeing_the_Advances_of_Zulaikha.jpg",
-   "credit": "Egyptian National Library and Archives (Dar al-Kutub), Cairo, public domain (image: Wikimedia Commons)",
-   "focus": "center 35%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+   "credit": "Hamburger Kunsthalle, Hamburg, public domain (image: Wikimedia Commons)",
+   "focus": "center 40%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A young man with a flame-like halo around his head hurries through a grand palace, while a richly dressed woman clutches at his clothes. Around them are many rooms, doors and staircases, like a maze built of patterned tiles. This is Yusuf (the Joseph of the Bible and Quran) running away from Zulaykha, the lady who has locked him inside and will not let him go."
+    "p": "A man in a dark green coat stands on a rocky peak with his back to us, holding a walking stick. The wind lifts his hair. Below him a thick sea of fog fills the valleys, with a few ridges and treetops poking through, and far-off mountains fade into the pale sky. We cannot see his face, so we are left to wonder what he is thinking."
    },
    {
     "h": "The artist",
-    "p": "Bihzad grew up in Herat, a great city of art in what is now Afghanistan. Tradition says he was raised by the royal painter Mirak Naqqash, and in 1486 the ruler put him in charge of the royal painting workshop. Later he worked for the Safavid shahs in Tabriz. He is often called the greatest of all Persian miniature painters, though he is best understood as the head of a workshop, so many works are only 'in his style'."
+    "p": "Caspar David Friedrich was born in Greifswald on the Baltic coast and spent most of his working life in Dresden. He painted quiet, spiritual landscapes rather than grand stories or portraits. Around 1817–18 he made friends with the scientist Carl Gustav Carus and the Norwegian painter Johan Christian Dahl, and in January 1818 he married Caroline Brommer."
    },
    {
     "h": "The time",
-    "p": "In the late 1400s Herat was the cultural capital of the Timurid empire under Sultan Husayn Bayqara, who loved poets, books and painters. He had a splendid court library and ordered an illustrated copy of the Bustan ('The Orchard'), a book of advice in verse written by the poet Sa'di about two centuries earlier. Books like this were made entirely by hand."
+    "p": "This was the age of Romanticism, when many artists and writers turned away from the cool reasoning of the Enlightenment towards feeling, nature and the sense of something vast and mysterious (the 'sublime'). Germany was also thinking about its own identity after the Napoleonic years, and some historians read the painting as carrying that mood. Nobody knows for certain who the wanderer is. Some suggest it is Friedrich himself, partly because of the red hair."
    },
    {
     "h": "What's special",
-    "p": "Many pictures of this story show a simple scene. Bihzad turned it into a chase through a labyrinth of rooms, so you feel Yusuf running from space to space. The building is drawn with great care, with tiled patterns everywhere. Even the Persian poetry is woven into the picture itself. Because it is small and detailed, it was meant to be looked at closely by one or two people at a time."
+    "p": "Friedrich sketched real places outdoors, here the Elbe Sandstone Mountains between Saxony and Bohemia, and then rearranged the pieces in his studio, so this view never existed in one spot. Painters usually showed people in profile or facing us, but his back-turned figure (a Rückenfigur) lets you stand in the wanderer's shoes and look out with him. Friedrich wrote that mist makes a landscape seem larger and more sublime, and you can feel that here: the fog lets your imagination fill in what is hidden."
    },
    {
     "h": "Look for",
-    "p": "The fiery halo around Yusuf's head, which marks him as a holy figure. Zulaykha's hand grabbing his clothing. And the lines of Persian text set into the building, as if the palace were reading the story aloud."
+    "p": "Notice how the dark coat and rocks in front stand out against the pale mist, which pushes the distance far away. Then look at the ridges in the middle: they rise from the fog like islands, much like the one the wanderer stands on. Which way do you think he is about to step?"
    }
   ],
   "source": {
-   "title": "Egyptian National Library and Archives (Dar al-Kutub), Cairo: image on Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Yusuf_fleeing_the_Advances_of_Zulaikha.jpg"
+   "title": "Hamburger Kunsthalle (image and file details on Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-29",
+   "title": "The Seduction of Yusuf (Yusuf fleeing the Advances of Zulaikha)",
+   "artist": "Kamāl ud-Dīn Bihzād (Behzād)",
+   "artistLife": "Persian, born c. 1455–60, died 1535",
+   "year": "1488",
+   "medium": "Ink and watercolour on paper (a page from a manuscript)",
+   "size": "A single manuscript page, small enough to hold in your hands and read like a book",
+   "where": "Egyptian National Library and Archives (Dar al-Kutub), Cairo",
+   "movement": "Timurid Persian miniature painting",
+   "fame": "hidden gem",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Yusuf_fleeing_the_Advances_of_Zulaikha.jpg",
+    "credit": "Egyptian National Library and Archives (Dar al-Kutub), Cairo, public domain (image: Wikimedia Commons)",
+    "focus": "center 35%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A young man with a flame-like halo around his head hurries through a grand palace, while a richly dressed woman clutches at his clothes. Around them are many rooms, doors and staircases, like a maze built of patterned tiles. This is Yusuf (the Joseph of the Bible and Quran) running away from Zulaykha, the lady who has locked him inside and will not let him go."
+    },
+    {
+     "h": "The artist",
+     "p": "Bihzad grew up in Herat, a great city of art in what is now Afghanistan. Tradition says he was raised by the royal painter Mirak Naqqash, and in 1486 the ruler put him in charge of the royal painting workshop. Later he worked for the Safavid shahs in Tabriz. He is often called the greatest of all Persian miniature painters, though he is best understood as the head of a workshop, so many works are only 'in his style'."
+    },
+    {
+     "h": "The time",
+     "p": "In the late 1400s Herat was the cultural capital of the Timurid empire under Sultan Husayn Bayqara, who loved poets, books and painters. He had a splendid court library and ordered an illustrated copy of the Bustan ('The Orchard'), a book of advice in verse written by the poet Sa'di about two centuries earlier. Books like this were made entirely by hand."
+    },
+    {
+     "h": "What's special",
+     "p": "Many pictures of this story show a simple scene. Bihzad turned it into a chase through a labyrinth of rooms, so you feel Yusuf running from space to space. The building is drawn with great care, with tiled patterns everywhere. Even the Persian poetry is woven into the picture itself. Because it is small and detailed, it was meant to be looked at closely by one or two people at a time."
+    },
+    {
+     "h": "Look for",
+     "p": "The fiery halo around Yusuf's head, which marks him as a holy figure. Zulaykha's hand grabbing his clothing. And the lines of Persian text set into the building, as if the palace were reading the story aloud."
+    }
+   ],
+   "source": {
+    "title": "Egyptian National Library and Archives (Dar al-Kutub), Cairo: image on Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Yusuf_fleeing_the_Advances_of_Zulaikha.jpg"
+   }
+  },
   {
    "date": "2026-12-28",
    "title": "Wind God and Thunder God (Fūjin Raijin-zu)",
