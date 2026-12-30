@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-29",
-  "topic": "nasa",
-  "topicName": "NASA & space",
+  "date": "2026-12-30",
+  "topic": "mythology",
+  "topicName": "Mythology",
   "kind": "fact",
-  "title": "Webb's last picture of 2026 is a star nursery in a neighbour galaxy",
-  "text": "The James Webb Space Telescope's final Picture of the Month for 2026 (18 December) looks at NGC 602, a young star cluster sitting inside a glowing bubble of gas called N90. It lies in the Small Magellanic Cloud, a small satellite galaxy of our Milky Way about 200,000 light-years away. Star formation there is thought to have begun roughly 8 million years ago, when two shells of hydrogen gas crashed into each other. The cluster's hot young stars are now eroding the nebula from the inside with their radiation. The place has been photographed before, by Hubble and by Webb in 2024, so this is a fresh look at an old favourite.",
+  "title": "Pandora never had a box. A 1508 edit gave her one",
+  "text": "In Hesiod's Works and Days, the oldest telling of the story, Pandora lifts the lid of a large storage jar, a pithos, and out fly toil and grievous sicknesses. The box only appears about 2,500 years later. The Dutch humanist Erasmus, retelling the tale in his collection of proverbs, the Adagia (1508), swapped the Greek word pithos for pyxis, which means box. The scholar M. L. West has suggested he may have mixed it up with another Greek story, Psyche's box. Only Hope stays behind, tucked under the lip of the jar, and the Greek word elpis can mean hopeful expectation or a deceptive one.",
   "source": {
-   "title": "ESA/Webb Picture of the Month archive 2026 (potm2612: Bringing hidden stars to light)",
-   "url": "https://esawebb.org/images/potm/archive/year/2026/"
+   "title": "Pandora's box (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pandora%27s_box"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NGC_602_(Webb_image)_(weic2425c).jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:NGC_602_(Webb_image)_(weic2425c).jpg",
-   "credit": "ESA/Webb, NASA, ESA, CSA, CC BY 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_-_John_William_Waterhouse.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Pandora_-_John_William_Waterhouse.jpg",
+   "credit": "John William Waterhouse, public domain (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-29",
+   "topic": "nasa",
+   "topicName": "NASA & space",
+   "kind": "fact",
+   "title": "Webb's last picture of 2026 is a star nursery in a neighbour galaxy",
+   "text": "The James Webb Space Telescope's final Picture of the Month for 2026 (18 December) looks at NGC 602, a young star cluster sitting inside a glowing bubble of gas called N90. It lies in the Small Magellanic Cloud, a small satellite galaxy of our Milky Way about 200,000 light-years away. Star formation there is thought to have begun roughly 8 million years ago, when two shells of hydrogen gas crashed into each other. The cluster's hot young stars are now eroding the nebula from the inside with their radiation. The place has been photographed before, by Hubble and by Webb in 2024, so this is a fresh look at an old favourite.",
+   "source": {
+    "title": "ESA/Webb Picture of the Month archive 2026 (potm2612: Bringing hidden stars to light)",
+    "url": "https://esawebb.org/images/potm/archive/year/2026/"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NGC_602_(Webb_image)_(weic2425c).jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:NGC_602_(Webb_image)_(weic2425c).jpg",
+    "credit": "ESA/Webb, NASA, ESA, CSA, CC BY 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-28",
    "topic": "houseplants",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
     "credit": "See file page for author and licence (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "cats",
-   "topicName": "Cats",
-   "kind": "article",
-   "title": "Your cat's 'cuddle hormone' seems to track yours",
-   "text": "Kyoto University researchers led by Saho Takagi followed 19 owners and their 29 cats at home for about a month, testing urine from both for oxytocin and the stress hormone cortisol. Owners with higher oxytocin tended to have cats with higher oxytocin too, and owners of those cats reported feeling less confused and anxious. Bluetooth tags on the cats also showed that people whose cats stayed close more often felt more energetic. It is a small, early study in iScience (October 2026), so it cannot say whether cats calm us, pick up our moods, or simply share the same home routine.",
-   "source": {
-    "title": "Cats and their owners seem to share a weird hormonal connection, ScienceAlert",
-    "url": "https://www.sciencealert.com/cats-and-their-owners-seem-to-share-a-weird-hormonal-connection"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sleeping_Cat_on_lap.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Cat_on_lap.jpg",
-    "credit": "Author and licence on the file page (Wikimedia Commons)"
    }
   }
  ]
