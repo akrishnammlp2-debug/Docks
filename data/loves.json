@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-30",
-  "topic": "mythology",
-  "topicName": "Mythology",
+  "date": "2026-12-31",
+  "topic": "nba",
+  "topicName": "NBA",
   "kind": "fact",
-  "title": "Pandora never had a box. A 1508 edit gave her one",
-  "text": "In Hesiod's Works and Days, the oldest telling of the story, Pandora lifts the lid of a large storage jar, a pithos, and out fly toil and grievous sicknesses. The box only appears about 2,500 years later. The Dutch humanist Erasmus, retelling the tale in his collection of proverbs, the Adagia (1508), swapped the Greek word pithos for pyxis, which means box. The scholar M. L. West has suggested he may have mixed it up with another Greek story, Psyche's box. Only Hope stays behind, tucked under the lip of the jar, and the Greek word elpis can mean hopeful expectation or a deceptive one.",
+  "title": "The NBA's bendy rim came from a farmer who skipped basketball",
+  "text": "Dunking was bending and breaking rims, and a Saint Louis University assistant coach asked his uncle Arthur Ehrat, an Illinois farmer and grain elevator manager, for a fix. Ehrat was not a basketball fan, but he was a problem solver. He built a rim on a hinge, held up by magnets and a coil spring taken from a John Deere field cultivator. It folded down under a dunker's weight and snapped back up afterwards. He filed for a patent in 1976, and it took six years for US Patent 4,365,802 to be granted in December 1982. The NBA switched to breakaway rims as standard equipment in the 1981-82 season.",
   "source": {
-   "title": "Pandora's box (Wikipedia)",
-   "url": "https://en.wikipedia.org/wiki/Pandora%27s_box"
+   "title": "Breakaway basketball rim invented by Arthur Ehrat (Smithsonian National Museum of American History)",
+   "url": "https://si.edu/object/breakaway-basketball-rim-invented-arthur-ehrat:nmah_1294158"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_-_John_William_Waterhouse.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Pandora_-_John_William_Waterhouse.jpg",
-   "credit": "John William Waterhouse, public domain (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg",
+   "credit": "Tdorante10, CC BY-SA 4.0 (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "topic": "mythology",
+   "topicName": "Mythology",
+   "kind": "fact",
+   "title": "Pandora never had a box. A 1508 edit gave her one",
+   "text": "In Hesiod's Works and Days, the oldest telling of the story, Pandora lifts the lid of a large storage jar, a pithos, and out fly toil and grievous sicknesses. The box only appears about 2,500 years later. The Dutch humanist Erasmus, retelling the tale in his collection of proverbs, the Adagia (1508), swapped the Greek word pithos for pyxis, which means box. The scholar M. L. West has suggested he may have mixed it up with another Greek story, Psyche's box. Only Hope stays behind, tucked under the lip of the jar, and the Greek word elpis can mean hopeful expectation or a deceptive one.",
+   "source": {
+    "title": "Pandora's box (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pandora%27s_box"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pandora_-_John_William_Waterhouse.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Pandora_-_John_William_Waterhouse.jpg",
+    "credit": "John William Waterhouse, public domain (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-29",
    "topic": "nasa",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
     "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "cooking",
-   "topicName": "Cooking & nutrition",
-   "kind": "fact",
-   "title": "Cooled, reheated rice can ease the sugar spike",
-   "text": "When cooked rice cools, some of its starch tightens into a form your gut digests slowly, called resistant starch. In an Indonesian study, freshly cooked white rice had 0.64 g of resistant starch per 100 g. Rice chilled for 24 hours at 4°C had 1.65 g, and that was still true after reheating. In 15 healthy adults, the chilled-then-reheated rice gave a lower blood sugar response than fresh rice (125 vs 152 mmol·min/L). The group was small, so it is a nudge, not a miracle.",
-   "source": {
-    "title": "Sonia et al., Asia Pac J Clin Nutr 2015 (PubMed 26693746)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/26693746/"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Meshi_001.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg",
-    "credit": "See file page for author and licence (Wikimedia Commons)"
    }
   }
  ]
