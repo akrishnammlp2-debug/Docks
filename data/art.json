@@ -1,53 +1,99 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Off duty > Painting of the day. One public-domain painting a day, famous or little-known, with open-access museum images. Written daily by the scheduled task.",
  "today": {
-  "date": "2026-12-30",
-  "title": "Wanderer above the Sea of Fog (Der Wanderer über dem Nebelmeer)",
-  "artist": "Caspar David Friedrich",
-  "artistLife": "German, born 1774, died 1840",
-  "year": "c. 1818",
+  "date": "2026-12-31",
+  "title": "The Agnew Clinic",
+  "artist": "Thomas Eakins",
+  "artistLife": "American, born 1844, died 1916",
+  "year": "1889",
   "medium": "Oil on canvas",
-  "size": "About 95 × 75 cm, a tall portrait canvas, roughly the height of a kitchen counter",
-  "where": "Hamburger Kunsthalle, Hamburg",
-  "movement": "German Romanticism",
-  "fame": "famous",
+  "size": "About 214 × 300 cm (84 × 118 in), Eakins's biggest canvas, wider than a double bed is long",
+  "where": "University of Pennsylvania, Philadelphia",
+  "movement": "American Realism",
+  "fame": "hidden gem",
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=1200",
-   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=300",
-   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=2400",
-   "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
-   "credit": "Hamburger Kunsthalle, Hamburg, public domain (image: Wikimedia Commons)",
-   "focus": "center 40%"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Eakins,_The_Agnew_Clinic_1889.jpg?width=1200",
+   "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Eakins,_The_Agnew_Clinic_1889.jpg?width=300",
+   "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Eakins,_The_Agnew_Clinic_1889.jpg?width=2400",
+   "page": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins,_The_Agnew_Clinic_1889.jpg",
+   "credit": "University of Pennsylvania Art Collection, public domain (image: Wikimedia Commons)",
+   "focus": "center 55%"
   },
   "sections": [
    {
     "h": "The painting",
-    "p": "A man in a dark green coat stands on a rocky peak with his back to us, holding a walking stick. The wind lifts his hair. Below him a thick sea of fog fills the valleys, with a few ridges and treetops poking through, and far-off mountains fade into the pale sky. We cannot see his face, so we are left to wonder what he is thinking."
+    "p": "An operating theatre in a Philadelphia medical school. In the bright centre, a woman lies on the table having a breast operation. Near her head, a doctor holds an ether cone over her face. The white-haired surgeon, Dr. Agnew, steps back from the table to speak to the students while his assistants and a nurse carry on. Rows of students watch from the dim gallery above."
    },
    {
     "h": "The artist",
-    "p": "Caspar David Friedrich was born in Greifswald on the Baltic coast and spent most of his working life in Dresden. He painted quiet, spiritual landscapes rather than grand stories or portraits. Around 1817–18 he made friends with the scientist Carl Gustav Carus and the Norwegian painter Johan Christian Dahl, and in January 1818 he married Caroline Brommer."
+    "p": "Thomas Eakins spent almost his whole life in Philadelphia. He studied anatomy at medical school classes to understand how bodies are built, then painted what he saw without flattering anyone. That honesty made him unpopular with many patrons during his life. Today he is counted among the greatest American painters."
    },
    {
     "h": "The time",
-    "p": "This was the age of Romanticism, when many artists and writers turned away from the cool reasoning of the Enlightenment towards feeling, nature and the sense of something vast and mysterious (the 'sublime'). Germany was also thinking about its own identity after the Napoleonic years, and some historians read the painting as carrying that mood. Nobody knows for certain who the wanderer is. Some suggest it is Friedrich himself, partly because of the red hair."
+    "p": "In 1889 the three graduating classes of the University of Pennsylvania medical school clubbed together to pay Eakins $750 for a portrait of their retiring professor of surgery, David Hayes Agnew, then about 70. Surgery had changed a lot in the fourteen years since Eakins's earlier painting, The Gross Clinic. Anaesthesia with ether meant patients no longer screamed on the table, and antisepsis meant surgeons now wore clean white gowns instead of street clothes."
    },
    {
     "h": "What's special",
-    "p": "Friedrich sketched real places outdoors, here the Elbe Sandstone Mountains between Saxony and Bohemia, and then rearranged the pieces in his studio, so this view never existed in one spot. Painters usually showed people in profile or facing us, but his back-turned figure (a Rückenfigur) lets you stand in the wanderer's shoes and look out with him. Friedrich wrote that mist makes a landscape seem larger and more sublime, and you can feel that here: the fog lets your imagination fill in what is hidden."
+    "p": "Eakins painted this huge canvas in roughly three months. He made it a group portrait of a whole team at work, and the light picks out the patient, the doctors and the nurse while the audience stays in shadow. He put himself in too, at the right edge behind the nurse, although it is said his wife Susan, also a painter, painted that figure. Some viewers found the scene too frank, and it stayed at the university until it was shown in Chicago in 1893. Today it is a rare picture of surgery and early anaesthesia as they were practised then."
    },
    {
     "h": "Look for",
-    "p": "Notice how the dark coat and rocks in front stand out against the pale mist, which pushes the distance far away. Then look at the ridges in the middle: they rise from the fog like islands, much like the one the wanderer stands on. Which way do you think he is about to step?"
+    "p": "1) The ether cone just above the patient's chin: anaesthesia at work, with the doctor in white holding it in place. 2) The nurse, Mary Clymer, standing by the patient's waist, a trained nurse in a surgical scene that had been all men in Eakins's earlier painting. 3) Eakins himself, standing at the far right edge, watching."
    }
   ],
   "source": {
-   "title": "Hamburger Kunsthalle (image and file details on Wikimedia Commons)",
-   "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+   "title": "The Agnew Clinic, Wikimedia Commons (University of Pennsylvania Art Collection)",
+   "url": "https://commons.wikimedia.org/wiki/File:Thomas_Eakins,_The_Agnew_Clinic_1889.jpg"
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "title": "Wanderer above the Sea of Fog (Der Wanderer über dem Nebelmeer)",
+   "artist": "Caspar David Friedrich",
+   "artistLife": "German, born 1774, died 1840",
+   "year": "c. 1818",
+   "medium": "Oil on canvas",
+   "size": "About 95 × 75 cm, a tall portrait canvas, roughly the height of a kitchen counter",
+   "where": "Hamburger Kunsthalle, Hamburg",
+   "movement": "German Romanticism",
+   "fame": "famous",
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=1200",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=300",
+    "full": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg?width=2400",
+    "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "credit": "Hamburger Kunsthalle, Hamburg, public domain (image: Wikimedia Commons)",
+    "focus": "center 40%"
+   },
+   "sections": [
+    {
+     "h": "The painting",
+     "p": "A man in a dark green coat stands on a rocky peak with his back to us, holding a walking stick. The wind lifts his hair. Below him a thick sea of fog fills the valleys, with a few ridges and treetops poking through, and far-off mountains fade into the pale sky. We cannot see his face, so we are left to wonder what he is thinking."
+    },
+    {
+     "h": "The artist",
+     "p": "Caspar David Friedrich was born in Greifswald on the Baltic coast and spent most of his working life in Dresden. He painted quiet, spiritual landscapes rather than grand stories or portraits. Around 1817–18 he made friends with the scientist Carl Gustav Carus and the Norwegian painter Johan Christian Dahl, and in January 1818 he married Caroline Brommer."
+    },
+    {
+     "h": "The time",
+     "p": "This was the age of Romanticism, when many artists and writers turned away from the cool reasoning of the Enlightenment towards feeling, nature and the sense of something vast and mysterious (the 'sublime'). Germany was also thinking about its own identity after the Napoleonic years, and some historians read the painting as carrying that mood. Nobody knows for certain who the wanderer is. Some suggest it is Friedrich himself, partly because of the red hair."
+    },
+    {
+     "h": "What's special",
+     "p": "Friedrich sketched real places outdoors, here the Elbe Sandstone Mountains between Saxony and Bohemia, and then rearranged the pieces in his studio, so this view never existed in one spot. Painters usually showed people in profile or facing us, but his back-turned figure (a Rückenfigur) lets you stand in the wanderer's shoes and look out with him. Friedrich wrote that mist makes a landscape seem larger and more sublime, and you can feel that here: the fog lets your imagination fill in what is hidden."
+    },
+    {
+     "h": "Look for",
+     "p": "Notice how the dark coat and rocks in front stand out against the pale mist, which pushes the distance far away. Then look at the ridges in the middle: they rise from the fog like islands, much like the one the wanderer stands on. Which way do you think he is about to step?"
+    }
+   ],
+   "source": {
+    "title": "Hamburger Kunsthalle (image and file details on Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+   }
+  },
   {
    "date": "2026-12-29",
    "title": "The Seduction of Yusuf (Yusuf fleeing the Advances of Zulaikha)",
