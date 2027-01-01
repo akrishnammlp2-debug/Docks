@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "note": "Recent papers in anaesthesia and critical care from PubMed, summarised in plain words. Read the original before changing practice.",
   "items": [
+    {
+      "pmid": "43259036",
+      "doi": "10.1016/j.bja.2026.11.025",
+      "added": "2027-01-01",
+      "date": "2026-12-30",
+      "title": "Pneumoperitoneum pressure-guided versus electrical impedance tomography-titrated positive end-expiratory pressure in older adults undergoing laparoscopic surgery: a multicentre randomised non-inferiority trial.",
+      "journal": "Br J Anaesth",
+      "type": "RCT",
+      "area": "Anaesthesia",
+      "tags": [
+        "Ventilation",
+        "Perioperative medicine"
+      ],
+      "summary": "In 347 patients aged 60 or more having long laparoscopic surgery, three PEEP strategies were compared: fixed 5 cm H2O, PEEP set equal to the pneumoperitoneum pressure, and PEEP titrated with electrical impedance tomography. Hypoxaemia in the first 3 days after surgery occurred in about 34% with fixed PEEP, 13% with pressure-matched PEEP and 11% with EIT-guided PEEP. Matching PEEP to the insufflation pressure was non-inferior to EIT-guided PEEP, and both beat fixed PEEP on compliance and driving pressure.",
+      "why": "Setting PEEP to the insufflation pressure needs no special monitor, so it is a practical way to protect older patients' lungs during laparoscopy in centres without EIT, and intra-operative PEEP is a common viva question."
+    },
+    {
+      "pmid": "43258278",
+      "doi": "10.1016/j.jclinane.2026.112415",
+      "added": "2027-01-01",
+      "date": "2026-12-30",
+      "title": "Perioperative inhaled nitric oxide for prevention of acute kidney injury after emergency surgery for acute type A aortic dissection: A randomized controlled trial.",
+      "journal": "J Clin Anesth",
+      "type": "RCT",
+      "area": "Anaesthesia",
+      "tags": [
+        "Cardiac",
+        "Renal"
+      ],
+      "summary": "A single-centre trial randomised 106 adults needing emergency surgery for acute type A aortic dissection (97 analysed) to usual care with or without inhaled nitric oxide at 60 ppm from the start of bypass until 12 hours after surgery. Kidney injury within 48 hours occurred in 33% with nitric oxide versus 55% with usual care (risk ratio 0.61, 95% CI 0.38 to 0.97). No short-term safety problem was seen, but this is a small single-centre study.",
+      "why": "Kidney injury is a common complication after cardiac surgery on bypass, and this small trial suggests a possible preventive role for inhaled NO that needs confirmation in larger studies before it changes practice."
+    },
     {
       "pmid": "43250505",
       "doi": "10.1016/j.jclinane.2026.112424",
