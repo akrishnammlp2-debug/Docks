@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Off duty > Things I love. One fact or article a day from a random topic. Written daily by the scheduled task.",
  "topics": [
   {
@@ -64,23 +64,40 @@
   }
  ],
  "today": {
-  "date": "2026-12-31",
-  "topic": "nba",
-  "topicName": "NBA",
+  "date": "2027-01-01",
+  "topic": "mythology",
+  "topicName": "Mythology",
   "kind": "fact",
-  "title": "The NBA's bendy rim came from a farmer who skipped basketball",
-  "text": "Dunking was bending and breaking rims, and a Saint Louis University assistant coach asked his uncle Arthur Ehrat, an Illinois farmer and grain elevator manager, for a fix. Ehrat was not a basketball fan, but he was a problem solver. He built a rim on a hinge, held up by magnets and a coil spring taken from a John Deere field cultivator. It folded down under a dunker's weight and snapped back up afterwards. He filed for a patent in 1976, and it took six years for US Patent 4,365,802 to be granted in December 1982. The NBA switched to breakaway rims as standard equipment in the 1981-82 season.",
+  "title": "Norse gods chained a giant wolf with a ribbon made of nothing",
+  "text": "In Snorri Sturluson's Prose Edda, the gods could not break any iron chain on the wolf Fenrir, so Odin sent a messenger to the dwarves. They made a fetter called Gleipnir, as smooth and soft as a silk ribbon. Its six ingredients were the sound of a cat's footsteps, a woman's beard, the roots of a mountain, a bear's sinews, a fish's breath and a bird's spittle. Each one is something that does not exist in the ordinary world, which is what makes the ribbon so unsettling. The story is told in chapter 34 of the Gylfaginning.",
   "source": {
-   "title": "Breakaway basketball rim invented by Arthur Ehrat (Smithsonian National Museum of American History)",
-   "url": "https://si.edu/object/breakaway-basketball-rim-invented-arthur-ehrat:nmah_1294158"
+   "title": "Gleipnir (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gleipnir"
   },
   "image": {
-   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg?width=1200",
-   "page": "https://commons.wikimedia.org/wiki/File:Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg",
-   "credit": "Tdorante10, CC BY-SA 4.0 (Wikimedia Commons)"
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SÁM_66,_78v,_Fenrir_and_Týr.jpg?width=1200",
+   "page": "https://commons.wikimedia.org/wiki/File:SÁM_66,_78v,_Fenrir_and_Týr.jpg",
+   "credit": "Icelandic manuscript SÁM 66 (18th century), public domain (Wikimedia Commons)"
   }
  },
  "history": [
+  {
+   "date": "2026-12-31",
+   "topic": "nba",
+   "topicName": "NBA",
+   "kind": "fact",
+   "title": "The NBA's bendy rim came from a farmer who skipped basketball",
+   "text": "Dunking was bending and breaking rims, and a Saint Louis University assistant coach asked his uncle Arthur Ehrat, an Illinois farmer and grain elevator manager, for a fix. Ehrat was not a basketball fan, but he was a problem solver. He built a rim on a hinge, held up by magnets and a coil spring taken from a John Deere field cultivator. It folded down under a dunker's weight and snapped back up afterwards. He filed for a patent in 1976, and it took six years for US Patent 4,365,802 to be granted in December 1982. The NBA switched to breakaway rims as standard equipment in the 1981-82 season.",
+   "source": {
+    "title": "Breakaway basketball rim invented by Arthur Ehrat (Smithsonian National Museum of American History)",
+    "url": "https://si.edu/object/breakaway-basketball-rim-invented-arthur-ehrat:nmah_1294158"
+   },
+   "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg?width=1200",
+    "page": "https://commons.wikimedia.org/wiki/File:Winthrop_Playground_td_(2019-05-12)_054_-_Basketball_Courts.jpg",
+    "credit": "Tdorante10, CC BY-SA 4.0 (Wikimedia Commons)"
+   }
+  },
   {
    "date": "2026-12-30",
    "topic": "mythology",
@@ -317,23 +334,6 @@
     "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nippur_Ziggurat_(30855852126).jpg?width=1200",
     "page": "https://commons.wikimedia.org/wiki/File:Nippur_Ziggurat_(30855852126).jpg",
     "credit": "David Stanley, CC BY 2.0 (Wikimedia Commons)"
-   }
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "houseplants",
-   "topicName": "Houseplants",
-   "kind": "fact",
-   "title": "Baby Monsteras go looking for the dark",
-   "text": "Plants are supposed to grow toward light, but seedlings of a wild Monstera (Monstera gigantea) creep across the rainforest floor toward darkness, because a dark shape on the horizon usually means a tree trunk to climb. Donald Strong and Thomas Ray worked this out in Costa Rica and named the trick skototropism in Science in 1975. It is a slow hunt at under 10 cm a month, so only seedlings within a few tens of centimetres reach a trunk before fallen leaves bury them. Once they touch it, they switch to growing toward light and start climbing.",
-   "source": {
-    "title": "Strong & Ray, Host tree location behavior of a tropical vine by skototropism, Science (1975)",
-    "url": "https://www.tomray.me/pubs/botany/StrongRay1975Skototropism.pdf"
-   },
-   "image": {
-    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_080731-9571_Monstera_deliciosa.jpg?width=1200",
-    "page": "https://commons.wikimedia.org/wiki/File:Starr_080731-9571_Monstera_deliciosa.jpg",
-    "credit": "Forest & Kim Starr, CC BY 3.0 (Wikimedia Commons)"
    }
   }
  ]
