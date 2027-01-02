@@ -15,7 +15,7 @@ def ok(c, m):
 
 FAKE = """(()=>{state.private=state.private||{}; state.private.money={updated:'2026-11-29',year:2026,months:{},bills:[],
  cards:[{id:'a',bank:'HDFC Bank',kind:'millennia',last:'1111',total:1,min:1,due:'2099-01-03'},{id:'b',bank:'HDFC Bank',kind:'upi-rupay',last:'2222',total:1,min:1,due:'2099-01-05'},
- {id:'c',bank:'ICICI Bank',kind:'coral',last:'3333',total:1,min:1,due:'2099-01-08'}]}; state.cardPts={}; goTab('money'); if (sheetOpen()) closeSheet(); return 0;})()"""
+ {id:'c',bank:'ICICI Bank',kind:'coral',last:'3333',total:1,min:1,due:'2099-01-08'}]}; state.cardPts={}; goTab('money'); mnTab='bills'; render(); if (sheetOpen()) closeSheet(); return 0;})()"""
 
 
 async def main():
