@@ -2005,7 +2005,7 @@ a.dota-n .r-main{gap:3px}
 .brev-b{flex-direction:row!important;gap:10px;margin:14px 0 4px}.brev-b .btn{flex:1}
 /* v6.48 FSRS answer buttons: four in a row, each with when it comes back */
 .srs-b{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 2px}.srs-g{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px!important;min-height:52px;line-height:1.15}.srs-g b{font-size:14px;font-weight:600}.srs-g small{font-size:11.5px;font-weight:600}.srs-1{background:rgba(214,83,83,.16)!important;color:inherit!important}.srs-2{background:rgba(224,165,38,.22)!important;color:inherit!important}.srs-3{background:rgba(47,140,95,.18)!important;color:inherit!important}.srs-4{background:rgba(47,110,170,.16)!important;color:inherit!important}.hm-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 2px 0}.hm{min-height:120px;display:inline-block}.hm svg{display:block}.hm-f{margin:6px 0 0}.hm .ch-domain-text,.hm text{font:600 11px var(--font,system-ui)!important}
-.srs-f{margin:2px 0 0;text-align:center;font-size:11.5px}.srs-done{display:block;margin-top:8px}
+.srs-m{font-size:11.5px;font-weight:400;white-space:nowrap}.srs-g small{margin-top:3px;white-space:nowrap}.srs-f{margin:2px 0 0;text-align:center;font-size:11.5px}.srs-done{display:block;margin-top:8px}
 .srs-x{margin:10px 0 4px;text-align:center;font-size:13px;color:inherit}
 /* v5.65: Now home, swipe, freshness, settings search, Off duty tabs */
 .home-more{margin-top:2px}
@@ -2755,7 +2755,7 @@ body[data-fest="christmas"]{--snow:rgba(110,140,170,.24)}
 <script src="vendor/dexie.min.js"></script>
 <script>
 'use strict';
-const APP_VERSION = '6.71 · Which card?';
+const APP_VERSION = '6.72 · Clearer answer buttons';
 const KEY = 'studydesk.v1';
 /* v6.62 faster start on weak signal: reference files that rarely change are checked with GitHub at most every 12 hours;
    pull down (or Sync now) still checks every file. */
@@ -5004,7 +5004,7 @@ function howSection() { const P = state.private || {}; const it = (k, t, lines) 
     it('fest', '🎉 Festive and season look', ['The tab bar and the Today title at the top (it takes turns with the festival or season name) change 10 days before a festival and go back the day after.', 'On ordinary days they show the season: winter (Dec–Jan), spring (Feb–Mar), summer (Apr–May), monsoon (Jun–Sep) and autumn (Oct–Nov).', 'Turn both off with the Festive look switch in More settings.']),
     it('icon', '🐈‍⬛ Festive app icon', ['Around a festival the cat on the app icon dresses up. The iPhone only reads an icon at the moment you add Inemuri to the Home Screen, so the icon already on your phone stays as it is until you add Inemuri again.', 'Removing the old icon also removes the data saved on that device, so export a backup first and restore it in the new one.']),
     it('dota', '⚔️ Dota 2', ['Hero of the day sits at the top of the Dota 2 tab: one hero’s story in a line, its attribute, attack type and roles. Tap it for how it plays and its complexity. Everything comes from the official Dota 2 hero data.', 'Only tier 1 tournaments are followed, using Liquipedia’s tiers. Tier 2 and 3 events are left out.', 'Matches shows series that are live, coming up (in your time) and results from the last 7 days. Events keeps a finished tournament and its winner for 30 days.', 'Patch & news has the live gameplay patch and Dota updates from the last 30 days. Pull down on Matches to get the latest results.']),
-    it('srs', '🔁 Smart spacing (FSRS)', ['Bite-size notes, ECG and ABG flashcards, viva rounds and OSCE cards all use one scheduler, FSRS (the same idea modern Anki uses).', 'After you check your answer, pick Again (didn\'t know it), Hard (got there slowly), Good (knew it) or Easy (instantly). Each button shows when the card comes back.', 'Cards you find easy space out further and further (up to a year); ones you miss come back tomorrow. Your old revision dates carried over.', 'OSCE cards you grade come back on their own: when some are due, an “OSCE cards due” row shows in Revise today and opens a review round.', 'Switch off in Settings › More settings (Smart spacing) to go back to the old fixed gaps.']),
+    it('srs', '🔁 Smart spacing (FSRS)', ['Bite-size notes, ECG and ABG flashcards, viva rounds and OSCE cards all use one scheduler, FSRS (the same idea modern Anki uses).', 'After you check your answer, pick Again (didn\'t know it), Hard (got there slowly), Good (knew it) or Easy (instantly). Each button shows how many days until the card comes back.', 'Cards you find easy space out further and further (up to a year); ones you miss come back much sooner, often in a day or two. Your old revision dates carried over.', 'OSCE cards you grade come back on their own: when some are due, an “OSCE cards due” row shows in Revise today and opens a review round.', 'Switch off in Settings › More settings (Smart spacing) to go back to the old fixed gaps.']),
     it('heat', '🔥 Heat maps', ['Academics › Progress › Heat map: one square per day, darker = more. Switch between Study minutes and Revisions (revisions are counted from 5 Dec 2026).', 'Money › Spending by day: card spends found in receipts and card alerts, last 6 months.', 'Off Instagram: every green square is a day off.', 'Tap a square for that day\'s number. They need the internet once to load, then work offline. Switch off in Settings › More settings.']),
     it('brev', '🧠 Daily bite revision', ['Today shows up to 3 Bite-size notes a day to revise, starting the day after a note is added. Open one, read it, then tap Got it or Again tomorrow.', 'Got it spaces it out: back in 3 days, then 7, 21, 60 and 120 days. Again tomorrow starts it over. Oldest due notes come first.', 'Your revision progress syncs between iPhone and iPad and is in your backup. Switch it off in Settings.']),
     it('week', '🗓️ Sunday round-up', ['From 5 PM on Sunday (and through Monday), Today shows what you got done in the last 7 days: notes added and revised, cases logged, thesis patients done in OT, topics studied, to-dos done, academic sessions, articles added, days off Instagram, and anything Fudge needs. Facts only. Tap Got it to hide it until next Sunday.']),
@@ -8636,11 +8636,13 @@ function srsNext(r, g) { const t = today(); g = Math.min(4, Math.max(1, +g || 3)
   if (srsOn()) { try { const c = srsSched().next(srsCard(r), srsT(t), g).card; const gap = Math.max(1, c.scheduled_days || 1);
     return { lvl, n, last: t, due: addDays(t, gap), g, f: { s: +c.stability.toFixed(3), d: +c.difficulty.toFixed(3), st: c.state, r: c.reps, l: c.lapses } }; } catch (_) {} }
   const gap = srsPreview(r)[g - 1]; return { lvl, n, last: t, due: addDays(t, gap), g }; }
-const srsWhen = n => n === 1 ? 'tomorrow' : n < 30 ? n + ' d' : n < 365 ? Math.round(n / 30) + ' mo' : '1 yr';
+/* v6.72 (3 Jan 2027): exact days, never rounded to months (Hard 51 days and Good 69 days both read "2 mo") */
+const srsWhen = n => n === 1 ? 'tomorrow' : n < 365 ? n + ' days' : '1 year';
+const SRS_M = ["didn't know", 'slowly', 'knew it', 'instantly'];
 /* the four answer buttons; act gets data-g = 1–4 */
 function srsBtns(act, attrs, r, over) { const p = over ? null : srsPreview(r);
-  return `<div class="srs-b" role="group" aria-label="How well did you know it?">${SRS_G.map(([g, lab], i) => `<button type="button" class="btn srs-g srs-${g}" data-act="${act}" data-g="${g}" ${attrs}><b>${lab}</b><small>${esc(over ? over[i] : srsWhen(p[i]))}</small></button>`).join('')}</div><p class="foot srs-f">Again = didn't know it · Hard = slowly · Good = knew it · Easy = instantly</p>`; }
-function srsMsg(rec) { const n = srsGap(rec.last, rec.due); return rec.g === 1 ? 'It will come back tomorrow 🔁' : 'Got it ✓ · back in ' + plural(n, 'day'); }
+  return `<div class="srs-b" role="group" aria-label="How well did you know it?">${SRS_G.map(([g, lab], i) => `<button type="button" class="btn srs-g srs-${g}" data-act="${act}" data-g="${g}" ${attrs}><b>${lab}</b><span class="srs-m">${SRS_M[i]}</span><small>${esc(over ? over[i] : srsWhen(p[i]))}</small></button>`).join('')}</div>${over ? '' : '<p class="foot srs-f">The days show when this card comes back.</p>'}`; }
+function srsMsg(rec) { const n = srsGap(rec.last, rec.due); return rec.g === 1 ? 'It will come back ' + (n === 1 ? 'tomorrow' : 'in ' + plural(n, 'day')) + ' 🔁' : 'Got it ✓ · back in ' + plural(n, 'day'); }
 
 /* OSCE cards in the same scheduler: state.osceRev[set|topic|q] (synced). Due ones gather on Today's revision card and in a review round. */
 const osceCardOf = k => { const [id, ti, qi] = k.split('|'); const x = OSCE().find(o => o.id === id); const t = x && x.topics[+ti]; const c = t && t.qa[+qi]; return c ? { k, x, t, c } : null; };

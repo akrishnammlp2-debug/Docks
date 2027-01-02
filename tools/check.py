@@ -84,6 +84,7 @@ if not QUICK:
                       ('Fudge order button', ['cat_order_test.py']),
                       ('Extra practice, chip rows wrap', ['extra_practice_test.py']),
                       ('Smart revision, dates, heat maps, storage', ['srs_dates_heat_test.py']),
+                      ('Revision answer buttons', ['srs_labels_test.py']),
                       ('Low days: Start 10 min, first thing, treats after study, Fudge hours', ['lowday_test.py']),
                       ('My orders: every store, Other stores', ['shop_groups_test.py']),
                       ('One shared study timer, forgotten timers', ['shared_timer_test.py']),

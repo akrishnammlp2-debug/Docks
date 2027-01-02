@@ -285,3 +285,6 @@ It is built only for her and will never be monetised.
 - `mnKindOf`: a billed card without a kind is matched by last 4 digits, then by bank (HDFC = Ornge, ICICI = Rubyx). The Money refresh task needs no change.
 - `CARD_PICKS` = [place, kind, why, search words, what you get, emoji]; the first `MN_EVERY` (8) are the tiles. Every place has one answer. Sources 2 Jan 2027: HDFC Ornge terms of 15 Dec 2026 (5% needs ₹249, ₹1,500 a cycle; only review sites say that limit is shared), ICICI Rubyx and Coral pages, HDFC Millennia and UPI RuPay pages. Zomato is not on Ornge's list, and small Uber rides miss its ₹249, so both stay on Millennia. 1% shops stay on Millennia because its fee waiver needs ₹1 lakh a year. Coral wins nowhere now.
 - Test: `tools/checks/which_card_test.py`.
+
+## Clearer answer buttons (v6.72, 3 Jan 2027)
+- Hard and Good both read "2 mo" (51 and 69 days rounded to months), which confused her. `srsWhen` now shows exact days; never round the gaps so that two buttons look the same. Each button carries its own meaning (`SRS_M`) instead of a legend below. `srsMsg` states the real gap for Again (it always said "tomorrow"). Spacing itself is unchanged. Test: `tools/checks/srs_labels_test.py`.

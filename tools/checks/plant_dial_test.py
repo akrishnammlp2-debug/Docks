@@ -23,7 +23,8 @@ async def main():
             for scheme in (['light', 'dark'] if SHOTS else ['light']):
                 ctx = await b.new_context(viewport={'width': 390, 'height': 844}, service_workers='block', color_scheme=scheme, device_scale_factor=2)
                 await ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith('http://localhost') else r.abort())
-                pg = await ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
+                # fixed clock: seeds days before today, so it failed early in a month or just after midnight
+                pg = await ctx.new_page(); await pg.clock.install(time='2027-01-15T14:00:00+05:30'); pg.on('pageerror', lambda e: errs.append(str(e)[:200]))
                 await pg.goto('http://localhost:8774/index.html'); await pg.wait_for_timeout(1500)
                 await pg.evaluate("""state.habits = null; state.habitDone = {}; state.settings.plantStart = addDays(today(), -12);
                   for (let i = 1; i <= 12; i++) if (i % 4) HABITS().filter(h => !(h.every > 1)).forEach(h => state.habitDone[habitKey(h, addDays(today(), -i))] = nowISO());
