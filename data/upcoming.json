@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "note": "Picked from the things you love. Refreshed every week.",
  "items": [
   {
@@ -69,7 +69,7 @@
    "date": "2027-03",
    "why": "Marvel",
    "where": "Disney+ / JioHotstar",
-   "blurb": "The final season of Marvel's Daredevil revival.",
+   "blurb": "The final season of Matt Murdock and Wilson Fisk's showdown.",
    "search": "Daredevil: Born Again"
   },
   {
@@ -461,6 +461,36 @@
    "where": "In cinemas",
    "blurb": "Marvel Studios' first X-Men film, with its cast announced at D23 2026.",
    "search": "X-Men Marvel Studios film 2028"
+  },
+  {
+   "id": "stranger-than-heaven",
+   "type": "game",
+   "title": "Stranger Than Heaven",
+   "date": "2027-01-15",
+   "why": "History",
+   "where": "PC, PS5, Xbox Series X/S",
+   "blurb": "An RGG Studio drama spanning five decades of Japanese history, from 1915 to 1965.",
+   "search": "Stranger Than Heaven video game"
+  },
+  {
+   "id": "persona-4-revival",
+   "type": "game",
+   "title": "Persona 4 Revival",
+   "date": "2027-02-18",
+   "why": "Big release",
+   "where": "PC, PS5, Xbox Series X/S",
+   "blurb": "A remake of the rural-town mystery RPG where a group of teens investigate strange murders.",
+   "search": "Persona 4 Revival video game"
+  },
+  {
+   "id": "injustice-3",
+   "type": "game",
+   "title": "Injustice 3",
+   "date": "2027-04-27",
+   "why": "DC",
+   "where": "PC, PS5, Xbox Series X/S, Switch 2",
+   "blurb": "The DC superhero fighting series returns with a new roster.",
+   "search": "Injustice 3 video game"
   }
  ]
 }
